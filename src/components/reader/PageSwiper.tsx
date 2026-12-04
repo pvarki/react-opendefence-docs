@@ -335,6 +335,7 @@ function PageStrip({
                   Math.abs(i - nearIndex) <= 1) && (
                   <PagePane
                     locale={locale}
+                    manifest={manifest}
                     position={position}
                     isCurrent={isCurrent}
                     slide={isCurrent ? slide : undefined}

@@ -1,360 +1,436 @@
-import { Fragment, useEffect, useState } from "react";
+import type { ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
+import { homeHead } from "@shared/seo";
 import {
-  BookOpen,
-  ChevronDown,
+  AppWindow,
+  Clapperboard,
+  FileLock2,
+  Map as MapIcon,
+  MessagesSquare,
   Code2,
-  Info,
-  MonitorPlay,
-  Smartphone,
+  LogIn,
+  Server,
+  ShieldCheck,
+  User,
+  UserPlus,
   Zap,
+  type LucideIcon,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
-import { BookCard } from "@/components/shell/BookCard";
-import { useReducedMotion } from "@/components/reader/useReducedMotion";
-import { OrientationModal } from "@/components/shell/OrientationModal";
-import { markOrientationSeen, type TrackKey } from "@/lib/orientationFlows";
+import { HIDDEN_SECTIONS } from "@config/collections";
+import { DemoCard, DemoShowcase } from "@/components/home/DemoCallout";
+import { GetInvolved } from "@/components/home/GetInvolved";
+import { HeroSearch } from "@/components/home/HeroSearch";
+import {
+  ArrowLabel,
+  ProductCard,
+  RoleColumn,
+  SectionHeader,
+  StepCard,
+  type RoleLink,
+} from "@/components/home/HomeCards";
+import { HomeLink, type HomeTarget } from "@/components/home/HomeLink";
+import { RotatingHeadline } from "@/components/home/RotatingHeadline";
+import { TopoBackground } from "@/components/home/TopoBackground";
 import { PwaInstallPrompt } from "@/components/shell/PwaInstallPrompt";
 import { ShelfIndicator } from "@/components/shell/ShelfIndicator";
-import {
-  HIDDEN_SECTIONS,
-  UNDER_CONSTRUCTION_SECTIONS,
-  type Section,
-} from "@config/collections";
 import { SiteFooter } from "@/components/shell/SiteFooter";
-import { Button } from "@/components/ui/button";
-import { SectionLabel } from "@/components/ui/section-label";
-import { withBase } from "@/lib/base";
-import { CONTACT_EMAIL } from "@/lib/introModal";
+import { Eyebrow } from "@/components/ui/eyebrow";
 import { PAGE_FRAME, SHELF_SCROLL } from "@/lib/pageFrame";
+import { useLocalizedSplat } from "@/lib/useLocalizedSplat";
+import { asLocale, useHead, useSeoStrings } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/$locale/")({
   component: HomePage,
 });
 
-interface HomeCard {
-  /** Internal route target (literal path) — mutually exclusive with href. */
-  to?: string;
-  /** External URL — opens in a new tab. */
-  href?: string;
-  icon: LucideIcon;
-  titleKey: string;
-  descKey: string;
-  /** The shelf's section, for the "Under construction" mark. */
-  section?: Section;
-}
+/*
+ * Every link below targets an existing page (English slugs; localized at
+ * render). Content and URLs are owned by Outline: if a page is renamed the
+ * reader redirects by its Outline urlId, so these keep working.
+ */
 
-const ORGANIZERS: { titleKey: string; cards: HomeCard[] }[] = [
+const DEV_DOCS_SHOWN = !HIDDEN_SECTIONS.includes("dev");
+
+// The demo has its own callout in the hero (DemoCallout), not a link here.
+const POPULAR: { key: string; target: HomeTarget }[] = [
   {
-    titleKey: "home.org.whatIs",
-    cards: [
-      {
-        href: "https://demo.opendefence.fi",
-        icon: MonitorPlay,
-        titleKey: "home.demoCard",
-        descKey: "home.demoCardDesc",
-      },
-      {
-        to: "/$locale/deploy-app/introduction-d1XzfzOkpz",
-        icon: Info,
-        titleKey: "home.introCard",
-        descKey: "home.introCardDesc",
-      },
-    ],
+    key: "intro",
+    target: { splat: "deploy-app/introduction-d1XzfzOkpz" },
   },
   {
-    titleKey: "home.org.guides",
-    cards: [
-      {
-        to: "/$locale/deploy-app",
-        icon: Smartphone,
-        titleKey: "home.userCard",
-        descKey: "home.userCardDesc",
-      },
-      {
-        to: "/$locale/guides",
-        icon: BookOpen,
-        titleKey: "home.guidesCard",
-        descKey: "home.guidesCardDesc",
-      },
-    ],
+    key: "installAtak",
+    target: { splat: "guides/tak-guide/download-the-app-bJC3Opax4P" },
   },
   {
-    titleKey: "home.org.further",
-    cards: [
-      {
-        to: "/$locale/advanced",
-        icon: Zap,
-        titleKey: "home.powerCard",
-        descKey: "home.powerCardDesc",
-        section: "wikis",
-      },
-      {
-        to: "/$locale/dev",
-        icon: Code2,
-        titleKey: "home.devCard",
-        descKey: "home.devCardDesc",
-        section: "dev",
-      },
-    ],
+    key: "offlineMaps",
+    target: {
+      splat: "guides/tak-guide/downloading-maps-for-offline-use-AhUMNQ8mmS",
+    },
   },
 ];
+
+const STEPS: { key: string; icon: LucideIcon; target: HomeTarget }[] = [
+  {
+    key: "join",
+    icon: LogIn,
+    target: { splat: "deploy-app/joining-a-deploy-app-p9htrbBL4S" },
+  },
+  {
+    key: "apps",
+    icon: AppWindow,
+    target: { splat: "deploy-app/using-applications-CsobZMZ45Q" },
+  },
+  {
+    key: "invite",
+    icon: UserPlus,
+    target: { splat: "deploy-app/adding-users-GhHcn1knBJ" },
+  },
+];
+
+// No TAK mark in public/images yet (tak.png is a screenshot): it shows the
+// icon tile until one is added.
+const PRODUCTS: {
+  key: string;
+  logo?: string;
+  icon: LucideIcon;
+  target: HomeTarget;
+}[] = [
+  {
+    key: "tak",
+    logo: "/images/taklogo.webp",
+    icon: MapIcon,
+    target: { splat: "guides/tak-guide" },
+  },
+  {
+    key: "mtx",
+    logo: "/images/mtxlogo.svg",
+    icon: Clapperboard,
+    target: { splat: "guides/mtx-guide" },
+  },
+  {
+    key: "matrix",
+    logo: "/images/matrixlogo.svg",
+    icon: MessagesSquare,
+    target: { splat: "guides/matrix-guide" },
+  },
+  {
+    key: "cryptpad",
+    logo: "/images/cryptpadlogo.svg",
+    icon: FileLock2,
+    target: { splat: "guides/cryptpad-guide" },
+  },
+];
+
+interface Role {
+  key: string;
+  icon: LucideIcon;
+  links: { key: string; target: HomeTarget }[];
+  all: HomeTarget;
+  /** Hidden along with its section. */
+  dev?: boolean;
+}
+
+const ROLES: Role[] = [
+  {
+    key: "soldiers",
+    icon: User,
+    links: [
+      {
+        key: "join",
+        target: { splat: "deploy-app/joining-a-deploy-app-p9htrbBL4S" },
+      },
+      {
+        key: "atak",
+        target: { splat: "guides/tak-guide/download-the-app-bJC3Opax4P" },
+      },
+      {
+        key: "element",
+        target: {
+          splat:
+            "guides/matrix-guide/set-up-element-mobile-tagios-tagandroid-QacQsNprmb",
+        },
+      },
+    ],
+    all: { to: "/$locale/guides" },
+  },
+  {
+    key: "admins",
+    icon: ShieldCheck,
+    links: [
+      {
+        key: "firstLogin",
+        target: { splat: "deploy-app/first-login-qwmPnmJsrF" },
+      },
+      {
+        key: "addUsers",
+        target: { splat: "deploy-app/adding-users-GhHcn1knBJ" },
+      },
+      {
+        key: "manageUsers",
+        target: { splat: "deploy-app/managing-users-V110s1QF2l" },
+      },
+    ],
+    all: { to: "/$locale/deploy-app" },
+  },
+  {
+    key: "power",
+    icon: Zap,
+    links: [
+      {
+        key: "whatIsTak",
+        target: { splat: "wikis/tak/what-is-tak-o1gM2motGE" },
+      },
+      {
+        key: "plugins",
+        target: { splat: "wikis/tak/plugin-list-cr2xfMYu9V" },
+      },
+      {
+        key: "streaming",
+        target: {
+          // The suffix is Outline's page id, not a credential.
+          splat: "wikis/mtx/stream-publishing-and-watching-eZsoEzNcMs", // pragma: allowlist secret
+        },
+      },
+    ],
+    all: { to: "/$locale/advanced" },
+  },
+  {
+    key: "operators",
+    icon: Server,
+    dev: true,
+    links: [
+      {
+        key: "quickstart",
+        target: { splat: "operate/operator-quickstart-iQzhtjCDTg" },
+      },
+      {
+        key: "k8s",
+        target: { splat: "operate/deploy-on-kubernetes-S5cwJYQzPu" },
+      },
+      {
+        key: "day2",
+        target: { splat: "operate/day-2-operations-kubernetes-lDjKap3DpF" },
+      },
+    ],
+    all: { splat: "operate" },
+  },
+  {
+    key: "developers",
+    icon: Code2,
+    dev: true,
+    links: [
+      {
+        key: "architecture",
+        target: {
+          splat: "introduction/architecture-orientation-H9Vndl9nba",
+        },
+      },
+      {
+        key: "integration",
+        target: {
+          splat: "build-an-integration/integration-overview-unDmuW0qFc",
+        },
+      },
+      { key: "api", target: { to: "/$locale/dev/api" } },
+    ],
+    all: { to: "/$locale/dev" },
+  },
+];
+
+const VISIBLE_ROLES = ROLES.filter((r) => DEV_DOCS_SHOWN || !r.dev);
+
+/** Home sections share the frame and the 88px (56px mobile) rhythm. */
+function HomeSection({
+  id,
+  className,
+  children,
+}: {
+  id: string;
+  className?: string;
+  children: ReactNode;
+}) {
+  return (
+    <section
+      aria-labelledby={id}
+      className={cn(PAGE_FRAME, "mt-14 md:mt-22", className)}
+    >
+      {children}
+    </section>
+  );
+}
 
 function HomePage() {
   const { t } = useTranslation();
   const { locale } = Route.useParams();
+  const seo = useSeoStrings();
+  useHead(homeHead(asLocale(locale), seo));
+  const localize = useLocalizedSplat(locale);
+  const loc = (target: HomeTarget): HomeTarget =>
+    "splat" in target ? { splat: localize(target.splat) } : target;
 
   return (
     <div className={SHELF_SCROLL}>
-      <div className="relative h-20 shrink-0 overflow-hidden md:h-28">
-        <img
-          src={withBase("/images/poweruser.jpg")}
-          alt=""
-          aria-hidden
-          className="absolute inset-0 h-full w-full object-cover object-[center_30%]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-background to-background/30" />
-      </div>
-      <header className={cn(PAGE_FRAME, "-mt-6 md:-mt-8")}>
-        <ShelfIndicator className="relative -ml-1 mb-1" />
-        <h1 className="relative text-2xl font-bold tracking-tight break-words md:text-3xl">
-          {t("app.title")}
-        </h1>
-        <RotatingTagline />
-        <p className="relative mt-3 max-w-3xl text-sm leading-relaxed md:text-base">
-          {t("home.pitch")}
-        </p>
-      </header>
-      <div className={cn(PAGE_FRAME, "pt-2 pb-8 md:pb-10")}>
-        {ORGANIZERS.map((org) => (
-          <Fragment key={org.titleKey}>
-            <SectionLabel className="px-1 pt-6 pb-2">
-              {t(org.titleKey)}
-            </SectionLabel>
-            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 md:gap-3">
-              {org.cards.map((card) => (
-                <BookCard
-                  key={card.titleKey}
+      <section className="relative isolate shrink-0 overflow-hidden border-b border-border">
+        <TopoBackground className="-z-10" />
+        <div
+          className={cn(
+            PAGE_FRAME,
+            "pt-8 pb-14 md:pt-24 md:pb-24 lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-12",
+          )}
+        >
+          <div className="min-w-0">
+            <ShelfIndicator className="-ml-1 mb-4 md:hidden" />
+            <Eyebrow>{t("home.eyebrow")}</Eyebrow>
+            <RotatingHeadline className="mt-4 max-w-[13em] md:mt-5" />
+            <p className="mt-5 max-w-[34rem] text-pretty text-base leading-relaxed text-muted-foreground md:mt-6 md:text-[19px]">
+              {t("home.subtitle")}
+            </p>
+            <div className="mt-8 md:mt-10">
+              <HeroSearch locale={locale} />
+            </div>
+            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+              <span className="text-subtle">{t("home.popular")}</span>
+              {POPULAR.map((p) => (
+                <HomeLink
+                  key={p.key}
                   locale={locale}
-                  to={card.to}
-                  href={card.href}
-                  icon={card.icon}
-                  title={t(card.titleKey)}
-                  description={t(card.descKey)}
-                  size="tall"
-                  underConstruction={
-                    !!card.section &&
-                    UNDER_CONSTRUCTION_SECTIONS.includes(card.section)
-                  }
-                />
+                  target={loc(p.target)}
+                  className="inline-flex items-center gap-0.5 border-b border-border py-0.5 text-muted-foreground transition-colors duration-150 hover:border-foreground hover:text-foreground"
+                >
+                  {t(`home.popularLinks.${p.key}`)}
+                </HomeLink>
               ))}
             </div>
-          </Fragment>
-        ))}
-        <HomeAbout />
+            <DemoCard className="mt-8 lg:hidden" />
+          </div>
+          <DemoShowcase className="hidden lg:block" />
+        </div>
+        <p className="absolute right-6 bottom-5 hidden items-center gap-2 font-mono text-[11px] tracking-[0.08em] text-subtle uppercase md:flex">
+          <span className="size-1.5 rounded-full bg-success" aria-hidden />
+          {t("home.updated", { date: __BUILD_DATE__ })}
+        </p>
+      </section>
+
+      <HomeSection id="home-start">
+        <SectionHeader
+          id="home-start"
+          eyebrow={t("home.start.eyebrow")}
+          title={t("home.start.title")}
+          action={
+            <HomeLink
+              locale={locale}
+              target={{ to: "/$locale/deploy-app" }}
+              className="group py-1"
+            >
+              <ArrowLabel className="text-muted-foreground group-hover:text-foreground">
+                {t("home.start.all")}
+              </ArrowLabel>
+            </HomeLink>
+          }
+        />
+        <ol className="grid gap-3 md:grid-cols-3 md:gap-4">
+          {STEPS.map((s, i) => (
+            <li key={s.key}>
+              <StepCard
+                locale={locale}
+                target={loc(s.target)}
+                index={i + 1}
+                icon={s.icon}
+                title={t(`home.start.${s.key}.title`)}
+                description={t(`home.start.${s.key}.desc`)}
+                cta={t("home.start.cta")}
+              />
+            </li>
+          ))}
+        </ol>
+      </HomeSection>
+
+      <HomeSection id="home-apps">
+        <SectionHeader
+          id="home-apps"
+          eyebrow={t("home.apps.eyebrow")}
+          title={t("home.apps.title")}
+          action={
+            <HomeLink
+              locale={locale}
+              target={{ to: "/$locale/guides" }}
+              className="group py-1"
+            >
+              <ArrowLabel className="text-muted-foreground group-hover:text-foreground">
+                {t("home.apps.all")}
+              </ArrowLabel>
+            </HomeLink>
+          }
+        />
+        <ul className="grid gap-2.5 sm:grid-cols-2 sm:gap-3 lg:grid-cols-4 lg:gap-4">
+          {PRODUCTS.map((p) => (
+            <li key={p.key}>
+              <ProductCard
+                locale={locale}
+                target={p.target}
+                eyebrow={t("home.apps.cardEyebrow")}
+                title={t(`home.apps.${p.key}.title`)}
+                description={t(`home.apps.${p.key}.desc`)}
+                logo={p.logo}
+                icon={p.icon}
+                cta={t("home.apps.cta")}
+              />
+            </li>
+          ))}
+        </ul>
+      </HomeSection>
+
+      <HomeSection id="home-roles">
+        <SectionHeader
+          id="home-roles"
+          eyebrow={t("home.roles.eyebrow")}
+          title={t("home.roles.title")}
+        />
+        <div
+          className={cn(
+            "grid gap-3 md:grid-cols-3 md:gap-x-6 md:gap-y-10 md:border-t md:border-border md:pt-8",
+            VISIBLE_ROLES.length > 3 ? "lg:grid-cols-4" : "lg:grid-cols-3",
+          )}
+        >
+          {VISIBLE_ROLES.map((role) => {
+            const links: RoleLink[] = role.links.map((l) => ({
+              label: t(`home.roles.${role.key}.${l.key}`),
+              target: loc(l.target),
+            }));
+            return (
+              <RoleColumn
+                key={role.key}
+                locale={locale}
+                icon={role.icon}
+                title={t(`home.roles.${role.key}.title`)}
+                links={links}
+                all={{
+                  label: t(`home.roles.${role.key}.all`),
+                  target: role.all,
+                }}
+              />
+            );
+          })}
+        </div>
+      </HomeSection>
+
+      <HomeSection id="home-involve" className="pb-14 md:pb-22">
+        <GetInvolved id="home-involve" />
+      </HomeSection>
+
+      {/* Renders nothing unless this browser can install the site. */}
+      <div
+        className={cn(
+          PAGE_FRAME,
+          "-mt-6 mb-14 empty:hidden md:-mt-10 md:mb-22",
+        )}
+      >
+        <PwaInstallPrompt variant="card" />
       </div>
+
       <SiteFooter agentExample={t("agentNote.exampleHome")} />
     </div>
-  );
-}
-
-const TAGLINE_INTERVAL_MS = 3500;
-
-/**
- * "Modern <situational awareness | instant messaging | …> to your unit" — the
- * middle part cycles so the subtitle says what the stack does. Screen readers
- * always get the full list; reduced-motion users get it too instead of a
- * self-changing text (WCAG 2.2.2).
- */
-function RotatingTagline() {
-  const { t } = useTranslation();
-  const reduced = useReducedMotion();
-  const items = t("app.taglineItems", { returnObjects: true }) as string[];
-  const [i, setI] = useState(0);
-
-  useEffect(() => {
-    if (reduced) return;
-    const id = setInterval(
-      () => setI((n) => (n + 1) % items.length),
-      TAGLINE_INTERVAL_MS,
-    );
-    return () => clearInterval(id);
-  }, [reduced, items.length]);
-
-  const prefix = t("app.taglinePrefix");
-  const suffix = t("app.taglineSuffix");
-  return (
-    <p className="relative mt-1.5 text-sm text-muted-foreground md:text-base">
-      <span className="sr-only">
-        {prefix} ({items.join(" / ")}) {suffix}
-      </span>
-      <span aria-hidden>
-        {prefix}{" "}
-        {reduced ? (
-          `(${items.join(" / ")})`
-        ) : (
-          <span
-            key={i}
-            className="animate-in fade-in font-medium text-foreground duration-500"
-          >
-            {items[i]}
-          </span>
-        )}{" "}
-        {suffix}
-      </span>
-    </p>
-  );
-}
-
-/** Set at build time (e.g. repo variable LANDING_URL) — hidden when unset. */
-const LANDING_URL = import.meta.env.VITE_LANDING_URL;
-
-const DEV_DOCS_SHOWN = !HIDDEN_SECTIONS.includes("dev");
-
-// The contribute/integrate/operate doors — each opens a guided orientation flow.
-const CONTRIBUTE_DOORS: { track: TrackKey; labelKey: string }[] = [
-  { track: "contribute", labelKey: "devShelf.contribute" },
-  { track: "integrate", labelKey: "devShelf.integrate" },
-  { track: "operate", labelKey: "devShelf.operate" },
-];
-
-function WithContactLink({ text }: { text: string }) {
-  const [before, ...rest] = text.split(CONTACT_EMAIL);
-  if (rest.length === 0) return <>{text}</>;
-  return (
-    <>
-      {before}
-      <a
-        href={`mailto:${CONTACT_EMAIL}`}
-        className="text-primary underline-offset-2 hover:underline"
-      >
-        {CONTACT_EMAIL}
-      </a>
-      {rest.join(CONTACT_EMAIL)}
-    </>
-  );
-}
-
-function HomeAbout() {
-  const { t } = useTranslation();
-  const [orient, setOrient] = useState<TrackKey | null>(null);
-
-  const goals = [
-    { title: "footer.easyTitle", body: "footer.easyBody" },
-    { title: "footer.interopTitle", body: "footer.interopBody" },
-    { title: "footer.qualityTitle", body: "footer.qualityBody" },
-  ];
-
-  return (
-    <section className="mt-10 max-w-3xl border-t border-border pt-8 md:mt-12">
-      <h2 className="text-base font-semibold text-foreground">
-        {t("footer.whoTitle")}
-      </h2>
-      <p className="mt-2 text-sm leading-relaxed text-foreground md:text-base">
-        {t("footer.lead")}
-      </p>
-      <p className="mt-3 text-sm leading-relaxed text-foreground md:text-base">
-        {t("footer.lead2")}
-      </p>
-
-      {/* Collapsed by default; native disclosure keeps it JS-free. */}
-      <details className="group mt-5 rounded-lg border border-border bg-card">
-        <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-4 py-3 text-base font-semibold select-none [&::-webkit-details-marker]:hidden">
-          {t("footer.tellMore")}
-          <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
-        </summary>
-        <div className="px-4 pb-4">
-          <p className="text-sm leading-relaxed text-muted-foreground">
-            {t("footer.core")}
-          </p>
-
-          {goals.map(({ title, body }) => (
-            <div key={title}>
-              <SectionLabel as="h3" className="mt-4">
-                {t(title)}
-              </SectionLabel>
-              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                {t(body)}
-              </p>
-            </div>
-          ))}
-
-          <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-            {t("footer.maintain")}
-          </p>
-
-          <p className="mt-4 text-sm">
-            {t("footer.readMore")}{" "}
-            {LANDING_URL ? (
-              <a
-                href={LANDING_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary underline-offset-2 hover:underline"
-              >
-                {LANDING_URL.replace(/^https?:\/\//, "")}
-              </a>
-            ) : (
-              <span className="text-muted-foreground italic">
-                {t("footer.siteUnderDev")}
-              </span>
-            )}
-          </p>
-        </div>
-      </details>
-
-      {/* The three doors for people who want to do more than read. They lead
-          into the developer docs, so they are hidden along with them. */}
-      {DEV_DOCS_SHOWN && (
-        <div className="mt-8">
-          <h2 className="text-base font-semibold text-foreground">
-            {t("footer.contributeHeadline")}
-          </h2>
-          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-            {t("footer.contributeBody")}
-          </p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {CONTRIBUTE_DOORS.map(({ track, labelKey }) => (
-              <Button
-                key={track}
-                variant="outline"
-                size="sm"
-                onClick={() => {
-                  markOrientationSeen();
-                  setOrient(track);
-                }}
-              >
-                {t(labelKey)}
-              </Button>
-            ))}
-          </div>
-        </div>
-      )}
-
-      <div className="mt-8">
-        <h2 className="text-base font-semibold text-foreground">
-          {t("footer.orgTitle")}
-        </h2>
-        <p className="mt-2 text-sm leading-relaxed whitespace-pre-line text-muted-foreground">
-          <WithContactLink text={t("footer.orgBody")} />
-        </p>
-      </div>
-
-      {DEV_DOCS_SHOWN && (
-        <OrientationModal
-          open={orient !== null}
-          start={orient ?? "contribute"}
-          onOpenChange={(o) => {
-            if (!o) setOrient(null);
-          }}
-        />
-      )}
-
-      <div className="mt-8">
-        <PwaInstallPrompt />
-      </div>
-    </section>
   );
 }

@@ -10,6 +10,8 @@ import { usePreloadImages } from "@/components/slides/useImagePreloader";
 import { useDeck } from "@/components/slides/useDeck";
 import { useFitText } from "@/components/slides/useFitText";
 import { useTextScaleMult } from "@/lib/textScale";
+import { usePane } from "@/components/reader/paneContext";
+import { GUIDE_BLEED } from "@/lib/pageFrame";
 
 interface SlideDeckProps {
   block: SlidesetBlock;
@@ -47,6 +49,14 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
   } = useDeck(count, { bindSlideParam, duration: 25 });
   const [fullscreen, setFullscreen] = useState(false);
   const [enlarged, setEnlarged] = useState<Enlarged>();
+
+  // The page's main deck keeps its "Steps" rail in step.
+  const pane = usePane();
+  const report = bindSlideParam ? pane?.reportDeck : undefined;
+  useEffect(() => {
+    report?.({ selected, goTo });
+  }, [report, selected, goTo]);
+  useEffect(() => () => report?.(undefined), [report]);
 
   usePreloadImages(
     useMemo(
@@ -111,8 +121,8 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
       className={cn(
         // A container itself: the control row adapts to the deck's width.
         "@container mt-1 mb-2 flex h-[70dvh] min-h-[min(22rem,60cqh)] flex-[1_1_0px] flex-col rounded-xl border border-border bg-card outline-none focus-visible:ring-2 focus-visible:ring-ring",
-        // Widens into the pane's spare width; PagePane is the container.
-        "md:mx-[calc(-1*clamp(0px,(100cqi_-_48rem)/2,10rem))]",
+        // Widens into the column's spare width; PagePane is the container.
+        GUIDE_BLEED,
       )}
     >
       {block.title && (
@@ -259,7 +269,8 @@ const SlideContent = memo(function SlideContent({
     <button
       key={img.src}
       type="button"
-      className="group relative flex h-full min-h-0 w-full min-w-0 cursor-zoom-in items-center justify-center rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      // A narrow deck stacks: the picture first, whichever side it was on.
+      className="group relative flex h-full min-h-0 w-full min-w-0 cursor-zoom-in items-center justify-center rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring @max-2xl:order-first"
       onClick={() => onEnlarge({ src: img.src, alt: img.alt })}
     >
       <SlideImage
@@ -324,6 +335,9 @@ const SlideContent = memo(function SlideContent({
           // depending on the screenshot's orientation (see `columns`).
           "grid h-full grid-rows-[minmax(0,1fr)] items-stretch gap-6 p-4 md:gap-8 md:p-6",
           columns,
+          // Too narrow for side by side (a tablet beside the sidebar): the
+          // picture above, the caption in a band below it.
+          "@max-2xl:grid-cols-1 @max-2xl:grid-rows-[minmax(0,3fr)_minmax(0,2fr)] @max-2xl:gap-4",
         )}
       >
         {slide.layout === "image-right" ? (

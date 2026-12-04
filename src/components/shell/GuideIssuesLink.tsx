@@ -3,7 +3,7 @@ import { issuesUrl } from "@/lib/guideLinks";
 import { cn } from "@/lib/utils";
 
 /** GitHub mark (octicon) — lucide dropped its brand icons, so inline it. */
-function GithubMark({ className }: { className?: string }) {
+export function GithubMark({ className }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 16 16"

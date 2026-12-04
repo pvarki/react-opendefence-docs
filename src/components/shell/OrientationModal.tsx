@@ -1,7 +1,13 @@
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import { Link, useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import {
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
+  Mail,
+  Send,
+} from "lucide-react";
 import { DEFAULT_LOCALE } from "@shared/content-schema";
 import {
   Dialog,
@@ -17,13 +23,22 @@ import {
 } from "@/components/ui/drawer";
 import { Button } from "@/components/ui/button";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { cn } from "@/lib/utils";
+import { CONTACT_EMAIL } from "@/lib/introModal";
+import { mailtoUrl } from "@/lib/mailto";
 import {
-  FLOWS,
   SELECTOR,
+  visibleFlow,
   type Option,
   type TrackKey,
 } from "@/lib/orientationFlows";
+import { GITHUB_URL } from "@/lib/projectLinks";
+import { DEV_SHELF_SHOWN } from "@/lib/shelfNav";
+import { cn } from "@/lib/utils";
+
+const fieldClass =
+  "w-full rounded-lg border border-border bg-background px-3.5 py-2.5 text-[max(16px,1rem)] text-foreground transition-colors placeholder:text-subtle hover:border-muted-foreground/40 focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-ring/30 focus-visible:outline-none";
+
+const COMPOSE_FORM_ID = "orient-compose";
 
 const optionClass =
   "flex items-center justify-between gap-2 rounded-lg border border-border bg-background px-4 py-3.5 text-left text-base font-medium text-foreground transition-colors hover:border-primary hover:text-primary focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none";
@@ -33,6 +48,9 @@ const optionClass =
  * routing the visitor to a relevant doc page. The home "doors" open it directly
  * into a track (contribute/integrate/operate); the /dev shelf opens it on the
  * track selector. Dialog on desktop, Drawer on mobile — mirrors IntroModal.
+ *
+ * While the developer docs are hidden, the link steps are left out and the
+ * flow ends on a screen pointing to GitHub and the contact address.
  */
 export function OrientationModal({
   open,
@@ -53,6 +71,12 @@ export function OrientationModal({
   );
   const [qIndex, setQIndex] = useState(0);
   const [chosen, setChosen] = useState<Option | null>(null);
+  const [finished, setFinished] = useState(false);
+  // "Email us" → a compose step; sending hands it to the mail app.
+  const [composing, setComposing] = useState(false);
+  const [subject, setSubject] = useState("");
+  const [message, setMessage] = useState("");
+  const [handedOff, setHandedOff] = useState(false);
 
   // Reset to the start whenever the modal (re)opens. Render-phase update (not an
   // effect): React discards this render and re-runs with fresh state, no flicker.
@@ -64,12 +88,17 @@ export function OrientationModal({
     setTrack(start === "selector" ? null : start);
     setQIndex(0);
     setChosen(null);
+    setFinished(false);
+    setComposing(false);
+    setMessage("");
+    setHandedOff(false);
   } else if (!open && session !== null) {
     setSession(null);
   }
 
   const onSelector = track === null;
-  const question = track ? FLOWS[track][qIndex] : SELECTOR;
+  const flow = track ? visibleFlow(track, DEV_SHELF_SHOWN) : [];
+  const question = track ? flow[qIndex] : SELECTOR;
   const headerTitleKey = onSelector
     ? "orient.selector.title"
     : `orient.${track}.title`;
@@ -100,11 +129,37 @@ export function OrientationModal({
       return;
     }
     if (!track) return;
+    // Past the last shown step: the "get in touch" end screen.
+    if (qIndex >= flow.length - 1) {
+      setFinished(true);
+      return;
+    }
     setChosen(null);
-    setQIndex((i) => Math.min(i + 1, FLOWS[track].length - 1));
+    setQIndex((i) => i + 1);
+  };
+
+  const startCompose = () => {
+    if (track) setSubject(t(`orient.compose.subject.${track}`));
+    setHandedOff(false);
+    setComposing(true);
+  };
+
+  const sendMail = (e: FormEvent) => {
+    e.preventDefault();
+    if (!message.trim()) return;
+    window.location.href = mailtoUrl(CONTACT_EMAIL, subject.trim(), message);
+    setHandedOff(true);
   };
 
   const goBack = () => {
+    if (composing) {
+      setComposing(false); // back to GitHub / email
+      return;
+    }
+    if (finished) {
+      setFinished(false); // back to the last answer
+      return;
+    }
     if (chosen) {
       setChosen(null);
       return;
@@ -126,14 +181,95 @@ export function OrientationModal({
     <div className="flex flex-col gap-4">
       <div>
         <h2 className="text-xl font-bold">{headerTitle}</h2>
-        {headerLeadKey && (
+        {headerLeadKey && !composing && (
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             {t(headerLeadKey)}
           </p>
         )}
       </div>
 
-      {chosenTarget ? (
+      {composing ? (
+        <form
+          id={COMPOSE_FORM_ID}
+          onSubmit={sendMail}
+          className="flex flex-col gap-3"
+        >
+          <div>
+            <p className="text-base font-semibold">
+              {t("orient.compose.title")}
+            </p>
+            <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+              {t("orient.compose.lead", { email: CONTACT_EMAIL })}
+            </p>
+          </div>
+          <label className="flex flex-col gap-1.5">
+            <span className="text-sm font-medium text-foreground">
+              {t("orient.compose.subjectLabel")}
+            </span>
+            <input
+              type="text"
+              value={subject}
+              onChange={(e) => setSubject(e.target.value)}
+              maxLength={150}
+              className={fieldClass}
+            />
+          </label>
+          <label className="flex flex-col gap-1.5">
+            <span className="text-sm font-medium text-foreground">
+              {t("orient.compose.messageLabel")}
+            </span>
+            <textarea
+              autoFocus
+              required
+              rows={6}
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
+              maxLength={1500}
+              placeholder={t("orient.compose.placeholder")}
+              className={cn(fieldClass, "min-h-32 resize-y leading-relaxed")}
+            />
+          </label>
+          {handedOff && (
+            <p
+              role="status"
+              className="rounded-lg border border-border bg-background px-3.5 py-2.5 text-sm leading-relaxed text-muted-foreground"
+            >
+              {t("orient.compose.handedOff", { email: CONTACT_EMAIL })}
+            </p>
+          )}
+        </form>
+      ) : finished ? (
+        <div className="flex flex-col gap-3">
+          <p className="text-base font-semibold">{t("orient.end.title")}</p>
+          <p className="text-sm leading-relaxed text-muted-foreground">
+            {t("orient.end.body")}
+          </p>
+          <div className="flex flex-col gap-2 pt-1">
+            <a
+              href={GITHUB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={optionClass}
+            >
+              <span>{t("orient.end.github")}</span>
+              <ArrowUpRight className="size-4 shrink-0 opacity-60" />
+            </a>
+            <button
+              type="button"
+              onClick={startCompose}
+              className={optionClass}
+            >
+              <span className="min-w-0">
+                {t("orient.end.contact")}
+                <span className="block text-sm font-normal text-muted-foreground">
+                  {CONTACT_EMAIL}
+                </span>
+              </span>
+              <Mail className="size-4 shrink-0 opacity-60" />
+            </button>
+          </div>
+        </div>
+      ) : chosenTarget ? (
         <div className="flex flex-col gap-2">
           <p className="text-sm leading-relaxed text-muted-foreground">
             {t("orient.confirm")}
@@ -178,7 +314,17 @@ export function OrientationModal({
             <ChevronLeft />
             {t("orient.back")}
           </Button>
-          {chosenTarget ? (
+          {composing ? (
+            <Button
+              size="lg"
+              type="submit"
+              form={COMPOSE_FORM_ID}
+              disabled={!message.trim()}
+            >
+              <Send />
+              {t("orient.compose.send")}
+            </Button>
+          ) : chosenTarget ? (
             <Button size="lg" asChild>
               <Link
                 to={chosenTarget.to}
@@ -194,7 +340,8 @@ export function OrientationModal({
               </Link>
             </Button>
           ) : (
-            bodyKey && (
+            bodyKey &&
+            !finished && (
               <Button size="lg" onClick={goNext}>
                 {t("orient.continue")}
                 <ChevronRight />
@@ -204,7 +351,7 @@ export function OrientationModal({
         </div>
         {track ? (
           <div className="flex gap-1.5" aria-hidden>
-            {FLOWS[track].map((q, i) => (
+            {flow.map((q, i) => (
               <span
                 key={q.promptKey}
                 className={cn(

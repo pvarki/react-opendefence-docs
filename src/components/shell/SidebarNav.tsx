@@ -115,15 +115,15 @@ export function SidebarNav(props: SidebarProps) {
   const isDev = isDevSpine(props);
 
   return (
-    <aside className="hidden w-64 shrink-0 flex-col border-r border-sidebar-border bg-sidebar md:flex">
+    <aside className="hidden w-64 shrink-0 flex-col border-r border-border/70 bg-background md:flex">
       <nav
         aria-label={title}
-        className="min-h-0 flex-1 overflow-y-auto px-3 py-4"
+        className="min-h-0 flex-1 overflow-y-auto px-3 pt-5 pb-6"
       >
-        <div className="px-2 pb-3">
+        <div className="px-2 pb-4">
           <ShelfBackLink {...props} />
           {isDev || !props.collection ? (
-            <p className="mt-1 text-base leading-snug font-semibold text-foreground">
+            <p className="mt-2 text-[15px] leading-snug font-semibold tracking-[-0.01em] text-foreground">
               {title}
             </p>
           ) : (
@@ -132,7 +132,7 @@ export function SidebarNav(props: SidebarProps) {
               params={{ locale: props.locale, _splat: props.collection }}
               activeOptions={{ exact: true }}
               onClick={props.onNavigate}
-              className="mt-1 block text-base leading-snug font-semibold text-foreground transition-colors hover:text-primary"
+              className="mt-2 block text-[15px] leading-snug font-semibold tracking-[-0.01em] text-foreground transition-colors hover:text-primary"
             >
               {title}
             </Link>
@@ -140,7 +140,7 @@ export function SidebarNav(props: SidebarProps) {
         </div>
         <SidebarBody {...props} />
       </nav>
-      <div className="shrink-0 border-t border-sidebar-border px-5 py-3">
+      <div className="shrink-0 border-t border-border/70 px-5 py-3">
         <GuideIssuesLink collection={props.collection} />
       </div>
     </aside>
@@ -204,6 +204,7 @@ function BookNav({
 // px-2 + chevron + gap, so leaf labels line up with chevron rows.
 const CHEVRON_GUTTER = "pl-7";
 
+/** Active page: accent text on an accent-tinted row. */
 const ACTIVE_ROW = "bg-primary/10 font-medium text-primary";
 
 /** Ref of the current page's row: keeps the reader's place in sight. */
@@ -284,7 +285,7 @@ export function SidebarItems({
               params={{ locale, _splat: `${collection}/${item.slug}` }}
               onClick={onNavigate}
               className={cn(
-                "rounded-md py-1.5 pr-2 text-sm transition-colors",
+                "rounded-lg py-1.5 pr-2 text-sm transition-colors",
                 cover
                   ? "group flex items-center gap-2 pl-2"
                   : `block ${leafPad}`,
@@ -292,7 +293,7 @@ export function SidebarItems({
                   ? ACTIVE_ROW
                   : cover
                     ? "text-foreground/90 hover:bg-muted hover:text-primary"
-                    : "text-muted-foreground hover:bg-muted hover:text-foreground",
+                    : "text-muted-foreground hover:bg-muted/60 hover:text-foreground",
               )}
             >
               {cover && (
@@ -364,17 +365,17 @@ function SidebarToporg({
   }
 
   return (
-    <li className="pt-3 first:pt-0">
+    <li className="pt-5 first:pt-0">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
-        className="flex w-full items-center gap-1.5 rounded-md px-2 py-1 text-left hover:bg-muted"
+        className="group flex w-full items-center gap-1.5 rounded-lg px-2 py-1 text-left"
       >
         <Disclosure open={open} />
-        <SectionLabel as="span" className="truncate">
+        <span className="truncate text-[13px] font-semibold text-foreground transition-colors group-hover:text-primary">
           {item.label}
-        </SectionLabel>
+        </span>
       </button>
       {open && item.children && (
         <SidebarItems
@@ -438,8 +439,8 @@ function SidebarGroup({
   const tone = current
     ? ACTIVE_ROW
     : inside
-      ? "text-foreground hover:bg-muted"
-      : "text-muted-foreground hover:bg-muted hover:text-foreground";
+      ? "text-foreground hover:bg-muted/60"
+      : "text-muted-foreground hover:bg-muted/60 hover:text-foreground";
 
   return (
     <li>
@@ -462,7 +463,7 @@ function SidebarGroup({
             onClick={onNavigate}
             aria-current={current ? "page" : undefined}
             className={cn(
-              "min-w-0 flex-1 rounded-md py-1.5 pr-2 text-sm font-medium transition-colors",
+              "min-w-0 flex-1 rounded-lg py-1.5 pr-2 text-sm font-medium transition-colors",
               expandable ? "pl-0.5" : CHEVRON_GUTTER,
               tone,
             )}
@@ -476,7 +477,7 @@ function SidebarGroup({
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           className={cn(
-            "flex w-full items-center gap-1.5 rounded-md px-2 py-1.5 text-left text-sm font-medium transition-colors",
+            "flex w-full items-center gap-1.5 rounded-lg px-2 py-1.5 text-left text-sm font-medium transition-colors",
             tone,
           )}
         >

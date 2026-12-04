@@ -25,5 +25,11 @@
       "@config/*": ["config/*"]
     }
   },
-  "include": ["vite.config.ts", "scripts", "shared", "config"]
+  "include": [
+    "vite.config.ts",
+    "scripts",
+    "shared",
+    "config",
+    "src/components/home/topoPaths.ts"
+  ]
 }

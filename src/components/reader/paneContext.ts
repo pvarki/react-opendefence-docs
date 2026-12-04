@@ -19,6 +19,14 @@ export interface Pane {
    * page-turn animation.
    */
   step: (dir: 1 | -1, cut: boolean) => void;
+  /** The page's first (URL-bound) deck tells the page where it is. */
+  reportDeck?: (deck: DeckState | undefined) => void;
+}
+
+/** Where the page's main deck is, for the "Steps" rail beside it. */
+export interface DeckState {
+  selected: number;
+  goTo: (index: number) => void;
 }
 
 export const PaneContext = createContext<Pane | undefined>(undefined);

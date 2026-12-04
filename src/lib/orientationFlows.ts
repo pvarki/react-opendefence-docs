@@ -239,3 +239,16 @@ export const FLOWS: Record<TrackKey, Question[]> = {
     },
   ],
 };
+
+/**
+ * A track's questions as shown. With the developer docs hidden, the steps
+ * that only link into them are dropped; the modal then ends on a "get in
+ * touch" screen instead of links that would bounce back Home.
+ */
+export function visibleFlow(
+  track: TrackKey,
+  devDocsShown: boolean,
+): Question[] {
+  if (devDocsShown) return FLOWS[track];
+  return FLOWS[track].filter((q) => q.options.some((o) => !o.target));
+}

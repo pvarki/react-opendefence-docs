@@ -6,6 +6,7 @@ import {
   redirect,
 } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
+import { bookHead, bookPageTitles } from "@shared/seo";
 import {
   Check,
   ChevronDown,
@@ -28,7 +29,6 @@ import {
   loadSyncedManifest,
 } from "@/lib/content/loader";
 import {
-  readerBreadcrumb,
   readingOrder,
   resolveByUrlId,
   resolveClient,
@@ -46,10 +46,10 @@ import { ShelfHero } from "@/components/shell/ShelfHero";
 import { SiteFooter } from "@/components/shell/SiteFooter";
 import { DevRefList, SidebarNav } from "@/components/shell/SidebarNav";
 import { loadDevRefs, type DevRef } from "@/lib/devNav";
-import { ReaderBar } from "@/components/shell/ReaderBar";
 import { Button } from "@/components/ui/button";
 import { SectionLabel } from "@/components/ui/section-label";
 import { PAGE_FRAME, SHELF_SCROLL } from "@/lib/pageFrame";
+import { asLocale, useHead, useSeoStrings } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import { bookDescription } from "@/lib/bookDescription";
 import { hiddenBookShelf } from "@/lib/siteSections";
@@ -220,16 +220,6 @@ function ReaderRoute() {
         currentSlug={data.slug}
       />
       <div className="flex min-w-0 flex-1 flex-col">
-        <ReaderBar
-          locale={locale}
-          collection={data.collection}
-          bookLabel={bookLabel}
-          breadcrumb={
-            currentPage
-              ? readerBreadcrumb(data.manifest, currentPage)
-              : undefined
-          }
-        />
         {/* Dev docs are canonically English and won't be translated, so the
             en-fallback is the intended state, not a missing translation. */}
         {data.fallback && !isDevSection && (
@@ -277,6 +267,20 @@ function BookCover({
   const collection = data.manifest.collections.find(
     (c) => c.slug === data.collection,
   );
+  const seo = useSeoStrings();
+  useHead(
+    collection &&
+      bookHead(
+        asLocale(locale),
+        seo,
+        {
+          slug: collection.slug,
+          label: bookLabel,
+          description: bookDescription(t, collection),
+        },
+        bookPageTitles(data.manifest.pages, collection.slug),
+      ),
+  );
   const { options, active, pick, hasClients } = usePlatformPicker(data);
   const pages = readingOrder(data.manifest, data.collection, view);
   const first = pages[0];
@@ -294,24 +298,38 @@ function BookCover({
     };
   }, [data.collection]);
 
+  const eyebrow = [
+    collection && t(`cover.eyebrow.${collection.section}`),
+    pages.length > 0 && t("cover.pages", { count: pages.length }),
+  ]
+    .filter(Boolean)
+    .join(" · ");
+
   return (
-    <div className={SHELF_SCROLL}>
+    <div className={cn(SHELF_SCROLL, "relative isolate")}>
+      {/* accent glow behind the title */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -top-48 left-1/2 -z-10 h-96 w-[48rem] max-w-full -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--od-eyebrow)_14%,transparent),transparent)]"
+      />
       <ShelfHero
+        eyebrow={eyebrow}
         title={bookLabel}
         subtitle={collection && bookDescription(t, collection)}
+        className={COVER_FRAME}
       />
-      <div className={cn(PAGE_FRAME, "flex-1 pt-4 pb-10 md:pt-6")}>
-        <div className="max-w-3xl">
+      <div className={cn(PAGE_FRAME, COVER_FRAME, "flex-1 pt-5 pb-12 md:pt-7")}>
+        <div>
           {(collection?.underDevelopment || active?.underDevelopment) && (
             <UnderConstructionBanner size="compact" />
           )}
           {intro && (
-            <p className="text-sm leading-relaxed text-foreground md:text-base">
+            <p className="text-[15px] leading-relaxed text-pretty text-foreground/90 md:text-[17px]">
               {t(`${intro}.lead`)}
             </p>
           )}
           {hasClients && (
-            <div className="mt-5 md:mt-6">
+            <div className="mt-6 md:mt-8">
               <SectionLabel className="pb-1.5">
                 {t("platform.available")}
               </SectionLabel>
@@ -323,9 +341,9 @@ function BookCover({
               />
             </div>
           )}
-          <div className="mt-4 flex flex-wrap items-center gap-3 md:mt-5">
+          <div className="mt-5 flex flex-wrap items-center gap-3 md:mt-6">
             {first && (
-              <Button asChild>
+              <Button asChild size="lg" className="rounded-lg">
                 <Link
                   to="/$locale/$"
                   params={{
@@ -356,6 +374,9 @@ function BookCover({
   );
 }
 
+/** The cover reads as one centred column, like a page of the book. */
+const COVER_FRAME = "max-w-[52rem]";
+
 function guideIntroKey(collection: string): string | undefined {
   const kp = `guideFooter.${collection.replace(/^guides\//, "")}`;
   return i18n.exists(`${kp}.lead`) ? kp : undefined;
@@ -370,12 +391,12 @@ function GuideIntro({ intro }: { intro: string }) {
 
   return (
     <section className="mt-8 md:mt-10">
-      <details className="group rounded-lg border border-border bg-card">
-        <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-4 py-3 text-base font-semibold select-none [&::-webkit-details-marker]:hidden">
+      <details className="group rounded-xl border border-border bg-surface transition-colors open:bg-surface/60 hover:border-muted-foreground/40">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-2 rounded-xl px-4 py-3.5 text-[15px] font-semibold select-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none md:px-5 [&::-webkit-details-marker]:hidden">
           {t("footer.tellMore")}
           <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
         </summary>
-        <div className="px-4 pb-4">
+        <div className="px-4 pb-5 md:px-5">
           <p className="text-sm leading-relaxed text-muted-foreground">
             {t(`${intro}.core`)}
           </p>
@@ -428,6 +449,8 @@ function OfflineDownloadButton({
   return (
     <Button
       variant="outline"
+      size="lg"
+      className="rounded-lg"
       onClick={start}
       disabled={state.phase !== "idle"}
       aria-live="polite"

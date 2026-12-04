@@ -14,6 +14,7 @@ import {
   type SidebarConfig,
   type TranslationsFile,
 } from "@shared/content-schema";
+import { withAltText } from "@shared/altText";
 
 class FetchError extends Error {
   constructor(
@@ -141,7 +142,7 @@ export function loadPage(path: string): Promise<PageDoc> {
   }
   cached = fetchJson(path)
     .then((data) => {
-      const doc = rebaseAssets(PageDocSchema.parse(data));
+      const doc = withAltText(rebaseAssets(PageDocSchema.parse(data)));
       if (pageCache.has(path)) loadedPages.set(path, doc);
       return doc;
     })

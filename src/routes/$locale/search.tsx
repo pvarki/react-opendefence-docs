@@ -1,6 +1,8 @@
 import { useCallback, useRef, useState } from "react";
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
+import { sectionHead } from "@shared/seo";
+import { asLocale, useHead, useSeoStrings } from "@/lib/seo";
 import { Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SectionLabel } from "@/components/ui/section-label";
@@ -25,6 +27,15 @@ const SUGGESTIONS = [
 function SearchPage() {
   const { t } = useTranslation();
   const { locale } = Route.useParams();
+  const seo = useSeoStrings();
+  useHead(
+    sectionHead(asLocale(locale), seo, {
+      slug: "search",
+      name: t("nav.search"),
+      description: t("seo.searchDescription"),
+      noindex: true,
+    }),
+  );
   const [hits, setHits] = useState<SearchHit[]>([]);
   const [query, setQuery] = useState("");
   const [searching, setSearching] = useState(false);

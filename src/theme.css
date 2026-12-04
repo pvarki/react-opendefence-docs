@@ -1,0 +1,174 @@
+/* ============================================================
+   OpenDefence Docs: theme tokens.
+   Change colours HERE ONLY; everything else reads these variables.
+
+   Switch theme with <html data-theme="wine|orange|field"> (index.html).
+   A new theme is a copy of one block below with ~6 values changed.
+
+   Contrast (WCAG AA ≥ 4.5:1) has been checked for every text token on
+   --od-bg, --od-surface and --od-surface-2, and for --od-accent-fg on
+   --od-accent, in all three themes. Re-check when changing a value.
+
+   Keep index.html <meta name="theme-color"> and the PWA manifest
+   (vite.config.ts theme_color / background_color) equal to --od-bg.
+   ============================================================ */
+
+/* ---------- 1. Raw tokens ---------- */
+:root,
+[data-theme="wine"] {
+  /* surfaces */
+  --od-bg: #161416; /* page background */
+  --od-surface: #1f1d1f; /* cards, nav bar, footer */
+  --od-surface-2: #282528; /* card hover, inputs, active rows */
+  --od-border: #353135; /* card / divider borders */
+
+  /* text */
+  --od-text: #f3eff2;
+  --od-text-muted: #a49ca2;
+  --od-text-subtle: #938b91; /* metadata only */
+
+  /* brand */
+  --od-accent: #823553; /* filled buttons */
+  --od-accent-hover: #9b4066;
+  --od-accent-fg: #ffffff; /* text on --od-accent */
+  --od-eyebrow: #de6ca6; /* links, icons, eyebrows, focus ring */
+  --od-brand: #4b1d3a; /* logo purple */
+  --od-gold: #e8a530; /* logo gold */
+
+  /* code + callouts */
+  --od-code-bg: #0f0e0f;
+  --od-info: #5b8def;
+  --od-success: #4caf7a;
+  --od-warning: #e8a530;
+  --od-danger: #e0565b;
+
+  /* hero / topo map */
+  --od-hero-from: #2a0f20; /* radial glow behind the map */
+  --od-topo-grid: rgb(255 255 255 / 0.04);
+  --od-topo-minor: rgb(118 48 82 / 0.6);
+  --od-topo-major: #b04876;
+}
+
+/* The old orange look. */
+[data-theme="orange"] {
+  --od-accent: #b04a12;
+  --od-accent-hover: #c4561a;
+  --od-eyebrow: #ff8a3d;
+  --od-hero-from: #2b1608;
+  --od-topo-minor: rgb(196 86 26 / 0.45);
+  --od-topo-major: #ff6b1a;
+}
+
+/* Field green. */
+[data-theme="field"] {
+  --od-accent: #3f6b3a;
+  --od-accent-hover: #4d8247;
+  --od-eyebrow: #8fc77d;
+  --od-hero-from: #0f1f10;
+  --od-topo-minor: rgb(80 130 70 / 0.5);
+  --od-topo-major: #7fb06d;
+}
+
+/* ---------- 2. Component tokens (shadcn names → raw tokens) ----------
+   Components use the shadcn vocabulary. Note: shadcn's `muted` and
+   `accent` are *surfaces*; text accents are `primary` (readable eyebrow
+   tone) and the filled-button colour is `cta`. */
+:root {
+  --background: var(--od-bg);
+  --foreground: var(--od-text);
+  --card: var(--od-surface);
+  --card-foreground: var(--od-text);
+  --popover: var(--od-surface);
+  --popover-foreground: var(--od-text);
+  --primary: var(--od-eyebrow);
+  --primary-foreground: var(--od-bg);
+  --secondary: var(--od-surface-2);
+  --secondary-foreground: var(--od-text);
+  --muted: var(--od-surface-2);
+  --muted-foreground: var(--od-text-muted);
+  --accent: var(--od-surface-2);
+  --accent-foreground: var(--od-text);
+  --destructive: var(--od-danger);
+  --destructive-foreground: #ffffff;
+  --border: var(--od-border);
+  --input: var(--od-border);
+  --ring: var(--od-eyebrow);
+  --sidebar: var(--od-surface);
+  --sidebar-foreground: var(--od-text);
+  --sidebar-primary: var(--od-eyebrow);
+  --sidebar-primary-foreground: var(--od-bg);
+  --sidebar-accent: var(--od-surface-2);
+  --sidebar-accent-foreground: var(--od-text);
+  --sidebar-border: var(--od-border);
+  --sidebar-ring: var(--od-eyebrow);
+
+  /* Fonts are self-hosted (main.tsx) so air-gapped deployments work.
+     Inter's optical-size axis switches to the Display cut at heading
+     sizes on its own. */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --radius: 0.875rem; /* 14px cards */
+}
+
+/* ---------- 3. Tailwind v4 mapping ---------- */
+@theme inline {
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: calc(var(--radius) - 2px);
+  --radius-xl: var(--radius);
+  --radius-2xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* OpenDefence additions */
+  --color-surface: var(--od-surface);
+  --color-surface-2: var(--od-surface-2);
+  --color-subtle: var(--od-text-subtle);
+  --color-eyebrow: var(--od-eyebrow);
+  --color-cta: var(--od-accent);
+  --color-cta-hover: var(--od-accent-hover);
+  --color-cta-foreground: var(--od-accent-fg);
+  --color-brand: var(--od-brand);
+  --color-gold: var(--od-gold);
+  --color-code: var(--od-code-bg);
+
+  --color-success: var(--od-success);
+  --color-success-foreground: #ffffff;
+  --color-warning: var(--od-warning);
+  --color-warning-foreground: #161416;
+  --color-error: var(--od-danger);
+  --color-error-foreground: #ffffff;
+  --color-info: var(--od-info);
+  --color-info-foreground: #ffffff;
+
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+}

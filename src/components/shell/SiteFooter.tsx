@@ -8,9 +8,11 @@ import {
 } from "@/components/shell/LocaleSwitcher";
 import { SectionLabel } from "@/components/ui/section-label";
 import { CONTACT_EMAIL, openIntroModal } from "@/lib/introModal";
+import { withBase } from "@/lib/base";
 import { PAGE_FRAME } from "@/lib/pageFrame";
 import { SHELF_LABEL_KEYS, SHELF_STOPS } from "@/lib/shelfNav";
 import { cn } from "@/lib/utils";
+import { GITHUB_URL } from "@/lib/projectLinks";
 
 const COPYRIGHT_LINES = [
   "Deploy App & this site: © OpenDefence",
@@ -36,7 +38,7 @@ const LINK =
 function BuildStamp() {
   const { t } = useTranslation();
   return (
-    <p className="text-[11px] text-muted-foreground/70">
+    <p className="font-mono text-[11px] text-subtle">
       {t("docsBuild", { date: __BUILD_DATE__, commit: __BUILD_COMMIT__ })}
     </p>
   );
@@ -67,7 +69,7 @@ export function SiteFooter({
     return (
       <footer
         data-site-footer
-        className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-border pt-4 text-xs"
+        className="mt-12 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-border pt-5 text-xs md:mt-16"
       >
         <AboutLink />
         <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>
@@ -83,10 +85,48 @@ export function SiteFooter({
   return (
     <footer
       data-site-footer
-      className="mt-auto border-t border-border bg-card text-sm"
+      className="mt-auto border-t border-border bg-background text-sm"
     >
-      <div className={cn(PAGE_FRAME, "py-8 md:py-10")}>
-        <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4">
+      <div className={cn(PAGE_FRAME, "py-10 md:py-14")}>
+        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <p className="flex items-center gap-3 text-muted-foreground">
+            <img
+              src={withBase("/icons/pvatk.png")}
+              alt={t("common.logo", { name: "OpenDefence" })}
+              aria-hidden
+              className="size-6 shrink-0 rounded-md object-contain"
+            />
+            <span>
+              <span className="font-semibold text-foreground">OpenDefence</span>
+              {": "}
+              {t("siteFooter.tagline")}
+            </span>
+          </p>
+          <ul className="flex flex-wrap items-center gap-x-5 gap-y-1">
+            <li>
+              <Link to="/$locale/about" params={{ locale }} className={LINK}>
+                {t("siteFooter.about")}
+              </Link>
+            </li>
+            <li>
+              <a
+                href={GITHUB_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={LINK}
+              >
+                {t("siteFooter.github")}
+              </a>
+            </li>
+            <li>
+              <a href={withBase("/llms.txt")} className={cn(LINK, "font-mono")}>
+                llms.txt
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-border pt-8 md:mt-10 md:grid-cols-4 md:pt-10">
           <div>
             <SectionLabel className="pb-2">{t("siteFooter.docs")}</SectionLabel>
             <ul className="space-y-1.5">
@@ -169,7 +209,7 @@ export function SiteFooter({
         </div>
 
         {agentExample && <AgentFriendlyNote example={agentExample} />}
-        <div className="mt-6">
+        <div className="mt-8">
           <BuildStamp />
         </div>
       </div>

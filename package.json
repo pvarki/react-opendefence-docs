@@ -27,6 +27,8 @@
     "author:figures": "tsx scripts/author/extract-figures.mts",
     "author:fetch": "tsx scripts/author/fetch-chapter.mts",
     "export:pptx": "tsx scripts/export-pptx.ts",
+    "og:render": "tsx scripts/og/render-og.mts",
+    "icons:render": "tsx scripts/icons/render-icons.mts",
     "export:site": "pnpm build && tsx scripts/export-site.ts",
     "lint": "eslint .",
     "format": "prettier --write .",
@@ -37,8 +39,8 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "^5.2.9",
-    "@fontsource-variable/geist-mono": "^5.2.8",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
     "@radix-ui/react-dialog": "^1.1.16",
     "@radix-ui/react-scroll-area": "^1.2.11",
     "@radix-ui/react-select": "^2.3.0",
