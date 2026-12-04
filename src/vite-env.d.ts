@@ -10,5 +10,5 @@ declare const __BUILD_DATE__: string;
 declare const __BUILD_COMMIT__: string;
 
 // Fontsource packages resolve to bare CSS files; no type declarations shipped.
-declare module "@fontsource-variable/geist";
-declare module "@fontsource-variable/geist-mono";
+declare module "@fontsource-variable/inter/opsz.css";
+declare module "@fontsource-variable/jetbrains-mono";

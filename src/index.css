@@ -3,92 +3,22 @@
 @plugin '@tailwindcss/typography';
 @custom-variant dark (&:is(.dark *));
 
-@theme inline {
-  --radius: 0.75rem;
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary-light: var(--primary-light);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --color-success: #44aa99;
-  --color-success-foreground: #ffffff;
-  --color-warning: #f59e0b;
-  --color-warning-foreground: #ffffff;
-  --color-error: #ef4444;
-  --color-error-foreground: #ffffff;
-  --color-info: #3b82f6;
-  --color-info-foreground: #ffffff;
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
-
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-mono);
-}
+/* All colours, fonts and radii live in theme.css. */
+@import "./theme.css";
 
 :root {
-  --background: #1a1a1a;
-  --foreground: #ffffff;
-  --card: #222222;
-  --card-foreground: #ffffff;
-  --popover: #222222;
-  --popover-foreground: #ffffff;
-  --primary: #ff8c42;
-  --primary-foreground: #ffffff;
-  --primary-light: #ff6b1a;
-  --secondary: #ffa500;
-  --secondary-foreground: #ffffff;
-  --muted: #333333;
-  --muted-foreground: #999999;
-  --accent: #333333;
-  --accent-foreground: #ffffff;
-  --destructive: #dc2626;
-  --destructive-foreground: #ffffff;
-  --border: #333333;
-  --input: #333333;
-  --ring: #ff8c42;
-  --sidebar: #222222;
-  --sidebar-foreground: #ffffff;
-  --sidebar-primary: #ff8c42;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #ff7f00;
-  --sidebar-accent-foreground: #ffffff;
-  --sidebar-border: #333333;
-  --sidebar-ring: #ff8c42;
-  --font-sans: "Geist Variable", system-ui, -apple-system, sans-serif;
-  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
-  --radius: 0.75rem;
-
   /* Layout contract shared by the app shell and PageSwiper panes */
   --header-h: 3rem;
   --tabbar-h: 0px;
 
   /* Reader text-size control (src/lib/textScale.ts) scales every rem. */
   --text-scale: 1;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 3.5rem;
+  }
 }
 
 /* Mobile bottom tab bar reserves space below the main area */
@@ -112,7 +42,28 @@
     overscroll-behavior-x: none;
   }
   body {
-    @apply bg-background text-foreground antialiased;
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+  /* Visible keyboard focus everywhere (components with their own ring
+     styles keep them; this covers plain links, buttons and summaries). */
+  :where(a, button, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
 
@@ -128,14 +79,14 @@
   --tw-prose-quotes: var(--muted-foreground);
   --tw-prose-quote-borders: var(--primary);
   --tw-prose-captions: var(--muted-foreground);
-  --tw-prose-code: var(--primary);
+  --tw-prose-code: var(--foreground);
   --tw-prose-pre-code: var(--foreground);
-  --tw-prose-pre-bg: var(--card);
+  --tw-prose-pre-bg: var(--color-code);
   --tw-prose-th-borders: var(--border);
   --tw-prose-td-borders: var(--border);
 }
 
-/* In slide captions, **emphasis** reads as bold + theme orange (prose already
+/* In slide captions, **emphasis** reads as bold + theme accent (prose already
    bolds <strong>; this just recolors it). */
 .slide-prose {
   --tw-prose-bold: var(--primary);
@@ -143,10 +94,11 @@
 
 .prose code {
   background-color: var(--muted);
-  padding: 0.25rem 0.375rem;
+  border: 1px solid var(--border);
+  padding: 0.125rem 0.375rem;
   border-radius: 0.375rem;
-  font-size: 0.875rem;
-  color: var(--primary);
+  font-size: 0.8125rem;
+  color: var(--foreground);
   font-family: var(--font-mono);
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
@@ -164,7 +116,7 @@
 }
 
 .prose pre {
-  background-color: var(--card);
+  background-color: var(--color-code);
   border: 1px solid var(--border);
   border-radius: 0.5rem;
   padding: 1rem;
@@ -174,6 +126,7 @@
 
 .prose pre code {
   background-color: transparent;
+  border: 0;
   padding: 0;
   border-radius: 0;
   color: var(--foreground);
@@ -205,7 +158,9 @@
 .prose h5,
 .prose h6 {
   color: var(--foreground);
+  font-family: var(--font-display);
   font-weight: 600;
+  letter-spacing: -0.02em;
   margin-top: 1.25rem;
   margin-bottom: 0.5rem;
 }
@@ -225,7 +180,7 @@
 /* Mobile-first compact headings; roomier from md up. */
 .prose h1 {
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 600;
   margin-top: 0;
   margin-bottom: 0.75rem;
 }
@@ -313,7 +268,7 @@
 
 /* Build-time shiki output: the pipeline emits <pre class="shiki"> with inline colors */
 .shiki {
-  background-color: var(--card) !important;
+  background-color: var(--color-code) !important;
   border: 1px solid var(--border);
   border-radius: 0.5rem;
   padding: 1rem;
@@ -396,5 +351,82 @@
 @keyframes shelf-slide-in-left {
   from {
     transform: translateX(-100%);
+  }
+}
+
+/* Home hero: the rotating word in "Modern <…> to your unit." (RotatingHeadline).
+   Rises in from below out of a blur; the previous word rises out. */
+.hero-word {
+  background-image: linear-gradient(
+    100deg,
+    var(--od-eyebrow) 0%,
+    color-mix(in oklab, var(--od-eyebrow) 55%, var(--od-text)) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  /* keep descenders (g, y) inside the clipped background */
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.hero-word-in {
+  animation: hero-word-in 650ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.hero-word-out {
+  animation: hero-word-out 450ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+
+@keyframes hero-word-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.4em);
+    filter: blur(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes hero-word-out {
+  from {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-0.35em);
+    filter: blur(10px);
+  }
+}
+
+/* Offline sync progress: a sheen that runs along the filled part. */
+.offline-progress-sheen {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(255 255 255 / 0.35),
+    transparent
+  );
+  animation: offline-sheen 1.6s ease-in-out infinite;
+}
+
+@keyframes offline-sheen {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .offline-progress-sheen {
+    animation: none;
+    opacity: 0;
   }
 }

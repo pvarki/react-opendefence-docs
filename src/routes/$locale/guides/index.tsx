@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
+import { sectionHead } from "@shared/seo";
 import {
   BookOpen,
   BookText,
@@ -18,6 +19,7 @@ import { bookDescription } from "@/lib/bookDescription";
 import { loadManifest } from "@/lib/content/loader";
 import { PAGE_FRAME, SHELF_SCROLL } from "@/lib/pageFrame";
 import { siteSections } from "@/lib/siteSections";
+import { asLocale, useHead, useSeoStrings } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/$locale/guides/")({
@@ -49,6 +51,14 @@ function bookIcon(titleKey: string) {
 function GuidesShelf() {
   const { t } = useTranslation();
   const { locale } = Route.useParams();
+  const seo = useSeoStrings();
+  useHead(
+    sectionHead(asLocale(locale), seo, {
+      slug: "guides",
+      name: t("nav.guides"),
+      description: t("seo.guidesDescription"),
+    }),
+  );
   const { sections } = Route.useLoaderData();
 
   return (

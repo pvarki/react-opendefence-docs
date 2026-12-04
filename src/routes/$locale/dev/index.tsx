@@ -1,9 +1,8 @@
 import { Fragment, useEffect, useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
+import { sectionHead } from "@shared/seo";
 import { Code2, Compass } from "lucide-react";
-import { HIDDEN_SECTIONS } from "@config/collections";
-import { UnderConstructionBanner } from "@/components/reader/UnderConstructionBanner";
 import { BookCard } from "@/components/shell/BookCard";
 import { OrientationModal } from "@/components/shell/OrientationModal";
 import { orientationSeen, markOrientationSeen } from "@/lib/orientationFlows";
@@ -15,36 +14,41 @@ import { bookDescription } from "@/lib/bookDescription";
 import { loadManifest } from "@/lib/content/loader";
 import { devNavSections } from "@/lib/devNav";
 import { PAGE_FRAME, SHELF_SCROLL } from "@/lib/pageFrame";
+import { DEV_SHELF_SHOWN } from "@/lib/shelfNav";
+import { asLocale, useHead, useSeoStrings } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import { afterViewTransition } from "@/lib/viewTransition";
 
 export const Route = createFileRoute("/$locale/dev/")({
+  // Hidden from visitors for now: the shelf and its books lead Home.
+  beforeLoad: ({ params }) => {
+    if (!DEV_SHELF_SHOWN) {
+      throw redirect({
+        to: "/$locale",
+        params: { locale: params.locale },
+        replace: true,
+      });
+    }
+  },
   loader: async ({ context }) => {
     const manifest = await loadManifest(context.locale);
     return { sections: devNavSections(manifest) };
   },
-  component: HIDDEN_SECTIONS.includes("dev") ? DevShelfClosed : DevShelf,
+  component: DevShelf,
 });
-
-/** The Develop shelf while its books are hidden: the notice, nothing else. */
-function DevShelfClosed() {
-  const { t } = useTranslation();
-  return (
-    <div className={SHELF_SCROLL}>
-      <ShelfHero title={t("nav.develop")} />
-      <div className={cn(PAGE_FRAME, "flex-1 pt-4 pb-8 md:pt-6 md:pb-10")}>
-        <div className="max-w-3xl">
-          <UnderConstructionBanner />
-        </div>
-      </div>
-      <SiteFooter />
-    </div>
-  );
-}
 
 function DevShelf() {
   const { t } = useTranslation();
   const { locale } = Route.useParams();
+  const seo = useSeoStrings();
+  useHead(
+    sectionHead(asLocale(locale), seo, {
+      slug: "dev",
+      name: t("nav.develop"),
+      description: t("seo.aboutDescription"),
+      noindex: !DEV_SHELF_SHOWN,
+    }),
+  );
   const { sections } = Route.useLoaderData();
   // Wait for the shelf slide to end, or the sliding page paints over the drawer.
   const [orientOpen, setOrientOpen] = useState(false);

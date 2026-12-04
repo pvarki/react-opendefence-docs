@@ -5,6 +5,7 @@ import {
   SELECTOR,
   type Question,
   type TrackKey,
+  visibleFlow,
 } from "./orientationFlows";
 
 // Collections the reader can route to (the splat prefix must be one of these).
@@ -113,5 +114,23 @@ describe("orientation flows", () => {
         .sort(),
     ).toEqual(["contribute", "integrate", "operate"]);
     expect(SELECTOR.options.filter((o) => o.close)).toHaveLength(1);
+  });
+});
+
+describe("visibleFlow", () => {
+  it("keeps every step while the developer docs are shown", () => {
+    for (const track of Object.keys(FLOWS) as TrackKey[]) {
+      expect(visibleFlow(track, true)).toBe(FLOWS[track]);
+    }
+  });
+
+  it("drops the link-only steps while they are hidden", () => {
+    for (const track of Object.keys(FLOWS) as TrackKey[]) {
+      const shown = visibleFlow(track, false);
+      expect(shown.length).toBeGreaterThan(0);
+      for (const q of shown) {
+        expect(q.options.every((o) => !o.target)).toBe(true);
+      }
+    }
   });
 });

@@ -24,6 +24,11 @@ function readStored(): Platform | undefined {
   }
 }
 
+/** The platform of the device the reader is on (from the user agent). */
+export function devicePlatform(): Platform {
+  return detectFromUserAgent();
+}
+
 let current: Platform = readStored() ?? detectFromUserAgent();
 const listeners = new Set<() => void>();
 

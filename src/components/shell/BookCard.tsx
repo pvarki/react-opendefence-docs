@@ -44,23 +44,23 @@ export function BookCard({
   const inner = (
     <div
       className={cn(
-        "flex h-full items-center gap-3 rounded-xl border border-border bg-card px-3.5 py-3 transition-colors group-hover:border-primary group-focus-visible:ring-2 group-focus-visible:ring-ring md:px-4",
-        size === "tall" ? "min-h-20 md:min-h-24" : "min-h-17 md:min-h-20",
+        "flex h-full items-center gap-3.5 rounded-xl border border-border bg-surface px-4 py-3.5 transition-colors duration-150 group-hover:border-primary/50 group-hover:bg-surface-2 group-focus-visible:ring-2 group-focus-visible:ring-ring md:px-5",
+        size === "tall" ? "min-h-20 md:min-h-24" : "min-h-17 md:min-h-21",
       )}
     >
       <Icon className="size-5 shrink-0 text-primary" />
       <div className="min-w-0 flex-1">
-        <p className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm font-semibold">
+        <p className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[15px] font-semibold text-foreground">
           <span className="min-w-0 truncate">{title}</span>
           {underConstruction && (
-            <span className="flex shrink-0 items-center gap-1 rounded-sm bg-yellow-400 px-1.5 py-0.5 text-[10px] leading-none font-bold tracking-wide text-black uppercase">
+            <span className="flex shrink-0 items-center gap-1 rounded-sm bg-warning px-1.5 py-0.5 font-mono text-[10px] leading-none font-bold tracking-wide text-warning-foreground uppercase">
               <Construction className="size-3" aria-hidden />
               {t("reader.underConstruction.title")}
             </span>
           )}
         </p>
         {description && (
-          <p className="mt-0.5 line-clamp-2 text-xs leading-snug text-muted-foreground">
+          <p className="mt-1 line-clamp-2 text-[13px] leading-snug text-muted-foreground">
             {description}
           </p>
         )}
@@ -68,10 +68,10 @@ export function BookCard({
       {image && (
         <img
           src={withBase(image.src)}
-          alt=""
+          alt={t("common.logo", { name: title })}
           aria-hidden
           loading="lazy"
-          className="size-8 shrink-0 object-contain opacity-80 md:size-9"
+          className="size-8 shrink-0 object-contain md:size-10"
         />
       )}
     </div>

@@ -13,6 +13,7 @@ import { Route as LocaleRouteRouteImport } from './routes/$locale/route'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as LocaleIndexRouteImport } from './routes/$locale/index'
 import { Route as LocaleSearchRouteImport } from './routes/$locale/search'
+import { Route as LocaleAboutRouteImport } from './routes/$locale/about'
 import { Route as LocaleSplatRouteImport } from './routes/$locale/$'
 import { Route as LocaleGuidesIndexRouteImport } from './routes/$locale/guides/index'
 import { Route as LocaleDevIndexRouteImport } from './routes/$locale/dev/index'
@@ -39,6 +40,11 @@ const LocaleIndexRoute = LocaleIndexRouteImport.update({
 const LocaleSearchRoute = LocaleSearchRouteImport.update({
   id: '/search',
   path: '/search',
+  getParentRoute: () => LocaleRouteRoute,
+} as any)
+const LocaleAboutRoute = LocaleAboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => LocaleRouteRoute,
 } as any)
 const LocaleSplatRoute = LocaleSplatRouteImport.update({
@@ -81,6 +87,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$locale': typeof LocaleRouteRouteWithChildren
   '/$locale/$': typeof LocaleSplatRoute
+  '/$locale/about': typeof LocaleAboutRoute
   '/$locale/search': typeof LocaleSearchRoute
   '/$locale/': typeof LocaleIndexRoute
   '/$locale/dev/api': typeof LocaleDevApiRoute
@@ -93,6 +100,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$locale/$': typeof LocaleSplatRoute
+  '/$locale/about': typeof LocaleAboutRoute
   '/$locale/search': typeof LocaleSearchRoute
   '/$locale': typeof LocaleIndexRoute
   '/$locale/dev/api': typeof LocaleDevApiRoute
@@ -107,6 +115,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$locale': typeof LocaleRouteRouteWithChildren
   '/$locale/$': typeof LocaleSplatRoute
+  '/$locale/about': typeof LocaleAboutRoute
   '/$locale/search': typeof LocaleSearchRoute
   '/$locale/': typeof LocaleIndexRoute
   '/$locale/dev/api': typeof LocaleDevApiRoute
@@ -122,6 +131,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$locale'
     | '/$locale/$'
+    | '/$locale/about'
     | '/$locale/search'
     | '/$locale/'
     | '/$locale/dev/api'
@@ -134,6 +144,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/$locale/$'
+    | '/$locale/about'
     | '/$locale/search'
     | '/$locale'
     | '/$locale/dev/api'
@@ -147,6 +158,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$locale'
     | '/$locale/$'
+    | '/$locale/about'
     | '/$locale/search'
     | '/$locale/'
     | '/$locale/dev/api'
@@ -190,6 +202,13 @@ declare module '@tanstack/react-router' {
       path: '/search'
       fullPath: '/$locale/search'
       preLoaderRoute: typeof LocaleSearchRouteImport
+      parentRoute: typeof LocaleRouteRoute
+    }
+    '/$locale/about': {
+      id: '/$locale/about'
+      path: '/about'
+      fullPath: '/$locale/about'
+      preLoaderRoute: typeof LocaleAboutRouteImport
       parentRoute: typeof LocaleRouteRoute
     }
     '/$locale/$': {
@@ -246,6 +265,7 @@ declare module '@tanstack/react-router' {
 
 interface LocaleRouteRouteChildren {
   LocaleSplatRoute: typeof LocaleSplatRoute
+  LocaleAboutRoute: typeof LocaleAboutRoute
   LocaleSearchRoute: typeof LocaleSearchRoute
   LocaleIndexRoute: typeof LocaleIndexRoute
   LocaleDevApiRoute: typeof LocaleDevApiRoute
@@ -258,6 +278,7 @@ interface LocaleRouteRouteChildren {
 
 const LocaleRouteRouteChildren: LocaleRouteRouteChildren = {
   LocaleSplatRoute: LocaleSplatRoute,
+  LocaleAboutRoute: LocaleAboutRoute,
   LocaleSearchRoute: LocaleSearchRoute,
   LocaleIndexRoute: LocaleIndexRoute,
   LocaleDevApiRoute: LocaleDevApiRoute,

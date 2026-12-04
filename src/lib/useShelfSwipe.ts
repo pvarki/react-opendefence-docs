@@ -108,6 +108,9 @@ export function useShelfSwipe(): void {
       if (indexRef.current < 0) return;
       if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
       if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      // An open dialog, sheet or menu owns the arrows (as in PageSwiper).
+      if (e.defaultPrevented) return;
+      if (document.querySelector("[role=dialog][data-state=open]")) return;
       const target = e.target as Element | null;
       if (target?.closest(EXCLUDE_SELECTOR)) return;
       e.preventDefault();

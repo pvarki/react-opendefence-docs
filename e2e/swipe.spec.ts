@@ -409,7 +409,7 @@ test.describe("bookshelf-level swipe (landing pages)", () => {
     await page.waitForTimeout(450);
   }
 
-  test("swipe left walks Home → Deploy App → Guides → Advanced → Develop", async ({
+  test("swipe left walks Home → Deploy App → Guides → Advanced", async ({
     page,
   }) => {
     await openShelf(page, "/en");
@@ -423,10 +423,6 @@ test.describe("bookshelf-level swipe (landing pages)", () => {
 
     await touchSwipe(page, "left");
     await expect(page).toHaveURL("/en/advanced");
-    await settle(page);
-
-    await touchSwipe(page, "left");
-    await expect(page).toHaveURL("/en/dev");
   });
 
   test("a real finger swipe turns between landing pages", async ({
@@ -462,11 +458,12 @@ test.describe("bookshelf-level swipe (landing pages)", () => {
     await expect(page).toHaveURL("/en");
   });
 
-  test("swipe left on the last stop (Develop) stays put", async ({ page }) => {
-    await openShelf(page, "/en/dev");
+  // Develop is hidden for now, so Advanced is the last stop.
+  test("swipe left on the last stop (Advanced) stays put", async ({ page }) => {
+    await openShelf(page, "/en/advanced");
     await touchSwipe(page, "left");
     await page.waitForTimeout(500);
-    await expect(page).toHaveURL("/en/dev");
+    await expect(page).toHaveURL("/en/advanced");
   });
 
   test("arrow keys turn between landing pages", async ({ page }) => {
@@ -566,7 +563,7 @@ test.describe("contextual bottom bar (mobile)", () => {
     await expect(bar.getByRole("button", { name: "Platform" })).toHaveCount(0);
   });
 
-  test("the shelf slot is context-aware: Advanced in wikis, Developer in dev", async ({
+  test("the shelf slot is context-aware: Advanced in wikis", async ({
     page,
   }, testInfo) => {
     test.skip(testInfo.project.name !== "mobile", "bottom bar is mobile-only");
@@ -576,8 +573,6 @@ test.describe("contextual bottom bar (mobile)", () => {
     // Inside a wiki book it stays Advanced.
     await page.goto("/en/wikis/tak");
     await expect(bar.getByRole("link", { name: "Advanced" })).toBeVisible();
-    await page.goto("/en/dev");
-    await expect(bar.getByRole("link", { name: "Developer" })).toBeVisible();
   });
 
   test("contents outside a reader opens the site-wide TOC", async ({
@@ -775,7 +770,7 @@ test.describe("unified guides page and back button", () => {
           : real(q);
     });
     await page.goto("/en");
-    await page.getByRole("link", { name: /power user/i }).click();
+    await page.getByRole("link", { name: /all advanced docs/i }).click();
     await expect(page).toHaveURL("/en/advanced");
     await page.getByRole("button", { name: "Back" }).click();
     await expect(page).toHaveURL("/en");
@@ -786,7 +781,7 @@ test.describe("unified guides page and back button", () => {
   }, testInfo) => {
     test.skip(testInfo.project.name !== "mobile", "back button is mobile-only");
     await page.goto("/en");
-    await page.getByRole("link", { name: /power user/i }).click();
+    await page.getByRole("link", { name: /all advanced docs/i }).click();
     await expect(page).toHaveURL("/en/advanced");
     await expect(page.getByRole("button", { name: "Back" })).toHaveCount(0);
   });
@@ -971,15 +966,11 @@ test.describe("shelves under construction", () => {
     }
   });
 
-  test("Develop shows only the notice, and its books lead back to it", async ({
+  test("Develop is hidden: no tab, and it and its books lead Home", async ({
     page,
   }) => {
-    await page.goto("/en/dev");
-    const main = page.locator("main");
-    await expect(main.getByRole("note")).toContainText("Under construction");
-    await expect(main.getByRole("link", { name: /Architecture/ })).toHaveCount(
-      0,
-    );
+    await page.goto("/en");
+    await expect(page.getByRole("link", { name: "Develop" })).toHaveCount(0);
     // Also an outdated URL of one of its pages, found by the page's urlId.
     const manifest = (await (
       await page.request.get("/content/en/manifest.json")
@@ -988,6 +979,8 @@ test.describe("shelves under construction", () => {
     if (!hidden) throw new Error("no developer page");
     const urlId = hidden.slug.split("-").at(-1);
     for (const url of [
+      "/en/dev",
+      "/en/dev/api",
       "/en/architecture",
       "/en/introduction/",
       "/en/dev/develop-deploy-app/api",
@@ -995,8 +988,59 @@ test.describe("shelves under construction", () => {
       `/en/deploy-app/an-old-title-${urlId}`,
     ]) {
       await page.goto(url);
-      await expect(page).toHaveURL("/en/dev");
-      await expect(main.getByRole("note")).toBeVisible();
+      await expect(page).toHaveURL("/en");
     }
+  });
+});
+
+test.describe("page head and rail (desktop)", () => {
+  test.beforeEach(({ page: _page }, testInfo) => {
+    test.skip(testInfo.project.name !== "desktop", "wide-screen chrome");
+  });
+
+  test("the head shows where the page sits, and copies it as Markdown", async ({
+    page,
+    context,
+  }) => {
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    await open(page, FIRST);
+    const trail = currentPane(page).getByRole("navigation", {
+      name: "Breadcrumb",
+    });
+    await expect(trail).toContainText("User Guide");
+    await trail.getByRole("link", { name: "Deploy App" }).click();
+    await expect(page).toHaveURL("/en/deploy-app");
+
+    await open(page, FIRST);
+    await currentPane(page).getByRole("button", { name: "Copy page" }).click();
+    await expect(
+      currentPane(page).getByRole("button", { name: "Copied" }),
+    ).toBeVisible();
+    const markdown = await page.evaluate(() => navigator.clipboard.readText());
+    expect(markdown).toMatch(/^# Joining a Deploy App\n/);
+    expect(markdown).toContain("## 1. ");
+  });
+
+  test("the steps rail jumps the deck and follows it", async ({ page }) => {
+    await page.setViewportSize({ width: 1700, height: 1000 });
+    await open(page, FIRST);
+    const rail = currentPane(page).getByRole("navigation", { name: "Steps" });
+    await expect(rail.locator("[aria-current=step]")).toContainText("1");
+    await rail.getByRole("button").nth(2).click();
+    await expect(currentPane(page).getByText("Step 3 of")).toBeVisible();
+    await expect(page).toHaveURL(`${FIRST}?slide=3`);
+    await currentPane(page)
+      .getByRole("button", { name: "Next step", exact: true })
+      .click();
+    await expect(rail.locator("[aria-current=step]")).toContainText("4");
+  });
+
+  test("the steps rail gives way to the deck below very wide screens", async ({
+    page,
+  }) => {
+    await open(page, FIRST);
+    await expect(
+      currentPane(page).getByRole("navigation", { name: "Steps" }),
+    ).toBeHidden();
   });
 });

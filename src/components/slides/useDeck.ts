@@ -145,6 +145,7 @@ export function useDeck(
 
   const isFirst = selected === 0;
   const isLast = selected === count - 1;
+  const goTo = useCallback((index: number) => embla?.scrollTo(index), [embla]);
 
   // A long deck has more dots than its strip can show: keep the current one
   // in the middle of it.
@@ -189,7 +190,7 @@ export function useDeck(
     isLast,
     hasPrevPage: !!pane?.position.prev,
     hasNextPage: !!pane?.position.next,
-    goTo: (index: number) => embla?.scrollTo(index),
+    goTo,
     goPrev: () => (isFirst ? stepPage(-1, true) : embla?.scrollPrev()),
     goNext: () => (isLast ? stepPage(1, true) : embla?.scrollNext()),
     /** Leave the deck mid-way for the next page. */

@@ -18,12 +18,12 @@ describe("parentShelf", () => {
 });
 
 describe("hiddenBookShelf", () => {
-  it("sends a hidden book, its pages and its references to their shelf", () => {
-    expect(hiddenBookShelf("architecture")).toBe("/$locale/dev");
+  it("sends a hidden developer book, its pages and its references Home", () => {
+    expect(hiddenBookShelf("architecture")).toBe("/$locale");
     expect(hiddenBookShelf("architecture/some-page-AbCdEf1234")).toBe(
-      "/$locale/dev",
+      "/$locale",
     );
-    expect(hiddenBookShelf("matrix")).toBe("/$locale/dev");
+    expect(hiddenBookShelf("matrix")).toBe("/$locale");
   });
 
   it("leaves shown books alone, lookalike slugs included", () => {

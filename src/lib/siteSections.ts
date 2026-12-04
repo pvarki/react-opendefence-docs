@@ -64,8 +64,9 @@ export function parentShelf(
 }
 
 /**
- * The shelf a hidden book's URL leads to — the book itself, a page of it or
- * its slug in a reference route — or undefined for a book that is shown.
+ * Where a hidden book's URL leads — the book itself, a page of it or its slug
+ * in a reference route — or undefined for a book that is shown. Developer
+ * books go Home: their Develop shelf is hidden along with them.
  */
 export function hiddenBookShelf(path: string): ParentShelf["to"] | undefined {
   const book = ALL_COLLECTIONS.find(
@@ -73,5 +74,6 @@ export function hiddenBookShelf(path: string): ParentShelf["to"] | undefined {
       HIDDEN_SECTIONS.includes(c.section) &&
       (path === c.slug || path.startsWith(`${c.slug}/`)),
   );
-  return book && parentShelf(book.section).to;
+  if (!book) return undefined;
+  return book.section === "dev" ? "/$locale" : parentShelf(book.section).to;
 }

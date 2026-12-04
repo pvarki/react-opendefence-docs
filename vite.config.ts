@@ -7,11 +7,18 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { tanstackRouter } from "@tanstack/router-plugin/vite";
 import { VitePWA } from "vite-plugin-pwa";
+import { prerenderSeo } from "./scripts/seo/prerender";
+import { buildOfflineManifest } from "./scripts/offline/manifest";
+import { LOCALES } from "./shared/content-schema";
+import { offlineManifestPath } from "./shared/offline";
 
 // Deployment base: "/" for the real domain and local dev; the Pages deploy
 // sets BASE_PATH=/react-opendefence-docs/ (project URL) until DNS exists.
 const base = process.env.BASE_PATH ?? "/";
 const baseRe = base.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+// Workbox tests a route's RegExp against the whole URL, origin included.
+const routeRe = (pathRe: string) =>
+  new RegExp(`^https?://[^/]+${baseRe}${pathRe}`);
 
 // Build stamp shown in the page footer. Date is the build time; commit is the
 // short git SHA (falls back to "dev" outside a git checkout, e.g. CI tarballs).
@@ -33,6 +40,22 @@ export default defineConfig({
     tanstackRouter({ target: "react", autoCodeSplitting: true }),
     react(),
     tailwindcss(),
+    {
+      // Before the service worker is generated, so they are precached.
+      name: "offline-manifests",
+      apply: "build",
+      generateBundle() {
+        for (const locale of LOCALES) {
+          this.emitFile({
+            type: "asset",
+            fileName: offlineManifestPath(locale).slice(1),
+            source: JSON.stringify(
+              buildOfflineManifest(path.resolve(__dirname, "public"), locale),
+            ),
+          });
+        }
+      },
+    },
     VitePWA({
       registerType: "prompt",
       includeAssets: ["icons/*.png", "icons/*.svg"],
@@ -43,8 +66,9 @@ export default defineConfig({
         display: "standalone",
         start_url: base,
         scope: base,
-        theme_color: "#ff6b1a",
-        background_color: "#1a1a1a",
+        // Both must equal --od-bg in src/theme.css.
+        theme_color: "#161416",
+        background_color: "#161416",
         icons: [
           {
             src: `${base}icons/icon-192.png`,
@@ -66,7 +90,9 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: [
-          "**/*.{js,css,html,ico,svg,woff2}",
+          // Not the prerendered route files (one per page): the shell only.
+          "**/*.{js,css,ico,svg,woff2}",
+          "index.html",
           "content/**/*.json",
           "pagefind/**/*",
           "api-specs/manifest.json",
@@ -78,22 +104,28 @@ export default defineConfig({
           new RegExp(`^${baseRe}(content|api-specs|release-docs|pagefind)/`),
         ],
         cleanupOutdatedCaches: true,
+        // The caches of shared/offline.ts, which the app's offline sync fills
+        // up front. Content images and files have hashed names, so they never
+        // go stale; the sync prunes ones no longer used (no expiry here: it
+        // would evict a synced device's files in the field).
         runtimeCaching: [
           {
-            urlPattern: new RegExp(`^${baseRe}(content/)?images/`),
+            urlPattern: routeRe("(content/)?images/"),
             handler: "CacheFirst",
-            options: {
-              cacheName: "content-images",
-              expiration: { maxEntries: 600, maxAgeSeconds: 60 * 24 * 60 * 60 },
-            },
+            options: { cacheName: "content-images" },
           },
           {
-            urlPattern: new RegExp(`^${baseRe}api-specs/`),
+            urlPattern: routeRe("content/files/"),
+            handler: "CacheFirst",
+            options: { cacheName: "content-files" },
+          },
+          {
+            urlPattern: routeRe("api-specs/"),
             handler: "StaleWhileRevalidate",
             options: { cacheName: "api-specs" },
           },
           {
-            urlPattern: new RegExp(`^${baseRe}release-docs/`),
+            urlPattern: routeRe("release-docs/"),
             handler: "StaleWhileRevalidate",
             options: { cacheName: "release-docs" },
           },
@@ -144,9 +176,18 @@ export default defineConfig({
       // load, before the service worker's navigateFallback is active.
       name: "gh-pages-spa-404",
       closeBundle() {
-        const idx = path.resolve(__dirname, "dist", "index.html");
-        if (fs.existsSync(idx))
-          fs.copyFileSync(idx, path.resolve(__dirname, "dist", "404.html"));
+        const dist = path.resolve(__dirname, "dist");
+        const idx = path.resolve(dist, "index.html");
+        if (!fs.existsSync(idx)) return;
+        fs.copyFileSync(idx, path.resolve(dist, "404.html"));
+        // Then a static file per route with its own <head>, and the sitemap.
+        const { files, urls } = prerenderSeo({
+          dist,
+          localesDir: path.resolve(__dirname, "src", "locales"),
+          // Set by the PR preview workflow: the preview's own cover image.
+          assetBase: process.env.PREVIEW_URL,
+        });
+        console.log(`seo: ${files} route files, ${urls} sitemap URLs`);
       },
     },
   ],

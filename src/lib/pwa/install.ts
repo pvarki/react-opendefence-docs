@@ -39,22 +39,39 @@ function isStandalone(): boolean {
   );
 }
 
-// ponytail: UA sniff misses iPadOS-pretending-to-be-Mac; good enough for a hint.
+// iPadOS Safari reports itself as a Mac; touch points give it away.
 function isIos(): boolean {
-  return /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const ua = navigator.userAgent;
+  return (
+    /iphone|ipad|ipod/i.test(ua) ||
+    (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1)
+  );
+}
+
+/** Desktop Safari (macOS Sonoma+) installs via File → Add to Dock. */
+function isMacSafari(): boolean {
+  const ua = navigator.userAgent;
+  return (
+    /macintosh/i.test(ua) &&
+    navigator.maxTouchPoints <= 1 &&
+    /version\/[\d.]+.*safari/i.test(ua) &&
+    !/chrome|chromium|crios|edg|firefox|fxios|opr/i.test(ua)
+  );
 }
 
 /**
  * Install-to-home-screen state. `canInstall` goes true when Chromium fires
  * `beforeinstallprompt` (and false again once installed or prompted);
- * `showIosHint` covers Safari, which has no prompt API — only manual
- * "Add to Home Screen" instructions.
+ * `showIosHint` covers iOS/iPadOS Safari and `showMacHint` desktop Safari,
+ * which have no prompt API — only manual instructions.
  */
 export function usePwaInstall() {
   const event = useSyncExternalStore(subscribe, () => deferred);
+  const manual = !event && !isStandalone();
   return {
     canInstall: !!event,
-    showIosHint: !event && isIos() && !isStandalone(),
+    showIosHint: manual && isIos(),
+    showMacHint: manual && isMacSafari(),
     install: async () => {
       const e = deferred;
       // A prompt event is single-use: clear it either way. If the user

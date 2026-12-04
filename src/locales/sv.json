@@ -1,16 +1,6 @@
 {
   "app": {
-    "title": "OpenDefence Docs",
-    "taglinePrefix": "Modern",
-    "taglineItems": [
-      "lägesbild",
-      "snabbmeddelandetjänst",
-      "videodelning",
-      "fildelning",
-      "eldsamordning",
-      "ledning och kontroll"
-    ],
-    "taglineSuffix": "för din enhet"
+    "title": "OpenDefence Docs"
   },
   "docsBuild": "Dokumentationsbygge {{date}} · {{commit}}",
   "guideIssues": "Problem? Önskemål? Skapa ett ärende →",
@@ -26,29 +16,138 @@
     "advanced": "Avancerat",
     "breadcrumb": "Sökväg",
     "shelves": "Startsidor",
-    "settings": "Inställningar"
+    "settings": "Inställningar",
+    "overview": "Översikt",
+    "about": "Om oss"
   },
   "home": {
-    "org": {
-      "whatIs": "Vad är OpenDefence?",
-      "guides": "Läs guiderna",
-      "develop": "Utveckla",
-      "further": "Gå vidare"
+    "eyebrow": "OpenDefence Docs",
+    "titlePrefix": "Modern",
+    "titleItems": [
+      "lägesbild",
+      "snabbmeddelandetjänst",
+      "videodelning",
+      "fildelning",
+      "eldsamordning",
+      "ledning och kontroll"
+    ],
+    "titleSuffix": "för ditt förband.",
+    "subtitle": "Igång på 15 minuter, air-gapped eller i molnet. Guider för att använda, administrera och bygga vidare på Deploy App.",
+    "demo": {
+      "eyebrow": "Livedemo",
+      "title": "Ny här? Prova Deploy App först",
+      "desc": "Klicka runt i en fungerande Deploy App i webbläsaren och se vad ditt förband får. Inget att installera.",
+      "cta": "Öppna demon",
+      "short": "Se vad ditt förband får, direkt i webbläsaren.",
+      "phoneAlt": "Deploy Apps startsida i en telefon"
     },
-    "introCard": "Introduktion",
-    "introCardDesc": "En driftbar, interoperabel C2-plattform för strid",
-    "userCard": "Jag använder Deploy App",
-    "userCardDesc": "Kom igång, logga in och använd tjänster i fält",
-    "guidesCard": "Jag behöver en produktguide",
-    "guidesCardDesc": "Steg-för-steg-guider för officiella produktintegrationer som TAK",
-    "devCard": "Jag utvecklar",
-    "devCardDesc": "Arkitektur, integrationer, API-referens, driftguider",
-    "continueReading": "Fortsätt läsa",
-    "powerCard": "Jag är en avancerad användare",
+    "searchPlaceholder": "Sök i guider och appar",
+    "popular": "Populärt:",
+    "popularLinks": {
+      "intro": "Vad är Deploy App?",
+      "installAtak": "Installera ATAK",
+      "offlineMaps": "Offlinekartor"
+    },
+    "updated": "Dokumentationen uppdaterad {{date}}",
+    "start": {
+      "eyebrow": "Kom igång",
+      "title": "Igång i tre steg",
+      "all": "Hela snabbstarten",
+      "cta": "Börja",
+      "join": {
+        "title": "Gå med i din Deploy App",
+        "desc": "Öppna inbjudningslänken eller skriv in din inbjudningskod."
+      },
+      "apps": {
+        "title": "Öppna dina appar",
+        "desc": "Starta TAK, Matrix och resten från startsidan."
+      },
+      "invite": {
+        "title": "Bjud in ditt förband",
+        "desc": "Dela en inbjudningskod och godkänn användarna i administratörsverktygen."
+      }
+    },
+    "apps": {
+      "eyebrow": "Appar",
+      "title": "Tjänster i Deploy App",
+      "all": "Alla guider",
+      "cardEyebrow": "App",
+      "cta": "Guide",
+      "tak": {
+        "title": "Team Awareness Kit",
+        "desc": "Gemensam karta och lägesbild."
+      },
+      "mtx": {
+        "title": "MediaMTX",
+        "desc": "Livevideo från drönare och telefoner."
+      },
+      "matrix": {
+        "title": "Matrix",
+        "desc": "Säker, federerad gruppchatt."
+      },
+      "cryptpad": {
+        "title": "CryptPad",
+        "desc": "Krypterade dokument och fildelning."
+      }
+    },
+    "roles": {
+      "eyebrow": "Bläddra efter roll",
+      "title": "Hitta dokumentation för ditt jobb",
+      "soldiers": {
+        "title": "Soldater",
+        "join": "Gå med i en Deploy App",
+        "atak": "Installera ATAK",
+        "element": "Konfigurera Element i telefonen",
+        "all": "Alla guider"
+      },
+      "admins": {
+        "title": "Förbandets administratörer",
+        "firstLogin": "Första administratörsinloggningen",
+        "addUsers": "Lägg till användare",
+        "manageUsers": "Hantera användare",
+        "all": "All Deploy App-dokumentation"
+      },
+      "power": {
+        "title": "Avancerade användare",
+        "whatIsTak": "Vad är TAK?",
+        "plugins": "Lista över ATAK-tillägg",
+        "streaming": "Publicera och titta på strömmar",
+        "all": "All avancerad dokumentation"
+      },
+      "operators": {
+        "title": "Driftansvariga",
+        "quickstart": "Snabbstart för drift",
+        "k8s": "Driftsätt på Kubernetes",
+        "day2": "Löpande drift",
+        "all": "All driftdokumentation"
+      },
+      "developers": {
+        "title": "Utvecklare",
+        "architecture": "Arkitekturöversikt",
+        "integration": "Bygg en integration",
+        "api": "API-referens",
+        "all": "All utvecklardokumentation"
+      }
+    },
     "powerCardDesc": "Använd produkterna på avancerade sätt",
-    "demoCard": "Prova demon",
-    "demoCardDesc": "Se hur Deploy App fungerar och känns",
-    "pitch": "Air-gapped eller i molnet: med OpenDefence får du igång dina truppers stridsdugliga tjänster inom 15 minuter. Läs här hur du använder det som användare och utvecklar det som utvecklare."
+    "involve": {
+      "eyebrow": "Engagera dig",
+      "contribute": "Rätta buggar, förbättra dokumentationen eller bygg funktioner. Koden är öppen på GitHub.",
+      "integrate": "Få ut din produkt till soldater via Deploy App, sida vid sida med de andra tjänsterna.",
+      "operate": "Kör Deploy App i ditt förband eller din organisation, air-gapped eller i molnet.",
+      "audience": {
+        "contribute": "För utvecklare",
+        "integrate": "För produktteam",
+        "operate": "För förband och organisationer"
+      },
+      "ctaFor": {
+        "contribute": "Börja bidra",
+        "integrate": "Planera en integration",
+        "operate": "Planera en driftsättning"
+      },
+      "talk": "Vill du prata med oss först?",
+      "github": "Koden på GitHub"
+    }
   },
   "intro": {
     "back": "Tillbaka",
@@ -56,18 +155,22 @@
     "finish": "Kom igång",
     "revisit": "Om webbplatsen",
     "slide1": {
+      "eyebrow": "Välkommen",
       "title": "Välkommen till OpenDefence Docs",
       "body": "OpenDefence är ett försvarsprojekt med öppen källkod som tjänar Försvarsmaktens och de allierades försvarsbehov. Det syftar till att erbjuda C2-tjänster med kapacitet för operationer i flera domäner till soldater på ett enkelt och interoperabelt sätt. Här hittar du dokumentation för att använda, integrera och utveckla det."
     },
     "slide2": {
+      "eyebrow": "Deploy App",
       "title": "Soldatens plattform",
       "body": "Med OpenDefence Deploy App kan du driftsätta decentraliserade tjänster till soldater som en helhet. Leverera TAK, Matrix och videoströmning för att möjliggöra ett modernt, stridståligt C2. Integrera din produkt med det för att leverera den till soldater."
     },
     "slide3": {
+      "eyebrow": "Dokumentation",
       "title": "Guider att använda eller arbeta med",
-      "body": "Den här dokumentationswebbplatsen innehåller guider för slutanvändare samt dokumentation för bidragsgivare, integratörer och operatörer. Välkommen till OpenDefence — låt oss arbeta för allierat försvar.",
-      "contact": "Kontakt:"
-    }
+      "body": "Den här dokumentationswebbplatsen innehåller guider för slutanvändare samt dokumentation för bidragsgivare, integratörer och operatörer. Välkommen till OpenDefence — låt oss arbeta för allierat försvar."
+    },
+    "skip": "Hoppa över",
+    "contact": "Frågor eller feedback?"
   },
   "orient": {
     "continue": "Fortsätt",
@@ -159,6 +262,26 @@
         "a3": "Driftsätt på Kubernetes",
         "a4": "Loggning och observerbarhet"
       }
+    },
+    "end": {
+      "title": "Redo att komma igång?",
+      "body": "Utvecklardokumentationen skrivs fortfarande och är inte offentlig än. Tills dess finns koden på GitHub, och vi hjälper dig gärna direkt.",
+      "github": "Bläddra i koden på GitHub",
+      "contact": "Mejla oss"
+    },
+    "compose": {
+      "title": "Skriv till oss",
+      "lead": "Din e-postapp öppnas med meddelandet, klart att skicka till {{email}}.",
+      "subjectLabel": "Ämne",
+      "messageLabel": "Meddelande",
+      "placeholder": "Berätta vem du är och vad du vill göra.",
+      "send": "Skicka e-post",
+      "handedOff": "Din e-postapp bör öppnas nu. Om den inte gör det, skicka ditt meddelande till {{email}}.",
+      "subject": {
+        "contribute": "Bidra till OpenDefence",
+        "integrate": "Integrera en produkt med OpenDefence",
+        "operate": "Drifta Deploy App"
+      }
     }
   },
   "reader": {
@@ -178,7 +301,15 @@
     },
     "pageAnnouncement": "Sida: {{title}} — {{current}} av {{total}}",
     "previousPage": "Föregående sida",
-    "nextPage": "Nästa sida"
+    "nextPage": "Nästa sida",
+    "onThisPage": "På den här sidan",
+    "steps": "Steg",
+    "stepN": "Steg {{n}}",
+    "copyPage": "Kopiera sidan",
+    "copied": "Kopierat",
+    "copyPageHint": "Kopiera sidan som Markdown för att klistra in i en AI-assistent eller ett meddelande",
+    "updated": "Senast uppdaterad {{date}}",
+    "upNext": "Nästa"
   },
   "slides": {
     "stepOf": "Steg {{current}} av {{total}}",
@@ -194,14 +325,27 @@
   "textSize": {
     "label": "Textstorlek",
     "smaller": "Mindre text",
-    "larger": "Större text"
+    "larger": "Större text",
+    "steps": {
+      "0": "Minst",
+      "1": "Liten",
+      "2": "Standard",
+      "3": "Stor"
+    }
   },
   "search": {
     "placeholder": "Sök i dokumentationen…",
     "noResults": "Inga resultat",
     "searching": "Söker…",
     "suggested": "Prova att söka efter",
-    "browse": "Eller bläddra"
+    "browse": "Eller bläddra",
+    "jumpTo": "Gå till",
+    "sections": "Avsnitt",
+    "noResultsFor": "Inga resultat för ”{{query}}”",
+    "noResultsHint": "Prova ett produktnamn, som ATAK eller Matrix.",
+    "hintNavigate": "navigera",
+    "hintOpen": "öppna",
+    "hintClose": "stäng"
   },
   "blocks": {
     "youtubeTitle": "YouTube-video",
@@ -242,7 +386,10 @@
   "pwa": {
     "lead": "Installera den här webbplatsen som en app på din enhet — installerad fungerar den även utan nätverk.",
     "install": "Installera appen",
-    "iosHint": "På iPhone eller iPad: tryck på Dela och välj \"Lägg till på hemskärmen\"."
+    "iosHint": "På iPhone eller iPad: tryck på Dela och välj \"Lägg till på hemskärmen\".",
+    "eyebrow": "Fungerar offline",
+    "title": "Ta med dig dokumentationen",
+    "macHint": "I Safari: välj Arkiv → Lägg till i Dock."
   },
   "common": {
     "loading": "Laddar…",
@@ -253,12 +400,18 @@
     "language": "Språk",
     "updateAvailable": "Dokumentationen uppdaterad",
     "reload": "Ladda om",
-    "close": "Stäng"
+    "close": "Stäng",
+    "logo": "Logotyp för {{name}}"
   },
   "platform": {
     "label": "Plattform",
     "available": "Tillgängliga plattformar",
-    "incomplete": "Ofullständig"
+    "incomplete": "Ofullständig",
+    "menuTitle": "Visa guider för",
+    "mobile": "Telefoner och surfplattor",
+    "desktop": "Datorer",
+    "thisDevice": "Den här enheten",
+    "remembered": "Valet sparas på den här enheten"
   },
   "sections": {
     "products": "Produkter",
@@ -280,7 +433,7 @@
     "qualityBody": "Deploy App och alla officiella produktintegrationer måste klara ett verkligt krig — inget mindre. Det kräver främsta kvalitet, enkelhet och verklighetsbaserad säkerhet. Vi utvecklar eller släpper inte funktioner som inte håller dessa krav — då är vi hellre utan dem.",
     "siteUnderDev": "Webbplatsen är under utveckling.",
     "contributeHeadline": "Vill du bidra, integrera eller drifta?",
-    "contributeBody": "För oss är interoperabilitet inte en marknadsföringsslogan. Vi välkomnar utvecklare, produktintegratörer och organisationer som vill använda OpenDefence. Produkten är till gagn för finskt och allierat försvar.",
+    "contributeBody": "Interoperabilitet är hur OpenDefence är byggt, inte en slogan. Utvecklare, produktteam och försvarsorganisationer är välkomna att bygga vidare på det, ansluta sina produkter och driva det, för finskt och allierat försvar.",
     "orgTitle": "OpenDefence som organisation",
     "orgBody": "OpenDefence-projektet förvaltas av Defence Innovation Foundation. Stiftelsen är en finsk icke-vinstdrivande organisation för allmännyttan som stöder nationell och allmän säkerhet samt Försvarsmakten i teknikfrågor, i första hand med öppen källkod.\n\nKontakta oss på contact@opendefence.fi."
   },
@@ -322,7 +475,10 @@
     "organization": "Organisation",
     "copyright": "Upphovsrätt",
     "businessId": "FO-nummer",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "tagline": "C2-tjänster med öppen källkod för Försvarsmakten och dess partner.",
+    "about": "Om OpenDefence",
+    "github": "GitHub"
   },
   "contents": {
     "siteTitle": "Webbplatsens innehåll",
@@ -397,6 +553,69 @@
     },
     "wintak": {
       "lead": "WinTAK är Windows-skrivbordsklienten för TAK-ekosystemet, utformad för användning i kommandoplatser och ledningscentraler där ett helskärmskartgränssnitt och ett tangentbordsdrivet arbetsflöde föredras framför en mobil enhet."
+    }
+  },
+  "cover": {
+    "eyebrow": {
+      "deploy-app": "Produktguide",
+      "guides": "Appguide",
+      "wikis": "Referenswiki",
+      "dev": "Utvecklardokumentation"
+    },
+    "pages_one": "{{count}} sida",
+    "pages_other": "{{count}} sidor"
+  },
+  "seo": {
+    "homeTitle": "Guider för Deploy App, TAK och Matrix",
+    "homeDescription": "Steg-för-steg-guider för OpenDefence Deploy App och dess tjänster: TAK, Matrix, MediaMTX och CryptPad. Igång på 15 minuter, air-gapped eller i molnet.",
+    "imageAlt": "OpenDefence Docs: modern lägesbild för ditt förband",
+    "guidesDescription": "Steg-för-steg-guider för tjänsterna i Deploy App: TAK för lägesbild, Matrix för meddelanden, MediaMTX för video och CryptPad för delade filer.",
+    "advancedDescription": "Teknisk referens för avancerade användare av TAK, MediaMTX och de andra tjänsterna i Deploy App: inställningar, tillägg och avancerade arbetsflöden.",
+    "aboutDescription": "Vem som bygger OpenDefence och Deploy App, vem som underhåller dokumentationen och hur du kan bidra, integrera din produkt eller driva den i ditt förband.",
+    "searchDescription": "Sök i OpenDefence-guiderna för Deploy App, TAK, Matrix, MediaMTX och CryptPad."
+  },
+  "offline": {
+    "settings": "Använd offline",
+    "banner": {
+      "label": "Offlineanvändning",
+      "title": "Gör guiderna tillgängliga offline.",
+      "body": "{{size}} bilder och filer finns inte på enheten än.",
+      "sync": "Synka nu",
+      "dismiss": "Inte nu",
+      "syncing": "Sparar guider för offlineanvändning",
+      "show": "Visa",
+      "done": "Klart: alla guider fungerar utan anslutning.",
+      "failed": "Offlinesynkningen avbröts innan den blev klar."
+    },
+    "dialog": {
+      "eyebrow": "Offlineläge",
+      "title": "Ta med alla guider",
+      "body": "Spara alla guider på det här språket, med bilder och filer, på den här enheten. Sedan fungerar appen utan anslutning: i fält, i ett isolerat nät eller i flygläge.",
+      "doneTitle": "Klart för offline",
+      "doneBody": "Allt finns på enheten. Stäng av anslutningen så fungerar guiderna ändå.",
+      "failedTitle": "Vissa filer laddades inte ned",
+      "failedBody_one": "{{count}} fil saknas. Kontrollera anslutningen och försök igen: det som redan laddats ned sparas.",
+      "failedBody_other": "{{count}} filer saknas. Kontrollera anslutningen och försök igen: det som redan laddats ned sparas.",
+      "unavailable": "Offlineinnehållet kan inte förberedas just nu. Ladda om appen och försök igen.",
+      "app": "App och sökning",
+      "pages": "Guidesidor",
+      "media": "Bilder och filer",
+      "ready": "Klart",
+      "files": "{{done}} av {{total}}",
+      "bytes": "{{done}} av {{total}}",
+      "toDownload": "{{size}} att ladda ned",
+      "free": "{{size}} ledigt",
+      "eta": "Cirka {{time}} kvar",
+      "starting": "Startar…",
+      "checking": "Kontrollerar vad som finns på enheten…",
+      "keepOpen": "Håll appen öppen tills det är klart. Du kan använda den under tiden.",
+      "offline": "Du är offline. Anslut till internet för att ladda ned.",
+      "start": "Ladda ned {{size}}",
+      "notNow": "Inte nu",
+      "stop": "Avbryt",
+      "hide": "Fortsätt i bakgrunden",
+      "retry": "Försök igen",
+      "close": "Klart"
     }
   }
 }

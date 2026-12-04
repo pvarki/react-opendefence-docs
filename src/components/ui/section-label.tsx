@@ -13,7 +13,7 @@ export function SectionLabel({
   return (
     <Tag
       className={cn(
-        "text-[11px] font-semibold tracking-widest text-muted-foreground uppercase",
+        "font-mono text-[11px] font-medium tracking-[0.14em] text-muted-foreground uppercase",
         className,
       )}
     >

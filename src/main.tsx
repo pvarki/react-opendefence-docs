@@ -1,8 +1,10 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { RouterProvider, createRouter } from "@tanstack/react-router";
-import "@fontsource-variable/geist";
-import "@fontsource-variable/geist-mono";
+// Self-hosted fonts (no CDN) so air-gapped deployments render correctly.
+// opsz = Inter with its optical-size axis (Display cut at heading sizes).
+import "@fontsource-variable/inter/opsz.css";
+import "@fontsource-variable/jetbrains-mono";
 import "@/index.css";
 import "@/lib/i18n";
 import { routeTree } from "@/routeTree.gen";

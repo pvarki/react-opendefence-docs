@@ -3,22 +3,28 @@ import { useTranslation } from "react-i18next";
 import { DEFAULT_LOCALE } from "@shared/content-schema";
 import { stripBase, withBase } from "@/lib/base";
 import { useBookContext } from "@/lib/bookContext";
-import { shelfStopIndex } from "@/lib/shelfNav";
+import { DEV_SHELF_SHOWN, shelfStopIndex } from "@/lib/shelfNav";
 import { useReaderData } from "@/lib/useReaderData";
 import { PlatformSelector } from "@/components/shell/PlatformSelector";
 import { SettingsMenu } from "@/components/shell/SettingsMenu";
 import { CommandMenu } from "@/components/search/CommandMenu";
 import { cn } from "@/lib/utils";
 
-// Same order as the swipeable landing-page row.
-const NAV_ITEMS = [
+// Same order as the swipeable landing-page row ("" = home / Overview).
+const ALL_NAV_ITEMS = [
+  { splat: "", key: "nav.overview" },
   { splat: "deploy-app", key: "nav.deployApp" },
   { splat: "guides", key: "nav.guides" },
   { splat: "advanced", key: "nav.advanced" },
   { splat: "dev", key: "nav.develop" },
 ] as const;
 
-type NavSplat = (typeof NAV_ITEMS)[number]["splat"];
+type NavSplat = (typeof ALL_NAV_ITEMS)[number]["splat"];
+
+/** Develop has no tab while its section is hidden. */
+const NAV_ITEMS = ALL_NAV_ITEMS.filter(
+  (item) => DEV_SHELF_SHOWN || item.splat !== "dev",
+);
 
 const SECTION_NAV: Record<string, NavSplat> = {
   "deploy-app": "deploy-app",
@@ -38,7 +44,9 @@ function useActiveNav(locale: string): NavSplat | undefined {
     )?.section;
     if (section) return SECTION_NAV[section];
   }
+  if (shelfStopIndex(pathname, locale) === 0) return "";
   const first = pathname.slice(locale.length + 2).split("/")[0];
+  if (!first) return undefined;
   return NAV_ITEMS.find((item) => item.splat === first)?.splat;
 }
 
@@ -57,7 +65,6 @@ function useHeaderTitle(locale: string): string {
     );
   }
   if (pathname.startsWith(`/${locale}/search`)) return t("nav.search");
-  if (shelfStopIndex(pathname, locale) === 0) return "";
   return t("app.title");
 }
 
@@ -69,21 +76,23 @@ export function Header() {
   const activeNav = useActiveNav(locale);
 
   return (
-    <header className="sticky top-0 z-50 flex h-[var(--header-h)] shrink-0 items-center justify-between gap-2 border-b border-border bg-card px-3 md:gap-4 md:px-4">
+    <header className="sticky top-0 z-50 flex h-[var(--header-h)] shrink-0 items-center justify-between gap-2 border-b border-border bg-background px-3 md:gap-4 md:px-6">
       <div className="flex min-w-0 items-center gap-2 self-stretch md:gap-5">
         <Link
           to="/$locale"
           params={{ locale }}
           aria-label={t("app.title")}
-          className="flex shrink-0 items-center gap-2 rounded-md font-bold outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="flex shrink-0 items-center gap-2.5 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <img
             src={withBase("/icons/pvatk.png")}
-            alt=""
+            alt={t("common.logo", { name: "OpenDefence" })}
             aria-hidden
             className="size-7 shrink-0 rounded-md object-contain"
           />
-          <span className="hidden text-sm xl:inline">{t("app.title")}</span>
+          <span className="hidden text-[15px] font-semibold tracking-[-0.01em] lg:inline">
+            {t("app.title")}
+          </span>
         </Link>
 
         <p className="truncate text-sm font-semibold md:hidden">{title}</p>
@@ -93,8 +102,10 @@ export function Header() {
             const active = item.splat === activeNav;
             return (
               <Link
-                key={item.splat}
-                to={`/$locale/${item.splat}` as string}
+                key={item.splat || "home"}
+                to={
+                  (item.splat ? `/$locale/${item.splat}` : "/$locale") as string
+                }
                 params={{ locale }}
                 aria-current={active ? "page" : undefined}
                 className={cn(

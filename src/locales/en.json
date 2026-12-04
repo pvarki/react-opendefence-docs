@@ -1,16 +1,6 @@
 {
   "app": {
-    "title": "OpenDefence Docs",
-    "taglinePrefix": "Modern",
-    "taglineItems": [
-      "situational awareness",
-      "instant messaging",
-      "video sharing",
-      "shared drive",
-      "fires co-ordination",
-      "command and control"
-    ],
-    "taglineSuffix": "to your unit"
+    "title": "OpenDefence Docs"
   },
   "docsBuild": "Docs build {{date}} · {{commit}}",
   "guideIssues": "Issues? Needs? Post an issue →",
@@ -26,29 +16,138 @@
     "advanced": "Advanced",
     "breadcrumb": "Breadcrumb",
     "shelves": "Landing pages",
-    "settings": "Settings"
+    "settings": "Settings",
+    "overview": "Overview",
+    "about": "About"
   },
   "home": {
-    "org": {
-      "whatIs": "What is OpenDefence?",
-      "guides": "Read the Guides",
-      "develop": "Develop",
-      "further": "Go further"
+    "eyebrow": "OpenDefence Docs",
+    "titlePrefix": "Modern",
+    "titleItems": [
+      "situational awareness",
+      "instant messaging",
+      "video sharing",
+      "shared drive",
+      "fires co-ordination",
+      "command and control"
+    ],
+    "titleSuffix": "to your unit.",
+    "subtitle": "Running in 15 minutes, air-gapped or in the cloud. Guides for using, administering and building on Deploy App.",
+    "demo": {
+      "eyebrow": "Live demo",
+      "title": "New here? Try Deploy App first",
+      "desc": "Click through a working Deploy App in your browser and see what your unit gets. Nothing to install.",
+      "cta": "Open the demo",
+      "short": "See what your unit gets, right in your browser.",
+      "phoneAlt": "Deploy App home screen on a phone"
     },
-    "introCard": "Introduction",
-    "introCardDesc": "A deployable, interoperable C2 platform for combat",
-    "userCard": "I use Deploy App",
-    "userCardDesc": "Get started, log in, use products in the field",
-    "guidesCard": "I need a product guide",
-    "guidesCardDesc": "Step-by-step guides for official products",
-    "devCard": "I develop",
-    "devCardDesc": "All you need to run, develop or integrate",
-    "continueReading": "Continue reading",
-    "powerCard": "I'm a power user",
+    "searchPlaceholder": "Search guides and apps",
+    "popular": "Popular:",
+    "popularLinks": {
+      "intro": "What is Deploy App?",
+      "installAtak": "Install ATAK",
+      "offlineMaps": "Offline maps"
+    },
+    "updated": "Docs updated {{date}}",
+    "start": {
+      "eyebrow": "Get started",
+      "title": "Up and running in three steps",
+      "all": "Full quick start",
+      "cta": "Start",
+      "join": {
+        "title": "Join your Deploy App",
+        "desc": "Open your invite link or type in your invite code."
+      },
+      "apps": {
+        "title": "Open your apps",
+        "desc": "Launch TAK, Matrix and the rest from the front page."
+      },
+      "invite": {
+        "title": "Invite your unit",
+        "desc": "Share an invite code, then approve users in Admin tools."
+      }
+    },
+    "apps": {
+      "eyebrow": "Apps",
+      "title": "Services in Deploy App",
+      "all": "All guides",
+      "cardEyebrow": "App",
+      "cta": "Guide",
+      "tak": {
+        "title": "Team Awareness Kit",
+        "desc": "Shared map and situational awareness."
+      },
+      "mtx": {
+        "title": "MediaMTX",
+        "desc": "Live video from drones and phones."
+      },
+      "matrix": {
+        "title": "Matrix",
+        "desc": "Secure, federated team messaging."
+      },
+      "cryptpad": {
+        "title": "CryptPad",
+        "desc": "Encrypted documents and file sharing."
+      }
+    },
+    "roles": {
+      "eyebrow": "Browse by role",
+      "title": "Find docs for your job",
+      "soldiers": {
+        "title": "Soldiers",
+        "join": "Join a Deploy App",
+        "atak": "Install ATAK",
+        "element": "Set up Element on your phone",
+        "all": "All guides"
+      },
+      "admins": {
+        "title": "Unit admins",
+        "firstLogin": "First admin login",
+        "addUsers": "Add users",
+        "manageUsers": "Manage users",
+        "all": "All Deploy App docs"
+      },
+      "power": {
+        "title": "Power users",
+        "whatIsTak": "What is TAK?",
+        "plugins": "ATAK plugin list",
+        "streaming": "Publish and watch streams",
+        "all": "All advanced docs"
+      },
+      "operators": {
+        "title": "Operators",
+        "quickstart": "Operator quickstart",
+        "k8s": "Deploy on Kubernetes",
+        "day2": "Day-2 operations",
+        "all": "All operator docs"
+      },
+      "developers": {
+        "title": "Developers",
+        "architecture": "Architecture orientation",
+        "integration": "Build an integration",
+        "api": "API reference",
+        "all": "All developer docs"
+      }
+    },
     "powerCardDesc": "Use the products in advanced ways",
-    "demoCard": "Try the demo",
-    "demoCardDesc": "See how Deploy App works and feels like",
-    "pitch": "Air-gapped or on cloud, with OpenDefence you can get your troops' combat-capable services running in the next 15 minutes. Read here how to use it as a user, and develop it as a developer."
+    "involve": {
+      "eyebrow": "Get involved",
+      "contribute": "Fix bugs, improve the docs or build features. The code is open on GitHub.",
+      "integrate": "Bring your product to soldiers through Deploy App, alongside the other services.",
+      "operate": "Run Deploy App for your unit or organization, air-gapped or in the cloud.",
+      "audience": {
+        "contribute": "For developers",
+        "integrate": "For product teams",
+        "operate": "For units and organizations"
+      },
+      "ctaFor": {
+        "contribute": "Start contributing",
+        "integrate": "Plan an integration",
+        "operate": "Plan a deployment"
+      },
+      "talk": "Rather talk to us first?",
+      "github": "Code on GitHub"
+    }
   },
   "intro": {
     "back": "Back",
@@ -56,18 +155,22 @@
     "finish": "Get started",
     "revisit": "About this site",
     "slide1": {
+      "eyebrow": "Welcome",
       "title": "Welcome to OpenDefence Docs",
       "body": "OpenDefence is an open-source project that serves Finnish Defence Forces and Allied defence needs. It aims to offer multi-domain-operation-capable C2 services to soldiers in an easy and interoperable way. Here you will find docs to use, integrate and develop it."
     },
     "slide2": {
+      "eyebrow": "Deploy App",
       "title": "Soldier's platform",
       "body": "With OpenDefence Deploy App, you can deploy decentralized services to soldiers as one. Deliver TAK, Matrix, video streaming to enable a modern, combat-resilient C2. Integrate your product to it to deliver it to soldiers."
     },
     "slide3": {
+      "eyebrow": "Docs",
       "title": "Guides to use or work on",
-      "body": "This docs site features end user guides as well as docs for contributors, integrators and operators. You're welcome to OpenDefence — let's work for Allied defence.",
-      "contact": "Contact:"
-    }
+      "body": "This docs site features end user guides as well as docs for contributors, integrators and operators. You're welcome to OpenDefence — let's work for Allied defence."
+    },
+    "skip": "Skip",
+    "contact": "Questions or feedback?"
   },
   "orient": {
     "continue": "Continue",
@@ -159,6 +262,26 @@
         "a3": "Deploy on Kubernetes",
         "a4": "Audit logging & observability"
       }
+    },
+    "end": {
+      "title": "Ready to get started?",
+      "body": "The developer documentation is still being written and isn't public yet. Until it is, the code is on GitHub and we're happy to help you directly.",
+      "github": "Browse the code on GitHub",
+      "contact": "Email us"
+    },
+    "compose": {
+      "title": "Write to us",
+      "lead": "Your mail app opens with this message, ready to send to {{email}}.",
+      "subjectLabel": "Subject",
+      "messageLabel": "Message",
+      "placeholder": "Tell us who you are and what you'd like to do.",
+      "send": "Send email",
+      "handedOff": "Your mail app should open now. If it doesn't, send your message to {{email}}.",
+      "subject": {
+        "contribute": "Contributing to OpenDefence",
+        "integrate": "Integrating a product with OpenDefence",
+        "operate": "Operating Deploy App"
+      }
     }
   },
   "reader": {
@@ -178,7 +301,15 @@
     },
     "pageAnnouncement": "Page: {{title}} — {{current}} of {{total}}",
     "previousPage": "Previous page",
-    "nextPage": "Next page"
+    "nextPage": "Next page",
+    "onThisPage": "On this page",
+    "steps": "Steps",
+    "stepN": "Step {{n}}",
+    "copyPage": "Copy page",
+    "copied": "Copied",
+    "copyPageHint": "Copy this page as Markdown, to paste into an AI assistant or a message",
+    "updated": "Last updated {{date}}",
+    "upNext": "Up next"
   },
   "slides": {
     "stepOf": "Step {{current}} of {{total}}",
@@ -194,14 +325,27 @@
   "textSize": {
     "label": "Text size",
     "smaller": "Smaller text",
-    "larger": "Larger text"
+    "larger": "Larger text",
+    "steps": {
+      "0": "Smallest",
+      "1": "Small",
+      "2": "Default",
+      "3": "Large"
+    }
   },
   "search": {
     "placeholder": "Search docs…",
     "noResults": "No results",
     "searching": "Searching…",
     "suggested": "Try searching for",
-    "browse": "Or browse"
+    "browse": "Or browse",
+    "jumpTo": "Jump to",
+    "sections": "Sections",
+    "noResultsFor": "No results for “{{query}}”",
+    "noResultsHint": "Try a product name, like ATAK or Matrix.",
+    "hintNavigate": "navigate",
+    "hintOpen": "open",
+    "hintClose": "close"
   },
   "blocks": {
     "youtubeTitle": "YouTube video",
@@ -242,7 +386,10 @@
   "pwa": {
     "lead": "Install this site as an app on your device — once installed it also works offline.",
     "install": "Install app",
-    "iosHint": "On iPhone or iPad: tap Share, then \"Add to Home Screen\"."
+    "iosHint": "On iPhone or iPad: tap Share, then \"Add to Home Screen\".",
+    "eyebrow": "Works offline",
+    "title": "Take the docs with you",
+    "macHint": "In Safari: choose File → Add to Dock."
   },
   "common": {
     "loading": "Loading…",
@@ -253,12 +400,18 @@
     "language": "Language",
     "updateAvailable": "Docs updated",
     "reload": "Reload",
-    "close": "Close"
+    "close": "Close",
+    "logo": "{{name}} logo"
   },
   "platform": {
     "label": "Platform",
     "available": "Available platforms",
-    "incomplete": "Incomplete"
+    "incomplete": "Incomplete",
+    "menuTitle": "Show guides for",
+    "mobile": "Phones & tablets",
+    "desktop": "Computers",
+    "thisDevice": "This device",
+    "remembered": "Remembered on this device"
   },
   "sections": {
     "products": "Products",
@@ -280,7 +433,7 @@
     "qualityBody": "Deploy App and all official product integrations must withstand actual war — nothing less. That demands paramount quality, simplicity and reality-based security. We don't develop or release features that fall short of these standards; we'd rather go without them.",
     "siteUnderDev": "Website under development.",
     "contributeHeadline": "Want to contribute, integrate or operate?",
-    "contributeBody": "For us, interoperability is not a marketing slogan. We welcome developers, product integrators and organizations willing to utilize OpenDefence. The product is for good of Finnish and Allied defence.",
+    "contributeBody": "Interoperability is how OpenDefence is built, not a slogan. Developers, product teams and defence organizations are welcome to build on it, connect their products to it and run it, for Finnish and Allied defence.",
     "orgTitle": "OpenDefence as an organization",
     "orgBody": "The OpenDefence project is managed by Defence Innovation Foundation. The foundation is a Finnish non-profit, public-good organization dedicated to support national and public security & Finnish Defence Forces in technology matters, first and foremost with open source.\n\nContact us at contact@opendefence.fi."
   },
@@ -322,7 +475,10 @@
     "organization": "Organization",
     "copyright": "Copyright",
     "businessId": "Business ID",
-    "contact": "Contact"
+    "contact": "Contact",
+    "tagline": "Open-source C2 services for the Finnish Defence Forces and their allies.",
+    "about": "About OpenDefence",
+    "github": "GitHub"
   },
   "contents": {
     "siteTitle": "Contents of the site",
@@ -384,6 +540,69 @@
     },
     "wintak": {
       "lead": "WinTAK is the Windows desktop client for the TAK ecosystem, designed for use in command posts and operations centers where a full-screen map interface and keyboard-driven workflow are preferred over a mobile device."
+    }
+  },
+  "cover": {
+    "eyebrow": {
+      "deploy-app": "Product guide",
+      "guides": "App guide",
+      "wikis": "Reference wiki",
+      "dev": "Developer docs"
+    },
+    "pages_one": "{{count}} page",
+    "pages_other": "{{count}} pages"
+  },
+  "seo": {
+    "homeTitle": "Guides for Deploy App, TAK and Matrix",
+    "homeDescription": "Step-by-step guides for OpenDefence Deploy App and its services: TAK, Matrix, MediaMTX and CryptPad. Running in 15 minutes, air-gapped or in the cloud.",
+    "imageAlt": "OpenDefence Docs: modern situational awareness to your unit",
+    "guidesDescription": "Step-by-step guides for the services in Deploy App: TAK for situational awareness, Matrix for messaging, MediaMTX for video and CryptPad for shared files.",
+    "advancedDescription": "Technical reference for power users of TAK, MediaMTX and the other services in Deploy App: settings, plugins and advanced workflows.",
+    "aboutDescription": "Who builds OpenDefence and Deploy App, who maintains these docs, and how to contribute, integrate your product or run it for your unit.",
+    "searchDescription": "Search the OpenDefence guides for Deploy App, TAK, Matrix, MediaMTX and CryptPad."
+  },
+  "offline": {
+    "settings": "Use offline",
+    "banner": {
+      "label": "Offline use",
+      "title": "Make the guides work offline.",
+      "body": "{{size}} of pictures and files are not on this device yet.",
+      "sync": "Sync now",
+      "dismiss": "Not now",
+      "syncing": "Saving guides for offline use",
+      "show": "Show",
+      "done": "Ready offline: every guide works with no connection.",
+      "failed": "The offline sync stopped before it finished."
+    },
+    "dialog": {
+      "eyebrow": "Offline mode",
+      "title": "Take every guide with you",
+      "body": "Save every guide in this language, with its pictures and files, to this device. Then the app works with no connection: in the field, air-gapped or in flight mode.",
+      "doneTitle": "Ready offline",
+      "doneBody": "Everything is on this device. Turn off your connection and the guides still work.",
+      "failedTitle": "Some files did not download",
+      "failedBody_one": "{{count}} file is missing. Check your connection and try again: what downloaded is kept.",
+      "failedBody_other": "{{count}} files are missing. Check your connection and try again: what downloaded is kept.",
+      "unavailable": "Offline content can't be prepared right now. Reload the app and try again.",
+      "app": "App and search",
+      "pages": "Guide pages",
+      "media": "Pictures and files",
+      "ready": "Ready",
+      "files": "{{done}} of {{total}}",
+      "bytes": "{{done}} of {{total}}",
+      "toDownload": "{{size}} to download",
+      "free": "{{size}} free",
+      "eta": "About {{time}} left",
+      "starting": "Starting…",
+      "checking": "Checking what is on this device…",
+      "keepOpen": "Keep the app open until it finishes. You can use it meanwhile.",
+      "offline": "You're offline. Connect to the internet to download.",
+      "start": "Download {{size}}",
+      "notNow": "Not now",
+      "stop": "Stop",
+      "hide": "Continue in background",
+      "retry": "Try again",
+      "close": "Done"
     }
   }
 }

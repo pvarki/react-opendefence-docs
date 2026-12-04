@@ -1,16 +1,6 @@
 {
   "app": {
-    "title": "OpenDefence Docs",
-    "taglinePrefix": "Moderni",
-    "taglineItems": [
-      "tilannekuva",
-      "pikaviestintä",
-      "videonjako",
-      "tiedostonjako",
-      "tulenkäytön koordinointi",
-      "johtamisjärjestelmä"
-    ],
-    "taglineSuffix": "yksikkösi käyttöön"
+    "title": "OpenDefence Docs"
   },
   "docsBuild": "Dokumentaation koonti {{date}} · {{commit}}",
   "guideIssues": "Ongelmia? Toiveita? Tee issue →",
@@ -26,29 +16,138 @@
     "advanced": "Edistyneille",
     "breadcrumb": "Murupolku",
     "shelves": "Aloitussivut",
-    "settings": "Asetukset"
+    "settings": "Asetukset",
+    "overview": "Yleiskatsaus",
+    "about": "Tietoa"
   },
   "home": {
-    "org": {
-      "whatIs": "Mikä on OpenDefence?",
-      "guides": "Lue oppaat",
-      "develop": "Kehitä",
-      "further": "Syvemmälle"
+    "eyebrow": "OpenDefence Docs",
+    "titlePrefix": "Moderni",
+    "titleItems": [
+      "tilannekuva",
+      "pikaviestintä",
+      "videonjako",
+      "tiedostonjako",
+      "tulenkäytön koordinointi",
+      "johtamisjärjestelmä"
+    ],
+    "titleSuffix": "yksikkösi käyttöön.",
+    "subtitle": "Käytössä 15 minuutissa, erillisverkossa tai pilvessä. Ohjeet Deploy Appin käyttöön, ylläpitoon ja kehittämiseen.",
+    "demo": {
+      "eyebrow": "Live-demo",
+      "title": "Uusi täällä? Kokeile Deploy Appia ensin",
+      "desc": "Klikkaile toimivaa Deploy Appia selaimessasi ja näe, mitä yksikkösi saa käyttöönsä. Mitään ei tarvitse asentaa.",
+      "cta": "Avaa demo",
+      "short": "Näe, mitä yksikkösi saa – suoraan selaimessa.",
+      "phoneAlt": "Deploy Appin aloitusnäkymä puhelimessa"
     },
-    "introCard": "Johdanto",
-    "introCardDesc": "Käyttöönotettava, yhteentoimiva C2-alusta taisteluun",
-    "userCard": "Käytän Deploy Appia",
-    "userCardDesc": "Aloita, kirjaudu ja käytä palveluita kentällä",
-    "guidesCard": "Tarvitsen tuoteoppaan",
-    "guidesCardDesc": "Vaiheittaiset käyttöohjeet virallisille tuotteille – TAK ja muut",
-    "devCard": "Kehitän",
-    "devCardDesc": "Arkkitehtuuri, integraatiot, API-spec, ohjeet",
-    "continueReading": "Jatka lukemista",
-    "powerCard": "Olen tehokäyttäjä",
+    "searchPlaceholder": "Hae oppaista ja sovelluksista",
+    "popular": "Suosittuja:",
+    "popularLinks": {
+      "intro": "Mikä Deploy App on?",
+      "installAtak": "Asenna ATAK",
+      "offlineMaps": "Offline-kartat"
+    },
+    "updated": "Ohjeet päivitetty {{date}}",
+    "start": {
+      "eyebrow": "Aloita",
+      "title": "Käyttöön kolmessa vaiheessa",
+      "all": "Koko pika-aloitus",
+      "cta": "Aloita",
+      "join": {
+        "title": "Liity Deploy Appiin",
+        "desc": "Avaa kutsulinkki tai kirjoita kutsukoodisi."
+      },
+      "apps": {
+        "title": "Avaa sovelluksesi",
+        "desc": "Käynnistä TAK, Matrix ja muut etusivulta."
+      },
+      "invite": {
+        "title": "Kutsu yksikkösi",
+        "desc": "Jaa kutsukoodi ja hyväksy käyttäjät ylläpitotyökaluissa."
+      }
+    },
+    "apps": {
+      "eyebrow": "Sovellukset",
+      "title": "Deploy Appin palvelut",
+      "all": "Kaikki oppaat",
+      "cardEyebrow": "Sovellus",
+      "cta": "Opas",
+      "tak": {
+        "title": "Team Awareness Kit",
+        "desc": "Yhteinen karttakuva ja tilannetietoisuus."
+      },
+      "mtx": {
+        "title": "MediaMTX",
+        "desc": "Live-video droneista ja puhelimista."
+      },
+      "matrix": {
+        "title": "Matrix",
+        "desc": "Turvallinen, hajautettu ryhmäviestintä."
+      },
+      "cryptpad": {
+        "title": "CryptPad",
+        "desc": "Salatut dokumentit ja tiedostojen jakaminen."
+      }
+    },
+    "roles": {
+      "eyebrow": "Selaa roolin mukaan",
+      "title": "Löydä ohjeet tehtävääsi",
+      "soldiers": {
+        "title": "Sotilaat",
+        "join": "Liity Deploy Appiin",
+        "atak": "Asenna ATAK",
+        "element": "Ota Element käyttöön puhelimessa",
+        "all": "Kaikki oppaat"
+      },
+      "admins": {
+        "title": "Yksikön ylläpitäjät",
+        "firstLogin": "Ylläpitäjän ensimmäinen kirjautuminen",
+        "addUsers": "Lisää käyttäjiä",
+        "manageUsers": "Hallinnoi käyttäjiä",
+        "all": "Kaikki Deploy App -ohjeet"
+      },
+      "power": {
+        "title": "Tehokäyttäjät",
+        "whatIsTak": "Mikä TAK on?",
+        "plugins": "ATAK-lisäosat",
+        "streaming": "Lähetä ja katso streameja",
+        "all": "Kaikki edistyneet ohjeet"
+      },
+      "operators": {
+        "title": "Operaattorit",
+        "quickstart": "Operaattorin pika-aloitus",
+        "k8s": "Asennus Kubernetesiin",
+        "day2": "Ylläpito käytössä",
+        "all": "Kaikki operaattoriohjeet"
+      },
+      "developers": {
+        "title": "Kehittäjät",
+        "architecture": "Arkkitehtuurin yleiskuva",
+        "integration": "Rakenna integraatio",
+        "api": "API-referenssi",
+        "all": "Kaikki kehittäjäohjeet"
+      }
+    },
     "powerCardDesc": "Käytä tuotteita edistyneillä tavoilla",
-    "demoCard": "Kokeile demoa",
-    "demoCardDesc": "Kokeile, miten Deploy App toimii ja miltä se tuntuu",
-    "pitch": "Erillisverkossa tai pilvessä: OpenDefencen avulla saat joukkojesi taistelukykyiset palvelut käyntiin seuraavan 15 minuutin aikana. Lue täältä, miten käytät sitä käyttäjänä ja miten kehität sitä kehittäjänä."
+    "involve": {
+      "eyebrow": "Osallistu",
+      "contribute": "Korjaa bugeja, paranna ohjeita tai rakenna ominaisuuksia. Koodi on avoimena GitHubissa.",
+      "integrate": "Tuo tuotteesi sotilaiden käyttöön Deploy Appin kautta muiden palveluiden rinnalle.",
+      "operate": "Pyöritä Deploy Appia yksikössäsi tai organisaatiossasi, erillisverkossa tai pilvessä.",
+      "audience": {
+        "contribute": "Kehittäjille",
+        "integrate": "Tuotetiimeille",
+        "operate": "Yksiköille ja organisaatioille"
+      },
+      "ctaFor": {
+        "contribute": "Aloita osallistuminen",
+        "integrate": "Suunnittele integraatio",
+        "operate": "Suunnittele käyttöönotto"
+      },
+      "talk": "Haluatko jutella ensin?",
+      "github": "Koodi GitHubissa"
+    }
   },
   "intro": {
     "back": "Takaisin",
@@ -56,18 +155,22 @@
     "finish": "Aloita",
     "revisit": "Tietoa sivustosta",
     "slide1": {
+      "eyebrow": "Tervetuloa",
       "title": "Tervetuloa OpenDefencen ohjeisiin",
       "body": "OpenDefence on Puolustusvoimia palveleva avoimen lähdekoodin projekti, jonka tavoitteena on tarjota multidomain-operaatioihin kykeneviä johtamisjärjestelmäpalveluita sotilaille helposti ja yhteentoimivasti. Täältä löydät ohjeet OpenDefence-projektin käyttöön, integrointiin ja kehittämiseen."
     },
     "slide2": {
+      "eyebrow": "Deploy App",
       "title": "Sotilaan alusta",
       "body": "OpenDefence Deploy Appilla otat hajautetut palvelut käyttöön sotilaille yhtenä kokonaisuutena. Taistelijat pääsevät käyttämään mm. TAK:ia, Matrixia ja videonjakoa yhdestä selkeästä käyttöliittymästä. Näin mahdollistuu moderni ja taistelunkestävä johtamisjärjestelmä. Integroi oma tuotteesi Deploy Appiin, niin saat sen sotilaiden käyttöön."
     },
     "slide3": {
+      "eyebrow": "Ohjeet",
       "title": "Oppaat käyttöön tai kehitykseen",
-      "body": "Tämä ohjeisivusto sisältää oppaita loppukäyttäjille sekä dokumentaatiota projektin kehittäjille, tuotteiden integroijille ja palveluiden ylläpitäjille. Tervetuloa OpenDefenceen — teknologia maanpuolustuksen puolesta.",
-      "contact": "Yhteystieto:"
-    }
+      "body": "Tämä ohjeisivusto sisältää oppaita loppukäyttäjille sekä dokumentaatiota projektin kehittäjille, tuotteiden integroijille ja palveluiden ylläpitäjille. Tervetuloa OpenDefenceen — teknologia maanpuolustuksen puolesta."
+    },
+    "skip": "Ohita",
+    "contact": "Kysyttävää tai palautetta?"
   },
   "orient": {
     "continue": "Jatka",
@@ -159,6 +262,26 @@
         "a3": "Käyttöönotto Kubernetesissa",
         "a4": "Lokitus ja havainnoitavuus"
       }
+    },
+    "end": {
+      "title": "Valmis aloittamaan?",
+      "body": "Kehittäjädokumentaatio on vielä työn alla eikä ole vielä julkinen. Sitä odotellessa koodi löytyy GitHubista, ja autamme mielellämme suoraan.",
+      "github": "Selaa koodia GitHubissa",
+      "contact": "Lähetä meille sähköpostia"
+    },
+    "compose": {
+      "title": "Kirjoita meille",
+      "lead": "Sähköpostisovelluksesi avautuu tällä viestillä valmiina lähetettäväksi osoitteeseen {{email}}.",
+      "subjectLabel": "Aihe",
+      "messageLabel": "Viesti",
+      "placeholder": "Kerro, kuka olet ja mitä haluaisit tehdä.",
+      "send": "Lähetä sähköposti",
+      "handedOff": "Sähköpostisovelluksesi pitäisi avautua nyt. Jos se ei avaudu, lähetä viestisi osoitteeseen {{email}}.",
+      "subject": {
+        "contribute": "Osallistuminen OpenDefenceen",
+        "integrate": "Tuotteen integrointi OpenDefenceen",
+        "operate": "Deploy Appin operointi"
+      }
     }
   },
   "reader": {
@@ -178,7 +301,15 @@
     },
     "pageAnnouncement": "Sivu: {{title}} — {{current}} / {{total}}",
     "previousPage": "Edellinen sivu",
-    "nextPage": "Seuraava sivu"
+    "nextPage": "Seuraava sivu",
+    "onThisPage": "Tällä sivulla",
+    "steps": "Vaiheet",
+    "stepN": "Vaihe {{n}}",
+    "copyPage": "Kopioi sivu",
+    "copied": "Kopioitu",
+    "copyPageHint": "Kopioi sivu Markdownina liitettäväksi tekoälyavustajaan tai viestiin",
+    "updated": "Päivitetty {{date}}",
+    "upNext": "Seuraavaksi"
   },
   "slides": {
     "stepOf": "Vaihe {{current}} / {{total}}",
@@ -194,14 +325,27 @@
   "textSize": {
     "label": "Tekstin koko",
     "smaller": "Pienennä tekstiä",
-    "larger": "Suurenna tekstiä"
+    "larger": "Suurenna tekstiä",
+    "steps": {
+      "0": "Pienin",
+      "1": "Pieni",
+      "2": "Oletus",
+      "3": "Suuri"
+    }
   },
   "search": {
     "placeholder": "Hae ohjeista…",
     "noResults": "Ei tuloksia",
     "searching": "Haetaan…",
     "suggested": "Kokeile hakea",
-    "browse": "Tai selaa"
+    "browse": "Tai selaa",
+    "jumpTo": "Siirry",
+    "sections": "Osiot",
+    "noResultsFor": "Ei tuloksia haulle ”{{query}}”",
+    "noResultsHint": "Kokeile tuotteen nimeä, kuten ATAK tai Matrix.",
+    "hintNavigate": "liiku",
+    "hintOpen": "avaa",
+    "hintClose": "sulje"
   },
   "blocks": {
     "youtubeTitle": "YouTube-video",
@@ -242,7 +386,10 @@
   "pwa": {
     "lead": "Asenna tämä sivusto sovellukseksi laitteellesi — asennettuna se toimii myös ilman verkkoyhteyttä.",
     "install": "Asenna sovellus",
-    "iosHint": "iPhonella tai iPadilla: napauta Jaa ja valitse \"Lisää Koti-valikkoon\"."
+    "iosHint": "iPhonella tai iPadilla: napauta Jaa ja valitse \"Lisää Koti-valikkoon\".",
+    "eyebrow": "Toimii ilman verkkoa",
+    "title": "Ota ohjeet mukaasi",
+    "macHint": "Safarissa: valitse Arkisto → Lisää Dockiin."
   },
   "common": {
     "loading": "Ladataan…",
@@ -253,12 +400,18 @@
     "language": "Kieli",
     "updateAvailable": "Ohjeet päivitetty",
     "reload": "Lataa uudelleen",
-    "close": "Sulje"
+    "close": "Sulje",
+    "logo": "{{name}}-logo"
   },
   "platform": {
     "label": "Alusta",
     "available": "Saatavilla olevat alustat",
-    "incomplete": "Keskeneräinen"
+    "incomplete": "Keskeneräinen",
+    "menuTitle": "Näytä ohjeet laitteelle",
+    "mobile": "Puhelimet ja tabletit",
+    "desktop": "Tietokoneet",
+    "thisDevice": "Tämä laite",
+    "remembered": "Valinta muistetaan tällä laitteella"
   },
   "sections": {
     "products": "Tuotteet",
@@ -280,7 +433,7 @@
     "qualityBody": "Deploy Appin ja kaikkien virallisten tuoteintegraatioiden on kestettävä todellista sotaa — ei yhtään vähempää. Se vaatii ensiluokkaista laatua, yksinkertaisuutta ja todellisuuspohjaista turvallisuutta. Emme kehitä tai julkaise ominaisuuksia, jotka eivät täytä näitä vaatimuksia — olemme mieluummin ilman niitä.",
     "siteUnderDev": "Verkkosivusto on kehitteillä.",
     "contributeHeadline": "Haluatko osallistua, integroida tai operoida?",
-    "contributeBody": "Meille yhteentoimivuus ei ole markkinointislogan. Toivotamme tervetulleiksi kehittäjät, tuoteintegroijat ja organisaatiot, jotka haluavat hyödyntää OpenDefenceä. Tuote on Suomen ja liittoutuneiden puolustuksen hyväksi.",
+    "contributeBody": "Yhteentoimivuus on OpenDefencen rakennusperiaate, ei iskulause. Kehittäjät, tuotetiimit ja puolustusorganisaatiot ovat tervetulleita kehittämään sitä, liittämään siihen omia tuotteitaan ja ottamaan sen käyttöön Suomen ja liittolaisten puolustuksen hyväksi.",
     "orgTitle": "OpenDefence organisaationa",
     "orgBody": "OpenDefence-hanketta hallinnoi Puolustusinnovaatiosäätiö sr (Defence Innovation Foundation, y-tunnus 3628671-7), voittoa tavoittelematon, yleishyödyllinen säätiö, jonka tarkoituksena on tukea turvallisuusviranomaisia ja Puolustusvoimia teknologialla.\n\nOta yhteyttä: contact@opendefence.fi."
   },
@@ -322,7 +475,10 @@
     "organization": "Organisaatio",
     "copyright": "Tekijänoikeudet",
     "businessId": "Y-tunnus",
-    "contact": "Yhteystiedot"
+    "contact": "Yhteystiedot",
+    "tagline": "Avoimen lähdekoodin C2-palvelut Puolustusvoimille ja kumppaneille.",
+    "about": "Tietoa OpenDefencestä",
+    "github": "GitHub"
   },
   "contents": {
     "siteTitle": "Sivuston sisältö",
@@ -397,6 +553,69 @@
     },
     "wintak": {
       "lead": "WinTAK on TAK-ekosysteemin Windows-työpöytäasiakas, joka on suunniteltu käytettäväksi komentopaikoissa ja operaatiokeskuksissa, joissa koko näytön karttakäyttöliittymä ja näppäimistöpohjainen työnkulku ovat mobiililaitetta mieluisampia."
+    }
+  },
+  "cover": {
+    "eyebrow": {
+      "deploy-app": "Tuoteopas",
+      "guides": "Sovellusopas",
+      "wikis": "Viitewiki",
+      "dev": "Kehittäjädokumentaatio"
+    },
+    "pages_one": "{{count}} sivu",
+    "pages_other": "{{count}} sivua"
+  },
+  "seo": {
+    "homeTitle": "Ohjeet Deploy Appiin, TAKiin ja Matrixiin",
+    "homeDescription": "Vaiheittaiset ohjeet OpenDefence Deploy Appiin ja sen palveluihin: TAK, Matrix, MediaMTX ja CryptPad. Käytössä 15 minuutissa, erillisverkossa tai pilvessä.",
+    "imageAlt": "OpenDefence Docs: moderni tilannekuva yksikkösi käyttöön",
+    "guidesDescription": "Vaiheittaiset ohjeet Deploy Appin palveluihin: TAK tilannekuvaan, Matrix viestintään, MediaMTX videoon ja CryptPad tiedostojen jakamiseen.",
+    "advancedDescription": "Tekninen käsikirja TAKin, MediaMTX:n ja muiden Deploy Appin palveluiden edistyneille käyttäjille: asetukset, lisäosat ja edistyneet työnkulut.",
+    "aboutDescription": "Ketkä rakentavat OpenDefenceä ja Deploy Appia, kuka ylläpitää näitä ohjeita ja miten voit osallistua, integroida tuotteesi tai ottaa sen käyttöön yksikössäsi.",
+    "searchDescription": "Hae OpenDefencen ohjeista: Deploy App, TAK, Matrix, MediaMTX ja CryptPad."
+  },
+  "offline": {
+    "settings": "Käytä ilman verkkoa",
+    "banner": {
+      "label": "Offline-käyttö",
+      "title": "Ota oppaat käyttöön ilman verkkoyhteyttä.",
+      "body": "Tältä laitteelta puuttuu vielä {{size}} kuvia ja tiedostoja.",
+      "sync": "Synkronoi nyt",
+      "dismiss": "Ei nyt",
+      "syncing": "Tallennetaan oppaita offline-käyttöön",
+      "show": "Näytä",
+      "done": "Valmis: kaikki oppaat toimivat ilman verkkoyhteyttä.",
+      "failed": "Offline-synkronointi keskeytyi ennen kuin se valmistui."
+    },
+    "dialog": {
+      "eyebrow": "Offline-tila",
+      "title": "Ota kaikki oppaat mukaan",
+      "body": "Tallenna tämän kielen kaikki oppaat kuvineen ja tiedostoineen tälle laitteelle. Sen jälkeen sovellus toimii ilman verkkoyhteyttä: maastossa, eristetyssä verkossa tai lentotilassa.",
+      "doneTitle": "Valmis offline-käyttöön",
+      "doneBody": "Kaikki on tallessa tällä laitteella. Katkaise verkkoyhteys, ja oppaat toimivat silti.",
+      "failedTitle": "Osa tiedostoista jäi lataamatta",
+      "failedBody_one": "{{count}} tiedosto puuttuu. Tarkista verkkoyhteys ja yritä uudelleen: jo ladatut säilyvät.",
+      "failedBody_other": "{{count}} tiedostoa puuttuu. Tarkista verkkoyhteys ja yritä uudelleen: jo ladatut säilyvät.",
+      "unavailable": "Offline-sisältöä ei voi valmistella juuri nyt. Lataa sovellus uudelleen ja yritä uudestaan.",
+      "app": "Sovellus ja haku",
+      "pages": "Oppaiden sivut",
+      "media": "Kuvat ja tiedostot",
+      "ready": "Valmis",
+      "files": "{{done}} / {{total}}",
+      "bytes": "{{done}} / {{total}}",
+      "toDownload": "Ladattavaa {{size}}",
+      "free": "{{size}} vapaana",
+      "eta": "Noin {{time}} jäljellä",
+      "starting": "Aloitetaan…",
+      "checking": "Tarkistetaan, mitä laitteella jo on…",
+      "keepOpen": "Pidä sovellus auki, kunnes lataus valmistuu. Voit käyttää sitä sillä välin.",
+      "offline": "Ei verkkoyhteyttä. Yhdistä internetiin ladataksesi.",
+      "start": "Lataa {{size}}",
+      "notNow": "Ei nyt",
+      "stop": "Keskeytä",
+      "hide": "Jatka taustalla",
+      "retry": "Yritä uudelleen",
+      "close": "Valmis"
     }
   }
 }
