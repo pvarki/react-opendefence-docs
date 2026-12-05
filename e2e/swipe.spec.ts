@@ -28,7 +28,7 @@ async function open(page: Page, url: string) {
   await expect(currentPane(page).getByRole("heading").first()).toBeVisible();
 }
 
-// Embla uses pointer events, so a mouse drag matches touch.
+// Pages turn under a finger only (a mouse drag selects text): a real touch swipe.
 async function swipe(page: Page, direction: "left" | "right") {
   const viewport = page.viewportSize();
   if (!viewport) throw new Error("no viewport");
@@ -36,7 +36,6 @@ async function swipe(page: Page, direction: "left" | "right") {
   // The reader's box, not the pane's: a page is current while it still glides
   // in, and a swipe is aimed at the screen.
   const reader = await page.locator("[data-reader-root]").boundingBox();
-  const y = title ? title.y + title.height / 2 : 80;
   const left = reader?.x ?? 0;
   const width = reader?.width ?? viewport.width;
   // From rest: a drag that catches the previous turn mid-glide adds to it,
@@ -48,17 +47,15 @@ async function swipe(page: Page, direction: "left" | "right") {
     .toBeLessThan(2);
   const from = left + width * (direction === "left" ? 0.8 : 0.2);
   const to = left + width * (direction === "left" ? 0.2 : 0.8);
-  await page.mouse.move(from, y);
-  await page.mouse.down();
-  await page.mouse.move(to, y, { steps: 8 });
-  await page.mouse.up();
+  const y = title ? title.y + title.height / 2 : 80;
+  await fingerSwipe(page, { x: from, y }, { x: to, y });
 }
 
 /**
  * A touch swipe via synthetic pointer events (pointerType "touch"). Unlike a
  * mouse drag, touch never starts a text selection — which is exactly the
  * real-device gesture the landing-page swipe listens for (the in-book reader's
- * Embla owns the pointer instead and so works under a mouse drag too).
+ * Embla listens to touch events instead: see `swipe`).
  */
 async function touchSwipe(page: Page, direction: "left" | "right") {
   const viewport = page.viewportSize();
@@ -99,6 +96,11 @@ async function fingerSwipe(
   to: { x: number; y: number },
 ) {
   const cdp = await page.context().newCDPSession(page);
+  // Desktop contexts have no touch screen; give them one for the gesture.
+  await cdp.send("Emulation.setTouchEmulationEnabled", {
+    enabled: true,
+    maxTouchPoints: 1,
+  });
   const steps = 8;
   let timestamp = Date.now() / 1000;
   await cdp.send("Input.dispatchTouchEvent", {
@@ -308,7 +310,8 @@ test.describe("book swipe navigation", () => {
     await expect(
       currentPane(page).getByRole("link", { name: "Next" }),
     ).toHaveCount(0);
-    // It is offered instead.
+    // It is offered instead. A mouse click right after a finger swipe
+    // (a touchscreen laptop) must not be swallowed by the swipe.
     await currentPane(page)
       .getByRole("link", { name: "TAK Guide", exact: true })
       .click();
@@ -356,14 +359,56 @@ test.describe("book swipe navigation", () => {
     }
   });
 
+  test("a mouse drag never turns the page; across text it selects", async ({
+    page,
+  }, testInfo) => {
+    test.skip(
+      testInfo.project.name === "mobile",
+      "a mouse is a desktop pointer",
+    );
+    // A wiki page (prose, no slideshow) in the middle of its book.
+    const WIKI = "/en/wikis/tak/guide-videos-x8oNBzPliV";
+    await open(page, WIKI);
+    const reader = await page.locator("[data-reader-root]").boundingBox();
+    if (!reader) throw new Error("no reader");
+    const atRest = async () => {
+      const pane = await currentPane(page).boundingBox();
+      expect(Math.abs((pane?.x ?? 0) - reader.x)).toBeLessThan(2);
+    };
+    const title = await currentPane(page).locator("h1").first().boundingBox();
+    if (!title) throw new Error("no title");
+    const y = title.y + title.height / 2;
+    const drag = async (from: number, to: number) => {
+      await page.mouse.move(from, y);
+      await page.mouse.down();
+      await page.mouse.move(to, y + 40, { steps: 10 });
+      await page.mouse.up();
+      await page.waitForTimeout(500);
+    };
+    // From the title, across most of the page: a selection.
+    await drag(title.x + 4, reader.x + reader.width * 0.9);
+    await expect(page).toHaveURL(WIKI);
+    await atRest();
+    expect(
+      await page.evaluate(() => window.getSelection()?.toString().trim()),
+    ).not.toBe("");
+    // From blank space, the other way: nothing at all.
+    await page.evaluate(() => window.getSelection()?.removeAllRanges());
+    await drag(reader.x + reader.width * 0.9, reader.x + 60);
+    await expect(page).toHaveURL(WIKI);
+    await atRest();
+  });
+
   test("edge gestures are ignored (dead zone)", async ({ page }) => {
     await open(page, SECOND);
     const viewport = page.viewportSize();
     if (!viewport) throw new Error("no viewport");
-    await page.mouse.move(10, 80); // inside the 32px dead zone
-    await page.mouse.down();
-    await page.mouse.move(viewport.width * 0.7, 80, { steps: 8 });
-    await page.mouse.up();
+    // From inside the 32px dead zone.
+    await fingerSwipe(
+      page,
+      { x: 10, y: 120 },
+      { x: viewport.width * 0.7, y: 120 },
+    );
     await page.waitForTimeout(500);
     await expect(page).toHaveURL(SECOND);
   });

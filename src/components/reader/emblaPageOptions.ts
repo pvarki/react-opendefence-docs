@@ -20,6 +20,10 @@ export function pageSwiperOptions(startIndex: number): EmblaOptionsType {
     watchFocus: false,
     watchSlides: false,
     watchDrag: (_api, evt) => {
+      // Pages turn under a finger only. A mouse press and drag is a text
+      // selection, never a page turn; with a mouse, pages turn with the
+      // trackpad swipe, the arrow keys and the Previous / Next links.
+      if (!("touches" in evt)) return false;
       const target = evt.target as Element | null;
       if (!target) return false;
       // Slidesets / lightboxes own their gestures; form fields keep selection.
@@ -27,10 +31,7 @@ export function pageSwiperOptions(startIndex: number): EmblaOptionsType {
       if (target.closest("input,textarea,select,[contenteditable=true]")) {
         return false;
       }
-      const x =
-        "touches" in evt
-          ? evt.touches[0]?.clientX
-          : (evt as PointerEvent).clientX;
+      const x = evt.touches[0]?.clientX;
       if (x === undefined) return false;
       if (x < EDGE_DEAD_ZONE_PX || x > window.innerWidth - EDGE_DEAD_ZONE_PX) {
         return false;
