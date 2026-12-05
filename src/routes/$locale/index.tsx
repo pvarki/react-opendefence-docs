@@ -64,9 +64,9 @@ const POPULAR: { key: string; target: HomeTarget }[] = [
     target: { splat: "guides/tak-guide/download-the-app-bJC3Opax4P" },
   },
   {
-    key: "offlineMaps",
+    key: "atakFeatures",
     target: {
-      splat: "guides/tak-guide/downloading-maps-for-offline-use-AhUMNQ8mmS",
+      splat: "guides/tak-guide/basic-view-tools-and-toolbar-juXbYsGMih",
     },
   },
 ];
