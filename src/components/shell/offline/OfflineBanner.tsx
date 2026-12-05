@@ -42,8 +42,7 @@ export function OfflineBanner() {
   const params = useParams({ strict: false });
   const locale = params.locale ?? DEFAULT_LOCALE;
   const online = useOnline();
-  const { status: anyStatus, sync } = useOfflineSync();
-  const status = anyStatus?.locale === locale ? anyStatus : null;
+  const { status, sync } = useOfflineSync(locale);
   const [enabled] = useState(() => offlineSupported() && installedOrForced());
   const [dismissed, setDismissed] = useState(false);
   /** The finished sync whose "ready" message has had its time. */
@@ -84,9 +83,11 @@ export function OfflineBanner() {
           {t("offline.banner.syncing")}
         </p>
         <span className="mr-auto shrink-0 text-muted-foreground tabular-nums">
-          {new Intl.NumberFormat(lang, { style: "percent" }).format(
-            Math.floor(fraction * 100) / 100,
-          )}
+          {/* No numbers for another language's sync. */}
+          {status &&
+            new Intl.NumberFormat(lang, { style: "percent" }).format(
+              Math.floor(fraction * 100) / 100,
+            )}
         </span>
         <Button size="sm" variant="ghost" onClick={openOfflineSync}>
           {t("offline.banner.show")}

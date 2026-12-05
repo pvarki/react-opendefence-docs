@@ -53,7 +53,7 @@ beforeEach(() => {
     "fetch",
     vi.fn(async (input: string) => {
       const url = String(input);
-      if (url.endsWith("/content/offline/en.json")) {
+      if (/\/content\/offline\/(en|fi)\.json$/.test(url)) {
         return new Response(JSON.stringify(MANIFEST));
       }
       if ([...failing].some((f) => url.endsWith(f))) {
@@ -85,7 +85,7 @@ describe("offline sync", () => {
     await images.put(`${ORIGIN}/content/images/en/old.webp`, new Response());
     await startOfflineSync("en");
 
-    const { result } = renderHook(() => useOfflineSync());
+    const { result } = renderHook(() => useOfflineSync("en"));
     expect(result.current.sync).toMatchObject({ phase: "done" });
     expect(result.current.status?.missing).toEqual([]);
     expect([...cacheStorage.stores.get("content-images")!.keys()]).toEqual([
@@ -103,7 +103,7 @@ describe("offline sync", () => {
       suffix: "/content/files/c.pdf",
       until: new Promise((resolve) => (release = resolve)),
     };
-    const { result } = renderHook(() => useOfflineSync());
+    const { result } = renderHook(() => useOfflineSync("en"));
     const sync = startOfflineSync("en");
     await waitFor(() =>
       expect(result.current.sync).toMatchObject({ doneBytes: 300 }),
@@ -121,10 +121,45 @@ describe("offline sync", () => {
   it("reports the files that did not come, and keeps the rest", async () => {
     failing.add("/content/files/c.pdf");
     await startOfflineSync("en");
-    const { result } = renderHook(() => useOfflineSync());
-    expect(result.current.sync).toEqual({ phase: "failed", failed: 1 });
+    const { result } = renderHook(() => useOfflineSync("en"));
+    expect(result.current.sync).toEqual({
+      phase: "failed",
+      locale: "en",
+      failed: 1,
+    });
     expect(result.current.status?.missing.map((a) => a.url)).toEqual([
       "/content/files/c.pdf",
     ]);
+  });
+
+  it("does not show one language's finished sync for another", async () => {
+    await checkOffline("fi");
+    await startOfflineSync("en");
+
+    const en = renderHook(() => useOfflineSync("en")).result.current;
+    expect(en.sync).toMatchObject({ phase: "done" });
+    const fi = renderHook(() => useOfflineSync("fi")).result.current;
+    expect(fi.sync).toEqual({ phase: "idle" });
+    expect(fi.status).toBeNull();
+
+    // Finnish, looked at while English was syncing, keeps its own status.
+    let release = () => {};
+    held = {
+      suffix: "/content/files/c.pdf",
+      until: new Promise((resolve) => (release = resolve)),
+    };
+    cacheStorage.stores.clear();
+    const sync = startOfflineSync("en");
+    await waitFor(() =>
+      expect(
+        renderHook(() => useOfflineSync("fi")).result.current.sync.phase,
+      ).toBe("syncing"),
+    );
+    await checkOffline("fi");
+    release();
+    await sync;
+    const after = renderHook(() => useOfflineSync("fi")).result.current;
+    expect(after.sync).toEqual({ phase: "idle" });
+    expect(after.status?.locale).toBe("fi");
   });
 });
