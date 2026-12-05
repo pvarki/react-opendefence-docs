@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { homeHead } from "../../shared/seo";
 import { assetUrlAt, renderShell } from "./prerender";
@@ -32,6 +34,26 @@ describe("renderShell", () => {
       "<title>OpenDefence Docs – Ohjeet &amp; oppaat</title>",
     );
     expect(html).toMatch(/<noscript>[\s\S]*Kuvaus &quot;lainausmerkein&quot;/);
+  });
+
+  it("leaves the real shell's comments closed", () => {
+    const shell = fs.readFileSync(
+      path.resolve(__dirname, "../../index.html"),
+      "utf8",
+    );
+    const out = renderShell(
+      shell,
+      homeHead("en", {
+        homeTitle: "Guides",
+        homeDescription: "Guides.",
+        imageAlt: "Cover",
+        home: "Home",
+      }),
+    );
+    expect(out.match(/<!--/g)).toHaveLength(out.match(/-->/g)!.length);
+    expect(out.replace(/<!--[\s\S]*?-->/g, "")).toMatch(
+      /<noscript>\s*<h1>OpenDefence Docs – Guides<\/h1>/,
+    );
   });
 
   it("marks every tag it adds, so the app can replace them", () => {

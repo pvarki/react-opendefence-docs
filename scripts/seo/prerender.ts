@@ -81,7 +81,8 @@ export function renderShell(
     .replace(/\s*<title>[\s\S]*?<\/title>/, "")
     .replace("</head>", `${head}\n  </head>`)
     .replace(
-      /<noscript>[\s\S]*?<\/noscript>/,
+      // The element itself, not the word "<noscript>" in the comment above it.
+      /<noscript>(?:(?!<noscript>)[\s\S])*?<\/noscript>/,
       `<noscript>\n      ${noscript}\n    </noscript>`,
     );
 }
