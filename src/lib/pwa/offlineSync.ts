@@ -125,7 +125,8 @@ export async function checkOffline(
   const manifest = await loadManifest(locale);
   if (!manifest) return null;
   const status = await statusOf(locale, manifest);
-  set({ status });
+  // A running sync's progress counts on from the status it started with.
+  if (!controller) set({ status });
   return status;
 }
 
@@ -173,16 +174,17 @@ export async function startOfflineSync(locale: string): Promise<void> {
   void navigator.storage?.persist?.().catch(() => false);
   const wakeLock = await keepAwake();
 
-  const { missing, missingBytes } = await statusOf(locale, manifest);
+  const status = await statusOf(locale, manifest);
+  const { missing } = status;
   const progress = {
     phase: "syncing" as const,
     doneFiles: 0,
     totalFiles: missing.length,
     doneBytes: 0,
-    totalBytes: missingBytes,
+    totalBytes: status.missingBytes,
     startedAt: Date.now(),
   };
-  set({ sync: { ...progress } });
+  set({ status, sync: { ...progress } });
 
   const download = async (asset: OfflineAsset): Promise<boolean> => {
     const url = absolute(asset.url);

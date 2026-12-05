@@ -6,7 +6,7 @@ import {
   startOfflineSync,
   useOfflineSync,
 } from "./offlineSync";
-import { renderHook } from "@testing-library/react";
+import { renderHook, waitFor } from "@testing-library/react";
 
 /** A Cache Storage holding URLs only: enough for what the sync does. */
 function fakeCaches() {
@@ -36,11 +36,14 @@ const MANIFEST: OfflineManifest = {
 
 let cacheStorage: ReturnType<typeof fakeCaches>;
 let failing: Set<string>;
+/** Requests for these wait here, to look at a sync part-way. */
+let held: { suffix: string; until: Promise<void> } | undefined;
 
 beforeEach(() => {
   _resetOfflineStore();
   cacheStorage = fakeCaches();
   failing = new Set();
+  held = undefined;
   vi.stubGlobal("caches", cacheStorage);
   Object.defineProperty(navigator, "serviceWorker", {
     value: {},
@@ -56,6 +59,7 @@ beforeEach(() => {
       if ([...failing].some((f) => url.endsWith(f))) {
         throw new TypeError("network");
       }
+      if (held && url.endsWith(held.suffix)) await held.until;
       return new Response("x");
     }),
   );
@@ -91,6 +95,27 @@ describe("offline sync", () => {
     expect([...cacheStorage.stores.get("content-files")!.keys()]).toEqual([
       `${ORIGIN}/content/files/c.pdf`,
     ]);
+  });
+
+  it("keeps the status a sync started from while it runs", async () => {
+    let release = () => {};
+    held = {
+      suffix: "/content/files/c.pdf",
+      until: new Promise((resolve) => (release = resolve)),
+    };
+    const { result } = renderHook(() => useOfflineSync());
+    const sync = startOfflineSync("en");
+    await waitFor(() =>
+      expect(result.current.sync).toMatchObject({ doneBytes: 300 }),
+    );
+
+    // The dialog reopened, or the connection came back: 300 of 600, not 600.
+    expect((await checkOffline("en"))?.missingBytes).toBe(300);
+    expect(result.current.status?.missingBytes).toBe(600);
+
+    release();
+    await sync;
+    await waitFor(() => expect(result.current.status?.missingBytes).toBe(0));
   });
 
   it("reports the files that did not come, and keeps the rest", async () => {
