@@ -110,9 +110,15 @@ export default defineConfig({
         // would evict a synced device's files in the field).
         runtimeCaching: [
           {
-            urlPattern: routeRe("(content/)?images/"),
+            urlPattern: routeRe("content/images/"),
             handler: "CacheFirst",
             options: { cacheName: "content-images" },
+          },
+          {
+            // The site's own pictures keep their names when they change.
+            urlPattern: routeRe("images/"),
+            handler: "StaleWhileRevalidate",
+            options: { cacheName: "site-images" },
           },
           {
             urlPattern: routeRe("content/files/"),

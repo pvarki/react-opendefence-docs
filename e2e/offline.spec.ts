@@ -33,6 +33,7 @@ test("syncing from the banner puts every picture on the device", async ({
     const manifest = await (await fetch("/content/offline/en.json")).json();
     const names = [
       "content-images",
+      "site-images",
       "content-files",
       "api-specs",
       "release-docs",
