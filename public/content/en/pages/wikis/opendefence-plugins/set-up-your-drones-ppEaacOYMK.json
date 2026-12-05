@@ -11,7 +11,7 @@
     "Set up your drones"
   ],
   "createdAt": "2026-11-06T23:05:19.233Z",
-  "updatedAt": "2026-11-23T12:55:20.791Z",
+  "updatedAt": "2026-12-05T00:30:37.157Z",
   "headings": [],
   "blocks": [
     {
@@ -24,7 +24,7 @@
           "html": "<p>Tap <strong>Drones</strong>, then <strong>Our drones</strong> and <strong>+ Add drone</strong>.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/068dde313891abff.webp",
+              "src": "/content/images/en/attachments/2eb6f87bbafba999.webp",
               "width": 1336,
               "height": 2782
             }
@@ -36,7 +36,7 @@
           "html": "<p>Tap <strong>New type</strong> for a drone your team has not typed yet.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/b39402ba24ab2d05.webp",
+              "src": "/content/images/en/attachments/8408d55d2dc2524e.webp",
               "width": 1336,
               "height": 2782
             }
@@ -48,21 +48,33 @@
           "html": "<p>Type a short <strong>Name</strong>, then pick its <strong>Frame</strong>, <strong>Payload</strong> and <strong>Link</strong>. <strong>Attack</strong>, <strong>Bomber</strong> and <strong>Multi-role</strong> drones can strike.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/900e107007ea555f.webp",
+              "src": "/content/images/en/attachments/d49c313736d09a0c.webp",
               "width": 1336,
-              "height": 2660
+              "height": 2782
             }
           ]
         },
         {
           "title": "Fill in the numbers",
           "layout": "image-bottom",
-          "html": "<p>Fill in the numbers as your team flies it, then tap <strong>Save</strong>.</p>",
+          "html": "<p>Fill in the numbers as your team flies it.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/1a765929ea2bd859.webp",
+              "src": "/content/images/en/attachments/64d1846bc1efdd09.webp",
               "width": 1336,
-              "height": 2660
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "Add its camera",
+          "layout": "image-bottom",
+          "html": "<p>Add the camera if it has one, so marks from its video land on the map. Leave <strong>Fixed camera tilt up</strong> empty for a gimbal, then tap <strong>Save</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/317e3ba468a2fbe0.webp",
+              "width": 1336,
+              "height": 2782
             }
           ]
         },
@@ -72,7 +84,7 @@
           "html": "<p>Saving adds one drone. <strong>+</strong> and <strong>−</strong> keep the count true, and a drone used or lost comes off by itself.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/9539d72cfab669b9.webp",
+              "src": "/content/images/en/attachments/cdab6e1ddacf1a2b.webp",
               "width": 1336,
               "height": 2782
             }
@@ -84,7 +96,7 @@
           "html": "<p>Set <strong>Team status</strong> as you move or rest. The HQ and the TOC see it with your drones.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/349998f8f11f9417.webp",
+              "src": "/content/images/en/attachments/4fb21f97dffaa971.webp",
               "width": 1336,
               "height": 2782
             }
@@ -96,7 +108,7 @@
           "html": "<p>On <strong>Settings</strong>, under <strong>Video</strong>, <strong>Send our video to</strong> names your stream. Left empty, it uses live/uas/ and your callsign.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/280c54db547dc23d.webp",
+              "src": "/content/images/en/attachments/e4ac46b5cd5355b5.webp",
               "width": 1336,
               "height": 2782
             }
@@ -108,7 +120,7 @@
           "html": "<p>Set <strong>Weather lookups</strong> to <strong>On</strong>. Your plans then check FMI's forecast.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/dc93a04c5041895c.webp",
+              "src": "/content/images/en/attachments/b3146076923c6e47.webp",
               "width": 1336,
               "height": 2782
             }
