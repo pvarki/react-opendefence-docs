@@ -32,6 +32,24 @@ test("the intro steps with the arrow keys and leaves the page behind alone", asy
     "href",
     /^mailto:/,
   );
+  // Nor does a swipe or a trackpad flick on it reach the page behind.
+  await intro.evaluate((el) => {
+    const touch = (type: string, clientX: number) =>
+      el.dispatchEvent(
+        new PointerEvent(type, {
+          pointerId: 1,
+          pointerType: "touch",
+          clientX,
+          clientY: 300,
+          bubbles: true,
+        }),
+      );
+    touch("pointerdown", 300);
+    touch("pointerup", 100);
+    for (let i = 0; i < 10; i++) {
+      el.dispatchEvent(new WheelEvent("wheel", { deltaX: 30, bubbles: true }));
+    }
+  });
   // The arrows turned the intro's slides, not the home page's sections.
   await expect(page).toHaveURL(/\/en\/?$/);
 
