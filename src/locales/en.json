@@ -91,6 +91,51 @@
         "desc": "Encrypted documents and file sharing."
       }
     },
+    "videos": {
+      "eyebrow": "Video guides",
+      "title": "See how it works",
+      "playlist": "Open on YouTube",
+      "play": "Play: {{title}}",
+      "watch": "Watch",
+      "part": "Part {{n}} of {{total}}",
+      "playing": "Playing",
+      "notYet": "Not on YouTube yet",
+      "inEnglish": "The videos are in English.",
+      "items": {
+        "intro": {
+          "title": "What is OpenDefence?",
+          "docs": "Read about Deploy App"
+        },
+        "firstAdmin": {
+          "title": "First admin login",
+          "docs": "First login guide"
+        },
+        "invite": {
+          "title": "Inviting your team",
+          "docs": "Adding users guide"
+        },
+        "users": {
+          "title": "Managing users",
+          "docs": "Managing users guide"
+        },
+        "tak": {
+          "title": "Shared map with ATAK",
+          "docs": "View TAK guides"
+        },
+        "matrix": {
+          "title": "Chat and calls with Matrix",
+          "docs": "View Matrix guides"
+        },
+        "mtx": {
+          "title": "Live video with MediaMTX",
+          "docs": "View MTX guides"
+        },
+        "cryptpad": {
+          "title": "Shared documents with CryptPad",
+          "docs": "View CryptPad guides"
+        }
+      }
+    },
     "roles": {
       "eyebrow": "Browse by role",
       "title": "Find docs for your job",
