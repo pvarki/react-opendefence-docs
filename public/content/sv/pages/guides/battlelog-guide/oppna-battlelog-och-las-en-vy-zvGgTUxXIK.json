@@ -10,7 +10,7 @@
     "Öppna BattleLog och läs en vy"
   ],
   "createdAt": "2026-12-05T18:59:33.544Z",
-  "updatedAt": "2026-12-05T19:01:22.187Z",
+  "updatedAt": "2026-12-05T19:25:44.218Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/battlelog-guide/open-battlelog-and-read-a-view-gfu9EcoiEY",
@@ -19,12 +19,36 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>Välj <strong>Starta</strong> på BattleLogs produktkort i Deploy App och sedan <strong>Öppna BattleLog</strong> på produktsidan. Om webbläsaren frågar efter ett certifikat väljer du det som hör till ditt konto i den här miljön. En vy i BattleLog är en översikt som består av widgetar. I exemplet visar den gemensamma vyn <strong>Open day handover</strong> uppdateringar från en reception.</p>"
+      "html": "<p>Börja i Deploy App på en dator där ditt klientcertifikat är installerat. En vy i BattleLog är en översikt som består av widgetar. I exemplet visar den gemensamma vyn <strong>Open day handover</strong> uppdateringar från en reception.</p>"
     },
     {
       "type": "slideset",
       "source": "canonical",
       "slides": [
+        {
+          "title": "Öppna BattleLog från Deploy App",
+          "layout": "image-bottom",
+          "html": "<p>Leta upp <strong>BattleLog</strong> på startsidan i Deploy App och välj <strong>ÖPPNA</strong> (<strong>OPEN</strong> på bilden). Om webbläsaren frågar efter ett certifikat väljer du det som hör till ditt konto i den här miljön.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/4b1cfe094ab694eb.webp",
+              "width": 522,
+              "height": 399
+            }
+          ]
+        },
+        {
+          "title": "Bekräfta adressen",
+          "layout": "image-bottom",
+          "html": "<p>Kontrollera att adressen hör till din miljö och välj <strong>Fortsätt</strong> (<strong>Continue</strong> på bilden). BattleLog öppnas i en ny flik. Adressen i din miljö skiljer sig från den i exemplet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/ec766b77cab7aa10.webp",
+              "width": 696,
+              "height": 360
+            }
+          ]
+        },
         {
           "title": "Hitta gruppens vy",
           "layout": "image-bottom",

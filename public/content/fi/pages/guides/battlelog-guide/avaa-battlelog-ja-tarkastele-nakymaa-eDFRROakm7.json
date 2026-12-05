@@ -10,7 +10,7 @@
     "Avaa BattleLog ja tarkastele näkymää"
   ],
   "createdAt": "2026-12-05T18:58:49.746Z",
-  "updatedAt": "2026-12-05T19:01:21.768Z",
+  "updatedAt": "2026-12-05T19:25:43.772Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/battlelog-guide/open-battlelog-and-read-a-view-gfu9EcoiEY",
@@ -19,12 +19,36 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>Valitse Deploy Appin BattleLog-kortista <strong>Käynnistä</strong> ja sen jälkeen tuotesivulta <strong>Avaa BattleLog</strong>. Jos selain pyytää varmennetta, valitse tämän ympäristön käyttäjävarmenteesi. BattleLogin näkymä koostuu pienoisohjelmista eli widgeteistä. Esimerkin <strong>Open day handover</strong> on yhteinen näkymä, joka näyttää vastaanottopisteen tilannepäivitykset.</p>"
+      "html": "<p>Aloita Deploy Appista tietokoneella, johon olet asentanut käyttäjävarmenteesi. BattleLogin näkymä koostuu pienoisohjelmista eli widgeteistä. Esimerkin <strong>Open day handover</strong> on yhteinen näkymä, joka näyttää vastaanottopisteen tilannepäivitykset.</p>"
     },
     {
       "type": "slideset",
       "source": "canonical",
       "slides": [
+        {
+          "title": "Avaa BattleLog Deploy Appista",
+          "layout": "image-bottom",
+          "html": "<p>Etsi Deploy Appin etusivulta <strong>BattleLog</strong> ja valitse <strong>SIIRRY</strong> (kuvassa <strong>OPEN</strong>). Jos selain pyytää varmennetta, valitse tämän ympäristön käyttäjävarmenteesi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/4b1cfe094ab694eb.webp",
+              "width": 522,
+              "height": 399
+            }
+          ]
+        },
+        {
+          "title": "Vahvista siirtyminen",
+          "layout": "image-bottom",
+          "html": "<p>Tarkista, että osoite kuuluu omaan ympäristöösi, ja valitse <strong>Jatka</strong> (kuvassa <strong>Continue</strong>). BattleLog avautuu uuteen välilehteen. Oman ympäristösi osoite poikkeaa esimerkistä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/ec766b77cab7aa10.webp",
+              "width": 696,
+              "height": 360
+            }
+          ]
+        },
         {
           "title": "Etsi ryhmäsi näkymä",
           "layout": "image-bottom",

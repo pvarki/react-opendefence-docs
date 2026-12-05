@@ -10,7 +10,7 @@
     "Open BattleLog and read a view"
   ],
   "createdAt": "2026-12-05T18:58:24.058Z",
-  "updatedAt": "2026-12-05T19:01:21.355Z",
+  "updatedAt": "2026-12-05T19:25:43.248Z",
   "headings": [],
   "translations": {
     "fi": "/fi/guides/battlelog-guide/avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
@@ -19,12 +19,36 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>In Deploy App, select <strong>Launch</strong> on the BattleLog card, then <strong>Open BattleLog</strong> on its product page. If your browser asks for a certificate, choose the one you enrolled with for this deployment. A BattleLog view is a dashboard made of widgets. In this example a shared view called <strong>Open day handover</strong> shows updates from a welcome desk.</p>"
+      "html": "<p>Start in Deploy App on a computer that has your enrolled client certificate. A BattleLog view is a dashboard made of widgets. In this example a shared view called <strong>Open day handover</strong> shows updates from a welcome desk.</p>"
     },
     {
       "type": "slideset",
       "source": "canonical",
       "slides": [
+        {
+          "title": "Open BattleLog from Deploy App",
+          "layout": "image-bottom",
+          "html": "<p>On the Deploy App home page, find <strong>BattleLog</strong> and select <strong>OPEN</strong>. If your browser asks for a certificate, choose the one you enrolled with for this deployment.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/4b1cfe094ab694eb.webp",
+              "width": 522,
+              "height": 399
+            }
+          ]
+        },
+        {
+          "title": "Confirm the destination",
+          "layout": "image-bottom",
+          "html": "<p>Check that the address belongs to your deployment and select <strong>Continue</strong>. BattleLog opens in a new tab. Your deployment’s address will differ from the example.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/ec766b77cab7aa10.webp",
+              "width": 696,
+              "height": 360
+            }
+          ]
+        },
         {
           "title": "Find your team’s view",
           "layout": "image-bottom",
