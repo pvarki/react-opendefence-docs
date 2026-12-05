@@ -89,8 +89,7 @@ const STEPS: { key: string; icon: LucideIcon; target: HomeTarget }[] = [
   },
 ];
 
-// No TAK mark in public/images yet (tak.png is a screenshot): it shows the
-// icon tile until one is added.
+// A product without a logo shows its icon in a tile instead.
 const PRODUCTS: {
   key: string;
   logo?: string;
@@ -331,12 +330,11 @@ function HomePage() {
           }
         />
         <ol className="grid gap-3 md:grid-cols-3 md:gap-4">
-          {STEPS.map((s, i) => (
+          {STEPS.map((s) => (
             <li key={s.key}>
               <StepCard
                 locale={locale}
                 target={loc(s.target)}
-                index={i + 1}
                 icon={s.icon}
                 title={t(`home.start.${s.key}.title`)}
                 description={t(`home.start.${s.key}.desc`)}
