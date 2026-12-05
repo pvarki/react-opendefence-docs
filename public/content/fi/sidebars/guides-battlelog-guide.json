@@ -5,14 +5,14 @@
   "items": [
     {
       "type": "group",
-      "id": "puhelimella-nwXrhC6leC",
-      "label": "Puhelimella",
+      "id": "aloittaminen-8c8WlP4vM4",
+      "label": "Aloittaminen",
       "children": [
         {
           "type": "doc",
-          "id": "avaa-nakyma-puhelimella-bi7gKYFFET",
-          "label": "Avaa näkymä puhelimella",
-          "slug": "avaa-nakyma-puhelimella-bi7gKYFFET"
+          "id": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
+          "label": "Avaa BattleLog ja tarkastele näkymää",
+          "slug": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7"
         }
       ]
     },
@@ -23,28 +23,28 @@
       "children": [
         {
           "type": "doc",
-          "id": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz",
-          "label": "Etsi tapahtuma ja tarkista sen historia",
-          "slug": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz"
-        },
-        {
-          "type": "doc",
           "id": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
           "label": "Luo näkymä ja lisää tapahtumasyöte",
           "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG"
+        },
+        {
+          "type": "doc",
+          "id": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz",
+          "label": "Etsi tapahtuma ja tarkista sen historia",
+          "slug": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz"
         }
       ]
     },
     {
       "type": "group",
-      "id": "aloittaminen-8c8WlP4vM4",
-      "label": "Aloittaminen",
+      "id": "puhelimella-nwXrhC6leC",
+      "label": "Puhelimella",
       "children": [
         {
           "type": "doc",
-          "id": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
-          "label": "Avaa BattleLog ja tarkastele näkymää",
-          "slug": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7"
+          "id": "avaa-nakyma-puhelimella-bi7gKYFFET",
+          "label": "Avaa näkymä puhelimella",
+          "slug": "avaa-nakyma-puhelimella-bi7gKYFFET"
         }
       ]
     }
