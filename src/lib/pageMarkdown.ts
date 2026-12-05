@@ -3,7 +3,8 @@ import type { Block, PageDoc } from "@shared/content-schema";
 /**
  * A page as Markdown, for "Copy page": what a reader pastes into an LLM or a
  * message. Steps of a guide become numbered sections with their screenshot.
- * Relative links and images are made absolute against `origin`.
+ * Relative links and images are made absolute against the page's `url`
+ * (an "#anchor" stays on the page), or `origin` where there is none.
  */
 export function pageMarkdown(
   doc: Pick<PageDoc, "title" | "blocks">,
@@ -12,7 +13,7 @@ export function pageMarkdown(
   const parts = [`# ${doc.title}`];
   if (url) parts.push(`Source: ${url}`);
   for (const block of doc.blocks) {
-    const md = blockMarkdown(block, origin).trim();
+    const md = blockMarkdown(block, url ?? origin).trim();
     if (md) parts.push(md);
   }
   return `${parts.join("\n\n")}\n`;
