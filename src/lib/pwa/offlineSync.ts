@@ -26,20 +26,22 @@ export interface OfflineStatus {
   missingBytes: number;
 }
 
+/** All but "idle" name the language being synced. */
 export type SyncState =
   | { phase: "idle" }
-  | { phase: "checking" }
+  | { phase: "checking"; locale: string }
   | {
       phase: "syncing";
+      locale: string;
       doneFiles: number;
       totalFiles: number;
       doneBytes: number;
       totalBytes: number;
       startedAt: number;
     }
-  | { phase: "done"; at: number }
+  | { phase: "done"; locale: string; at: number }
   /** Some files did not download (the connection dropped, say). */
-  | { phase: "failed"; failed: number };
+  | { phase: "failed"; locale: string; failed: number };
 
 interface Store {
   status: OfflineStatus | null;
@@ -60,12 +62,23 @@ function subscribe(listener: () => void) {
   return () => listeners.delete(listener);
 }
 
-export function useOfflineSync(): Store {
-  return useSyncExternalStore(
+/**
+ * The store as a page in `locale` sees it. Another language's sync shows as
+ * running while it runs (there is one at a time), without its numbers; how
+ * it ended and what it left are not this language's.
+ */
+export function useOfflineSync(locale: string): Store {
+  const { status, sync } = useSyncExternalStore(
     subscribe,
     () => store,
     () => store,
   );
+  const mine = sync.phase === "idle" || sync.locale === locale;
+  const running = sync.phase === "checking" || sync.phase === "syncing";
+  return {
+    status: status?.locale === locale && (mine || !running) ? status : null,
+    sync: mine || running ? sync : { phase: "idle" },
+  };
 }
 
 export function offlineSupported(): boolean {
@@ -126,7 +139,8 @@ export async function checkOffline(
   if (!manifest) return null;
   const status = await statusOf(locale, manifest);
   // A running sync's progress counts on from the status it started with.
-  if (!controller) set({ status });
+  const syncing = store.sync.phase !== "idle" && store.sync.locale === locale;
+  if (!controller || !syncing) set({ status });
   return status;
 }
 
@@ -162,12 +176,12 @@ export async function startOfflineSync(locale: string): Promise<void> {
   if (controller || !offlineSupported()) return;
   controller = new AbortController();
   const { signal } = controller;
-  set({ sync: { phase: "checking" } });
+  set({ sync: { phase: "checking", locale } });
 
   const manifest = await loadManifest(locale);
   if (!manifest) {
     controller = null;
-    set({ sync: { phase: "failed", failed: 0 } });
+    set({ sync: { phase: "failed", locale, failed: 0 } });
     return;
   }
   // Ask the browser not to evict it under storage pressure.
@@ -178,6 +192,7 @@ export async function startOfflineSync(locale: string): Promise<void> {
   const { missing } = status;
   const progress = {
     phase: "syncing" as const,
+    locale,
     doneFiles: 0,
     totalFiles: missing.length,
     doneBytes: 0,
@@ -223,12 +238,14 @@ export async function startOfflineSync(locale: string): Promise<void> {
   if (signal.aborted) {
     set({ sync: { phase: "idle" } });
   } else if (failed.length) {
-    set({ sync: { phase: "failed", failed: failed.length } });
+    set({ sync: { phase: "failed", locale, failed: failed.length } });
   } else {
     await prune(locale, manifest).catch(() => {});
-    set({ sync: { phase: "done", at: Date.now() } });
+    set({ sync: { phase: "done", locale, at: Date.now() } });
   }
-  set({ status: await statusOf(locale, manifest) });
+  const after = await statusOf(locale, manifest);
+  // Not over another language's status, checked since this sync began.
+  if (!store.status || store.status.locale === locale) set({ status: after });
 }
 
 /** Stops a sync; what it downloaded so far stays. */

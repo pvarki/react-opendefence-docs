@@ -64,8 +64,7 @@ export function OfflineSyncDialog() {
   const lang = i18n.language || locale;
   const isMobile = useIsMobile();
   const online = useOnline();
-  const { status: anyStatus, sync } = useOfflineSync();
-  const status = anyStatus?.locale === locale ? anyStatus : null;
+  const { status, sync } = useOfflineSync(locale);
 
   const [open, setOpen] = useState(false);
   const [checked, setChecked] = useState(false);
