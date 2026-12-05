@@ -56,6 +56,21 @@ describe("renderShell", () => {
     );
   });
 
+  it("takes a dollar sign in a title or description literally", () => {
+    const out = renderShell(
+      SHELL,
+      homeHead("en", {
+        homeTitle: "Costs $& more",
+        homeDescription: "Type the '$' sign, then $`.",
+        imageAlt: "Cover",
+        home: "Home",
+      }),
+    );
+    expect(out.match(/<div id="root">/g)).toHaveLength(1);
+    expect(out).toContain("<h1>OpenDefence Docs – Costs $&amp; more</h1>");
+    expect(out).toContain("<p>Type the '$' sign, then $`.</p>");
+  });
+
   it("marks every tag it adds, so the app can replace them", () => {
     const head = html.slice(html.indexOf("<head>"), html.indexOf("</head>"));
     const added = head.match(/<(meta|link|script)[^>]*data-seo/g) ?? [];

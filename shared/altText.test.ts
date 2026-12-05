@@ -18,6 +18,9 @@ describe("fillImgAlts", () => {
     expect(fillImgAlts('<img src="a.webp">', 'Say "Yes" & go')).toBe(
       '<img alt="Say &quot;Yes&quot; &amp; go" src="a.webp">',
     );
+    expect(fillImgAlts('<img src="a.webp">', "Price in $& and $$")).toBe(
+      '<img alt="Price in $&amp; and $$" src="a.webp">',
+    );
   });
 });
 

@@ -76,15 +76,18 @@ export function renderShell(
     `<p>${escapeHtml(spec.description)}</p>`,
     `<p>AI agents: read <a href="/llms.txt">/llms.txt</a> for how to work with this site.</p>`,
   ].join("\n      ");
-  return shell
-    .replace(/<html lang="[^"]*"/, `<html lang="${spec.locale}"`)
-    .replace(/\s*<title>[\s\S]*?<\/title>/, "")
-    .replace("</head>", `${head}\n  </head>`)
-    .replace(
-      // The element itself, not the word "<noscript>" in the comment above it.
-      /<noscript>(?:(?!<noscript>)[\s\S])*?<\/noscript>/,
-      `<noscript>\n      ${noscript}\n    </noscript>`,
-    );
+  return (
+    shell
+      .replace(/<html lang="[^"]*"/, `<html lang="${spec.locale}"`)
+      .replace(/\s*<title>[\s\S]*?<\/title>/, "")
+      // Replacer functions: a "$" in a title is text, not a "$&" pattern.
+      .replace("</head>", () => `${head}\n  </head>`)
+      .replace(
+        // The element itself, not the word "<noscript>" in the comment above it.
+        /<noscript>(?:(?!<noscript>)[\s\S])*?<\/noscript>/,
+        () => `<noscript>\n      ${noscript}\n    </noscript>`,
+      )
+  );
 }
 
 function lookup(strings: Strings, key: string): string | undefined {
