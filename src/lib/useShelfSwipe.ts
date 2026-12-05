@@ -31,6 +31,10 @@ const SUPPORTS_SLIDE =
 const EXCLUDE_SELECTOR =
   "[data-swipe-scope],input,textarea,select,[contenteditable=true]";
 
+/** An open dialog, sheet or menu owns the keys and gestures (as in PageSwiper). */
+const dialogOpen = () =>
+  document.querySelector("[role=dialog][data-state=open]") !== null;
+
 /**
  * Horizontal swipe / drag / wheel / arrow-key navigation between the
  * bookshelf-level landing pages (see {@link SHELF_STOPS}). A no-op on every
@@ -108,9 +112,7 @@ export function useShelfSwipe(): void {
       if (indexRef.current < 0) return;
       if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
       if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
-      // An open dialog, sheet or menu owns the arrows (as in PageSwiper).
-      if (e.defaultPrevented) return;
-      if (document.querySelector("[role=dialog][data-state=open]")) return;
+      if (e.defaultPrevented || dialogOpen()) return;
       const target = e.target as Element | null;
       if (target?.closest(EXCLUDE_SELECTOR)) return;
       e.preventDefault();
@@ -130,7 +132,7 @@ export function useShelfSwipe(): void {
         multiTouch = true;
         return;
       }
-      if (indexRef.current < 0) return;
+      if (indexRef.current < 0 || dialogOpen()) return;
       if (e.pointerType === "mouse" && e.button !== 0) return;
       const target = e.target as Element | null;
       if (target?.closest(EXCLUDE_SELECTOR)) return;
@@ -175,7 +177,7 @@ export function useShelfSwipe(): void {
     let wheelIdle: ReturnType<typeof setTimeout> | undefined;
     let wheelCooldown = false;
     const onWheel = (e: WheelEvent) => {
-      if (indexRef.current < 0 || wheelCooldown) return;
+      if (indexRef.current < 0 || wheelCooldown || dialogOpen()) return;
       if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; // vertical scroll
       const target = e.target as Element | null;
       if (target?.closest(EXCLUDE_SELECTOR)) return;
