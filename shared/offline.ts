@@ -28,7 +28,7 @@ export const offlineManifestPath = (locale: string) =>
  */
 export const OFFLINE_CACHES = [
   { prefix: "/content/images/", cache: "content-images" },
-  { prefix: "/images/", cache: "content-images" },
+  { prefix: "/images/", cache: "site-images" },
   { prefix: "/content/files/", cache: "content-files" },
   { prefix: "/api-specs/", cache: "api-specs" },
   { prefix: "/release-docs/", cache: "release-docs" },
