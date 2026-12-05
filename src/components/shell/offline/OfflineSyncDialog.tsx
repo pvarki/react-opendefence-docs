@@ -30,6 +30,7 @@ import {
   OPEN_OFFLINE_EVENT,
   cancelOfflineSync,
   checkOffline,
+  offlineSupported,
   resetOfflineSync,
   startOfflineSync,
   useOfflineSync,
@@ -69,6 +70,8 @@ export function OfflineSyncDialog() {
   const [open, setOpen] = useState(false);
   const [checked, setChecked] = useState(false);
   const [free, setFree] = useState<number>();
+  /** A service worker is active: its install stored the app, search and pages. */
+  const [appReady, setAppReady] = useState(false);
   const [now, setNow] = useState(() => Date.now());
   const primaryRef = useRef<HTMLButtonElement>(null);
 
@@ -91,6 +94,16 @@ export function OfflineSyncDialog() {
       })
       .catch(() => {});
   }, [open, locale]);
+
+  useEffect(() => {
+    if (!open || !offlineSupported()) return;
+    let live = true;
+    // Stays pending while the worker installs, and for good if that fails.
+    void navigator.serviceWorker.ready.then(() => live && setAppReady(true));
+    return () => {
+      live = false;
+    };
+  }, [open]);
 
   // A clock for the time-left estimate.
   useEffect(() => {
@@ -133,12 +146,8 @@ export function OfflineSyncDialog() {
   const haveBytes = status
     ? totalBytes - status.missingBytes + (syncing?.doneBytes ?? 0)
     : 0;
-  const fraction =
-    view === "done" || view === "ready"
-      ? 1
-      : totalBytes
-        ? haveBytes / totalBytes
-        : 0;
+  const mediaThere = view === "done" || view === "ready";
+  const fraction = mediaThere ? 1 : totalBytes ? haveBytes / totalBytes : 0;
   const left = syncing
     ? estimateLeft(
         syncing.doneBytes,
@@ -147,7 +156,7 @@ export function OfflineSyncDialog() {
       )
     : undefined;
 
-  const allThere = view === "done" || view === "ready";
+  const allThere = mediaThere && appReady;
 
   const badge = (
     <div
@@ -174,22 +183,20 @@ export function OfflineSyncDialog() {
     </div>
   );
 
-  const title =
-    view === "done" || view === "ready"
-      ? t("offline.dialog.doneTitle")
-      : view === "failed"
-        ? t("offline.dialog.failedTitle")
-        : t("offline.dialog.title");
-  const description =
-    view === "done" || view === "ready"
-      ? t("offline.dialog.doneBody")
-      : view === "failed" && sync.phase === "failed"
-        ? sync.failed
-          ? t("offline.dialog.failedBody", { count: sync.failed })
-          : t("offline.dialog.unavailable")
-        : view === "unavailable"
-          ? t("offline.dialog.unavailable")
-          : t("offline.dialog.body");
+  const title = allThere
+    ? t("offline.dialog.doneTitle")
+    : view === "failed"
+      ? t("offline.dialog.failedTitle")
+      : t("offline.dialog.title");
+  const description = allThere
+    ? t("offline.dialog.doneBody")
+    : view === "failed" && sync.phase === "failed"
+      ? sync.failed
+        ? t("offline.dialog.failedBody", { count: sync.failed })
+        : t("offline.dialog.unavailable")
+      : view === "unavailable"
+        ? t("offline.dialog.unavailable")
+        : t("offline.dialog.body");
 
   const hero = (
     <div className="relative overflow-hidden border-b border-border px-5 py-5 md:px-6">
@@ -210,22 +217,22 @@ export function OfflineSyncDialog() {
   }[] = [
     {
       label: t("offline.dialog.app"),
-      value: t("offline.dialog.ready"),
-      state: "ready",
+      value: appReady ? t("offline.dialog.ready") : "…",
+      state: appReady ? "ready" : "busy",
     },
     {
       label: t("offline.dialog.pages"),
-      value: t("offline.dialog.ready"),
-      state: "ready",
+      value: appReady ? t("offline.dialog.ready") : "…",
+      state: appReady ? "ready" : "busy",
     },
     {
       label: t("offline.dialog.media"),
-      value: allThere
+      value: mediaThere
         ? t("offline.dialog.ready")
         : status
           ? t("offline.dialog.files", { done: haveFiles, total: totalFiles })
           : "…",
-      state: allThere ? "ready" : view === "syncing" ? "busy" : "todo",
+      state: mediaThere ? "ready" : view === "syncing" ? "busy" : "todo",
     },
   ];
 
@@ -264,7 +271,7 @@ export function OfflineSyncDialog() {
     </ul>
   );
 
-  const progress = status && !allThere && view !== "unavailable" && (
+  const progress = status && !mediaThere && view !== "unavailable" && (
     <div aria-live="polite">
       <div className="flex items-end justify-between gap-3">
         <p className="text-4xl leading-none font-semibold tracking-tight tabular-nums">
