@@ -132,6 +132,21 @@ describe("offline sync", () => {
     ]);
   });
 
+  it("fails, and can be retried, when the device's storage does", async () => {
+    const open = cacheStorage.open;
+    cacheStorage.open = () => Promise.reject(new DOMException("quota"));
+    expect(await checkOffline("en")).toBeNull();
+    await startOfflineSync("en");
+    const { result } = renderHook(() => useOfflineSync("en"));
+    expect(result.current.sync).toMatchObject({ phase: "failed", failed: 0 });
+
+    cacheStorage.open = open;
+    await startOfflineSync("en");
+    await waitFor(() =>
+      expect(result.current.sync).toMatchObject({ phase: "done" }),
+    );
+  });
+
   it("does not show one language's finished sync for another", async () => {
     await checkOffline("fi");
     await startOfflineSync("en");
