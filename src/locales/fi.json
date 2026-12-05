@@ -91,6 +91,51 @@
         "desc": "Salatut dokumentit ja tiedostojen jakaminen."
       }
     },
+    "videos": {
+      "eyebrow": "Video-oppaat",
+      "title": "Katso, miten se toimii",
+      "playlist": "Avaa YouTubessa",
+      "play": "Toista: {{title}}",
+      "watch": "Katso",
+      "part": "Osa {{n}}/{{total}}",
+      "playing": "Toistossa",
+      "notYet": "Ei vielä YouTubessa",
+      "inEnglish": "Videot ovat englanniksi.",
+      "items": {
+        "intro": {
+          "title": "Mikä on OpenDefence?",
+          "docs": "Lue Deploy Appista"
+        },
+        "firstAdmin": {
+          "title": "Ensimmäinen ylläpitäjä",
+          "docs": "Ensimmäisen kirjautumisen ohje"
+        },
+        "invite": {
+          "title": "Yksikön kutsuminen",
+          "docs": "Käyttäjien lisäämisen ohje"
+        },
+        "users": {
+          "title": "Käyttäjien hallinta",
+          "docs": "Käyttäjien hallinnan ohje"
+        },
+        "tak": {
+          "title": "Yhteinen kartta ATAKilla",
+          "docs": "Katso TAK-ohjeet"
+        },
+        "matrix": {
+          "title": "Viestit ja puhelut Matrixilla",
+          "docs": "Katso Matrix-ohjeet"
+        },
+        "mtx": {
+          "title": "Suora video MediaMTX:llä",
+          "docs": "Katso MTX-ohjeet"
+        },
+        "cryptpad": {
+          "title": "Yhteiset dokumentit CryptPadilla",
+          "docs": "Katso CryptPad-ohjeet"
+        }
+      }
+    },
     "roles": {
       "eyebrow": "Selaa roolin mukaan",
       "title": "Löydä ohjeet tehtävääsi",

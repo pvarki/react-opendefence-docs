@@ -91,6 +91,51 @@
         "desc": "Krypterade dokument och fildelning."
       }
     },
+    "videos": {
+      "eyebrow": "Videoguider",
+      "title": "Se hur det fungerar",
+      "playlist": "Öppna på YouTube",
+      "play": "Spela upp: {{title}}",
+      "watch": "Titta",
+      "part": "Del {{n}} av {{total}}",
+      "playing": "Spelas",
+      "notYet": "Inte på YouTube än",
+      "inEnglish": "Videorna är på engelska.",
+      "items": {
+        "intro": {
+          "title": "Vad är OpenDefence?",
+          "docs": "Läs om Deploy App"
+        },
+        "firstAdmin": {
+          "title": "Första administratörsinloggningen",
+          "docs": "Guide: första inloggningen"
+        },
+        "invite": {
+          "title": "Bjud in ditt team",
+          "docs": "Guide: lägga till användare"
+        },
+        "users": {
+          "title": "Hantera användare",
+          "docs": "Guide: hantera användare"
+        },
+        "tak": {
+          "title": "Delad karta med ATAK",
+          "docs": "Visa TAK-guider"
+        },
+        "matrix": {
+          "title": "Chatt och samtal med Matrix",
+          "docs": "Visa Matrix-guider"
+        },
+        "mtx": {
+          "title": "Livevideo med MediaMTX",
+          "docs": "Visa MTX-guider"
+        },
+        "cryptpad": {
+          "title": "Delade dokument med CryptPad",
+          "docs": "Visa CryptPad-guider"
+        }
+      }
+    },
     "roles": {
       "eyebrow": "Bläddra efter roll",
       "title": "Hitta dokumentation för ditt jobb",

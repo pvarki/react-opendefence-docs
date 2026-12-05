@@ -32,6 +32,7 @@ import {
 import { HomeLink, type HomeTarget } from "@/components/home/HomeLink";
 import { RotatingHeadline } from "@/components/home/RotatingHeadline";
 import { TopoBackground } from "@/components/home/TopoBackground";
+import { VideoGuides } from "@/components/home/VideoGuides";
 import { PwaInstallPrompt } from "@/components/shell/PwaInstallPrompt";
 import { ShelfIndicator } from "@/components/shell/ShelfIndicator";
 import { SiteFooter } from "@/components/shell/SiteFooter";
@@ -40,6 +41,7 @@ import { PAGE_FRAME, SHELF_SCROLL } from "@/lib/pageFrame";
 import { useLocalizedSplat } from "@/lib/useLocalizedSplat";
 import { asLocale, useHead, useSeoStrings } from "@/lib/seo";
 import { cn } from "@/lib/utils";
+import { videoGuidesShown } from "@/lib/videoGuides";
 
 export const Route = createFileRoute("/$locale/")({
   component: HomePage,
@@ -379,6 +381,12 @@ function HomePage() {
           ))}
         </ul>
       </HomeSection>
+
+      {videoGuidesShown(locale) && (
+        <HomeSection id="home-videos">
+          <VideoGuides id="home-videos" locale={locale} />
+        </HomeSection>
+      )}
 
       <HomeSection id="home-roles">
         <SectionHeader
