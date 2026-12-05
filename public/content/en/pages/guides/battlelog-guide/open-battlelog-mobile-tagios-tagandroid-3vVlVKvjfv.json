@@ -1,25 +1,26 @@
 {
   "schemaVersion": 1,
   "id": "d52e4ae4-b5fd-435e-ad7b-3eb6b9c7eb15",
-  "slug": "read-a-view-on-a-phone-3vVlVKvjfv",
+  "slug": "open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
   "collection": "guides/battlelog-guide",
   "locale": "en",
-  "title": "Read a view on a phone",
+  "title": "Open BattleLog (mobile)",
   "breadcrumb": [
-    "Mobile",
-    "Read a view on a phone"
+    "Connect to Server",
+    "Open BattleLog (mobile)"
   ],
   "createdAt": "2026-12-05T18:58:46.457Z",
-  "updatedAt": "2026-12-05T19:25:46.933Z",
+  "updatedAt": "2026-12-05T21:46:47.113Z",
   "headings": [],
   "translations": {
-    "fi": "/fi/guides/battlelog-guide/avaa-nakyma-puhelimella-bi7gKYFFET",
-    "sv": "/sv/guides/battlelog-guide/las-en-vy-pa-telefonen-Op42581YC0"
+    "en": "/en/guides/battlelog-guide/open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0"
   },
   "blocks": [
     {
       "type": "html",
-      "html": "<p>Use a phone with your Deploy App client certificate installed. Open BattleLog from Deploy App to follow a view your team has already set up. Create views and configure their layout on a computer.</p>"
+      "html": "<p>On your phone, select <strong>Launch</strong> on the BattleLog card in Deploy App and then <strong>Open BattleLog</strong>. If the browser asks for a certificate, choose the one you enrolled with on this deployment. You can now follow a view your team created on a computer.</p>"
     },
     {
       "type": "slideset",

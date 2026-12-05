@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "en",
-  "generatedAt": "2026-12-05T20:32:35.934Z",
+  "generatedAt": "2026-12-05T23:25:46.034Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -2958,31 +2958,55 @@
     },
     {
       "id": "79902e2e-0409-4245-b631-0a33d1825ebc",
-      "slug": "open-battlelog-and-read-a-view-gfu9EcoiEY",
+      "slug": "open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
       "collection": "guides/battlelog-guide",
-      "title": "Open BattleLog and read a view",
+      "title": "Open BattleLog (desktop)",
       "breadcrumb": [
-        "Getting Started",
-        "Open BattleLog and read a view"
+        "Connect to Server",
+        "Open BattleLog (desktop)"
       ],
-      "path": "/content/en/pages/guides/battlelog-guide/open-battlelog-and-read-a-view-gfu9EcoiEY.json",
-      "updatedAt": "2026-12-05T20:32:25.734Z",
+      "path": "/content/en/pages/guides/battlelog-guide/open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY.json",
+      "updatedAt": "2026-12-05T21:46:44.619Z",
       "order": 0,
-      "chapterId": "getting-started-lgc9DU0vBb",
-      "chapterLabel": "Getting Started"
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "chapterId": "connect-to-server-lgc9DU0vBb",
+      "chapterLabel": "Connect to Server"
     },
     {
-      "id": "0e00fe9a-3076-40c3-8e18-5c0cdae01bd9",
-      "slug": "build-a-view-with-an-event-feed-7py4FwIT5R",
+      "id": "d52e4ae4-b5fd-435e-ad7b-3eb6b9c7eb15",
+      "slug": "open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
       "collection": "guides/battlelog-guide",
-      "title": "Build a view with an event feed",
+      "title": "Open BattleLog (mobile)",
+      "breadcrumb": [
+        "Connect to Server",
+        "Open BattleLog (mobile)"
+      ],
+      "path": "/content/en/pages/guides/battlelog-guide/open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv.json",
+      "updatedAt": "2026-12-05T21:46:47.113Z",
+      "order": 1,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "chapterId": "connect-to-server-lgc9DU0vBb",
+      "chapterLabel": "Connect to Server"
+    },
+    {
+      "id": "41ba7d11-8388-4ed6-a8c0-30e76d0c69e1",
+      "slug": "submit-a-report-CM7hQDg65b",
+      "collection": "guides/battlelog-guide",
+      "title": "Submit a report",
       "breadcrumb": [
         "Basic Features",
-        "Build a view with an event feed"
+        "Submit a report"
       ],
-      "path": "/content/en/pages/guides/battlelog-guide/build-a-view-with-an-event-feed-7py4FwIT5R.json",
-      "updatedAt": "2026-12-05T19:25:44.558Z",
-      "order": 1,
+      "path": "/content/en/pages/guides/battlelog-guide/submit-a-report-CM7hQDg65b.json",
+      "updatedAt": "2026-12-05T23:24:19.031Z",
+      "order": 2,
       "chapterId": "basic-features-5BTLFKfE9x",
       "chapterLabel": "Basic Features"
     },
@@ -2996,25 +3020,25 @@
         "Find an event and check its history"
       ],
       "path": "/content/en/pages/guides/battlelog-guide/find-an-event-and-check-its-history-Xrr7186wSk.json",
-      "updatedAt": "2026-12-05T19:25:45.662Z",
-      "order": 2,
+      "updatedAt": "2026-12-05T21:46:52.327Z",
+      "order": 3,
       "chapterId": "basic-features-5BTLFKfE9x",
       "chapterLabel": "Basic Features"
     },
     {
-      "id": "d52e4ae4-b5fd-435e-ad7b-3eb6b9c7eb15",
-      "slug": "read-a-view-on-a-phone-3vVlVKvjfv",
+      "id": "0e00fe9a-3076-40c3-8e18-5c0cdae01bd9",
+      "slug": "build-a-view-with-an-event-feed-7py4FwIT5R",
       "collection": "guides/battlelog-guide",
-      "title": "Read a view on a phone",
+      "title": "Build a view with an event feed",
       "breadcrumb": [
-        "Mobile",
-        "Read a view on a phone"
+        "Usage in Unit",
+        "Build a view with an event feed"
       ],
-      "path": "/content/en/pages/guides/battlelog-guide/read-a-view-on-a-phone-3vVlVKvjfv.json",
-      "updatedAt": "2026-12-05T19:25:46.933Z",
-      "order": 3,
-      "chapterId": "mobile-IchoDRfeEZ",
-      "chapterLabel": "Mobile"
+      "path": "/content/en/pages/guides/battlelog-guide/build-a-view-with-an-event-feed-7py4FwIT5R.json",
+      "updatedAt": "2026-12-05T21:46:49.693Z",
+      "order": 4,
+      "chapterId": "usage-in-unit-IchoDRfeEZ",
+      "chapterLabel": "Usage in Unit"
     },
     {
       "id": "15e5a59c-784a-4652-b8d2-2f1e91ed65a2",

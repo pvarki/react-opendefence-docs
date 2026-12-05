@@ -4,28 +4,43 @@
   "slug": "guides/battlelog-guide",
   "items": [
     {
-      "type": "group",
-      "id": "aloittaminen-8c8WlP4vM4",
-      "label": "Aloittaminen",
+      "type": "toporg",
+      "id": "yhdista-palvelimeen-8c8WlP4vM4",
+      "label": "Yhdistä palvelimeen",
       "children": [
         {
           "type": "doc",
-          "id": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
-          "label": "Avaa BattleLog ja tarkastele näkymää",
-          "slug": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7"
+          "id": "avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+          "label": "Avaa BattleLog",
+          "slug": "avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
+          "label": "Avaa BattleLog",
+          "slug": "avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
+          "platforms": [
+            "ios",
+            "android"
+          ]
         }
       ]
     },
     {
-      "type": "group",
+      "type": "toporg",
       "id": "perustoiminnot-FCkofKsEEP",
       "label": "Perustoiminnot",
       "children": [
         {
           "type": "doc",
-          "id": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
-          "label": "Luo näkymä ja lisää tapahtumasyöte",
-          "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG"
+          "id": "kirjaa-raportti-08ydCTw2wr",
+          "label": "Kirjaa raportti",
+          "slug": "kirjaa-raportti-08ydCTw2wr"
         },
         {
           "type": "doc",
@@ -36,15 +51,15 @@
       ]
     },
     {
-      "type": "group",
-      "id": "puhelimella-nwXrhC6leC",
-      "label": "Puhelimella",
+      "type": "toporg",
+      "id": "kaytto-yksikossa-nwXrhC6leC",
+      "label": "Käyttö yksikössä",
       "children": [
         {
           "type": "doc",
-          "id": "avaa-nakyma-puhelimella-bi7gKYFFET",
-          "label": "Avaa näkymä puhelimella",
-          "slug": "avaa-nakyma-puhelimella-bi7gKYFFET"
+          "id": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
+          "label": "Luo näkymä ja lisää tapahtumasyöte",
+          "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG"
         }
       ]
     }

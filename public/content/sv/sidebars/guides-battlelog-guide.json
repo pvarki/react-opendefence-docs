@@ -4,28 +4,43 @@
   "slug": "guides/battlelog-guide",
   "items": [
     {
-      "type": "group",
-      "id": "kom-igang-o4azrjasoO",
-      "label": "Kom igång",
+      "type": "toporg",
+      "id": "anslut-till-servern-o4azrjasoO",
+      "label": "Anslut till servern",
       "children": [
         {
           "type": "doc",
-          "id": "oppna-battlelog-och-las-en-vy-zvGgTUxXIK",
-          "label": "Öppna BattleLog och läs en vy",
-          "slug": "oppna-battlelog-och-las-en-vy-zvGgTUxXIK"
+          "id": "oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK",
+          "label": "Öppna BattleLog",
+          "slug": "oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0",
+          "label": "Öppna BattleLog",
+          "slug": "oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0",
+          "platforms": [
+            "ios",
+            "android"
+          ]
         }
       ]
     },
     {
-      "type": "group",
+      "type": "toporg",
       "id": "grundfunktioner-mSsIgltM5A",
       "label": "Grundfunktioner",
       "children": [
         {
           "type": "doc",
-          "id": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM",
-          "label": "Skapa en vy med ett händelseflöde",
-          "slug": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM"
+          "id": "registrera-en-rapport-kz0BEC67HY",
+          "label": "Registrera en rapport",
+          "slug": "registrera-en-rapport-kz0BEC67HY"
         },
         {
           "type": "doc",
@@ -36,15 +51,15 @@
       ]
     },
     {
-      "type": "group",
-      "id": "pa-mobilen-oFJ3bz6ACF",
-      "label": "På mobilen",
+      "type": "toporg",
+      "id": "anvandning-i-enheten-oFJ3bz6ACF",
+      "label": "Användning i enheten",
       "children": [
         {
           "type": "doc",
-          "id": "las-en-vy-pa-telefonen-Op42581YC0",
-          "label": "Läs en vy på telefonen",
-          "slug": "las-en-vy-pa-telefonen-Op42581YC0"
+          "id": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM",
+          "label": "Skapa en vy med ett händelseflöde",
+          "slug": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM"
         }
       ]
     }

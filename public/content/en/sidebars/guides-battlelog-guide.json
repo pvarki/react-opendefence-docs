@@ -4,28 +4,43 @@
   "slug": "guides/battlelog-guide",
   "items": [
     {
-      "type": "group",
-      "id": "getting-started-lgc9DU0vBb",
-      "label": "Getting Started",
+      "type": "toporg",
+      "id": "connect-to-server-lgc9DU0vBb",
+      "label": "Connect to Server",
       "children": [
         {
           "type": "doc",
-          "id": "open-battlelog-and-read-a-view-gfu9EcoiEY",
-          "label": "Open BattleLog and read a view",
-          "slug": "open-battlelog-and-read-a-view-gfu9EcoiEY"
+          "id": "open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
+          "label": "Open BattleLog",
+          "slug": "open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
+          "label": "Open BattleLog",
+          "slug": "open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
+          "platforms": [
+            "ios",
+            "android"
+          ]
         }
       ]
     },
     {
-      "type": "group",
+      "type": "toporg",
       "id": "basic-features-5BTLFKfE9x",
       "label": "Basic Features",
       "children": [
         {
           "type": "doc",
-          "id": "build-a-view-with-an-event-feed-7py4FwIT5R",
-          "label": "Build a view with an event feed",
-          "slug": "build-a-view-with-an-event-feed-7py4FwIT5R"
+          "id": "submit-a-report-CM7hQDg65b",
+          "label": "Submit a report",
+          "slug": "submit-a-report-CM7hQDg65b"
         },
         {
           "type": "doc",
@@ -36,15 +51,15 @@
       ]
     },
     {
-      "type": "group",
-      "id": "mobile-IchoDRfeEZ",
-      "label": "Mobile",
+      "type": "toporg",
+      "id": "usage-in-unit-IchoDRfeEZ",
+      "label": "Usage in Unit",
       "children": [
         {
           "type": "doc",
-          "id": "read-a-view-on-a-phone-3vVlVKvjfv",
-          "label": "Read a view on a phone",
-          "slug": "read-a-view-on-a-phone-3vVlVKvjfv"
+          "id": "build-a-view-with-an-event-feed-7py4FwIT5R",
+          "label": "Build a view with an event feed",
+          "slug": "build-a-view-with-an-event-feed-7py4FwIT5R"
         }
       ]
     }

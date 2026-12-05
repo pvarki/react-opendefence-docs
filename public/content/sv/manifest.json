@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "sv",
-  "generatedAt": "2026-12-05T20:32:35.934Z",
+  "generatedAt": "2026-12-05T23:25:46.034Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -2802,31 +2802,55 @@
     },
     {
       "id": "aa1d0c5f-148e-45bc-8c5e-b22e38a30d53",
-      "slug": "oppna-battlelog-och-las-en-vy-zvGgTUxXIK",
+      "slug": "oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK",
       "collection": "guides/battlelog-guide",
-      "title": "Öppna BattleLog och läs en vy",
+      "title": "Öppna BattleLog (skrivbord)",
       "breadcrumb": [
-        "Kom igång",
-        "Öppna BattleLog och läs en vy"
+        "Anslut till servern",
+        "Öppna BattleLog (skrivbord)"
       ],
-      "path": "/content/sv/pages/guides/battlelog-guide/oppna-battlelog-och-las-en-vy-zvGgTUxXIK.json",
-      "updatedAt": "2026-12-05T20:32:31.909Z",
+      "path": "/content/sv/pages/guides/battlelog-guide/oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK.json",
+      "updatedAt": "2026-12-05T21:46:46.283Z",
       "order": 0,
-      "chapterId": "kom-igang-o4azrjasoO",
-      "chapterLabel": "Kom igång"
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "chapterId": "anslut-till-servern-o4azrjasoO",
+      "chapterLabel": "Anslut till servern"
     },
     {
-      "id": "12d4f610-daa4-4429-8c08-4645c5776003",
-      "slug": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM",
+      "id": "25d92db9-2bba-4b15-b17d-f6b45cb7e810",
+      "slug": "oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0",
       "collection": "guides/battlelog-guide",
-      "title": "Skapa en vy med ett händelseflöde",
+      "title": "Öppna BattleLog (mobil)",
+      "breadcrumb": [
+        "Anslut till servern",
+        "Öppna BattleLog (mobil)"
+      ],
+      "path": "/content/sv/pages/guides/battlelog-guide/oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0.json",
+      "updatedAt": "2026-12-05T21:46:48.768Z",
+      "order": 1,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "chapterId": "anslut-till-servern-o4azrjasoO",
+      "chapterLabel": "Anslut till servern"
+    },
+    {
+      "id": "ab66586b-422f-43fd-aaf1-04a45ee2b722",
+      "slug": "registrera-en-rapport-kz0BEC67HY",
+      "collection": "guides/battlelog-guide",
+      "title": "Registrera en rapport",
       "breadcrumb": [
         "Grundfunktioner",
-        "Skapa en vy med ett händelseflöde"
+        "Registrera en rapport"
       ],
-      "path": "/content/sv/pages/guides/battlelog-guide/skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM.json",
-      "updatedAt": "2026-12-05T19:25:45.289Z",
-      "order": 1,
+      "path": "/content/sv/pages/guides/battlelog-guide/registrera-en-rapport-kz0BEC67HY.json",
+      "updatedAt": "2026-12-05T23:24:21.447Z",
+      "order": 2,
       "chapterId": "grundfunktioner-mSsIgltM5A",
       "chapterLabel": "Grundfunktioner"
     },
@@ -2840,25 +2864,25 @@
         "Hitta en händelse och läs dess historik"
       ],
       "path": "/content/sv/pages/guides/battlelog-guide/hitta-en-handelse-och-las-dess-historik-fJI935axXs.json",
-      "updatedAt": "2026-12-05T19:25:46.540Z",
-      "order": 2,
+      "updatedAt": "2026-12-05T21:46:54.065Z",
+      "order": 3,
       "chapterId": "grundfunktioner-mSsIgltM5A",
       "chapterLabel": "Grundfunktioner"
     },
     {
-      "id": "25d92db9-2bba-4b15-b17d-f6b45cb7e810",
-      "slug": "las-en-vy-pa-telefonen-Op42581YC0",
+      "id": "12d4f610-daa4-4429-8c08-4645c5776003",
+      "slug": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM",
       "collection": "guides/battlelog-guide",
-      "title": "Läs en vy på telefonen",
+      "title": "Skapa en vy med ett händelseflöde",
       "breadcrumb": [
-        "På mobilen",
-        "Läs en vy på telefonen"
+        "Användning i enheten",
+        "Skapa en vy med ett händelseflöde"
       ],
-      "path": "/content/sv/pages/guides/battlelog-guide/las-en-vy-pa-telefonen-Op42581YC0.json",
-      "updatedAt": "2026-12-05T19:25:47.748Z",
-      "order": 3,
-      "chapterId": "pa-mobilen-oFJ3bz6ACF",
-      "chapterLabel": "På mobilen"
+      "path": "/content/sv/pages/guides/battlelog-guide/skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM.json",
+      "updatedAt": "2026-12-05T21:46:51.481Z",
+      "order": 4,
+      "chapterId": "anvandning-i-enheten-oFJ3bz6ACF",
+      "chapterLabel": "Användning i enheten"
     },
     {
       "id": "4e2bc628-4a3c-498d-b10f-b7f18ba483b2",

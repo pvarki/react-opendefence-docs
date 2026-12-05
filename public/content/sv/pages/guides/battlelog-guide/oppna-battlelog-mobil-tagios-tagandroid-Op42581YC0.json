@@ -1,25 +1,26 @@
 {
   "schemaVersion": 1,
   "id": "25d92db9-2bba-4b15-b17d-f6b45cb7e810",
-  "slug": "las-en-vy-pa-telefonen-Op42581YC0",
+  "slug": "oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0",
   "collection": "guides/battlelog-guide",
   "locale": "sv",
-  "title": "Läs en vy på telefonen",
+  "title": "Öppna BattleLog (mobil)",
   "breadcrumb": [
-    "På mobilen",
-    "Läs en vy på telefonen"
+    "Anslut till servern",
+    "Öppna BattleLog (mobil)"
   ],
   "createdAt": "2026-12-05T18:59:48.689Z",
-  "updatedAt": "2026-12-05T19:25:47.748Z",
+  "updatedAt": "2026-12-05T21:46:48.768Z",
   "headings": [],
   "translations": {
-    "en": "/en/guides/battlelog-guide/read-a-view-on-a-phone-3vVlVKvjfv",
-    "fi": "/fi/guides/battlelog-guide/avaa-nakyma-puhelimella-bi7gKYFFET"
+    "en": "/en/guides/battlelog-guide/open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0"
   },
   "blocks": [
     {
       "type": "html",
-      "html": "<p>Använd en telefon där ditt klientcertifikat för Deploy App är installerat. Öppna BattleLog från Deploy App för att följa en vy som gruppen har förberett. Skapa vyer och ändra deras layout på en dator.</p>"
+      "html": "<p>Välj <strong>Starta</strong> på BattleLog-kortet i Deploy App på telefonen och sedan <strong>Öppna BattleLog</strong>. Om webbläsaren frågar efter ett certifikat väljer du det som hör till ditt konto i den här miljön. Du kan nu följa en vy som gruppen har skapat på en dator.</p>"
     },
     {
       "type": "slideset",

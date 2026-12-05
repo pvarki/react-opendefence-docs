@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "fi",
-  "generatedAt": "2026-12-05T20:32:35.934Z",
+  "generatedAt": "2026-12-05T23:25:46.034Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -2802,31 +2802,55 @@
     },
     {
       "id": "0996cfd2-e67f-4dcf-a856-d7da5d6de6b2",
-      "slug": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
+      "slug": "avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
       "collection": "guides/battlelog-guide",
-      "title": "Avaa BattleLog ja tarkastele näkymää",
+      "title": "Avaa BattleLog (työpöytä)",
       "breadcrumb": [
-        "Aloittaminen",
-        "Avaa BattleLog ja tarkastele näkymää"
+        "Yhdistä palvelimeen",
+        "Avaa BattleLog (työpöytä)"
       ],
-      "path": "/content/fi/pages/guides/battlelog-guide/avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7.json",
-      "updatedAt": "2026-12-05T20:32:28.737Z",
+      "path": "/content/fi/pages/guides/battlelog-guide/avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7.json",
+      "updatedAt": "2026-12-05T21:46:45.441Z",
       "order": 0,
-      "chapterId": "aloittaminen-8c8WlP4vM4",
-      "chapterLabel": "Aloittaminen"
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "chapterId": "yhdista-palvelimeen-8c8WlP4vM4",
+      "chapterLabel": "Yhdistä palvelimeen"
     },
     {
-      "id": "4e2322f6-2831-4003-a92f-75afeb4c6a69",
-      "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
+      "id": "da54f8fc-d21c-4874-96d2-be4c15cdb59d",
+      "slug": "avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
       "collection": "guides/battlelog-guide",
-      "title": "Luo näkymä ja lisää tapahtumasyöte",
+      "title": "Avaa BattleLog (mobiili)",
+      "breadcrumb": [
+        "Yhdistä palvelimeen",
+        "Avaa BattleLog (mobiili)"
+      ],
+      "path": "/content/fi/pages/guides/battlelog-guide/avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET.json",
+      "updatedAt": "2026-12-05T21:46:47.944Z",
+      "order": 1,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "chapterId": "yhdista-palvelimeen-8c8WlP4vM4",
+      "chapterLabel": "Yhdistä palvelimeen"
+    },
+    {
+      "id": "d33011e9-d0f1-4f52-aede-fe9da68ae65b",
+      "slug": "kirjaa-raportti-08ydCTw2wr",
+      "collection": "guides/battlelog-guide",
+      "title": "Kirjaa raportti",
       "breadcrumb": [
         "Perustoiminnot",
-        "Luo näkymä ja lisää tapahtumasyöte"
+        "Kirjaa raportti"
       ],
-      "path": "/content/fi/pages/guides/battlelog-guide/luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG.json",
-      "updatedAt": "2026-12-05T19:25:44.886Z",
-      "order": 1,
+      "path": "/content/fi/pages/guides/battlelog-guide/kirjaa-raportti-08ydCTw2wr.json",
+      "updatedAt": "2026-12-05T23:24:20.235Z",
+      "order": 2,
       "chapterId": "perustoiminnot-FCkofKsEEP",
       "chapterLabel": "Perustoiminnot"
     },
@@ -2840,25 +2864,25 @@
         "Etsi tapahtuma ja tarkista sen historia"
       ],
       "path": "/content/fi/pages/guides/battlelog-guide/etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz.json",
-      "updatedAt": "2026-12-05T19:25:46.050Z",
-      "order": 2,
+      "updatedAt": "2026-12-05T21:46:53.181Z",
+      "order": 3,
       "chapterId": "perustoiminnot-FCkofKsEEP",
       "chapterLabel": "Perustoiminnot"
     },
     {
-      "id": "da54f8fc-d21c-4874-96d2-be4c15cdb59d",
-      "slug": "avaa-nakyma-puhelimella-bi7gKYFFET",
+      "id": "4e2322f6-2831-4003-a92f-75afeb4c6a69",
+      "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
       "collection": "guides/battlelog-guide",
-      "title": "Avaa näkymä puhelimella",
+      "title": "Luo näkymä ja lisää tapahtumasyöte",
       "breadcrumb": [
-        "Puhelimella",
-        "Avaa näkymä puhelimella"
+        "Käyttö yksikössä",
+        "Luo näkymä ja lisää tapahtumasyöte"
       ],
-      "path": "/content/fi/pages/guides/battlelog-guide/avaa-nakyma-puhelimella-bi7gKYFFET.json",
-      "updatedAt": "2026-12-05T19:25:47.335Z",
-      "order": 3,
-      "chapterId": "puhelimella-nwXrhC6leC",
-      "chapterLabel": "Puhelimella"
+      "path": "/content/fi/pages/guides/battlelog-guide/luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG.json",
+      "updatedAt": "2026-12-05T21:46:50.577Z",
+      "order": 4,
+      "chapterId": "kaytto-yksikossa-nwXrhC6leC",
+      "chapterLabel": "Käyttö yksikössä"
     },
     {
       "id": "18a6c05e-ce32-43c0-9664-e62c8f113b3b",
