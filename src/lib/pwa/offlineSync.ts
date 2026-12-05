@@ -137,7 +137,12 @@ export async function checkOffline(
   if (!offlineSupported()) return null;
   const manifest = await loadManifest(locale);
   if (!manifest) return null;
-  const status = await statusOf(locale, manifest);
+  let status: OfflineStatus;
+  try {
+    status = await statusOf(locale, manifest);
+  } catch {
+    return null; // Cache Storage itself failed
+  }
   // A running sync's progress counts on from the status it started with.
   const syncing = store.sync.phase !== "idle" && store.sync.locale === locale;
   if (!controller || !syncing) set({ status });
@@ -177,75 +182,81 @@ export async function startOfflineSync(locale: string): Promise<void> {
   controller = new AbortController();
   const { signal } = controller;
   set({ sync: { phase: "checking", locale } });
+  /** The sync is over: a retry or a reset may follow from here on. */
+  const end = (sync: SyncState) => {
+    controller = null;
+    set({ sync });
+  };
 
   const manifest = await loadManifest(locale);
-  if (!manifest) {
-    controller = null;
-    set({ sync: { phase: "failed", locale, failed: 0 } });
-    return;
-  }
+  if (!manifest) return end({ phase: "failed", locale, failed: 0 });
   // Ask the browser not to evict it under storage pressure.
   void navigator.storage?.persist?.().catch(() => false);
   const wakeLock = await keepAwake();
 
-  const status = await statusOf(locale, manifest);
-  const { missing } = status;
-  const progress = {
-    phase: "syncing" as const,
-    locale,
-    doneFiles: 0,
-    totalFiles: missing.length,
-    doneBytes: 0,
-    totalBytes: status.missingBytes,
-    startedAt: Date.now(),
-  };
-  set({ status, sync: { ...progress } });
+  try {
+    const status = await statusOf(locale, manifest);
+    const { missing } = status;
+    const progress = {
+      phase: "syncing" as const,
+      locale,
+      doneFiles: 0,
+      totalFiles: missing.length,
+      doneBytes: 0,
+      totalBytes: status.missingBytes,
+      startedAt: Date.now(),
+    };
+    set({ status, sync: { ...progress } });
 
-  const download = async (asset: OfflineAsset): Promise<boolean> => {
-    const url = absolute(asset.url);
-    try {
-      const res = await fetch(url, { signal });
-      if (!res.ok) return false;
-      const cache = await caches.open(offlineCacheName(asset.url)!);
-      await cache.put(url, res);
-      return true;
-    } catch {
-      return false;
-    }
-  };
-
-  const failed: OfflineAsset[] = [];
-  const queue = [...missing];
-  await Promise.all(
-    Array.from({ length: CONCURRENCY }, async () => {
-      for (let asset = queue.shift(); asset; asset = queue.shift()) {
-        if (signal.aborted) return;
-        // One retry: a dropped request mid-sync is common on field links.
-        const ok = (await download(asset)) || (await download(asset));
-        if (!ok) {
-          failed.push(asset);
-          continue;
-        }
-        progress.doneFiles += 1;
-        progress.doneBytes += asset.bytes;
-        set({ sync: { ...progress } });
+    const download = async (asset: OfflineAsset): Promise<boolean> => {
+      const url = absolute(asset.url);
+      try {
+        const res = await fetch(url, { signal });
+        if (!res.ok) return false;
+        const cache = await caches.open(offlineCacheName(asset.url)!);
+        await cache.put(url, res);
+        return true;
+      } catch {
+        return false;
       }
-    }),
-  );
+    };
 
-  void wakeLock?.release().catch(() => {});
-  controller = null;
-  if (signal.aborted) {
-    set({ sync: { phase: "idle" } });
-  } else if (failed.length) {
-    set({ sync: { phase: "failed", locale, failed: failed.length } });
-  } else {
-    await prune(locale, manifest).catch(() => {});
-    set({ sync: { phase: "done", locale, at: Date.now() } });
+    const failed: OfflineAsset[] = [];
+    const queue = [...missing];
+    await Promise.all(
+      Array.from({ length: CONCURRENCY }, async () => {
+        for (let asset = queue.shift(); asset; asset = queue.shift()) {
+          if (signal.aborted) return;
+          // One retry: a dropped request mid-sync is common on field links.
+          const ok = (await download(asset)) || (await download(asset));
+          if (!ok) {
+            failed.push(asset);
+            continue;
+          }
+          progress.doneFiles += 1;
+          progress.doneBytes += asset.bytes;
+          set({ sync: { ...progress } });
+        }
+      }),
+    );
+
+    if (signal.aborted) {
+      end({ phase: "idle" });
+    } else if (failed.length) {
+      end({ phase: "failed", locale, failed: failed.length });
+    } else {
+      await prune(locale, manifest).catch(() => {});
+      end({ phase: "done", locale, at: Date.now() });
+    }
+    const after = await statusOf(locale, manifest);
+    // Not over another language's status, checked since this sync began.
+    if (!store.status || store.status.locale === locale) set({ status: after });
+  } catch {
+    // Cache Storage itself failed (quota, a blocked store): not left spinning.
+    end({ phase: "failed", locale, failed: 0 });
+  } finally {
+    void wakeLock?.release().catch(() => {});
   }
-  const after = await statusOf(locale, manifest);
-  // Not over another language's status, checked since this sync began.
-  if (!store.status || store.status.locale === locale) set({ status: after });
 }
 
 /** Stops a sync; what it downloaded so far stays. */
