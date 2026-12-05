@@ -19,7 +19,8 @@ export function fillImgAlts(html: string, alt: string): string {
     const found = ALT.exec(tag);
     if (found && (found[2] ?? found[3] ?? found[1]).trim()) return tag;
     const bare = found ? tag.replace(ALT, "") : tag;
-    return bare.replace(/^<img\b/i, `<img alt="${escapeAttr(alt)}"`);
+    // A replacer function: a "$" in the alt text is text, not a pattern.
+    return bare.replace(/^<img\b/i, () => `<img alt="${escapeAttr(alt)}"`);
   });
 }
 
