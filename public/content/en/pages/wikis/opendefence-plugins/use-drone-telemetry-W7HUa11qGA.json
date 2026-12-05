@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "36ea1f59-489f-4e1e-a20f-01cfe9cb4f01",
+  "slug": "use-drone-telemetry-W7HUa11qGA",
+  "collection": "wikis/opendefence-plugins",
+  "locale": "en",
+  "title": "Use drone telemetry",
+  "breadcrumb": [
+    "OpenDefence UAVOps",
+    "Drone team",
+    "Use drone telemetry"
+  ],
+  "createdAt": "2026-12-05T00:30:49.272Z",
+  "updatedAt": "2026-12-05T00:30:49.272Z",
+  "headings": [],
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Set up the radio",
+          "layout": "image-bottom",
+          "html": "<p>Once, in the radio's ExpressLRS script, set <strong>Backpack</strong>, <strong>Telemetry</strong> to <strong>WiFi</strong>, with your team's hotspot as its home network. Never join the Backpack's own Wi-Fi with this phone.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/fb9abff7c315153b.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "Turn it on",
+          "layout": "image-bottom",
+          "html": "<p>On <strong>Settings</strong>, set <strong>Drone telemetry</strong> to <strong>On</strong>. It says <strong>Listening</strong> until it hears a drone.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/40ddf4578782919e.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "Pick your drone",
+          "layout": "image-bottom",
+          "html": "<p>Power the radio and the drone, then tap <strong>Use this drone</strong>. Other senders are ignored from then on.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/e5b141abb8f649c2.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "Fly with it",
+          "layout": "image-bottom",
+          "html": "<p>After <strong>Took off</strong>, tap <strong>Drone telemetry</strong> on the Drone track sheet, and the marker follows the drone. The switch is <strong>Off</strong> again whenever ATAK restarts.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/157b2b68b4235d6d.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
