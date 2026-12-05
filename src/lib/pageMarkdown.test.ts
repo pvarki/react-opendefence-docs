@@ -30,7 +30,7 @@ describe("htmlToMarkdown", () => {
 describe("pageMarkdown", () => {
   it("numbers a guide's steps and makes images absolute", () => {
     const blocks: Block[] = [
-      { type: "html", html: "<p>Intro.</p>" },
+      { type: "html", html: '<p>Intro: <a href="#ios">iOS</a>.</p>' },
       {
         type: "slideset",
         source: "canonical",
@@ -54,7 +54,7 @@ describe("pageMarkdown", () => {
       [
         "# Joining",
         `Source: ${ORIGIN}/en/joining`,
-        "Intro.",
+        `Intro: [iOS](${ORIGIN}/en/joining#ios).`,
         "## 1. Open your invite\n\nScan the code.\n\n![Invite](https://docs.example.org/images/a.png)",
         "## 2. Step 2\n\nDone.",
       ].join("\n\n") + "\n",
