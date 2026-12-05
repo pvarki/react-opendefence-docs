@@ -62,11 +62,13 @@ export function SectionHeader({
   );
 }
 
-/** Numbered quick-start step (01/02/03). Compact row on mobile. */
+/**
+ * Quick-start step: icon tile, title, one sentence, text link. A compact row
+ * on mobile. The order is carried by the surrounding <ol>, not by numbers.
+ */
 export function StepCard({
   locale,
   target,
-  index,
   icon: Icon,
   title,
   description,
@@ -74,13 +76,11 @@ export function StepCard({
 }: {
   locale: string;
   target: HomeTarget;
-  index: number;
   icon: LucideIcon;
   title: string;
   description: string;
   cta: string;
 }) {
-  const number = String(index).padStart(2, "0");
   return (
     <HomeLink
       locale={locale}
@@ -90,20 +90,12 @@ export function StepCard({
         "flex-row items-start gap-4 p-4 md:flex-col md:gap-0 md:p-6",
       )}
     >
-      <span className="flex items-center gap-3 md:w-full md:flex-col md:items-start md:gap-6">
-        <span className="hidden font-mono text-xs text-subtle md:block">
-          {number}
-        </span>
-        <Icon className="size-6 shrink-0 text-primary" aria-hidden />
+      <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 transition-colors duration-150 group-hover:bg-primary/15 md:size-11">
+        <Icon className="size-5 text-primary" aria-hidden />
       </span>
-      <span className="min-w-0 flex-1 md:mt-4 md:flex md:w-full md:flex-1 md:flex-col">
-        <span className="flex items-baseline gap-2">
-          <span className="font-mono text-xs text-subtle md:hidden">
-            {number}
-          </span>
-          <span className="text-[15px] font-semibold text-foreground md:text-[17px]">
-            {title}
-          </span>
+      <span className="min-w-0 flex-1 md:mt-5 md:flex md:w-full md:flex-1 md:flex-col">
+        <span className="block text-[15px] font-semibold text-foreground md:text-[17px]">
+          {title}
         </span>
         <span className="mt-1 block text-sm leading-relaxed text-muted-foreground md:mt-2">
           {description}
