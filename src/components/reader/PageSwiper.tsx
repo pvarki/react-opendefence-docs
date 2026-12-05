@@ -197,8 +197,9 @@ function PageStrip({
     cutTo.current = undefined;
   }, [urlIndex, positions, showUrlPage]);
 
-  // Carousel -> URL: only a finger or mouse drag ends in "pointerUp", so the
-  // carousel's own page turns can never navigate.
+  // Carousel -> URL: only a finger drag ends in "pointerUp" (mouse drags are
+  // text selections, see emblaPageOptions), so the carousel's own page turns
+  // can never navigate.
   useEffect(() => {
     if (!embla) return;
     let downAt = 0;
@@ -207,6 +208,13 @@ function PageStrip({
       setNearIndex(live.current.urlIndex); // a drag may reveal either side now
     };
     const onPointerUp = () => {
+      // A drag leaves the carousel set to swallow the next click (the one a
+      // mouse drag ends in). A moved finger fires no click, and mouse presses
+      // never reach the carousel (only fingers turn pages), so nothing would
+      // clear that: hand it one now, or a mouse click after a finger swipe
+      // (touchscreen laptops) is lost. It reaches only the carousel's own
+      // listener on its root, which consumes it.
+      embla.rootNode().dispatchEvent(new MouseEvent("click"));
       const { positions, urlIndex } = live.current;
       const moved = embla.internalEngine().location.get() - downAt;
       if (Math.abs(moved) < TAP_SLOP_PX) {
