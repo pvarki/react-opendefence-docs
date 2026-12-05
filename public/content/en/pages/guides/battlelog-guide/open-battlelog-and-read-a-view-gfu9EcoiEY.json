@@ -10,7 +10,7 @@
     "Open BattleLog and read a view"
   ],
   "createdAt": "2026-12-05T18:58:24.058Z",
-  "updatedAt": "2026-12-05T19:25:43.248Z",
+  "updatedAt": "2026-12-05T20:32:25.734Z",
   "headings": [],
   "translations": {
     "fi": "/fi/guides/battlelog-guide/avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
@@ -26,26 +26,26 @@
       "source": "canonical",
       "slides": [
         {
-          "title": "Open BattleLog from Deploy App",
+          "title": "Open the BattleLog instructions",
           "layout": "image-bottom",
-          "html": "<p>On the Deploy App home page, find <strong>BattleLog</strong> and select <strong>OPEN</strong>. If your browser asks for a certificate, choose the one you enrolled with for this deployment.</p>",
+          "html": "<p>On the Deploy App home page, select <strong>Launch</strong> on the BattleLog card. The instructions open in Deploy App.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/4b1cfe094ab694eb.webp",
+              "src": "/content/images/en/attachments/7c22a1d63400421c.webp",
               "width": 522,
-              "height": 399
+              "height": 434
             }
           ]
         },
         {
-          "title": "Confirm the destination",
+          "title": "Open the event log",
           "layout": "image-bottom",
-          "html": "<p>Check that the address belongs to your deployment and select <strong>Continue</strong>. BattleLog opens in a new tab. Your deployment’s address will differ from the example.</p>",
+          "html": "<p>Select <strong>Open BattleLog</strong>. You can also use this button in the getting-started walkthrough if it opens on your first visit. The event log opens in a new tab. If your browser asks for a certificate, choose the one you enrolled with for this deployment.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/ec766b77cab7aa10.webp",
-              "width": 696,
-              "height": 360
+              "src": "/content/images/en/attachments/edf1c56242317116.webp",
+              "width": 888,
+              "height": 396
             }
           ]
         },

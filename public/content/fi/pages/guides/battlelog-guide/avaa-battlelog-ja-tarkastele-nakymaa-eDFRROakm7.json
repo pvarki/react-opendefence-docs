@@ -10,7 +10,7 @@
     "Avaa BattleLog ja tarkastele näkymää"
   ],
   "createdAt": "2026-12-05T18:58:49.746Z",
-  "updatedAt": "2026-12-05T19:25:43.772Z",
+  "updatedAt": "2026-12-05T20:32:28.737Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/battlelog-guide/open-battlelog-and-read-a-view-gfu9EcoiEY",
@@ -26,26 +26,26 @@
       "source": "canonical",
       "slides": [
         {
-          "title": "Avaa BattleLog Deploy Appista",
+          "title": "Avaa BattleLogin ohjeet",
           "layout": "image-bottom",
-          "html": "<p>Etsi Deploy Appin etusivulta <strong>BattleLog</strong> ja valitse <strong>SIIRRY</strong> (kuvassa <strong>OPEN</strong>). Jos selain pyytää varmennetta, valitse tämän ympäristön käyttäjävarmenteesi.</p>",
+          "html": "<p>Valitse Deploy Appin etusivulta BattleLog-kortin <strong>Käynnistä</strong>. Ohjeet avautuvat Deploy Appissa.</p>",
           "images": [
             {
-              "src": "/content/images/fi/attachments/4b1cfe094ab694eb.webp",
+              "src": "/content/images/fi/attachments/f41cd7e633afe6ef.webp",
               "width": 522,
-              "height": 399
+              "height": 468
             }
           ]
         },
         {
-          "title": "Vahvista siirtyminen",
+          "title": "Avaa tapahtumaloki",
           "layout": "image-bottom",
-          "html": "<p>Tarkista, että osoite kuuluu omaan ympäristöösi, ja valitse <strong>Jatka</strong> (kuvassa <strong>Continue</strong>). BattleLog avautuu uuteen välilehteen. Oman ympäristösi osoite poikkeaa esimerkistä.</p>",
+          "html": "<p>Valitse <strong>Avaa BattleLog</strong>. Jos aloitusopas avautuu ensimmäisellä käyttökerralla, voit avata BattleLogin myös oppaan samannimisestä painikkeesta. Tapahtumaloki avautuu uuteen välilehteen. Jos selain pyytää varmennetta, valitse tämän ympäristön käyttäjävarmenteesi.</p>",
           "images": [
             {
-              "src": "/content/images/fi/attachments/ec766b77cab7aa10.webp",
-              "width": 696,
-              "height": 360
+              "src": "/content/images/fi/attachments/8be3408260302661.webp",
+              "width": 888,
+              "height": 396
             }
           ]
         },
