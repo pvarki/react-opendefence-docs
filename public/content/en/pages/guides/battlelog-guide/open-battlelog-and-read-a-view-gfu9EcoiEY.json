@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "79902e2e-0409-4245-b631-0a33d1825ebc",
+  "slug": "open-battlelog-and-read-a-view-gfu9EcoiEY",
+  "collection": "guides/battlelog-guide",
+  "locale": "en",
+  "title": "Open BattleLog and read a view",
+  "breadcrumb": [
+    "Getting Started",
+    "Open BattleLog and read a view"
+  ],
+  "createdAt": "2026-12-05T18:58:24.058Z",
+  "updatedAt": "2026-12-05T19:01:21.355Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-och-las-en-vy-zvGgTUxXIK"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>In Deploy App, select <strong>Launch</strong> on the BattleLog card, then <strong>Open BattleLog</strong> on its product page. If your browser asks for a certificate, choose the one you enrolled with for this deployment. A BattleLog view is a dashboard made of widgets. In this example a shared view called <strong>Open day handover</strong> shows updates from a welcome desk.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Find your team’s view",
+          "layout": "image-bottom",
+          "html": "<p>In the left panel, select <strong>All</strong> and type part of a view’s name in <strong>Search</strong> (1). Select the matching name (2). If your team has no views yet, follow <em>Build a view with an event feed</em>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/66270379de2fbe98.webp",
+              "width": 390,
+              "height": 203
+            }
+          ]
+        },
+        {
+          "title": "Read the event feed",
+          "layout": "image-bottom",
+          "html": "<p>The <strong>Welcome desk updates</strong> widget lists the time, header, and type of each matching event. Select the four-corner icon to open the feed fullscreen. Other views can contain different widgets.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/c083e235dfab09ed.webp",
+              "width": 1127,
+              "height": 317
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

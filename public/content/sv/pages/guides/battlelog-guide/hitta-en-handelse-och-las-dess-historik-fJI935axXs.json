@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "17219ba1-1239-4aa7-982a-0b5500075e96",
+  "slug": "hitta-en-handelse-och-las-dess-historik-fJI935axXs",
+  "collection": "guides/battlelog-guide",
+  "locale": "sv",
+  "title": "Hitta en händelse och läs dess historik",
+  "breadcrumb": [
+    "Grundfunktioner",
+    "Hitta en händelse och läs dess historik"
+  ],
+  "createdAt": "2026-12-05T18:59:44.837Z",
+  "updatedAt": "2026-12-05T19:01:24.540Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/find-an-event-and-check-its-history-Xrr7186wSk",
+    "fi": "/fi/guides/battlelog-guide/etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>I Event Explorer kan du se vad som gäller nu och vad som stod i en tidigare version av samma händelse. Exemplet följer en beställning av material till receptionen.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Öppna Event Explorer",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>Event Explorer</strong> i det övre fältet. Du kan öppna det från startsidan eller från en vy.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7d88a650f534b12d.webp",
+              "width": 578,
+              "height": 72
+            }
+          ]
+        },
+        {
+          "title": "Sök bland händelsernas rubriker",
+          "layout": "image-bottom",
+          "html": "<p>Skriv en del av rubriken i <strong>Header contains…</strong> (1). Listan uppdateras medan du skriver. Välj den rubrik du söker (2) för att öppna händelsens detaljer.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/78657b7b70b8ca91.webp",
+              "width": 1103,
+              "height": 246
+            }
+          ]
+        },
+        {
+          "title": "Visa alla versioner av händelsen",
+          "layout": "image-bottom",
+          "html": "<p><strong>Event time</strong> visar när händelsen inträffade. <strong>Logged</strong> visar när den här versionen registrerades i loggen. Välj <strong>Show all versions of this event</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/64591d604a236d08.webp",
+              "width": 660,
+              "height": 566
+            }
+          ]
+        },
+        {
+          "title": "Jämför uppgifterna",
+          "layout": "image-bottom",
+          "html": "<p>När <strong>All versions</strong> är aktivt gäller båda raderna samma händelse. Den tidigare rubriken visar att materialet beställdes. Den senare visar att det levererades. Välj en rubrik för att läsa den versionen eller <strong>Clear all</strong> i det övre fältet för att återgå till hela loggen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/c5c3592dff8296b9.webp",
+              "width": 1107,
+              "height": 246
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

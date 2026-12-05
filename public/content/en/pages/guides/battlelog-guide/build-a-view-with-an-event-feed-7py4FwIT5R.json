@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "0e00fe9a-3076-40c3-8e18-5c0cdae01bd9",
+  "slug": "build-a-view-with-an-event-feed-7py4FwIT5R",
+  "collection": "guides/battlelog-guide",
+  "locale": "en",
+  "title": "Build a view with an event feed",
+  "breadcrumb": [
+    "Basic Features",
+    "Build a view with an event feed"
+  ],
+  "createdAt": "2026-12-05T18:58:37.726Z",
+  "updatedAt": "2026-12-05T19:01:22.524Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/guides/battlelog-guide/luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
+    "sv": "/sv/guides/battlelog-guide/skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>On a computer, make a shared view that collects updates about one activity. This example uses a tag called <strong>open-day</strong>. Pick a tag already used by events in your own log if you want to see results straight away.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Start an empty view",
+          "layout": "image-bottom",
+          "html": "<p>In the views panel, select <strong>+</strong> (1), then <strong>Empty view…</strong> (2). If the panel is closed, use the menu button at the top left to open it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7cca4960296f61e0.webp",
+              "width": 390,
+              "height": 368
+            }
+          ]
+        },
+        {
+          "title": "Give the view a name",
+          "layout": "image-bottom",
+          "html": "<p>Enter a <strong>Name</strong> your team will recognize, such as <strong>Open day handover</strong>. You can add a <strong>Description</strong> to explain its purpose. Select <strong>Create</strong> to open the view.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3728086ee0bbb20b.webp",
+              "width": 660,
+              "height": 438
+            }
+          ]
+        },
+        {
+          "title": "Enter edit mode",
+          "layout": "image-bottom",
+          "html": "<p>Select <strong>Edit</strong> in the empty view. The toolbar now includes <strong>Add widget</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8d732afffc3ee636.webp",
+              "width": 849,
+              "height": 212
+            }
+          ]
+        },
+        {
+          "title": "Add an Event feed",
+          "layout": "image-bottom",
+          "html": "<p>Select <strong>Add widget</strong> (1), then <strong>Event feed</strong> (2). This widget displays events already in the log.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/fce5bc5a3987d6ab.webp",
+              "width": 776,
+              "height": 492
+            }
+          ]
+        },
+        {
+          "title": "Open the widget settings",
+          "layout": "image-bottom",
+          "html": "<p>In the widget header, select the three dots (1), then <strong>Settings</strong> (2).</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/110bc9bb6b0a9d7a.webp",
+              "width": 446,
+              "height": 159
+            }
+          ]
+        },
+        {
+          "title": "Choose the title and tag",
+          "layout": "image-bottom",
+          "html": "<p>Enter <strong>Welcome desk updates</strong> under <strong>Title</strong> (1). In <strong>Tags</strong> (2), type your tag and press <strong>Enter</strong> so it appears as a chip. Leave <strong>Tags</strong> empty to include all tags. Close the settings panel with <strong>×</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3ee1cd8d76629bdc.webp",
+              "width": 660,
+              "height": 549
+            }
+          ]
+        },
+        {
+          "title": "Make room for the headers",
+          "layout": "image-bottom",
+          "html": "<p>Drag the widget’s lower-right corner (1) until you can read the event headers. Select <strong>Done</strong> (2) to leave edit mode. BattleLog saves changes automatically. If the feed is empty, check that an event has the tag you entered.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/61ffc26798893215.webp",
+              "width": 1629,
+              "height": 476
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

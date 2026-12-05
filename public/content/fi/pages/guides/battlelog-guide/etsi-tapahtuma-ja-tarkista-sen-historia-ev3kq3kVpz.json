@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "e0f41db4-7368-48b2-b02f-a72c73d15fed",
+  "slug": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz",
+  "collection": "guides/battlelog-guide",
+  "locale": "fi",
+  "title": "Etsi tapahtuma ja tarkista sen historia",
+  "breadcrumb": [
+    "Perustoiminnot",
+    "Etsi tapahtuma ja tarkista sen historia"
+  ],
+  "createdAt": "2026-12-05T18:59:26.341Z",
+  "updatedAt": "2026-12-05T19:01:24.148Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/find-an-event-and-check-its-history-Xrr7186wSk",
+    "sv": "/sv/guides/battlelog-guide/hitta-en-handelse-och-las-dess-historik-fJI935axXs"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Event Explorerissa voit tarkistaa, mitä tapahtumasta tiedetään nyt ja mitä siitä kirjattiin aiemmin. Esimerkissä seurataan vastaanottopisteen tarviketilausta.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa tapahtumahaku",
+          "layout": "image-bottom",
+          "html": "<p>Valitse yläpalkista <strong>Event Explorer</strong>. Voit avata tapahtumahaun etusivulta tai mistä tahansa näkymästä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7d88a650f534b12d.webp",
+              "width": 578,
+              "height": 72
+            }
+          ]
+        },
+        {
+          "title": "Hae tapahtumaa otsikon perusteella",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita osa otsikosta <strong>Header contains…</strong> -kenttään (1). Luettelo päivittyy kirjoittaessasi. Avaa tapahtuman tiedot valitsemalla haluamasi otsikko (2).</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/78657b7b70b8ca91.webp",
+              "width": 1103,
+              "height": 246
+            }
+          ]
+        },
+        {
+          "title": "Avaa tapahtuman versiot",
+          "layout": "image-bottom",
+          "html": "<p><strong>Event time</strong> kertoo tapahtuma-ajan. <strong>Logged</strong> kertoo, milloin tämä versio kirjattiin lokiin. Valitse <strong>Show all versions of this event</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/64591d604a236d08.webp",
+              "width": 660,
+              "height": 566
+            }
+          ]
+        },
+        {
+          "title": "Vertaa kirjauksia",
+          "layout": "image-bottom",
+          "html": "<p>Kun <strong>All versions</strong> on käytössä, molemmat rivit kuuluvat samaan tapahtumaan. Aiemman otsikon mukaan tarvikkeita pyydettiin. Uudempi kertoo, että ne toimitettiin. Avaa haluamasi versio valitsemalla otsikko tai palaa koko lokiin yläpalkin <strong>Clear all</strong> -painikkeella.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/c5c3592dff8296b9.webp",
+              "width": 1107,
+              "height": 246
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

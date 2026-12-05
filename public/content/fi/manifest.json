@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "fi",
-  "generatedAt": "2026-11-04T23:22:38.154Z",
+  "generatedAt": "2026-12-05T19:01:33.166Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -101,18 +101,25 @@
       "order": 3
     },
     {
+      "slug": "guides/battlelog-guide",
+      "label": "BattleLog Guide",
+      "description": "Learn how to track events and use shared views in BattleLog",
+      "section": "guides",
+      "order": 4
+    },
+    {
       "slug": "guides/cryptpad-guide",
       "label": "CryptPad Guide",
       "description": "Learn how to share files and work together with CryptPad",
       "section": "guides",
-      "order": 4
+      "order": 5
     },
     {
       "slug": "wikis/tak",
       "label": "TAK Wiki",
       "description": "TAK technical reference",
       "section": "wikis",
-      "order": 5,
+      "order": 6,
       "clients": [
         {
           "id": "atak-android-tak-oeRRt7n8VG",
@@ -131,7 +138,7 @@
       "label": "MTX Wiki",
       "description": "MTX technical reference",
       "section": "wikis",
-      "order": 6
+      "order": 7
     }
   ],
   "pages": [
@@ -2792,6 +2799,66 @@
       "path": "/content/fi/pages/guides/matrix-guide/deploy-app-matrix-R3ReKx6Qsk.json",
       "updatedAt": "2026-05-05T15:20:00.632Z",
       "order": 4
+    },
+    {
+      "id": "da54f8fc-d21c-4874-96d2-be4c15cdb59d",
+      "slug": "avaa-nakyma-puhelimella-bi7gKYFFET",
+      "collection": "guides/battlelog-guide",
+      "title": "Avaa näkymä puhelimella",
+      "breadcrumb": [
+        "Puhelimella",
+        "Avaa näkymä puhelimella"
+      ],
+      "path": "/content/fi/pages/guides/battlelog-guide/avaa-nakyma-puhelimella-bi7gKYFFET.json",
+      "updatedAt": "2026-12-05T19:01:25.527Z",
+      "order": 0,
+      "chapterId": "puhelimella-nwXrhC6leC",
+      "chapterLabel": "Puhelimella"
+    },
+    {
+      "id": "e0f41db4-7368-48b2-b02f-a72c73d15fed",
+      "slug": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz",
+      "collection": "guides/battlelog-guide",
+      "title": "Etsi tapahtuma ja tarkista sen historia",
+      "breadcrumb": [
+        "Perustoiminnot",
+        "Etsi tapahtuma ja tarkista sen historia"
+      ],
+      "path": "/content/fi/pages/guides/battlelog-guide/etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz.json",
+      "updatedAt": "2026-12-05T19:01:24.148Z",
+      "order": 1,
+      "chapterId": "perustoiminnot-FCkofKsEEP",
+      "chapterLabel": "Perustoiminnot"
+    },
+    {
+      "id": "4e2322f6-2831-4003-a92f-75afeb4c6a69",
+      "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
+      "collection": "guides/battlelog-guide",
+      "title": "Luo näkymä ja lisää tapahtumasyöte",
+      "breadcrumb": [
+        "Perustoiminnot",
+        "Luo näkymä ja lisää tapahtumasyöte"
+      ],
+      "path": "/content/fi/pages/guides/battlelog-guide/luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG.json",
+      "updatedAt": "2026-12-05T19:01:22.872Z",
+      "order": 2,
+      "chapterId": "perustoiminnot-FCkofKsEEP",
+      "chapterLabel": "Perustoiminnot"
+    },
+    {
+      "id": "0996cfd2-e67f-4dcf-a856-d7da5d6de6b2",
+      "slug": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
+      "collection": "guides/battlelog-guide",
+      "title": "Avaa BattleLog ja tarkastele näkymää",
+      "breadcrumb": [
+        "Aloittaminen",
+        "Avaa BattleLog ja tarkastele näkymää"
+      ],
+      "path": "/content/fi/pages/guides/battlelog-guide/avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7.json",
+      "updatedAt": "2026-12-05T19:01:21.768Z",
+      "order": 3,
+      "chapterId": "aloittaminen-8c8WlP4vM4",
+      "chapterLabel": "Aloittaminen"
     },
     {
       "id": "18a6c05e-ce32-43c0-9664-e62c8f113b3b",

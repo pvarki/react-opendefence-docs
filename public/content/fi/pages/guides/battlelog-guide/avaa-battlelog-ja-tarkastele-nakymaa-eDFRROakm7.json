@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "0996cfd2-e67f-4dcf-a856-d7da5d6de6b2",
+  "slug": "avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7",
+  "collection": "guides/battlelog-guide",
+  "locale": "fi",
+  "title": "Avaa BattleLog ja tarkastele näkymää",
+  "breadcrumb": [
+    "Aloittaminen",
+    "Avaa BattleLog ja tarkastele näkymää"
+  ],
+  "createdAt": "2026-12-05T18:58:49.746Z",
+  "updatedAt": "2026-12-05T19:01:21.768Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/open-battlelog-and-read-a-view-gfu9EcoiEY",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-och-las-en-vy-zvGgTUxXIK"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Valitse Deploy Appin BattleLog-kortista <strong>Käynnistä</strong> ja sen jälkeen tuotesivulta <strong>Avaa BattleLog</strong>. Jos selain pyytää varmennetta, valitse tämän ympäristön käyttäjävarmenteesi. BattleLogin näkymä koostuu pienoisohjelmista eli widgeteistä. Esimerkin <strong>Open day handover</strong> on yhteinen näkymä, joka näyttää vastaanottopisteen tilannepäivitykset.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Etsi ryhmäsi näkymä",
+          "layout": "image-bottom",
+          "html": "<p>Valitse vasemmasta paneelista <strong>All</strong>. Kirjoita <strong>Search</strong>-kenttään osa näkymän nimestä (1) ja valitse hakutuloksista haluamasi näkymä (2). Jos ryhmällä ei vielä ole näkymiä, seuraa ohjetta <em>Luo näkymä ja lisää tapahtumasyöte</em>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/66270379de2fbe98.webp",
+              "width": 390,
+              "height": 203
+            }
+          ]
+        },
+        {
+          "title": "Lue tapahtumasyötettä",
+          "layout": "image-bottom",
+          "html": "<p><strong>Welcome desk updates</strong> näyttää kunkin syötteeseen kuuluvan tapahtuman ajan, otsikon ja tyypin. Avaa syöte koko näyttöön valitsemalla oikean yläkulman nelikulmainen kuvake. Muissa näkymissä voi olla erilaisia widgetejä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/c083e235dfab09ed.webp",
+              "width": 1127,
+              "height": 317
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

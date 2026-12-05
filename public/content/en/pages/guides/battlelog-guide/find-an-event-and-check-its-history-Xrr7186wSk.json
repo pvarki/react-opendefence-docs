@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "963518af-f544-4fa9-9d02-e5d4bc6d1b86",
+  "slug": "find-an-event-and-check-its-history-Xrr7186wSk",
+  "collection": "guides/battlelog-guide",
+  "locale": "en",
+  "title": "Find an event and check its history",
+  "breadcrumb": [
+    "Basic Features",
+    "Find an event and check its history"
+  ],
+  "createdAt": "2026-12-05T18:58:43.090Z",
+  "updatedAt": "2026-12-05T19:01:23.822Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/guides/battlelog-guide/etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz",
+    "sv": "/sv/guides/battlelog-guide/hitta-en-handelse-och-las-dess-historik-fJI935axXs"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Look up the latest report for an event, then compare it with an earlier version. In this example, the welcome desk first requested supplies and later received them.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open Event Explorer",
+          "layout": "image-bottom",
+          "html": "<p>Select <strong>Event Explorer</strong> in the top bar. You can open it from Home or from any view.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7d88a650f534b12d.webp",
+              "width": 578,
+              "height": 72
+            }
+          ]
+        },
+        {
+          "title": "Search the event headers",
+          "layout": "image-bottom",
+          "html": "<p>Type part of a header in <strong>Header contains…</strong> (1). The list updates as you type. Select a matching header (2) to open the event details.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/78657b7b70b8ca91.webp",
+              "width": 1103,
+              "height": 246
+            }
+          ]
+        },
+        {
+          "title": "Open the versions of this event",
+          "layout": "image-bottom",
+          "html": "<p>Check <strong>Event time</strong> to see when it happened and <strong>Logged</strong> to see when this version was recorded. Select <strong>Show all versions of this event</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/64591d604a236d08.webp",
+              "width": 660,
+              "height": 566
+            }
+          ]
+        },
+        {
+          "title": "Compare the earlier and later reports",
+          "layout": "image-bottom",
+          "html": "<p>With <strong>All versions</strong> active, these two rows belong to the same event. The earlier header says the supplies were requested. The later one records their delivery. Select a header to inspect that version, or <strong>Clear all</strong> in the top bar to return to the full log.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/c5c3592dff8296b9.webp",
+              "width": 1107,
+              "height": 246
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

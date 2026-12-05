@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "aa1d0c5f-148e-45bc-8c5e-b22e38a30d53",
+  "slug": "oppna-battlelog-och-las-en-vy-zvGgTUxXIK",
+  "collection": "guides/battlelog-guide",
+  "locale": "sv",
+  "title": "Öppna BattleLog och läs en vy",
+  "breadcrumb": [
+    "Kom igång",
+    "Öppna BattleLog och läs en vy"
+  ],
+  "createdAt": "2026-12-05T18:59:33.544Z",
+  "updatedAt": "2026-12-05T19:01:22.187Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/open-battlelog-and-read-a-view-gfu9EcoiEY",
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-ja-tarkastele-nakymaa-eDFRROakm7"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Välj <strong>Starta</strong> på BattleLogs produktkort i Deploy App och sedan <strong>Öppna BattleLog</strong> på produktsidan. Om webbläsaren frågar efter ett certifikat väljer du det som hör till ditt konto i den här miljön. En vy i BattleLog är en översikt som består av widgetar. I exemplet visar den gemensamma vyn <strong>Open day handover</strong> uppdateringar från en reception.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Hitta gruppens vy",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>All</strong> i den vänstra panelen. Skriv en del av vyns namn i <strong>Search</strong> (1) och välj rätt namn i sökresultatet (2). Om gruppen ännu saknar vyer kan du följa <em>Skapa en vy med ett händelseflöde</em>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/66270379de2fbe98.webp",
+              "width": 390,
+              "height": 203
+            }
+          ]
+        },
+        {
+          "title": "Läs händelseflödet",
+          "layout": "image-bottom",
+          "html": "<p>Widgeten <strong>Welcome desk updates</strong> visar tid, rubrik och typ för varje händelse som matchar flödet. Välj ikonen med fyra hörn för att öppna flödet i helskärm. Andra vyer kan innehålla andra widgetar.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/c083e235dfab09ed.webp",
+              "width": 1127,
+              "height": 317
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

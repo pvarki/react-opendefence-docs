@@ -19,6 +19,9 @@ const takCollectionId = GUIDE_COLLECTIONS.find(
 const matrixCollectionId = GUIDE_COLLECTIONS.find(
   (c) => c.slug === "guides/matrix-guide",
 )!.collectionId;
+const battlelogCollectionId = GUIDE_COLLECTIONS.find(
+  (c) => c.slug === "guides/battlelog-guide",
+)!.collectionId;
 const cryptpadCollectionId = GUIDE_COLLECTIONS.find(
   (c) => c.slug === "guides/cryptpad-guide",
 )!.collectionId;
@@ -115,6 +118,12 @@ export const PRODUCTS: Record<string, ProductTarget> = {
     label: "Matrix Guide",
     collectionId: matrixCollectionId,
     // Platform-agnostic: pages hang off the En locale root.
+    platforms: [],
+  },
+  battlelog: {
+    key: "battlelog",
+    label: "BattleLog Guide",
+    collectionId: battlelogCollectionId,
     platforms: [],
   },
   cryptpad: {

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "4e2322f6-2831-4003-a92f-75afeb4c6a69",
+  "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
+  "collection": "guides/battlelog-guide",
+  "locale": "fi",
+  "title": "Luo näkymä ja lisää tapahtumasyöte",
+  "breadcrumb": [
+    "Perustoiminnot",
+    "Luo näkymä ja lisää tapahtumasyöte"
+  ],
+  "createdAt": "2026-12-05T18:58:55.816Z",
+  "updatedAt": "2026-12-05T19:01:22.872Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/build-a-view-with-an-event-feed-7py4FwIT5R",
+    "sv": "/sv/guides/battlelog-guide/skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Luo tietokoneella ryhmälle yhteinen näkymä, joka kokoaa yhden toiminnan päivitykset. Esimerkissä käytetään tunnistetta <strong>open-day</strong>. Valitse omasta lokistasi löytyvä tunniste, jos haluat nähdä tapahtumia heti.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Aloita tyhjästä näkymästä",
+          "layout": "image-bottom",
+          "html": "<p>Valitse näkymäpaneelista <strong>+</strong> (1) ja sitten <strong>Empty view…</strong> (2). Jos paneeli on kiinni, avaa se vasemman yläkulman valikkopainikkeella.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7cca4960296f61e0.webp",
+              "width": 390,
+              "height": 368
+            }
+          ]
+        },
+        {
+          "title": "Nimeä näkymä",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita <strong>Name</strong>-kenttään ryhmälle tuttu nimi, esimerkiksi <strong>Open day handover</strong>. Voit kuvata näkymän tarkoituksen <strong>Description</strong>-kentässä. Avaa uusi näkymä valitsemalla <strong>Create</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/3728086ee0bbb20b.webp",
+              "width": 660,
+              "height": 438
+            }
+          ]
+        },
+        {
+          "title": "Siirry muokkaustilaan",
+          "layout": "image-bottom",
+          "html": "<p>Valitse tyhjässä näkymässä <strong>Edit</strong>. Työkaluriville ilmestyy <strong>Add widget</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/8d732afffc3ee636.webp",
+              "width": 849,
+              "height": 212
+            }
+          ]
+        },
+        {
+          "title": "Lisää tapahtumasyöte",
+          "layout": "image-bottom",
+          "html": "<p>Valitse <strong>Add widget</strong> (1) ja sitten <strong>Event feed</strong> (2). Syöte näyttää lokiin kirjattuja tapahtumia.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/fce5bc5a3987d6ab.webp",
+              "width": 776,
+              "height": 492
+            }
+          ]
+        },
+        {
+          "title": "Avaa widgetin asetukset",
+          "layout": "image-bottom",
+          "html": "<p>Valitse widgetin otsikkoriviltä kolme pistettä (1) ja sitten <strong>Settings</strong> (2).</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/110bc9bb6b0a9d7a.webp",
+              "width": 446,
+              "height": 159
+            }
+          ]
+        },
+        {
+          "title": "Anna otsikko ja tunniste",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita <strong>Title</strong>-kenttään esimerkiksi <strong>Welcome desk updates</strong> (1). Kirjoita tunniste <strong>Tags</strong>-kenttään (2) ja vahvista se <strong>Enter</strong>-näppäimellä. Tunniste näkyy nyt erillisenä merkintänä. Jätä kenttä tyhjäksi, jos haluat nähdä kaikki tunnisteet. Sulje asetukset <strong>×</strong>-painikkeella.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/3ee1cd8d76629bdc.webp",
+              "width": 660,
+              "height": 549
+            }
+          ]
+        },
+        {
+          "title": "Levennä syöte sopivaksi",
+          "layout": "image-bottom",
+          "html": "<p>Vedä widgetin oikeasta alakulmasta (1), kunnes tapahtumien otsikot näkyvät kokonaan. Poistu muokkaustilasta valitsemalla <strong>Done</strong> (2). BattleLog tallentaa muutokset automaattisesti. Jos syöte on tyhjä, tarkista, että jossakin tapahtumassa on valitsemasi tunniste.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/61ffc26798893215.webp",
+              "width": 1629,
+              "height": 476
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

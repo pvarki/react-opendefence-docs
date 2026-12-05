@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "d52e4ae4-b5fd-435e-ad7b-3eb6b9c7eb15",
+  "slug": "read-a-view-on-a-phone-3vVlVKvjfv",
+  "collection": "guides/battlelog-guide",
+  "locale": "en",
+  "title": "Read a view on a phone",
+  "breadcrumb": [
+    "Mobile",
+    "Read a view on a phone"
+  ],
+  "createdAt": "2026-12-05T18:58:46.457Z",
+  "updatedAt": "2026-12-05T19:01:25.032Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/guides/battlelog-guide/avaa-nakyma-puhelimella-bi7gKYFFET",
+    "sv": "/sv/guides/battlelog-guide/las-en-vy-pa-telefonen-Op42581YC0"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Use a phone with your Deploy App client certificate installed. Open BattleLog from Deploy App to follow a view your team has already set up. Create views and configure their layout on a computer.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Tap a view on Home",
+          "layout": "image-bottom",
+          "html": "<p>On <strong>Home</strong>, tap the card for your view. In this example, <strong>Open day handover</strong> is the view for welcome desk updates.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/af05cafe77864a7e.webp",
+              "width": 1082,
+              "height": 491
+            }
+          ]
+        },
+        {
+          "title": "Read the feed on the small screen",
+          "layout": "image-bottom",
+          "html": "<p>Read the headers in the feed. A phone shows one widget at a time. To look beyond the events included in this feed, tap <strong>Event Explorer</strong> at the top.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9852e34453787ed7.webp",
+              "width": 1082,
+              "height": 651
+            }
+          ]
+        },
+        {
+          "title": "Tap an event to read its details",
+          "layout": "image-bottom",
+          "html": "<p>Type part of a header in the search field (1) and tap an event card (2). This opens the full details, even when the card shortens a long header.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/714fb68bb2704723.webp",
+              "width": 1082,
+              "height": 572
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

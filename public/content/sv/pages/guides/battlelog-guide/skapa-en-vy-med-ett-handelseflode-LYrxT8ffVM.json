@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "12d4f610-daa4-4429-8c08-4645c5776003",
+  "slug": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM",
+  "collection": "guides/battlelog-guide",
+  "locale": "sv",
+  "title": "Skapa en vy med ett händelseflöde",
+  "breadcrumb": [
+    "Grundfunktioner",
+    "Skapa en vy med ett händelseflöde"
+  ],
+  "createdAt": "2026-12-05T18:59:39.611Z",
+  "updatedAt": "2026-12-05T19:01:23.209Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/build-a-view-with-an-event-feed-7py4FwIT5R",
+    "fi": "/fi/guides/battlelog-guide/luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Skapa en gemensam vy på datorn för att samla uppdateringar om en aktivitet. I exemplet används taggen <strong>open-day</strong>. Välj en tagg som redan finns på händelser i er logg om du vill se resultat direkt.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Börja med en tom vy",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>+</strong> i vypanelen (1) och sedan <strong>Empty view…</strong> (2). Om panelen är stängd öppnar du den med menyknappen uppe till vänster.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7cca4960296f61e0.webp",
+              "width": 390,
+              "height": 368
+            }
+          ]
+        },
+        {
+          "title": "Ge vyn ett namn",
+          "layout": "image-bottom",
+          "html": "<p>Ange ett <strong>Name</strong> som gruppen känner igen, till exempel <strong>Open day handover</strong>. Du kan beskriva syftet i <strong>Description</strong>. Välj <strong>Create</strong> för att öppna vyn.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3728086ee0bbb20b.webp",
+              "width": 660,
+              "height": 438
+            }
+          ]
+        },
+        {
+          "title": "Öppna redigeringsläget",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>Edit</strong> i den tomma vyn. Knappen <strong>Add widget</strong> visas i verktygsfältet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/8d732afffc3ee636.webp",
+              "width": 849,
+              "height": 212
+            }
+          ]
+        },
+        {
+          "title": "Lägg till ett händelseflöde",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>Add widget</strong> (1) och sedan <strong>Event feed</strong> (2). Widgeten visar händelser som redan finns i loggen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/fce5bc5a3987d6ab.webp",
+              "width": 776,
+              "height": 492
+            }
+          ]
+        },
+        {
+          "title": "Öppna widgetens inställningar",
+          "layout": "image-bottom",
+          "html": "<p>Välj de tre punkterna i widgetens rubrikrad (1) och sedan <strong>Settings</strong> (2).</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/110bc9bb6b0a9d7a.webp",
+              "width": 446,
+              "height": 159
+            }
+          ]
+        },
+        {
+          "title": "Ange rubrik och tagg",
+          "layout": "image-bottom",
+          "html": "<p>Ange <strong>Welcome desk updates</strong> i <strong>Title</strong> (1). Skriv taggen i <strong>Tags</strong> (2) och tryck på <strong>Enter</strong> så att den visas som en egen etikett. Lämna fältet tomt om du vill ta med alla taggar. Stäng panelen med <strong>×</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3ee1cd8d76629bdc.webp",
+              "width": 660,
+              "height": 549
+            }
+          ]
+        },
+        {
+          "title": "Ge rubrikerna tillräckligt med plats",
+          "layout": "image-bottom",
+          "html": "<p>Dra i widgetens nedre högra hörn (1) tills händelsernas rubriker går att läsa. Välj <strong>Done</strong> (2) för att lämna redigeringsläget. BattleLog sparar ändringarna automatiskt. Om flödet är tomt, kontrollera att någon händelse har taggen du valde.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/61ffc26798893215.webp",
+              "width": 1629,
+              "height": 476
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "sv",
-  "generatedAt": "2026-11-04T23:22:38.154Z",
+  "generatedAt": "2026-12-05T19:01:33.166Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -101,18 +101,25 @@
       "order": 3
     },
     {
+      "slug": "guides/battlelog-guide",
+      "label": "BattleLog Guide",
+      "description": "Learn how to track events and use shared views in BattleLog",
+      "section": "guides",
+      "order": 4
+    },
+    {
       "slug": "guides/cryptpad-guide",
       "label": "CryptPad Guide",
       "description": "Learn how to share files and work together with CryptPad",
       "section": "guides",
-      "order": 4
+      "order": 5
     },
     {
       "slug": "wikis/tak",
       "label": "TAK Wiki",
       "description": "TAK technical reference",
       "section": "wikis",
-      "order": 5,
+      "order": 6,
       "clients": [
         {
           "id": "atak-android-tak-WLqt5LNmVx",
@@ -131,7 +138,7 @@
       "label": "MTX Wiki",
       "description": "MTX technical reference",
       "section": "wikis",
-      "order": 6
+      "order": 7
     }
   ],
   "pages": [
@@ -2792,6 +2799,66 @@
       "path": "/content/sv/pages/guides/matrix-guide/deploy-app-matrix-srCgmEoYC5.json",
       "updatedAt": "2026-05-05T15:19:48.320Z",
       "order": 4
+    },
+    {
+      "id": "25d92db9-2bba-4b15-b17d-f6b45cb7e810",
+      "slug": "las-en-vy-pa-telefonen-Op42581YC0",
+      "collection": "guides/battlelog-guide",
+      "title": "Läs en vy på telefonen",
+      "breadcrumb": [
+        "På mobilen",
+        "Läs en vy på telefonen"
+      ],
+      "path": "/content/sv/pages/guides/battlelog-guide/las-en-vy-pa-telefonen-Op42581YC0.json",
+      "updatedAt": "2026-12-05T19:01:25.892Z",
+      "order": 0,
+      "chapterId": "pa-mobilen-oFJ3bz6ACF",
+      "chapterLabel": "På mobilen"
+    },
+    {
+      "id": "17219ba1-1239-4aa7-982a-0b5500075e96",
+      "slug": "hitta-en-handelse-och-las-dess-historik-fJI935axXs",
+      "collection": "guides/battlelog-guide",
+      "title": "Hitta en händelse och läs dess historik",
+      "breadcrumb": [
+        "Grundfunktioner",
+        "Hitta en händelse och läs dess historik"
+      ],
+      "path": "/content/sv/pages/guides/battlelog-guide/hitta-en-handelse-och-las-dess-historik-fJI935axXs.json",
+      "updatedAt": "2026-12-05T19:01:24.540Z",
+      "order": 1,
+      "chapterId": "grundfunktioner-mSsIgltM5A",
+      "chapterLabel": "Grundfunktioner"
+    },
+    {
+      "id": "12d4f610-daa4-4429-8c08-4645c5776003",
+      "slug": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM",
+      "collection": "guides/battlelog-guide",
+      "title": "Skapa en vy med ett händelseflöde",
+      "breadcrumb": [
+        "Grundfunktioner",
+        "Skapa en vy med ett händelseflöde"
+      ],
+      "path": "/content/sv/pages/guides/battlelog-guide/skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM.json",
+      "updatedAt": "2026-12-05T19:01:23.209Z",
+      "order": 2,
+      "chapterId": "grundfunktioner-mSsIgltM5A",
+      "chapterLabel": "Grundfunktioner"
+    },
+    {
+      "id": "aa1d0c5f-148e-45bc-8c5e-b22e38a30d53",
+      "slug": "oppna-battlelog-och-las-en-vy-zvGgTUxXIK",
+      "collection": "guides/battlelog-guide",
+      "title": "Öppna BattleLog och läs en vy",
+      "breadcrumb": [
+        "Kom igång",
+        "Öppna BattleLog och läs en vy"
+      ],
+      "path": "/content/sv/pages/guides/battlelog-guide/oppna-battlelog-och-las-en-vy-zvGgTUxXIK.json",
+      "updatedAt": "2026-12-05T19:01:22.187Z",
+      "order": 3,
+      "chapterId": "kom-igang-o4azrjasoO",
+      "chapterLabel": "Kom igång"
     },
     {
       "id": "4e2bc628-4a3c-498d-b10f-b7f18ba483b2",
