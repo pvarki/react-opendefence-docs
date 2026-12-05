@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "en",
-  "generatedAt": "2026-11-04T23:22:38.154Z",
+  "generatedAt": "2026-12-05T23:25:46.034Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -101,18 +101,25 @@
       "order": 3
     },
     {
+      "slug": "guides/battlelog-guide",
+      "label": "BattleLog Guide",
+      "description": "Learn how to track events and use shared views in BattleLog",
+      "section": "guides",
+      "order": 4
+    },
+    {
       "slug": "guides/cryptpad-guide",
       "label": "CryptPad Guide",
       "description": "Learn how to share files and work together with CryptPad",
       "section": "guides",
-      "order": 4
+      "order": 5
     },
     {
       "slug": "wikis/tak",
       "label": "TAK Wiki",
       "description": "TAK technical reference",
       "section": "wikis",
-      "order": 5,
+      "order": 6,
       "clients": [
         {
           "id": "atak-android-tak-YCvtAZaLrF",
@@ -131,21 +138,21 @@
       "label": "MTX Wiki",
       "description": "MTX technical reference",
       "section": "wikis",
-      "order": 6
+      "order": 7
     },
     {
       "slug": "introduction",
       "label": "Introduction",
       "description": "Start here: what Deploy App is and how to choose a platform",
       "section": "dev",
-      "order": 7
+      "order": 8
     },
     {
       "slug": "architecture",
       "label": "Architecture",
       "description": "How the platform works: components, networking, PKI, and deployment",
       "section": "dev",
-      "order": 8,
+      "order": 9,
       "clients": [
         {
           "id": "docker-compose-legacy-ZdyMQ8TrXJ",
@@ -164,7 +171,7 @@
       "label": "Operate",
       "description": "Deploy and run Deploy App",
       "section": "dev",
-      "order": 9,
+      "order": 10,
       "clients": [
         {
           "id": "docker-compose-legacy-V5BNgGudas",
@@ -183,7 +190,7 @@
       "label": "Develop Deploy App",
       "description": "Work on the Deploy App core (rmapi)",
       "section": "dev",
-      "order": 10,
+      "order": 11,
       "clients": [
         {
           "id": "docker-compose-legacy-nhqHtxFBvx",
@@ -202,7 +209,7 @@
       "label": "Build an Integration",
       "description": "Build a product integration API for Deploy App",
       "section": "dev",
-      "order": 11,
+      "order": 12,
       "clients": [
         {
           "id": "docker-compose-legacy-XHGf0sQykt",
@@ -221,28 +228,28 @@
       "label": "Contribute to Project",
       "description": "Contribute across the pvarki repositories",
       "section": "dev",
-      "order": 12
+      "order": 13
     },
     {
       "slug": "working-with-tak",
       "label": "TAK",
       "description": "Develop for TAK: plugins, TAK Server integration, and federation",
       "section": "dev",
-      "order": 13
+      "order": 14
     },
     {
       "slug": "mediamtx",
       "label": "MediaMTX",
       "description": "The MediaMTX video streaming integration: architecture and internals",
       "section": "dev",
-      "order": 14
+      "order": 15
     },
     {
       "slug": "matrix",
       "label": "Matrix",
       "description": "The Matrix messaging integration: architecture and internals",
       "section": "dev",
-      "order": 15
+      "order": 16
     }
   ],
   "pages": [
@@ -2947,6 +2954,90 @@
       "updatedAt": "2026-06-18T20:37:56.818Z",
       "order": 3,
       "chapterId": "usage-in-unit-yVodEGlu1v",
+      "chapterLabel": "Usage in Unit"
+    },
+    {
+      "id": "79902e2e-0409-4245-b631-0a33d1825ebc",
+      "slug": "open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
+      "collection": "guides/battlelog-guide",
+      "title": "Open BattleLog (desktop)",
+      "breadcrumb": [
+        "Connect to Server",
+        "Open BattleLog (desktop)"
+      ],
+      "path": "/content/en/pages/guides/battlelog-guide/open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY.json",
+      "updatedAt": "2026-12-05T21:46:44.619Z",
+      "order": 0,
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "chapterId": "connect-to-server-lgc9DU0vBb",
+      "chapterLabel": "Connect to Server"
+    },
+    {
+      "id": "d52e4ae4-b5fd-435e-ad7b-3eb6b9c7eb15",
+      "slug": "open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
+      "collection": "guides/battlelog-guide",
+      "title": "Open BattleLog (mobile)",
+      "breadcrumb": [
+        "Connect to Server",
+        "Open BattleLog (mobile)"
+      ],
+      "path": "/content/en/pages/guides/battlelog-guide/open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv.json",
+      "updatedAt": "2026-12-05T21:46:47.113Z",
+      "order": 1,
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "chapterId": "connect-to-server-lgc9DU0vBb",
+      "chapterLabel": "Connect to Server"
+    },
+    {
+      "id": "41ba7d11-8388-4ed6-a8c0-30e76d0c69e1",
+      "slug": "submit-a-report-CM7hQDg65b",
+      "collection": "guides/battlelog-guide",
+      "title": "Submit a report",
+      "breadcrumb": [
+        "Basic Features",
+        "Submit a report"
+      ],
+      "path": "/content/en/pages/guides/battlelog-guide/submit-a-report-CM7hQDg65b.json",
+      "updatedAt": "2026-12-05T23:24:19.031Z",
+      "order": 2,
+      "chapterId": "basic-features-5BTLFKfE9x",
+      "chapterLabel": "Basic Features"
+    },
+    {
+      "id": "963518af-f544-4fa9-9d02-e5d4bc6d1b86",
+      "slug": "find-an-event-and-check-its-history-Xrr7186wSk",
+      "collection": "guides/battlelog-guide",
+      "title": "Find an event and check its history",
+      "breadcrumb": [
+        "Basic Features",
+        "Find an event and check its history"
+      ],
+      "path": "/content/en/pages/guides/battlelog-guide/find-an-event-and-check-its-history-Xrr7186wSk.json",
+      "updatedAt": "2026-12-05T21:46:52.327Z",
+      "order": 3,
+      "chapterId": "basic-features-5BTLFKfE9x",
+      "chapterLabel": "Basic Features"
+    },
+    {
+      "id": "0e00fe9a-3076-40c3-8e18-5c0cdae01bd9",
+      "slug": "build-a-view-with-an-event-feed-7py4FwIT5R",
+      "collection": "guides/battlelog-guide",
+      "title": "Build a view with an event feed",
+      "breadcrumb": [
+        "Usage in Unit",
+        "Build a view with an event feed"
+      ],
+      "path": "/content/en/pages/guides/battlelog-guide/build-a-view-with-an-event-feed-7py4FwIT5R.json",
+      "updatedAt": "2026-12-05T21:46:49.693Z",
+      "order": 4,
+      "chapterId": "usage-in-unit-IchoDRfeEZ",
       "chapterLabel": "Usage in Unit"
     },
     {
