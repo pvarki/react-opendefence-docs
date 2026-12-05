@@ -122,6 +122,7 @@ export function CommandMenu() {
   const [manifest, setManifest] = useState<LocaleManifest | null>(null);
   const debounce = useRef<ReturnType<typeof setTimeout>>(undefined);
   const latest = useRef("");
+  const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -227,6 +228,7 @@ export function CommandMenu() {
                 <Search className="size-5 shrink-0 text-primary" aria-hidden />
               )}
               <CommandPrimitive.Input
+                ref={inputRef}
                 value={query}
                 onValueChange={onQuery}
                 placeholder={t("search.placeholder")}
@@ -260,7 +262,11 @@ export function CommandMenu() {
                         <button
                           key={term}
                           type="button"
-                          onClick={() => onQuery(term)}
+                          onClick={() => {
+                            onQuery(term);
+                            // The chip is about to go, and focus with it.
+                            inputRef.current?.focus();
+                          }}
                           className="rounded-full border border-border bg-background px-3 py-1 text-sm text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
                         >
                           {term}
