@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "ab66586b-422f-43fd-aaf1-04a45ee2b722",
+  "slug": "registrera-en-rapport-kz0BEC67HY",
+  "collection": "guides/battlelog-guide",
+  "locale": "sv",
+  "title": "Registrera en rapport",
+  "breadcrumb": [
+    "Grundfunktioner",
+    "Registrera en rapport"
+  ],
+  "createdAt": "2026-12-05T23:23:26.950Z",
+  "updatedAt": "2026-12-05T23:24:21.447Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/submit-a-report-CM7hQDg65b",
+    "fi": "/fi/guides/battlelog-guide/kirjaa-raportti-08ydCTw2wr",
+    "sv": "/sv/guides/battlelog-guide/registrera-en-rapport-kz0BEC67HY"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Öppna en gruppvy med ett rapportformulär. I exemplet begär en person i workshopens reception fler stolar och kontrollerar att begäran har registrerats i den gemensamma loggen.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Beskriv vad som hänt",
+          "layout": "image-bottom",
+          "html": "<p>Skriv en kort <strong>Header</strong> (1), till exempel <strong>Extra chairs requested</strong>. Fyll i tid och plats om fälten finns. Skriv <strong>workshop</strong> i <strong>Tags</strong> (2) och tryck på <strong>Enter</strong> för att bekräfta taggen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7d4f413ab92d2226.webp",
+              "width": 657,
+              "height": 756
+            }
+          ]
+        },
+        {
+          "title": "Skicka rapporten",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>Submit</strong> och invänta <strong>Sent ✓</strong>. I exemplet syns den nya rubriken i <strong>Workshop reports</strong>. Om ditt flöde har andra filter kan du kontrollera registreringen direkt i <strong>Event Explorer</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3524d5a3802ed4e4.webp",
+              "width": 960,
+              "height": 150
+            }
+          ]
+        },
+        {
+          "title": "Kontrollera den sparade posten",
+          "layout": "image-bottom",
+          "html": "<p>Öppna <strong>Event Explorer</strong>, skriv <strong>Extra chairs</strong> i <strong>Header contains…</strong> och välj rätt rubrik. Jämför <strong>Event time</strong> (1), när det hände, med <strong>Logged</strong> (2), när posten sparades. Kontrollera att platsen är <strong>Main hall</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/71abf42626358f34.webp",
+              "width": 675,
+              "height": 422
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

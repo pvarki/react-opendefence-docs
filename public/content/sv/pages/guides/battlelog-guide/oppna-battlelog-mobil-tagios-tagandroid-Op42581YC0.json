@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "25d92db9-2bba-4b15-b17d-f6b45cb7e810",
+  "slug": "oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0",
+  "collection": "guides/battlelog-guide",
+  "locale": "sv",
+  "title": "Öppna BattleLog (mobil)",
+  "breadcrumb": [
+    "Anslut till servern",
+    "Öppna BattleLog (mobil)"
+  ],
+  "createdAt": "2026-12-05T18:59:48.689Z",
+  "updatedAt": "2026-12-05T21:46:48.768Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/open-battlelog-mobile-tagios-tagandroid-3vVlVKvjfv",
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Välj <strong>Starta</strong> på BattleLog-kortet i Deploy App på telefonen och sedan <strong>Öppna BattleLog</strong>. Om webbläsaren frågar efter ett certifikat väljer du det som hör till ditt konto i den här miljön. Du kan nu följa en vy som gruppen har skapat på en dator.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Välj en vy på startsidan",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på kortet för din vy på <strong>Home</strong>. I exemplet är <strong>Open day handover</strong> vyn för uppdateringar från receptionen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/af05cafe77864a7e.webp",
+              "width": 1082,
+              "height": 491
+            }
+          ]
+        },
+        {
+          "title": "Läs flödet på telefonen",
+          "layout": "image-bottom",
+          "html": "<p>Läs rubrikerna i flödet. Telefonen visar en widget i taget. Om du vill söka även bland andra händelser i loggen, tryck på <strong>Event Explorer</strong> högst upp.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9852e34453787ed7.webp",
+              "width": 1082,
+              "height": 651
+            }
+          ]
+        },
+        {
+          "title": "Tryck på en händelse för att läsa mer",
+          "layout": "image-bottom",
+          "html": "<p>Skriv en del av rubriken i sökfältet (1) och tryck på ett händelsekort (2). Då öppnas detaljerna och du kan läsa hela rubriken även om den är förkortad på kortet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/714fb68bb2704723.webp",
+              "width": 1082,
+              "height": 572
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

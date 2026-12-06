@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "79902e2e-0409-4245-b631-0a33d1825ebc",
+  "slug": "open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
+  "collection": "guides/battlelog-guide",
+  "locale": "en",
+  "title": "Open BattleLog (desktop)",
+  "breadcrumb": [
+    "Connect to Server",
+    "Open BattleLog (desktop)"
+  ],
+  "createdAt": "2026-12-05T18:58:24.058Z",
+  "updatedAt": "2026-12-05T21:46:44.619Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Start in Deploy App on a computer that has your enrolled client certificate. A BattleLog view is a dashboard made of widgets. In this example a shared view called <strong>Open day handover</strong> shows updates from a welcome desk.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open the BattleLog instructions",
+          "layout": "image-bottom",
+          "html": "<p>On the Deploy App home page, select <strong>Launch</strong> on the BattleLog card. The instructions open in Deploy App.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7c22a1d63400421c.webp",
+              "width": 522,
+              "height": 434
+            }
+          ]
+        },
+        {
+          "title": "Open the event log",
+          "layout": "image-bottom",
+          "html": "<p>Select <strong>Open BattleLog</strong>. You can also use this button in the getting-started walkthrough if it opens on your first visit. The event log opens in a new tab. If your browser asks for a certificate, choose the one you enrolled with for this deployment.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/edf1c56242317116.webp",
+              "width": 888,
+              "height": 396
+            }
+          ]
+        },
+        {
+          "title": "Find your team’s view",
+          "layout": "image-bottom",
+          "html": "<p>In the left panel, select <strong>All</strong> and type part of a view’s name in <strong>Search</strong> (1). Select the matching name (2). If your team has no views yet, follow <em>Build a view with an event feed</em>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/66270379de2fbe98.webp",
+              "width": 390,
+              "height": 203
+            }
+          ]
+        },
+        {
+          "title": "Read the event feed",
+          "layout": "image-bottom",
+          "html": "<p>The <strong>Welcome desk updates</strong> widget lists the time, header, and type of each matching event. Select the four-corner icon to open the feed fullscreen. Other views can contain different widgets.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/c083e235dfab09ed.webp",
+              "width": 1127,
+              "height": 317
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

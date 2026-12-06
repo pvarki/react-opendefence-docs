@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "41ba7d11-8388-4ed6-a8c0-30e76d0c69e1",
+  "slug": "submit-a-report-CM7hQDg65b",
+  "collection": "guides/battlelog-guide",
+  "locale": "en",
+  "title": "Submit a report",
+  "breadcrumb": [
+    "Basic Features",
+    "Submit a report"
+  ],
+  "createdAt": "2026-12-05T23:23:20.298Z",
+  "updatedAt": "2026-12-05T23:24:19.031Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/submit-a-report-CM7hQDg65b",
+    "fi": "/fi/guides/battlelog-guide/kirjaa-raportti-08ydCTw2wr",
+    "sv": "/sv/guides/battlelog-guide/registrera-en-rapport-kz0BEC67HY"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Use a team view that contains a report form. At a workshop reception, a volunteer requests extra chairs and checks that the request reached the shared log.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Describe what happened",
+          "layout": "image-bottom",
+          "html": "<p>Write a short <strong>Header</strong> (1), such as <strong>Extra chairs requested</strong>. Fill in the time and place if your form offers those fields. Under <strong>Tags</strong> (2), type <strong>workshop</strong> and press <strong>Enter</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7d4f413ab92d2226.webp",
+              "width": 657,
+              "height": 756
+            }
+          ]
+        },
+        {
+          "title": "Send the report",
+          "layout": "image-bottom",
+          "html": "<p>Select <strong>Submit</strong> and look for <strong>Sent ✓</strong>. In the example the new header appears in <strong>Workshop reports</strong>. If your view has different feed filters, go straight to <strong>Event Explorer</strong> to check the entry.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3524d5a3802ed4e4.webp",
+              "width": 960,
+              "height": 150
+            }
+          ]
+        },
+        {
+          "title": "Check the saved entry",
+          "layout": "image-bottom",
+          "html": "<p>Open <strong>Event Explorer</strong>, type <strong>Extra chairs</strong> in <strong>Header contains…</strong>, and select the matching header. Compare <strong>Event time</strong> (1), when it happened, with <strong>Logged</strong> (2), when the entry was saved. Check that the location reads <strong>Main hall</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/71abf42626358f34.webp",
+              "width": 675,
+              "height": 422
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
