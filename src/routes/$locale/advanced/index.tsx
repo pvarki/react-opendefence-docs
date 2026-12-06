@@ -72,7 +72,7 @@ function AdvancedShelf() {
           </Fragment>
         ))}
       </div>
-      <SiteFooter />
+      <SiteFooter agentExample={t("agentNote.exampleAdvanced")} />
     </div>
   );
 }

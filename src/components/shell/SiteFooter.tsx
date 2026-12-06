@@ -1,7 +1,10 @@
 import { Link, useParams } from "@tanstack/react-router";
 import { useTranslation } from "react-i18next";
 import { DEFAULT_LOCALE, LOCALES } from "@shared/content-schema";
-import { AgentFriendlyNote } from "@/components/shell/AgentFriendlyNote";
+import {
+  AgentFriendlyLink,
+  AgentFriendlyNote,
+} from "@/components/shell/AgentFriendlyNote";
 import {
   LOCALE_LABELS,
   useLocaleSwitch,
@@ -58,6 +61,7 @@ export function SiteFooter({
   agentExample,
 }: {
   compact?: boolean;
+  /** A question to ask an agent about this page; a general one if unset. */
   agentExample?: string;
 }) {
   const { t } = useTranslation();
@@ -75,6 +79,7 @@ export function SiteFooter({
         <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>
           {CONTACT_EMAIL}
         </a>
+        <AgentFriendlyLink />
         <span className="ml-auto">
           <BuildStamp />
         </span>
@@ -116,11 +121,6 @@ export function SiteFooter({
                 className={LINK}
               >
                 {t("siteFooter.github")}
-              </a>
-            </li>
-            <li>
-              <a href={withBase("/llms.txt")} className={cn(LINK, "font-mono")}>
-                llms.txt
               </a>
             </li>
           </ul>
@@ -208,7 +208,9 @@ export function SiteFooter({
           </div>
         </div>
 
-        {agentExample && <AgentFriendlyNote example={agentExample} />}
+        <AgentFriendlyNote
+          example={agentExample ?? t("agentNote.exampleHome")}
+        />
         <div className="mt-8">
           <BuildStamp />
         </div>
