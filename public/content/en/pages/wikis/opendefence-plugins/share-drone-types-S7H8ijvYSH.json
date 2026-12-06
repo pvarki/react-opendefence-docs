@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "d6eff74b-b6b1-47b5-ab99-a01992ece416",
+  "slug": "share-drone-types-S7H8ijvYSH",
+  "collection": "wikis/opendefence-plugins",
+  "locale": "en",
+  "title": "Share drone types",
+  "breadcrumb": [
+    "OpenDefence UAVOps",
+    "Drone team",
+    "Share drone types"
+  ],
+  "createdAt": "2026-11-06T23:05:24.117Z",
+  "updatedAt": "2026-12-05T00:30:43.831Z",
+  "headings": [],
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Export types",
+          "layout": "image-bottom",
+          "html": "<p>Tap <strong>Export types</strong> to save a file in atak/export. Copy that file into atak/export on the phone that needs it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/b84577a8ecce8ad0.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "Change or delete a type",
+          "layout": "image-bottom",
+          "html": "<p>Tap a type to change it, then <strong>Save</strong>. <strong>Delete</strong> removes it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3e67a8bedee1c12e.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "Undo a delete",
+          "layout": "image-bottom",
+          "html": "<p>For 5 seconds, <strong>Undo</strong> brings the type back.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/47c2218864022e62.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "Pick the file",
+          "layout": "image-bottom",
+          "html": "<p>On the phone that needs them, tap <strong>Import types</strong> and the file.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/1d781c7d8c457f86.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        },
+        {
+          "title": "See what came in",
+          "layout": "image-bottom",
+          "html": "<p>A new type comes in with no drones, so set its count with <strong>+</strong>. A type you have keeps its count.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/72e14aa5e5afad5a.webp",
+              "width": 1336,
+              "height": 2782
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
