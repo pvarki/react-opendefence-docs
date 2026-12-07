@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-03T22:32:55.084Z",
+  "generatedAt": "2026-12-05T22:27:56.759Z",
   "sources": [
     {
       "id": "rasenmaeher",
@@ -16,6 +16,16 @@
       "name": "TAK Integration API",
       "versions": [
         {
+          "tag": "v1.19.0+261205",
+          "specFile": "v1.19.0-261205.json",
+          "publishedAt": "2026-12-05T21:56:00Z"
+        },
+        {
+          "tag": "v1.18.1+261102",
+          "specFile": "v1.18.1-261102.json",
+          "publishedAt": "2026-11-16T09:37:57Z"
+        },
+        {
           "tag": "v1.18.0+261027",
           "specFile": "v1.18.0-261027.json",
           "publishedAt": "2026-11-02T10:37:32Z"
@@ -29,16 +39,6 @@
           "tag": "v1.17.2+261028",
           "specFile": "v1.17.2-261028.json",
           "publishedAt": "2026-10-28T16:42:33Z"
-        },
-        {
-          "tag": "v1.17.1+261027",
-          "specFile": "v1.17.1-261027.json",
-          "publishedAt": "2026-10-27T21:40:53Z"
-        },
-        {
-          "tag": "v1.17.0+260921",
-          "specFile": "v1.17.0-260921.json",
-          "publishedAt": "2026-09-24T06:17:07Z"
         }
       ]
     },
@@ -46,6 +46,16 @@
       "id": "mediamtx",
       "name": "MediaMTX Integration API",
       "versions": [
+        {
+          "tag": "v1.7.3+261205",
+          "specFile": "v1.7.3-261205.json",
+          "publishedAt": "2026-12-05T21:53:07Z"
+        },
+        {
+          "tag": "v1.7.2+261031",
+          "specFile": "v1.7.2-261031.json",
+          "publishedAt": "2026-11-16T09:38:03Z"
+        },
         {
           "tag": "v1.7.1+261027",
           "specFile": "v1.7.1-261027.json",
@@ -60,11 +70,6 @@
           "tag": "v1.6.5+260921",
           "specFile": "v1.6.5-260921.json",
           "publishedAt": "2026-09-24T06:18:21Z"
-        },
-        {
-          "tag": "v1.6.4+260915",
-          "specFile": "v1.6.4-260915.json",
-          "publishedAt": "2026-09-16T06:28:58Z"
         }
       ]
     },
