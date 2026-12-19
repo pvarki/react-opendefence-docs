@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-03T22:32:55.084Z",
+  "generatedAt": "2026-12-19T22:31:43.101Z",
   "sources": [
     {
       "id": "rasenmaeher",
@@ -16,6 +16,21 @@
       "name": "TAK Integration API",
       "versions": [
         {
+          "tag": "v1.20.0+261206",
+          "specFile": "v1.20.0-261206.json",
+          "publishedAt": "2026-12-06T13:45:19Z"
+        },
+        {
+          "tag": "v1.19.0+261205",
+          "specFile": "v1.19.0-261205.json",
+          "publishedAt": "2026-12-05T21:56:00Z"
+        },
+        {
+          "tag": "v1.18.1+261102",
+          "specFile": "v1.18.1-261102.json",
+          "publishedAt": "2026-11-16T09:37:57Z"
+        },
+        {
           "tag": "v1.18.0+261027",
           "specFile": "v1.18.0-261027.json",
           "publishedAt": "2026-11-02T10:37:32Z"
@@ -24,21 +39,6 @@
           "tag": "v1.17.3+261029",
           "specFile": "v1.17.3-261029.json",
           "publishedAt": "2026-10-31T09:30:17Z"
-        },
-        {
-          "tag": "v1.17.2+261028",
-          "specFile": "v1.17.2-261028.json",
-          "publishedAt": "2026-10-28T16:42:33Z"
-        },
-        {
-          "tag": "v1.17.1+261027",
-          "specFile": "v1.17.1-261027.json",
-          "publishedAt": "2026-10-27T21:40:53Z"
-        },
-        {
-          "tag": "v1.17.0+260921",
-          "specFile": "v1.17.0-260921.json",
-          "publishedAt": "2026-09-24T06:17:07Z"
         }
       ]
     },
@@ -46,6 +46,16 @@
       "id": "mediamtx",
       "name": "MediaMTX Integration API",
       "versions": [
+        {
+          "tag": "v1.7.3+261205",
+          "specFile": "v1.7.3-261205.json",
+          "publishedAt": "2026-12-05T21:53:07Z"
+        },
+        {
+          "tag": "v1.7.2+261031",
+          "specFile": "v1.7.2-261031.json",
+          "publishedAt": "2026-11-16T09:38:03Z"
+        },
         {
           "tag": "v1.7.1+261027",
           "specFile": "v1.7.1-261027.json",
@@ -60,11 +70,6 @@
           "tag": "v1.6.5+260921",
           "specFile": "v1.6.5-260921.json",
           "publishedAt": "2026-09-24T06:18:21Z"
-        },
-        {
-          "tag": "v1.6.4+260915",
-          "specFile": "v1.6.4-260915.json",
-          "publishedAt": "2026-09-16T06:28:58Z"
         }
       ]
     },
@@ -72,6 +77,16 @@
       "id": "matrix",
       "name": "Matrix Integration API",
       "versions": [
+        {
+          "tag": "v1.5.2",
+          "specFile": "v1.5.2.json",
+          "publishedAt": "2026-12-19T09:53:38Z"
+        },
+        {
+          "tag": "v1.5.1",
+          "specFile": "v1.5.1.json",
+          "publishedAt": "2026-12-05T23:21:56Z"
+        },
         {
           "tag": "v1.5.0",
           "specFile": "v1.5.0.json",
@@ -86,16 +101,6 @@
           "tag": "v1.3.2",
           "specFile": "v1.3.2.json",
           "publishedAt": "2026-08-22T00:08:04Z"
-        },
-        {
-          "tag": "v1.3.1",
-          "specFile": "v1.3.1.json",
-          "publishedAt": "2026-08-03T06:01:40Z"
-        },
-        {
-          "tag": "v1.3.0",
-          "specFile": "v1.3.0.json",
-          "publishedAt": "2026-07-14T10:33:57Z"
         }
       ]
     }
