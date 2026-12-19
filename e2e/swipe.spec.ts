@@ -687,10 +687,13 @@ test.describe("platform selector", () => {
     await selector.click();
     await expect(page.getByRole("option", { name: "ATAK" })).toBeVisible();
     await expect(page.getByRole("option", { name: "iTAK" })).toBeVisible();
-    // Both TAK Trackers read the same — the OS icon tells them apart.
+    await expect(page.getByRole("option", { name: "TAK Aware" })).toBeVisible();
+    // Both TAK Trackers (and both TAKXs) read the same — the OS icon tells
+    // them apart. A client under development also carries a badge.
     await expect(
-      page.getByRole("option", { name: "TAK Tracker", exact: true }),
+      page.getByRole("option", { name: /^TAK Tracker\b/ }),
     ).toHaveCount(2);
+    await expect(page.getByRole("option", { name: /^TAKX\b/ })).toHaveCount(2);
     await page.getByRole("option", { name: "WinTAK" }).click();
     // Cover now lists the WinTAK reading order.
     await expect(
