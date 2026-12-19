@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "0524ee5a-7fba-4b3f-a8a2-102e8f011b9d",
+  "slug": "download-tak-aware-z35WGL1MyP",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Download TAK Aware",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "START & CONNECT",
+    "Download TAK Aware"
+  ],
+  "createdAt": "2026-12-19T03:59:36.728Z",
+  "updatedAt": "2026-12-19T04:53:01.733Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-tak-aware-z35WGL1MyP",
+    "fi": "/fi/guides/tak-guide/lataa-tak-aware-dKOsaDtptv",
+    "sv": "/sv/guides/tak-guide/ladda-ner-tak-aware-ZbTlXi9nxr"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAK Aware is a TAK app for iPhone. It uses the same client package as ATAK. Install it and set it up, then connect it to the server on the next page.</p>\n<p>If you use iTAK instead, follow the <a href=\"/en/guides/tak-guide/start-from-download-vQGTWj6wET\">iTAK guide</a>. iTAK needs its own client package.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Install TAK Aware",
+          "layout": "image-bottom",
+          "html": "<p>Open Deploy App on your iPhone and go to the <strong>TAK</strong> page. Check that the platform is <strong>TAK Aware</strong>, then tap <strong>Download on the App Store</strong>. You can also find the app in the App Store: <a href=\"https://apps.apple.com/app/tak-aware/id6738631659\" target=\"_blank\" rel=\"noopener noreferrer\">TAK Aware</a>.</p>\n<p>TAK Aware is free and needs iOS 16.6 or later. The pictures in this guide come from an earlier version of TAK Aware, so your screens may look a little different.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/0fea25a860ad9a08.webp",
+              "width": 960,
+              "height": 540
+            }
+          ]
+        },
+        {
+          "title": "Allow location",
+          "layout": "image-bottom",
+          "html": "<p>Open TAK Aware and tap <strong>Next</strong>. When iOS asks about your location, tap <strong>Allow While Using App</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/35e6e82704264cd3.webp",
+              "width": 600,
+              "height": 547
+            }
+          ]
+        },
+        {
+          "title": "Keep sending your position in the background",
+          "layout": "image-bottom",
+          "html": "<p>To keep sending your position while the app is in the background, tap <strong>Enable</strong> and then <strong>Change to Always Allow</strong>. To skip this, tap <strong>Next</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/eb52113da2ed573e.webp",
+              "width": 600,
+              "height": 507
+            }
+          ]
+        },
+        {
+          "title": "Set your callsign",
+          "layout": "image-bottom",
+          "html": "<p>Under <strong>User Information</strong>, replace the suggested <strong>Call Sign</strong> with your callsign, exactly as it is in Deploy App. The package does not set it for you.</p>\n<p>Pick your team colour and role if your unit uses them, then tap <strong>Next</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9a3f68feadc29fae.webp",
+              "width": 600,
+              "height": 473
+            }
+          ]
+        },
+        {
+          "title": "Skip the server step",
+          "layout": "image-bottom",
+          "html": "<p>When TAK Aware asks <strong>Would you like to connect to a TAK Server?</strong>, tap <strong>Skip</strong>. You connect to the server on the next page.</p>\n<p>Tap <strong>Close Onboarding</strong> on the last screen. TAK Aware opens its map.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8614747565606372.webp",
+              "width": 600,
+              "height": 433
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

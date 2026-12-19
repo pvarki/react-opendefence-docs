@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "3eeefe45-fc56-4e5d-a2cb-c2cdde125b33",
+  "slug": "lataa-tak-aware-dKOsaDtptv",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Lataa TAK Aware",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "ALOITA JA YHDISTÄ",
+    "Lataa TAK Aware"
+  ],
+  "createdAt": "2026-12-19T03:59:40.023Z",
+  "updatedAt": "2026-12-19T04:53:02.314Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-tak-aware-z35WGL1MyP",
+    "fi": "/fi/guides/tak-guide/lataa-tak-aware-dKOsaDtptv",
+    "sv": "/sv/guides/tak-guide/ladda-ner-tak-aware-ZbTlXi9nxr"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAK Aware on TAK-sovellus iPhonelle. Se käyttää samaa asiakaspakettia kuin ATAK. Asenna ja ota se käyttöön, ja yhdistä se sitten palvelimeen seuraavan sivun ohjeella.</p>\n<p>Jos käytät iTAKia, seuraa <a href=\"/fi/guides/tak-guide/aloita-lataamisesta-qtXafhRjdo\">iTAKin ohjetta</a>. iTAK tarvitsee oman asiakaspakettinsa.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Asenna TAK Aware",
+          "layout": "image-bottom",
+          "html": "<p>Avaa Deploy App iPhonella ja siirry <strong>TAK</strong>-sivulle. Tarkista, että alustaksi on valittu <strong>TAK Aware</strong>, ja napauta App Store -painiketta. Löydät sovelluksen myös App Storesta: <a href=\"https://apps.apple.com/app/tak-aware/id6738631659\" target=\"_blank\" rel=\"noopener noreferrer\">TAK Aware</a>.</p>\n<p>Sovellus on ilmainen ja vaatii iOS 16.6:n tai uudemman. Tämän ohjeen kuvat ovat TAK Awaren aiemmasta versiosta, joten näkymäsi voivat poiketa niistä hieman.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/0fea25a860ad9a08.webp",
+              "width": 960,
+              "height": 540
+            }
+          ]
+        },
+        {
+          "title": "Salli sijainnin käyttö",
+          "layout": "image-bottom",
+          "html": "<p>Avaa TAK Aware ja napauta <strong>Next</strong>. Kun iOS kysyy lupaa käyttää sijaintiasi, salli se apin ollessa käytössä (<strong>Allow While Using App</strong>).</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/35e6e82704264cd3.webp",
+              "width": 600,
+              "height": 547
+            }
+          ]
+        },
+        {
+          "title": "Sijainti myös taustalla",
+          "layout": "image-bottom",
+          "html": "<p>Jos haluat, että sijaintisi välittyy muille myös silloin, kun appi on taustalla, napauta <strong>Enable</strong> ja salli sijainti aina (<strong>Change to Always Allow</strong>). Voit ohittaa tämän napauttamalla <strong>Next</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/eb52113da2ed573e.webp",
+              "width": 600,
+              "height": 507
+            }
+          ]
+        },
+        {
+          "title": "Aseta kutsutunnuksesi",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita <strong>User Information</strong> -näkymän <strong>Call Sign</strong> -kenttään valmiin ehdotuksen tilalle kutsutunnuksesi täsmälleen samassa muodossa kuin Deploy Appissa. Paketti ei aseta kutsutunnusta puolestasi.</p>\n<p>Valitse ryhmäsi väri ja roolisi, jos yksikössäsi käytetään niitä, ja napauta <strong>Next</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9a3f68feadc29fae.webp",
+              "width": 600,
+              "height": 473
+            }
+          ]
+        },
+        {
+          "title": "Ohita palvelinvaihe",
+          "layout": "image-bottom",
+          "html": "<p>Kun TAK Aware kysyy <strong>Would you like to connect to a TAK Server?</strong>, napauta <strong>Skip</strong>. Palvelimeen yhdistetään seuraavan sivun ohjeella.</p>\n<p>Napauta viimeisessä näkymässä <strong>Close Onboarding</strong>. TAK Aware avaa kartan.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/8614747565606372.webp",
+              "width": 600,
+              "height": 433
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

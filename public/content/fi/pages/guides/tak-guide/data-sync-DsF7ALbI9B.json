@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "be60c6a1-a2f4-4eeb-ae95-9146d96a4867",
+  "slug": "data-sync-DsF7ALbI9B",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Data Sync",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "PERUSTOIMINNOT",
+    "Data Sync"
+  ],
+  "createdAt": "2026-12-19T03:59:45.464Z",
+  "updatedAt": "2026-12-19T04:53:06.374Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/data-sync-eS3QwjaWoK",
+    "fi": "/fi/guides/tak-guide/data-sync-DsF7ALbI9B",
+    "sv": "/sv/guides/tak-guide/data-sync-mPYcyj3fZc"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Liity Data Sync -syötteeseen, jota sinua on ohjeistettu käyttämään. Syöte pysyy silloin ajan tasalla puhelimessasi.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa Data Sync",
+          "layout": "image-bottom",
+          "html": "<p>Avaa asetukset (<strong>Settings</strong>, kolmen viivan kuvake oikeassa yläkulmassa) ja napauta <strong>Data Sync</strong>. Näet palvelimen syötteet.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/55d8b7da16aa613f.webp",
+              "width": 600,
+              "height": 547
+            }
+          ]
+        },
+        {
+          "title": "Lataa ja tilaa syöte",
+          "layout": "image-bottom",
+          "html": "<p>Napauta syötettä, jota sinua on ohjeistettu käyttämään, esimerkiksi <strong>RECON</strong>, ja sitten <strong>Download and Subscribe</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/24893043b0ce28c5.webp",
+              "width": 600,
+              "height": 632
+            }
+          ]
+        },
+        {
+          "title": "Mission Sync Completed",
+          "layout": "image-bottom",
+          "html": "<p>Kun TAK Aware ilmoittaa <strong>Mission Sync Completed</strong>, napauta <strong>OK</strong>. Syöte pysyy nyt ajan tasalla puhelimessasi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/1dcac622131b1938.webp",
+              "width": 600,
+              "height": 274
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "c34cbaf0-d19c-4ab7-a47f-284d4b841dba",
+  "slug": "tuo-palvelinyhteys-deploy-appista-jmjrRejJVF",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Tuo palvelinyhteys Deploy Appista",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "ALOITA JA YHDISTÄ",
+    "Tuo palvelinyhteys Deploy Appista"
+  ],
+  "createdAt": "2026-12-19T03:59:43.835Z",
+  "updatedAt": "2026-12-19T14:36:05.944Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz",
+    "fi": "/fi/guides/tak-guide/tuo-palvelinyhteys-deploy-appista-jmjrRejJVF",
+    "sv": "/sv/guides/tak-guide/importera-serveranslutning-fran-deploy-app-KlfCyE8LCJ"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Yhdistä TAK Aware palvelimeen Deploy Appista saatavalla asiakaspaketilla. Napauta <strong>Avaa TAK Awaressa</strong>. Voit myös tuoda paketin tiedostosta.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa pakettisi TAK Awaressa",
+          "layout": "image-bottom",
+          "html": "<p>Tee tämä iPhonella. Napauta Deploy Appin <strong>TAK</strong>-sivulla <strong>Avaa TAK Awaressa</strong>.</p>\n<p>Napauta avautuvassa ikkunassa <strong>Avaa TAK Aware</strong>. Kun Safari kysyy, avataanko sivu TAK Awaressa, napauta <strong>Avaa</strong>. Jos Safari tarjoaa jotakin muuta sovellusta, kuten iTAKia, napauta <strong>Kumoa</strong> ja tuo paketti sen sijaan tiedostosta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/4c9d34469da6e941.webp",
+              "width": 1600,
+              "height": 900
+            }
+          ]
+        },
+        {
+          "title": "Napauta OK kummassakin ilmoituksessa",
+          "layout": "image-bottom",
+          "html": "<p>TAK Aware tuo pakettisi ja näyttää kaksi ilmoitusta. Napauta kummassakin <strong>OK</strong>. Ensimmäinen, <strong>Pref file imported with errors</strong>, on odotettu: TAK Aware ohittaa asetukset, joita vain ATAK käyttää. Toisessa lukee <strong>Data package processed successfully!</strong></p>\n<p>Linkki toimii 5 minuuttia. Jos se ei enää toimi, napauta <strong>Avaa TAK Awaressa</strong> uudelleen.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7188657498fe0de5.webp",
+              "width": 600,
+              "height": 373
+            }
+          ]
+        },
+        {
+          "title": "Jos linkki ei toimi: lataa paketti",
+          "layout": "image-bottom",
+          "html": "<p>Avaa iPhonella Deploy Appin <strong>TAK</strong>-sivu. Napauta kohdassa <strong>Lataa zip-paketti:</strong> painiketta, jonka nimen lopussa on <strong>_atak.zip</strong>. Älä käytä <strong>_itak.zip</strong>-pakettia, joka on kohdassa <strong>Käytätkö iTAKia?</strong>. Se on tehty vain iTAKille. Paketissa on oma varmenteesi, joten älä jaa sitä muille.</p>\n<p>Safari tallentaa paketin Tiedostot-apin <strong>Lataukset</strong>-kansioon.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f973c8795b0d153f.webp",
+              "width": 600,
+              "height": 547
+            }
+          ]
+        },
+        {
+          "title": "Jaa paketti TAK Awareen",
+          "layout": "image-bottom",
+          "html": "<p>Paina Tiedostot-apissa pakettia pitkään, napauta <strong>Jaa</strong> ja valitse <strong>TAK Aware</strong>. Älä vain napauta zip-tiedostoa: Tiedostot purkaisi sen, ja TAK Aware tarvitsee itse zip-tiedoston.</p>\n<p>TAK Aware avautuu ja näyttää kaksi ilmoitusta: odotetun <strong>Pref file imported with errors</strong> ja <strong>Data package processed successfully!</strong> Napauta kummassakin <strong>OK</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7188657498fe0de5.webp",
+              "width": 600,
+              "height": 373
+            }
+          ]
+        },
+        {
+          "title": "Tarkista yhteys",
+          "layout": "image-bottom",
+          "html": "<p>Kartan oikean alakulman ruudussa lukee <strong>CONNECTED</strong>, ja siinä näkyvät kutsutunnuksesi ja sijaintisi. Muut käyttäjät näkyvät kartalla.</p>\n<p>Yläreunan kuvakerivin ensimmäinen kuvake (kaksi henkilöä) avaa yhteystiedot (<strong>Contacts</strong>) eli verkossa olevat käyttäjät.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/421b4352c3021936.webp",
+              "width": 600,
+              "height": 1304
+            }
+          ]
+        },
+        {
+          "title": "Koordinaatit ja yksiköt",
+          "layout": "image-bottom",
+          "html": "<p>Napauta ruudun koordinaatteja, niin ne vaihtuvat MGRS-muotoon. Napauta nopeutta, niin yksiköksi vaihtuu km/h.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/10ae67314198189a.webp",
+              "width": 600,
+              "height": 288
+            }
+          ]
+        },
+        {
+          "title": "Asetukset",
+          "layout": "image-bottom",
+          "html": "<p>Oikean yläkulman kolmen viivan kuvake avaa asetukset (<strong>Settings</strong>). Siellä voit vaihtaa kutsutunnuksesi, ryhmäsi ja roolisi. <strong>Server Information</strong> näyttää palvelimesi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/bcfe82539e52adbd.webp",
+              "width": 600,
+              "height": 1304
+            }
+          ]
+        },
+        {
+          "title": "Pohjakartta",
+          "layout": "image-bottom",
+          "html": "<p>Kohdassa <strong>Situational Awareness</strong> > <strong>Base Map</strong> valitset pohjakartan: <strong>Standard</strong>, <strong>Hybrid</strong>, <strong>Satellite</strong> tai <strong>Flyover</strong>. TAK Aware ei tuo paketin MML-karttoja (Maastokartta ja muut).</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e935a3f09fd6d3df.webp",
+              "width": 600,
+              "height": 1030
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

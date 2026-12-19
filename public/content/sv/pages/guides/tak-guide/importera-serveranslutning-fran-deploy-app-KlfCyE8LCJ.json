@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "15fe3e2d-8a62-47c0-985e-ac017bb51b76",
+  "slug": "importera-serveranslutning-fran-deploy-app-KlfCyE8LCJ",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Importera serveranslutning från Deploy App",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "STARTA OCH ANSLUT",
+    "Importera serveranslutning från Deploy App"
+  ],
+  "createdAt": "2026-12-19T03:59:44.022Z",
+  "updatedAt": "2026-12-19T14:36:06.265Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz",
+    "fi": "/fi/guides/tak-guide/tuo-palvelinyhteys-deploy-appista-jmjrRejJVF",
+    "sv": "/sv/guides/tak-guide/importera-serveranslutning-fran-deploy-app-KlfCyE8LCJ"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Anslut TAK Aware till servern med ditt klientpaket från Deploy App. Tryck på <strong>Öppna i TAK Aware</strong>. Du kan också importera paketet från en fil.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Öppna paketet i TAK Aware",
+          "layout": "image-bottom",
+          "html": "<p>Gör det här på din iPhone. Tryck på <strong>Öppna i TAK Aware</strong> på <strong>TAK</strong>-sidan i Deploy App.</p>\n<p>Tryck på <strong>Öppna TAK Aware</strong> i fönstret som öppnas. När Safari frågar om sidan ska öppnas i TAK Aware trycker du på <strong>Öppna</strong>. Om Safari föreslår en annan app, till exempel iTAK, trycker du på <strong>Avbryt</strong> och importerar paketet från en fil i stället.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/4c9d34469da6e941.webp",
+              "width": 1600,
+              "height": 900
+            }
+          ]
+        },
+        {
+          "title": "Tryck på OK i båda meddelandena",
+          "layout": "image-bottom",
+          "html": "<p>TAK Aware importerar ditt paket och visar två meddelanden. Tryck på <strong>OK</strong> i båda. Det första, <strong>Pref file imported with errors</strong>, är väntat: TAK Aware hoppar över inställningar som bara ATAK använder. I det andra står det <strong>Data package processed successfully!</strong></p>\n<p>Länken fungerar i 5 minuter. Om den har slutat fungera trycker du på <strong>Öppna i TAK Aware</strong> igen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7188657498fe0de5.webp",
+              "width": 600,
+              "height": 373
+            }
+          ]
+        },
+        {
+          "title": "Om länken inte fungerar: ladda ner paketet",
+          "layout": "image-bottom",
+          "html": "<p>Öppna <strong>TAK</strong>-sidan i Deploy App på din iPhone. Tryck under <strong>Ladda ner zip-paketet:</strong> på knappen vars namn slutar på <strong>_atak.zip</strong>. Använd inte <strong>_itak.zip</strong>-paketet under <strong>Använder du iTAK?</strong>. Det är gjort bara för iTAK. Paketet innehåller ditt eget certifikat, så dela det inte med någon.</p>\n<p>Safari sparar paketet i mappen <strong>Hämtade filer</strong> i appen Filer.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f973c8795b0d153f.webp",
+              "width": 600,
+              "height": 547
+            }
+          ]
+        },
+        {
+          "title": "Dela paketet till TAK Aware",
+          "layout": "image-bottom",
+          "html": "<p>Håll fingret på paketet i appen Filer, tryck på <strong>Dela</strong> och välj <strong>TAK Aware</strong>. Tryck inte bara på zip-filen: då packar Filer upp den, och TAK Aware behöver själva zip-filen.</p>\n<p>TAK Aware öppnas och visar två meddelanden: <strong>Pref file imported with errors</strong>, som är väntat, och <strong>Data package processed successfully!</strong> Tryck på <strong>OK</strong> i båda.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7188657498fe0de5.webp",
+              "width": 600,
+              "height": 373
+            }
+          ]
+        },
+        {
+          "title": "Kontrollera anslutningen",
+          "layout": "image-bottom",
+          "html": "<p>Rutan nere till höger på kartan visar <strong>CONNECTED</strong>, din anropssignal och din position. Andra användare syns på kartan.</p>\n<p>Den första ikonen i raden högst upp (två personer) öppnar kontakterna (<strong>Contacts</strong>), alltså användarna som är online.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/421b4352c3021936.webp",
+              "width": 600,
+              "height": 1304
+            }
+          ]
+        },
+        {
+          "title": "Koordinater och enheter",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på koordinaterna i rutan för att växla till MGRS. Tryck på hastigheten för att växla till km/h.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/10ae67314198189a.webp",
+              "width": 600,
+              "height": 288
+            }
+          ]
+        },
+        {
+          "title": "Inställningar",
+          "layout": "image-bottom",
+          "html": "<p>Ikonen med tre streck uppe till höger öppnar inställningarna (<strong>Settings</strong>). Där kan du ändra anropssignal, lag och roll. <strong>Server Information</strong> visar din server.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/bcfe82539e52adbd.webp",
+              "width": 600,
+              "height": 1304
+            }
+          ]
+        },
+        {
+          "title": "Baskarta",
+          "layout": "image-bottom",
+          "html": "<p>Under <strong>Situational Awareness</strong> > <strong>Base Map</strong> väljer du karta: <strong>Standard</strong>, <strong>Hybrid</strong>, <strong>Satellite</strong> eller <strong>Flyover</strong>. TAK Aware importerar inte MML-kartorna (Maastokartta och de andra) från ditt paket.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e935a3f09fd6d3df.webp",
+              "width": 600,
+              "height": 1030
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "9006151b-3fab-44af-be62-1c44f247de09",
+  "slug": "ladda-ner-tak-aware-ZbTlXi9nxr",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Ladda ner TAK Aware",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "STARTA OCH ANSLUT",
+    "Ladda ner TAK Aware"
+  ],
+  "createdAt": "2026-12-19T03:59:40.202Z",
+  "updatedAt": "2026-12-19T04:53:02.886Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-tak-aware-z35WGL1MyP",
+    "fi": "/fi/guides/tak-guide/lataa-tak-aware-dKOsaDtptv",
+    "sv": "/sv/guides/tak-guide/ladda-ner-tak-aware-ZbTlXi9nxr"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAK Aware är en TAK-app för iPhone. Den använder samma klientpaket som ATAK. Installera och ställ in den, och anslut den sedan till servern enligt nästa sida.</p>\n<p>Om du använder iTAK följer du <a href=\"/sv/guides/tak-guide/borja-fran-nedladdning-TsV7d2JP5F\">iTAK-guiden</a>. iTAK behöver ett eget klientpaket.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Installera TAK Aware",
+          "layout": "image-bottom",
+          "html": "<p>Öppna Deploy App på din iPhone och gå till <strong>TAK</strong>-sidan. Kontrollera att plattformen är <strong>TAK Aware</strong> och tryck på App Store-knappen. Du hittar också appen i App Store: <a href=\"https://apps.apple.com/app/tak-aware/id6738631659\" target=\"_blank\" rel=\"noopener noreferrer\">TAK Aware</a>.</p>\n<p>Appen är gratis och kräver iOS 16.6 eller senare. Bilderna i den här guiden kommer från en tidigare version av TAK Aware, så det du ser kan se lite annorlunda ut.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/0fea25a860ad9a08.webp",
+              "width": 960,
+              "height": 540
+            }
+          ]
+        },
+        {
+          "title": "Tillåt platstjänster",
+          "layout": "image-bottom",
+          "html": "<p>Öppna TAK Aware och tryck på <strong>Next</strong>. När iOS frågar om din plats tillåter du den medan appen används (<strong>Allow While Using App</strong>).</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/35e6e82704264cd3.webp",
+              "width": 600,
+              "height": 547
+            }
+          ]
+        },
+        {
+          "title": "Platsen även i bakgrunden",
+          "layout": "image-bottom",
+          "html": "<p>Om din position ska skickas även när appen ligger i bakgrunden trycker du på <strong>Enable</strong> och tillåter platsen alltid (<strong>Change to Always Allow</strong>). Hoppa över detta genom att trycka på <strong>Next</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/eb52113da2ed573e.webp",
+              "width": 600,
+              "height": 507
+            }
+          ]
+        },
+        {
+          "title": "Ange din anropssignal",
+          "layout": "image-bottom",
+          "html": "<p>Under <strong>User Information</strong> ersätter du den föreslagna <strong>Call Sign</strong> med din anropssignal, exakt som i Deploy App. Paketet ställer inte in den åt dig.</p>\n<p>Välj ditt lags färg och din roll om din enhet använder dem och tryck sedan på <strong>Next</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9a3f68feadc29fae.webp",
+              "width": 600,
+              "height": 473
+            }
+          ]
+        },
+        {
+          "title": "Hoppa över serversteget",
+          "layout": "image-bottom",
+          "html": "<p>När TAK Aware frågar <strong>Would you like to connect to a TAK Server?</strong> trycker du på <strong>Skip</strong>. Du ansluter till servern enligt nästa sida.</p>\n<p>Tryck på <strong>Close Onboarding</strong> i den sista vyn. TAK Aware öppnar kartan.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/8614747565606372.webp",
+              "width": 600,
+              "height": 433
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
