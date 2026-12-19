@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "d7694e57-57ca-43b7-971c-962419858681",
+  "slug": "point-dropper-lisaa-merkintoja-8qZuCB0MmO",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Point Dropper - lisää merkintöjä",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "PERUSTOIMINNOT",
+    "Point Dropper - lisää merkintöjä"
+  ],
+  "createdAt": "2026-12-19T16:06:06.064Z",
+  "updatedAt": "2026-12-19T16:06:40.592Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/point-dropper-add-markers-8avd90ijNC",
+    "fi": "/fi/guides/tak-guide/point-dropper-lisaa-merkintoja-8qZuCB0MmO",
+    "sv": "/sv/guides/tak-guide/point-dropper-lagg-till-markorer-NkUxURVGtN"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Merkitse kartalle näkemäsi asia, esimerkiksi vihollisen sijainti, ja lähetä se muille.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Valitse merkintä",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta Home-työkalurivin <strong>Point Dropper</strong> -painiketta ja napsauta kuvaketta. Väri kertoo muille, mikä merkintä on: keltainen on tuntematon, sininen oma, vihreä neutraali ja punainen vihollinen. <strong>Unit type</strong> valitsee toimintaympäristön: maa, ilma, meri tai siviili.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/721e10ca08053961.webp",
+              "width": 492,
+              "height": 540
+            }
+          ]
+        },
+        {
+          "title": "Aseta se kartalle",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta karttaa kohdasta, johon merkintä tulee. Voit jatkaa napsauttamista ja asettaa lisää samanlaisia merkintöjä. Paina <strong>Esc</strong>, kun olet valmis.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9edf40966bc70712.webp",
+              "width": 600,
+              "height": 320
+            }
+          ]
+        },
+        {
+          "title": "Lähetä se",
+          "layout": "image-bottom",
+          "html": "<p>Asettamasi merkinnät ovat kohdassa <strong>Recently Added</strong>. Valitse merkinnän valintaruutu, napsauta <strong>Send</strong>-painikkeen vieressä olevaa nuolta ja valitse, miten merkintä lähetetään: <strong>As CoT</strong>, <strong>To Data Package</strong> tai <strong>To Group</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/12c4d744a7209716.webp",
+              "width": 492,
+              "height": 150
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

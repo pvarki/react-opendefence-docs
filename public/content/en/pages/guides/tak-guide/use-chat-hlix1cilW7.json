@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "f750850d-7297-49de-a926-0c6ebbb5ca9b",
+  "slug": "use-chat-hlix1cilW7",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Use chat",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "BASIC FEATURES",
+    "Use chat"
+  ],
+  "createdAt": "2026-12-19T15:45:48.943Z",
+  "updatedAt": "2026-12-19T16:06:47.958Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/use-chat-hlix1cilW7",
+    "fi": "/fi/guides/tak-guide/kayta-chattia-PS1nfXVCO1",
+    "sv": "/sv/guides/tak-guide/anvand-chatten-d56hY7XDYx"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Send text messages to other users.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Start a chat",
+          "layout": "image-bottom",
+          "html": "<p>Click <strong>Contacts</strong> on the Home toolbar, then the speech bubble next to the user you want to write to.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/525d245eb0fec274.webp",
+              "width": 302,
+              "height": 330
+            }
+          ]
+        },
+        {
+          "title": "Write and send",
+          "layout": "image-bottom",
+          "html": "<p>The chat opens in the same panel. Type your message in the box at the bottom and click <strong>Send</strong>. The paperclip attaches a file or picture. <strong>Contacts</strong> at the top takes you back to the list.</p>\n<p>A sent message cannot be edited. To correct it, send a new message.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3e100bcc3b50bd15.webp",
+              "width": 302,
+              "height": 204
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

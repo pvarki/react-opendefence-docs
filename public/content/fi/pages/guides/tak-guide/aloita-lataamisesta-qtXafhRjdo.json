@@ -12,7 +12,7 @@
     "Aloita lataamisesta"
   ],
   "createdAt": "2026-06-18T19:35:29.641Z",
-  "updatedAt": "2026-11-01T21:35:07.754Z",
+  "updatedAt": "2026-12-19T15:07:30.242Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/start-from-download-vQGTWj6wET",
@@ -20,6 +20,10 @@
     "sv": "/sv/guides/tak-guide/borja-fran-nedladdning-TsV7d2JP5F"
   },
   "blocks": [
+    {
+      "type": "html",
+      "html": "<p>iPhonella Deploy Appin <strong>TAK</strong>-sivu tarjoaa ensin TAK Awarea. TAK Aware käyttää samaa asiakaspakettia kuin ATAK. Jos haluat käyttää sitä, seuraa ohjetta <a href=\"/fi/guides/tak-guide/lataa-tak-aware-dKOsaDtptv\">Lataa TAK Aware</a>.</p>\n<p>iTAK tarvitsee oman asiakaspakettinsa. Lataa se TAK-sivun alaosasta kohdasta <strong>Käytätkö iTAKia?</strong>. Paketin nimen lopussa on <strong>_itak.zip</strong>.</p>"
+    },
     {
       "type": "slideset",
       "source": "legacy",
