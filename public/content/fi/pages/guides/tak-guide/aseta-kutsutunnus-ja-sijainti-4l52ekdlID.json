@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "ffc95d3f-733d-4745-ae3e-b12e11275b82",
+  "slug": "aseta-kutsutunnus-ja-sijainti-4l52ekdlID",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Aseta kutsutunnus ja sijainti",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "ALOITA JA YHDISTÄ",
+    "Aseta kutsutunnus ja sijainti"
+  ],
+  "createdAt": "2026-12-19T04:11:55.185Z",
+  "updatedAt": "2026-12-19T14:19:30.197Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/set-your-callsign-and-location-oSx8cxh23i",
+    "fi": "/fi/guides/tak-guide/aseta-kutsutunnus-ja-sijainti-4l52ekdlID",
+    "sv": "/sv/guides/tak-guide/ange-anropssignal-och-position-eLne69ebjd"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Tee tämä ennen asiakaspaketin tuontia. Paketti ei aseta kutsutunnustasi, joten muuten TAKX liittyisi palvelimelle oletuskutsutunnuksella VALOR. Tietokoneessa ei ole GPS:ää, joten asetat myös sijaintisi käsin.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Käynnistä TAKX",
+          "layout": "text",
+          "html": "<p>Käynnistä TAKX. Ensimmäinen käynnistys voi kestää muutaman minuutin. TAKX avautuu maapallonäkymään, eikä ohjattua käyttöönottoa ole.</p>\n<p>Käytä työpöydän kuvaketta tai suorita päätteessä <code>TAKX</code>. Käynnistä se omana käyttäjänäsi, ei sudolla.</p>",
+          "images": []
+        },
+        {
+          "title": "Avaa Settings",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta <strong>Home</strong>-välilehden vasemmalla puolella olevaa valikkopainiketta (kolme viivaa) ja valitse <strong>Settings</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/16a80f57640c5fe6.webp",
+              "width": 420,
+              "height": 365
+            }
+          ]
+        },
+        {
+          "title": "Avaa My Preferences",
+          "layout": "image-bottom",
+          "html": "<p>Valitse <strong>My Preferences</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/db5264ca2b76f774.webp",
+              "width": 660,
+              "height": 255
+            }
+          ]
+        },
+        {
+          "title": "Aseta kutsutunnuksesi",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta <strong>My Callsign</strong>, kirjoita kutsutunnuksesi täsmälleen samassa muodossa kuin Deploy Appissa ja valitse <strong>OK</strong>. Samalla sivulla voit asettaa ryhmäsi värin ja roolisi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/c9b2ffd68f6d4256.webp",
+              "width": 660,
+              "height": 310
+            }
+          ]
+        },
+        {
+          "title": "Valitse kiinteä sijainti",
+          "layout": "image-bottom",
+          "html": "<p>Kartan oikeassa alakulmassa lukee <strong>NO GPS</strong>. Aseta sijaintisi käsin, jotta muut näkevät, missä olet.</p>\n<p>Avaa <strong>Settings</strong> > <strong>My Preferences</strong> > <strong>Location Preferences</strong>, valitse kohdassa <strong>Select a Location Provider</strong> vaihtoehto <strong>Fixed Location</strong> ja napsauta sen vieressä olevaa <strong>Configure...</strong>-painiketta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/a0f6138e6c5caaa4.webp",
+              "width": 480,
+              "height": 270
+            }
+          ]
+        },
+        {
+          "title": "Kirjoita sijaintisi",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita sijaintisi desimaaliasteina, DM- tai DMS-muodossa tai MGRS-koordinaatteina ja napsauta <strong>OK</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/2870059193d58b22.webp",
+              "width": 544,
+              "height": 141
+            }
+          ]
+        },
+        {
+          "title": "Tarkista kutsutunnus ja sijainti",
+          "layout": "image-bottom",
+          "html": "<p>Oikean alakulman ruudussa näkyvät nyt kutsutunnuksesi ja sijaintisi MGRS-muodossa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/cf96e71763b4b6f1.webp",
+              "width": 440,
+              "height": 190
+            }
+          ]
+        },
+        {
+          "title": "Koordinaatit ja yksiköt",
+          "layout": "image-bottom",
+          "html": "<p>TAKX näyttää oletuksena MGRS-koordinaatit ja metriset yksiköt, joten muutettavaa ei ole. Voit tarkistaa ne kohdasta <strong>Settings</strong> > <strong>Display Preferences</strong> > <strong>Unit Display Format Preferences</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/d434733b875e4623.webp",
+              "width": 660,
+              "height": 350
+            }
+          ]
+        },
+        {
+          "title": "Kartta",
+          "layout": "image-bottom",
+          "html": "<p><strong>Home</strong> > <strong>Maps &#x26; Favorites</strong> näyttää karttatasot. Aluksi TAKX käyttää tasoa <strong>USGS Imagery</strong>. TAKX ei käytä asiakaspaketin karttalähteitä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f3ccce97965c2b34.webp",
+              "width": 380,
+              "height": 385
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

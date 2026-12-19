@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "4e3d6575-7aa5-497f-b4b3-1bc84cc9cf75",
+  "slug": "ange-anropssignal-och-position-eLne69ebjd",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Ange anropssignal och position",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "STARTA OCH ANSLUT",
+    "Ange anropssignal och position"
+  ],
+  "createdAt": "2026-12-19T04:11:55.761Z",
+  "updatedAt": "2026-12-19T14:19:31.166Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/set-your-callsign-and-location-oSx8cxh23i",
+    "fi": "/fi/guides/tak-guide/aseta-kutsutunnus-ja-sijainti-4l52ekdlID",
+    "sv": "/sv/guides/tak-guide/ange-anropssignal-och-position-eLne69ebjd"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Gör det här innan du importerar klientpaketet. Paketet ställer inte in din anropssignal, så annars skulle TAKX ansluta till servern som VALOR, dess standardanropssignal. En dator har ingen GPS, så du anger också din position för hand.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Starta TAKX",
+          "layout": "text",
+          "html": "<p>Starta TAKX. Den första starten kan ta några minuter. TAKX öppnas med en jordglob, och det finns ingen installationsguide.</p>\n<p>Använd skrivbordsikonen eller kör <code>TAKX</code> i en terminal. Starta det som din egen användare, inte med sudo.</p>",
+          "images": []
+        },
+        {
+          "title": "Öppna Settings",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på menyknappen (tre streck) till vänster om <strong>Home</strong> och välj <strong>Settings</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/16a80f57640c5fe6.webp",
+              "width": 420,
+              "height": 365
+            }
+          ]
+        },
+        {
+          "title": "Öppna My Preferences",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på <strong>My Preferences</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/db5264ca2b76f774.webp",
+              "width": 660,
+              "height": 255
+            }
+          ]
+        },
+        {
+          "title": "Ange din anropssignal",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på <strong>My Callsign</strong>, skriv din anropssignal exakt som i Deploy App och klicka på <strong>OK</strong>. På samma sida kan du ange ditt lags färg och din roll.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/c9b2ffd68f6d4256.webp",
+              "width": 660,
+              "height": 310
+            }
+          ]
+        },
+        {
+          "title": "Välj fast position",
+          "layout": "image-bottom",
+          "html": "<p>Kartan visar <strong>NO GPS</strong> nere till höger. Ange din position för hand så att andra ser var du är.</p>\n<p>Gå till <strong>Settings</strong> > <strong>My Preferences</strong> > <strong>Location Preferences</strong>, välj <strong>Fixed Location</strong> under <strong>Select a Location Provider</strong> och klicka på knappen <strong>Configure...</strong> bredvid.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/a0f6138e6c5caaa4.webp",
+              "width": 480,
+              "height": 270
+            }
+          ]
+        },
+        {
+          "title": "Skriv in din position",
+          "layout": "image-bottom",
+          "html": "<p>Skriv din position i decimalgrader, DM, DMS eller MGRS och klicka på <strong>OK</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/2870059193d58b22.webp",
+              "width": 544,
+              "height": 141
+            }
+          ]
+        },
+        {
+          "title": "Kontrollera anropssignal och position",
+          "layout": "image-bottom",
+          "html": "<p>Rutan nere till höger visar nu din anropssignal och din position i MGRS.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/cf96e71763b4b6f1.webp",
+              "width": 440,
+              "height": 190
+            }
+          ]
+        },
+        {
+          "title": "Koordinater och enheter",
+          "layout": "image-bottom",
+          "html": "<p>TAKX visar MGRS-koordinater och metriska enheter som standard, så du behöver inte ändra något. Du kan kontrollera dem under <strong>Settings</strong> > <strong>Display Preferences</strong> > <strong>Unit Display Format Preferences</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/d434733b875e4623.webp",
+              "width": 660,
+              "height": 350
+            }
+          ]
+        },
+        {
+          "title": "Karta",
+          "layout": "image-bottom",
+          "html": "<p><strong>Home</strong> > <strong>Maps &#x26; Favorites</strong> visar kartlagren. TAKX börjar med <strong>USGS Imagery</strong>. TAKX använder inte kartkällorna i klientpaketet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f3ccce97965c2b34.webp",
+              "width": 380,
+              "height": 385
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

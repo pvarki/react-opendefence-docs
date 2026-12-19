@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "ca706589-4be8-493e-a79a-1115d4f4d045",
+  "slug": "data-sync-scx3c65kGw",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Data Sync",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "BASIC FEATURES",
+    "Data Sync"
+  ],
+  "createdAt": "2026-12-19T04:00:51.584Z",
+  "updatedAt": "2026-12-19T04:53:12.864Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/data-sync-scx3c65kGw",
+    "fi": "/fi/guides/tak-guide/data-sync-4pizux0PzX",
+    "sv": "/sv/guides/tak-guide/data-sync-aTlBMbHpOh"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Join the Data Sync feed you were told to use, so that TAKX keeps it up to date.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open Data Sync",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync is behind the small arrow to the right of <strong>Data Pack</strong>. Click the arrow and choose <strong>Data Sync</strong>. The panel lists the feeds on the server.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/b1bda3e9fa40adc8.webp",
+              "width": 540,
+              "height": 360
+            }
+          ]
+        },
+        {
+          "title": "Download the feed",
+          "layout": "image-bottom",
+          "html": "<p>Click the download button (a cloud) next to the feed you were told to use, for example <strong>RECON</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f898f7355ceb7277.webp",
+              "width": 540,
+              "height": 410
+            }
+          ]
+        },
+        {
+          "title": "Download and stay synced",
+          "layout": "image-bottom",
+          "html": "<p>Click <strong>Download and stay synced</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7dec95839318237f.webp",
+              "width": 525,
+              "height": 220
+            }
+          ]
+        },
+        {
+          "title": "The feed is synced",
+          "layout": "image-bottom",
+          "html": "<p>The feed now has a green button that opens its details: the feed's map items, files and logs.</p>\n<p>Do not click the bin button next to a feed. TAKX 5.9 has no button for leaving a feed, and the bin may delete the feed from the server for everyone.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/d4ac4a114e28c4b4.webp",
+              "width": 540,
+              "height": 410
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

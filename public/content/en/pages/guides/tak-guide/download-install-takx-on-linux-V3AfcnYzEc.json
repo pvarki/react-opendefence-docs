@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "099b479c-0f84-40e4-afdb-201b24fea70c",
+  "slug": "download-install-takx-on-linux-V3AfcnYzEc",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Download & install TAKX on Linux",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "START & CONNECT",
+    "Download & install TAKX on Linux"
+  ],
+  "createdAt": "2026-12-19T04:11:51.874Z",
+  "updatedAt": "2026-12-19T04:53:14.580Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-install-takx-on-linux-V3AfcnYzEc",
+    "fi": "/fi/guides/tak-guide/lataa-ja-asenna-takx-linuxiin-zjgcPPB47B",
+    "sv": "/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-linux-wdtfXoppSd"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAKX is a TAK app for Linux computers. It uses the same client package as ATAK. The <strong>TAK</strong> page of Deploy App has the TAKX installer and your client package.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Download the installer",
+          "layout": "image-bottom",
+          "html": "<p>Open Deploy App on your computer and go to the <strong>TAK</strong> page. Check that the platform is <strong>TAKX (Linux)</strong>, then click <strong>Download TAKX 5.9.0</strong>. Under the button you see the size of the file and its SHA-256 checksum. If the page says that the TAKX installer is not available on this server, ask your administrator for it.</p>\n<p>The installer includes the Java that TAKX needs, so you do not have to install Java yourself.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/cbf99e594e36c0c1.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Run the installer",
+          "layout": "text",
+          "html": "<p>TAKX for Linux runs only on 64-bit Intel and AMD computers (x86_64). The installer must run as root. Open a terminal in the folder you downloaded it to and run:</p>\n<p><code>chmod +x takx-unix-*.sh</code></p>\n<p><code>sudo ./takx-unix-*.sh</code></p>",
+          "images": []
+        },
+        {
+          "title": "Choose the graphics level",
+          "layout": "image-bottom",
+          "html": "<p>The installer asks how powerful the computer's graphics are: choose <strong>SMALL</strong> for most laptops and <strong>MEDIUM</strong> for desktops.</p>\n<p>Click <strong>Next</strong> through the other screens without changing their default choices, then click <strong>Install</strong>. When you see <strong>Completing the TAKX Setup Wizard</strong>, click <strong>Finish</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/98daf311fec42c37.webp",
+              "width": 700,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "title": "One user per computer",
+          "layout": "text",
+          "html": "<p><strong>Use TAKX only on a computer that no one else uses.</strong> The installer lets every user of the computer change the TAKX files, and once you have imported your package, other users can read your certificate.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

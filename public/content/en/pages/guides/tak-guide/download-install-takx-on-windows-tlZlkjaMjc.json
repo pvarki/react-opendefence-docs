@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "823ec61b-0d1c-46c4-9adc-d32e7ea4a5ce",
+  "slug": "download-install-takx-on-windows-tlZlkjaMjc",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Download & install TAKX on Windows",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "START & CONNECT",
+    "Download & install TAKX on Windows"
+  ],
+  "createdAt": "2026-12-19T03:59:45.820Z",
+  "updatedAt": "2026-12-19T04:53:07.552Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc",
+    "fi": "/fi/guides/tak-guide/lataa-ja-asenna-takx-windowsiin-HyNky1TE3d",
+    "sv": "/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-windows-Pp9EVJ7j3W"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAKX is a TAK app for Windows computers. It uses the same client package as ATAK. The <strong>TAK</strong> page of Deploy App has the TAKX installer and your client package.</p>\n<p>You can use WinTAK instead, with the same client package. Deploy App does not have WinTAK itself: get it from the location you have been told to use. Then follow the WinTAK guide from its first page, <a href=\"/en/guides/tak-guide/set-language-localization-for-wintak-GstcQifMVj\">Set language &#x26; localization for WinTAK</a>.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Download the installer",
+          "layout": "image-bottom",
+          "html": "<p>Open Deploy App on your computer and go to the <strong>TAK</strong> page. Check that the platform is <strong>TAKX / WinTAK (Windows)</strong>, then click <strong>Download TAKX 5.9.0</strong>. Under the button you see the size of the file and its SHA-256 checksum. If the page says that the TAKX installer is not available on this server, ask your administrator for it.</p>\n<p>The installer includes the Java that TAKX needs, so you do not have to install Java yourself.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/1f58387136e7b1d2.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Run the installer",
+          "layout": "text",
+          "html": "<p>Double-click the installer you downloaded. You need administrator rights on the computer.</p>\n<p>Windows may warn you about the file or ask whether the installer may make changes to your device. Continue only if the publisher it shows is <strong>PLANNED SYSTEMS INTERNATIONAL, INC.</strong> On a Microsoft Defender SmartScreen warning, click <strong>More info</strong> to see the publisher, then <strong>Run anyway</strong>. If the publisher is different or unknown, do not run the file and tell your administrator.</p>",
+          "images": []
+        },
+        {
+          "title": "Finish the installation",
+          "layout": "text",
+          "html": "<p>The installer asks how powerful the computer's graphics are: choose <strong>SMALL</strong> for most laptops and <strong>MEDIUM</strong> for desktops. Keep the other default choices. The installer may also install the Microsoft Visual C++ Redistributable and ask you to accept its licence.</p>\n<p>When Windows asks whether TAKX may use networks, allow it. Otherwise TAKX cannot reach the server.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "e9343282-549f-4f6c-b957-cc67a04d38a4",
+  "slug": "lataa-ja-asenna-takx-windowsiin-HyNky1TE3d",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Lataa ja asenna TAKX Windowsiin",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "ALOITA JA YHDISTÄ",
+    "Lataa ja asenna TAKX Windowsiin"
+  ],
+  "createdAt": "2026-12-19T04:00:40.480Z",
+  "updatedAt": "2026-12-19T04:53:08.149Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc",
+    "fi": "/fi/guides/tak-guide/lataa-ja-asenna-takx-windowsiin-HyNky1TE3d",
+    "sv": "/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-windows-Pp9EVJ7j3W"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAKX on TAK-sovellus Windows-tietokoneille. Se käyttää samaa asiakaspakettia kuin ATAK. Deploy Appin <strong>TAK</strong>-sivulta saat TAKX-asennusohjelman ja asiakaspakettisi.</p>\n<p>Voit käyttää TAKX:n sijaan WinTAKia samalla asiakaspaketilla. Itse WinTAKia ei saa Deploy Appista: lataa se siitä paikasta, joka sinulle on ohjeistettu. Seuraa sitten WinTAKin ohjetta sen ensimmäisestä sivusta alkaen: <a href=\"/fi/guides/tak-guide/aseta-wintakn-kieli-ja-lokalisointi-h2H6q8rgOi\">Aseta WinTAK:n kieli ja lokalisointi</a>.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Lataa asennusohjelma",
+          "layout": "image-bottom",
+          "html": "<p>Avaa Deploy App tietokoneella ja siirry <strong>TAK</strong>-sivulle. Tarkista, että alustaksi on valittu <strong>TAKX / WinTAK (Windows)</strong>, ja napsauta <strong>Lataa TAKX 5.9.0</strong>. Painikkeen alla näkyvät tiedoston koko ja SHA-256-tarkistussumma. Jos sivulla lukee, ettei TAKX-asennusohjelma ole saatavilla tällä palvelimella, pyydä sitä ylläpitäjältä.</p>\n<p>Asennusohjelmassa on mukana TAKX:n tarvitsema Java, joten Javaa ei tarvitse asentaa erikseen.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/1f58387136e7b1d2.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Suorita asennusohjelma",
+          "layout": "text",
+          "html": "<p>Kaksoisnapsauta lataamaasi asennusohjelmaa. Tarvitset tietokoneeseen järjestelmänvalvojan oikeudet.</p>\n<p>Windows voi varoittaa tiedostosta tai kysyä, saako asennusohjelma tehdä muutoksia laitteeseesi. Jatka vain, jos julkaisijaksi näytetään <strong>PLANNED SYSTEMS INTERNATIONAL, INC.</strong> Jos Microsoft Defender SmartScreen varoittaa, näet julkaisijan valitsemalla <strong>Lisätietoja</strong>; valitse sitten <strong>Suorita silti</strong>. Jos julkaisija on jokin muu tai tuntematon, älä suorita tiedostoa vaan ilmoita ylläpitäjälle.</p>",
+          "images": []
+        },
+        {
+          "title": "Viimeistele asennus",
+          "layout": "text",
+          "html": "<p>Asennusohjelma kysyy, kuinka tehokas tietokoneen grafiikka on: valitse useimmille kannettaville <strong>SMALL</strong> ja pöytäkoneille <strong>MEDIUM</strong>. Pidä muut oletusvalinnat. Asennusohjelma voi asentaa myös Microsoft Visual C++ Redistributablen ja pyytää sinua hyväksymään sen lisenssin.</p>\n<p>Kun Windows kysyy, saako TAKX käyttää verkkoja, salli se. Muuten TAKX ei saa yhteyttä palvelimeen.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

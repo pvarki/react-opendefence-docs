@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "3d525bb1-f953-45c6-91f8-38c773ae4c0d",
+  "slug": "set-your-callsign-and-location-oSx8cxh23i",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Set your callsign and location",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "START & CONNECT",
+    "Set your callsign and location"
+  ],
+  "createdAt": "2026-12-19T04:11:54.607Z",
+  "updatedAt": "2026-12-19T14:19:29.248Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/set-your-callsign-and-location-oSx8cxh23i",
+    "fi": "/fi/guides/tak-guide/aseta-kutsutunnus-ja-sijainti-4l52ekdlID",
+    "sv": "/sv/guides/tak-guide/ange-anropssignal-och-position-eLne69ebjd"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Do this before you import your client package. The package does not set your callsign, so TAKX would otherwise join the server as VALOR, its default callsign. A computer has no GPS, so you also set your position by hand.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Start TAKX",
+          "layout": "text",
+          "html": "<p>Start TAKX. The first start can take a few minutes. TAKX opens on a globe; there is no setup wizard.</p>\n<p>Use the desktop icon, or run <code>TAKX</code> in a terminal. Start it as yourself, not with sudo.</p>",
+          "images": []
+        },
+        {
+          "title": "Open Settings",
+          "layout": "image-bottom",
+          "html": "<p>Click the menu button (three lines) to the left of <strong>Home</strong> and choose <strong>Settings</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/16a80f57640c5fe6.webp",
+              "width": 420,
+              "height": 365
+            }
+          ]
+        },
+        {
+          "title": "Open My Preferences",
+          "layout": "image-bottom",
+          "html": "<p>Click <strong>My Preferences</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/db5264ca2b76f774.webp",
+              "width": 660,
+              "height": 255
+            }
+          ]
+        },
+        {
+          "title": "Set your callsign",
+          "layout": "image-bottom",
+          "html": "<p>Click <strong>My Callsign</strong>, type your callsign exactly as it is in Deploy App and click <strong>OK</strong>. You can set your team colour and role on the same page.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/c9b2ffd68f6d4256.webp",
+              "width": 660,
+              "height": 310
+            }
+          ]
+        },
+        {
+          "title": "Choose a fixed location",
+          "layout": "image-bottom",
+          "html": "<p>The map reads <strong>NO GPS</strong> at the bottom right. Set your position by hand so that others can see where you are.</p>\n<p>Go to <strong>Settings</strong> > <strong>My Preferences</strong> > <strong>Location Preferences</strong>, choose <strong>Fixed Location</strong> under <strong>Select a Location Provider</strong> and click the <strong>Configure...</strong> button next to it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/a0f6138e6c5caaa4.webp",
+              "width": 480,
+              "height": 270
+            }
+          ]
+        },
+        {
+          "title": "Type your position",
+          "layout": "image-bottom",
+          "html": "<p>Type your position in decimal degrees, DM, DMS or MGRS and click <strong>OK</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/2870059193d58b22.webp",
+              "width": 544,
+              "height": 141
+            }
+          ]
+        },
+        {
+          "title": "Check your callsign and position",
+          "layout": "image-bottom",
+          "html": "<p>The box at the bottom right now shows your callsign and your position in MGRS.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/cf96e71763b4b6f1.webp",
+              "width": 440,
+              "height": 190
+            }
+          ]
+        },
+        {
+          "title": "Coordinates and units",
+          "layout": "image-bottom",
+          "html": "<p>TAKX shows MGRS coordinates and metric units by default, so there is nothing to change. You can check them in <strong>Settings</strong> > <strong>Display Preferences</strong> > <strong>Unit Display Format Preferences</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/d434733b875e4623.webp",
+              "width": 660,
+              "height": 350
+            }
+          ]
+        },
+        {
+          "title": "Map",
+          "layout": "image-bottom",
+          "html": "<p><strong>Home</strong> > <strong>Maps &#x26; Favorites</strong> lists the map layers. TAKX starts with <strong>USGS Imagery</strong>. TAKX does not use the map sources in the client package.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f3ccce97965c2b34.webp",
+              "width": 380,
+              "height": 385
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

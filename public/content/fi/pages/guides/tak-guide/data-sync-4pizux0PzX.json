@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "3730450b-3af4-43d2-afcb-9df1be81aa31",
+  "slug": "data-sync-4pizux0PzX",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Data Sync",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "PERUSTOIMINNOT",
+    "Data Sync"
+  ],
+  "createdAt": "2026-12-19T04:00:53.665Z",
+  "updatedAt": "2026-12-19T04:53:13.432Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/data-sync-scx3c65kGw",
+    "fi": "/fi/guides/tak-guide/data-sync-4pizux0PzX",
+    "sv": "/sv/guides/tak-guide/data-sync-aTlBMbHpOh"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Liity Data Sync -syötteeseen, jota sinua on ohjeistettu käyttämään. TAKX pitää syötteen silloin ajan tasalla.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa Data Sync",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync löytyy <strong>Data Pack</strong> -painikkeen oikealla puolella olevan pienen nuolen takaa. Napsauta nuolta ja valitse <strong>Data Sync</strong>. Paneelissa näkyvät palvelimen syötteet.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b1bda3e9fa40adc8.webp",
+              "width": 540,
+              "height": 360
+            }
+          ]
+        },
+        {
+          "title": "Lataa syöte",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta latauspainiketta (pilvi) sen syötteen vieressä, jota sinua on ohjeistettu käyttämään, esimerkiksi <strong>RECON</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f898f7355ceb7277.webp",
+              "width": 540,
+              "height": 410
+            }
+          ]
+        },
+        {
+          "title": "Download and stay synced",
+          "layout": "image-bottom",
+          "html": "<p>Valitse <strong>Download and stay synced</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7dec95839318237f.webp",
+              "width": 525,
+              "height": 220
+            }
+          ]
+        },
+        {
+          "title": "Syöte on synkronoitu",
+          "layout": "image-bottom",
+          "html": "<p>Syötteellä on nyt vihreä painike, joka avaa sen tiedot: syötteen karttakohteet, tiedostot ja lokit.</p>\n<p>Älä napsauta syötteen vieressä olevaa roskakoripainiketta. TAKX 5.9:ssä ei ole painiketta syötteestä poistumiseen, ja roskakori saattaa poistaa syötteen palvelimelta kaikilta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/d4ac4a114e28c4b4.webp",
+              "width": 540,
+              "height": 410
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

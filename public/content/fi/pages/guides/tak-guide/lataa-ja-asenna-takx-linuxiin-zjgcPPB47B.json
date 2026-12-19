@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "041ee49c-cc51-4d3b-b059-9183a8d46d26",
+  "slug": "lataa-ja-asenna-takx-linuxiin-zjgcPPB47B",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Lataa ja asenna TAKX Linuxiin",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "ALOITA JA YHDISTÄ",
+    "Lataa ja asenna TAKX Linuxiin"
+  ],
+  "createdAt": "2026-12-19T04:11:53.410Z",
+  "updatedAt": "2026-12-19T04:53:15.256Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-install-takx-on-linux-V3AfcnYzEc",
+    "fi": "/fi/guides/tak-guide/lataa-ja-asenna-takx-linuxiin-zjgcPPB47B",
+    "sv": "/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-linux-wdtfXoppSd"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAKX on TAK-sovellus Linux-tietokoneille. Se käyttää samaa asiakaspakettia kuin ATAK. Deploy Appin <strong>TAK</strong>-sivulta saat TAKX-asennusohjelman ja asiakaspakettisi.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Lataa asennusohjelma",
+          "layout": "image-bottom",
+          "html": "<p>Avaa Deploy App tietokoneella ja siirry <strong>TAK</strong>-sivulle. Tarkista, että alustaksi on valittu <strong>TAKX (Linux)</strong>, ja napsauta <strong>Lataa TAKX 5.9.0</strong>. Painikkeen alla näkyvät tiedoston koko ja SHA-256-tarkistussumma. Jos sivulla lukee, ettei TAKX-asennusohjelma ole saatavilla tällä palvelimella, pyydä sitä ylläpitäjältä.</p>\n<p>Asennusohjelmassa on mukana TAKX:n tarvitsema Java, joten Javaa ei tarvitse asentaa erikseen.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/cbf99e594e36c0c1.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Suorita asennusohjelma",
+          "layout": "text",
+          "html": "<p>Linuxin TAKX toimii vain 64-bittisissä Intel- ja AMD-tietokoneissa (x86_64). Asennusohjelma on ajettava pääkäyttäjänä (root). Avaa pääte kansiossa, johon latasit sen, ja suorita:</p>\n<p><code>chmod +x takx-unix-*.sh</code></p>\n<p><code>sudo ./takx-unix-*.sh</code></p>",
+          "images": []
+        },
+        {
+          "title": "Valitse grafiikan taso",
+          "layout": "image-bottom",
+          "html": "<p>Asennusohjelma kysyy, kuinka tehokas tietokoneen grafiikka on: valitse useimmille kannettaville <strong>SMALL</strong> ja pöytäkoneille <strong>MEDIUM</strong>.</p>\n<p>Siirry muiden näkymien läpi painikkeella <strong>Next</strong> oletusvalintoja muuttamatta ja valitse lopuksi <strong>Install</strong>. Kun näet tekstin <strong>Completing the TAKX Setup Wizard</strong>, valitse <strong>Finish</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/98daf311fec42c37.webp",
+              "width": 700,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "title": "Yksi käyttäjä koneella",
+          "layout": "text",
+          "html": "<p><strong>Käytä TAKX:ää vain tietokoneella, jota kukaan muu ei käytä.</strong> Asennusohjelma antaa kaikille koneen käyttäjille oikeuden muuttaa TAKX:n tiedostoja, ja kun olet tuonut pakettisi, muut käyttäjät voivat lukea varmenteesi.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

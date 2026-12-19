@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "4cb648b3-a03b-43b1-9a3a-432f10094330",
+  "slug": "importera-klientpaketet-till-takx-dh5xsD7JaU",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Importera klientpaketet till TAKX",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "STARTA OCH ANSLUT",
+    "Importera klientpaketet till TAKX"
+  ],
+  "createdAt": "2026-12-19T04:11:57.488Z",
+  "updatedAt": "2026-12-19T04:53:19.862Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/import-the-client-package-to-takx-H4dKsMRHpd",
+    "fi": "/fi/guides/tak-guide/tuo-asiakaspaketti-takxaan-RZ4KlPhbWN",
+    "sv": "/sv/guides/tak-guide/importera-klientpaketet-till-takx-dh5xsD7JaU"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Anslut TAKX till servern genom att importera ditt klientpaket från Deploy App. Ange först din anropssignal enligt föregående sida.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ladda ner ditt klientpaket",
+          "layout": "image-bottom",
+          "html": "<p>Ladda ner ditt klientpaket från <strong>TAK</strong>-sidan i Deploy App. Namnet slutar på <strong>_atak.zip</strong>: TAKX använder samma paket som ATAK. Paketet innehåller ditt eget certifikat, så dela det inte med någon.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/cbf99e594e36c0c1.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Öppna TAK Servers och klicka på Import",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på <strong>TAK Servers</strong> på fliken <strong>Home</strong> och sedan på <strong>Import</strong> i panelen som öppnas.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/325ab7bf9b1fdd44.webp",
+              "width": 540,
+              "height": 260
+            }
+          ]
+        },
+        {
+          "title": "Välj ditt paket",
+          "layout": "image-bottom",
+          "html": "<p>Välj ditt klientpaket (namnet slutar på <strong>_atak.zip</strong>) och klicka på <strong>Import</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3af6a19aeac28eaf.webp",
+              "width": 596,
+              "height": 362
+            }
+          ]
+        },
+        {
+          "title": "Kontrollera anslutningen",
+          "layout": "image-bottom",
+          "html": "<p>Inom några sekunder visas en grön stapel längst till vänster på serverraden: TAKX är anslutet. Ikonen <strong>TAK Network Status</strong> nere till höger blir också grön.</p>\n<p>TAKX ansluter inte igen av sig självt efter en omstart. Anslut igen genom att öppna <strong>TAK Servers</strong> och klicka på knappen med två små datorer på serverraden, precis till vänster om pennan. När du håller muspekaren över knappen visas <strong>Connect</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/cf75645707839f67.webp",
+              "width": 540,
+              "height": 260
+            }
+          ]
+        },
+        {
+          "title": "Se vem som är online",
+          "layout": "image-bottom",
+          "html": "<p><strong>Home</strong> > <strong>Contacts</strong> visar de andra användarna på servern.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f8c92e6f62d44996.webp",
+              "width": 540,
+              "height": 520
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

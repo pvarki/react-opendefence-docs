@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "27e7921d-d56d-47cd-aa80-6ecd1cd4496d",
+  "slug": "ladda-ner-och-installera-takx-pa-windows-Pp9EVJ7j3W",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Ladda ner och installera TAKX på Windows",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "STARTA OCH ANSLUT",
+    "Ladda ner och installera TAKX på Windows"
+  ],
+  "createdAt": "2026-12-19T04:00:41.082Z",
+  "updatedAt": "2026-12-19T04:53:08.744Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc",
+    "fi": "/fi/guides/tak-guide/lataa-ja-asenna-takx-windowsiin-HyNky1TE3d",
+    "sv": "/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-windows-Pp9EVJ7j3W"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAKX är en TAK-app för Windowsdatorer. Den använder samma klientpaket som ATAK. På <strong>TAK</strong>-sidan i Deploy App finns installationsprogrammet för TAKX och ditt klientpaket.</p>\n<p>Du kan använda WinTAK i stället, med samma klientpaket. Själva WinTAK finns inte i Deploy App: hämta det från den plats du har blivit anvisad. Följ sedan WinTAK-guiden från dess första sida, <a href=\"/sv/guides/tak-guide/stall-in-sprak-och-lokalisering-for-wintak-20Oabj2Esq\">Ställ in språk och lokalisering för WinTAK</a>.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ladda ner installationsprogrammet",
+          "layout": "image-bottom",
+          "html": "<p>Öppna Deploy App på datorn och gå till <strong>TAK</strong>-sidan. Kontrollera att plattformen är <strong>TAKX / WinTAK (Windows)</strong> och klicka på <strong>Ladda ner TAKX 5.9.0</strong>. Under knappen ser du filens storlek och dess SHA-256-kontrollsumma. Om sidan säger att installationsprogrammet för TAKX inte finns på den här servern ber du administratören om det.</p>\n<p>Installationsprogrammet innehåller den Java som TAKX behöver, så du behöver inte installera Java själv.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/1f58387136e7b1d2.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Kör installationsprogrammet",
+          "layout": "text",
+          "html": "<p>Dubbelklicka på installationsprogrammet du laddade ner. Du behöver administratörsrättigheter på datorn.</p>\n<p>Windows kan varna för filen eller fråga om installationsprogrammet får göra ändringar på din enhet. Fortsätt bara om utgivaren som visas är <strong>PLANNED SYSTEMS INTERNATIONAL, INC.</strong> Om Microsoft Defender SmartScreen varnar ser du utgivaren när du väljer <strong>Mer information</strong>; välj sedan <strong>Kör ändå</strong>. Om utgivaren är en annan eller okänd ska du inte köra filen utan meddela administratören.</p>",
+          "images": []
+        },
+        {
+          "title": "Slutför installationen",
+          "layout": "text",
+          "html": "<p>Installationsprogrammet frågar hur kraftfull datorns grafik är: välj <strong>SMALL</strong> för de flesta bärbara datorer och <strong>MEDIUM</strong> för stationära. Behåll övriga standardval. Installationsprogrammet kan också installera Microsoft Visual C++ Redistributable och be dig godkänna dess licens.</p>\n<p>När Windows frågar om TAKX får använda nätverk tillåter du det. Annars når TAKX inte servern.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

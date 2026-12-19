@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "6d89acf9-ba48-4a27-847c-50dd491b150c",
+  "slug": "ladda-ner-och-installera-takx-pa-linux-wdtfXoppSd",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Ladda ner och installera TAKX på Linux",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "STARTA OCH ANSLUT",
+    "Ladda ner och installera TAKX på Linux"
+  ],
+  "createdAt": "2026-12-19T04:11:54.033Z",
+  "updatedAt": "2026-12-19T04:53:15.826Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-install-takx-on-linux-V3AfcnYzEc",
+    "fi": "/fi/guides/tak-guide/lataa-ja-asenna-takx-linuxiin-zjgcPPB47B",
+    "sv": "/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-linux-wdtfXoppSd"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAKX är en TAK-app för Linuxdatorer. Den använder samma klientpaket som ATAK. På <strong>TAK</strong>-sidan i Deploy App finns installationsprogrammet för TAKX och ditt klientpaket.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ladda ner installationsprogrammet",
+          "layout": "image-bottom",
+          "html": "<p>Öppna Deploy App på datorn och gå till <strong>TAK</strong>-sidan. Kontrollera att plattformen är <strong>TAKX (Linux)</strong> och klicka på <strong>Ladda ner TAKX 5.9.0</strong>. Under knappen ser du filens storlek och dess SHA-256-kontrollsumma. Om sidan säger att installationsprogrammet för TAKX inte finns på den här servern ber du administratören om det.</p>\n<p>Installationsprogrammet innehåller den Java som TAKX behöver, så du behöver inte installera Java själv.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/cbf99e594e36c0c1.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Kör installationsprogrammet",
+          "layout": "text",
+          "html": "<p>TAKX för Linux fungerar bara på 64-bitars Intel- och AMD-datorer (x86_64). Installationsprogrammet måste köras som root. Öppna en terminal i mappen dit du laddade ner det och kör:</p>\n<p><code>chmod +x takx-unix-*.sh</code></p>\n<p><code>sudo ./takx-unix-*.sh</code></p>",
+          "images": []
+        },
+        {
+          "title": "Välj grafiknivå",
+          "layout": "image-bottom",
+          "html": "<p>Installationsprogrammet frågar hur kraftfull datorns grafik är: välj <strong>SMALL</strong> för de flesta bärbara datorer och <strong>MEDIUM</strong> för stationära.</p>\n<p>Gå igenom de övriga vyerna med <strong>Next</strong> utan att ändra standardvalen och klicka sedan på <strong>Install</strong>. När du ser <strong>Completing the TAKX Setup Wizard</strong> klickar du på <strong>Finish</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/98daf311fec42c37.webp",
+              "width": 700,
+              "height": 600
+            }
+          ]
+        },
+        {
+          "title": "En användare per dator",
+          "layout": "text",
+          "html": "<p><strong>Använd TAKX bara på en dator som ingen annan använder.</strong> Installationsprogrammet ger alla datorns användare rätt att ändra TAKX-filerna, och när du har importerat ditt paket kan andra användare läsa ditt certifikat.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

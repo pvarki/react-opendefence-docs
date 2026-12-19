@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "80bf572f-41cd-4e50-bb8f-79605f8682a1",
+  "slug": "data-sync-NXcVfqr64J",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Data Sync",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "GRUNDFUNKTIONER",
+    "Data Sync"
+  ],
+  "createdAt": "2026-12-19T04:11:59.210Z",
+  "updatedAt": "2026-12-19T04:53:21.598Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/data-sync-iIdwmOctNs",
+    "fi": "/fi/guides/tak-guide/data-sync-88bHlIDPN4",
+    "sv": "/sv/guides/tak-guide/data-sync-NXcVfqr64J"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Gå med i det Data Sync-flöde du har blivit anvisad, så håller TAKX det uppdaterat.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Öppna Data Sync",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync finns bakom den lilla pilen till höger om <strong>Data Pack</strong>. Klicka på pilen och välj <strong>Data Sync</strong>. Panelen visar serverns flöden.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b1bda3e9fa40adc8.webp",
+              "width": 540,
+              "height": 360
+            }
+          ]
+        },
+        {
+          "title": "Ladda ner flödet",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på nedladdningsknappen (ett moln) bredvid det flöde du har blivit anvisad, till exempel <strong>RECON</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f898f7355ceb7277.webp",
+              "width": 540,
+              "height": 410
+            }
+          ]
+        },
+        {
+          "title": "Download and stay synced",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på <strong>Download and stay synced</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7dec95839318237f.webp",
+              "width": 525,
+              "height": 220
+            }
+          ]
+        },
+        {
+          "title": "Flödet är synkroniserat",
+          "layout": "image-bottom",
+          "html": "<p>Flödet har nu en grön knapp som öppnar dess detaljer: flödets kartobjekt, filer och loggar.</p>\n<p>Klicka inte på papperskorgen bredvid ett flöde. TAKX 5.9 har ingen knapp för att lämna ett flöde, och papperskorgen kan ta bort flödet från servern för alla.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/d4ac4a114e28c4b4.webp",
+              "width": 540,
+              "height": 410
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

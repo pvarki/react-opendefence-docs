@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "f65a0cf1-7ff0-4aaf-9fa1-d913de92d708",
+  "slug": "tuo-asiakaspaketti-takxaan-RZ4KlPhbWN",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Tuo asiakaspaketti TAKX:ään",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "ALOITA JA YHDISTÄ",
+    "Tuo asiakaspaketti TAKX:ään"
+  ],
+  "createdAt": "2026-12-19T04:11:56.909Z",
+  "updatedAt": "2026-12-19T04:53:19.268Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/import-the-client-package-to-takx-H4dKsMRHpd",
+    "fi": "/fi/guides/tak-guide/tuo-asiakaspaketti-takxaan-RZ4KlPhbWN",
+    "sv": "/sv/guides/tak-guide/importera-klientpaketet-till-takx-dh5xsD7JaU"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Yhdistä TAKX palvelimeen tuomalla asiakaspakettisi Deploy Appista. Aseta ensin kutsutunnuksesi edellisen sivun ohjeella.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Lataa asiakaspakettisi",
+          "layout": "image-bottom",
+          "html": "<p>Lataa asiakaspakettisi Deploy Appin <strong>TAK</strong>-sivulta. Sen nimen lopussa on <strong>_atak.zip</strong>: TAKX käyttää samaa pakettia kuin ATAK. Paketissa on oma varmenteesi, joten älä jaa sitä muille.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/cbf99e594e36c0c1.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Avaa TAK Servers ja napsauta Import",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta <strong>Home</strong>-välilehdellä <strong>TAK Servers</strong> ja avautuvassa paneelissa <strong>Import</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/325ab7bf9b1fdd44.webp",
+              "width": 540,
+              "height": 260
+            }
+          ]
+        },
+        {
+          "title": "Valitse pakettisi",
+          "layout": "image-bottom",
+          "html": "<p>Valitse asiakaspakettisi (nimen lopussa on <strong>_atak.zip</strong>) ja napsauta <strong>Import</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/3af6a19aeac28eaf.webp",
+              "width": 596,
+              "height": 362
+            }
+          ]
+        },
+        {
+          "title": "Tarkista yhteys",
+          "layout": "image-bottom",
+          "html": "<p>Muutaman sekunnin kuluttua palvelinrivin vasempaan reunaan ilmestyy vihreä palkki: TAKX on yhteydessä. Myös oikean alakulman <strong>TAK Network Status</strong> -kuvake muuttuu vihreäksi.</p>\n<p>TAKX ei yhdistä palvelimeen itsestään, kun se käynnistetään uudelleen. Yhdistä avaamalla <strong>TAK Servers</strong> ja napsauttamalla palvelinrivin painiketta, jossa on kaksi pientä tietokonetta, heti kynän vasemmalla puolella. Kun viet hiiren osoittimen painikkeen päälle, näkyviin tulee <strong>Connect</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/cf75645707839f67.webp",
+              "width": 540,
+              "height": 260
+            }
+          ]
+        },
+        {
+          "title": "Katso, kuka on verkossa",
+          "layout": "image-bottom",
+          "html": "<p><strong>Home</strong> > <strong>Contacts</strong> näyttää palvelimen muut käyttäjät.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f8c92e6f62d44996.webp",
+              "width": 540,
+              "height": 520
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

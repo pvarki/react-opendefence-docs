@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "d9e0ed0d-d54d-43e9-914b-72f7b472128a",
+  "slug": "import-the-client-package-to-takx-H4dKsMRHpd",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Import the client package to TAKX",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "START & CONNECT",
+    "Import the client package to TAKX"
+  ],
+  "createdAt": "2026-12-19T04:11:56.340Z",
+  "updatedAt": "2026-12-19T04:53:18.655Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/import-the-client-package-to-takx-H4dKsMRHpd",
+    "fi": "/fi/guides/tak-guide/tuo-asiakaspaketti-takxaan-RZ4KlPhbWN",
+    "sv": "/sv/guides/tak-guide/importera-klientpaketet-till-takx-dh5xsD7JaU"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Connect TAKX to the server by importing your client package from Deploy App. Set your callsign first, as shown on the previous page.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Download your client package",
+          "layout": "image-bottom",
+          "html": "<p>On the <strong>TAK</strong> page of Deploy App, download your client package. Its name ends in <strong>_atak.zip</strong>: TAKX uses the same package as ATAK. It contains your own certificate, so do not share it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/cbf99e594e36c0c1.webp",
+              "width": 1760,
+              "height": 990
+            }
+          ]
+        },
+        {
+          "title": "Open TAK Servers and click Import",
+          "layout": "image-bottom",
+          "html": "<p>On the <strong>Home</strong> tab, click <strong>TAK Servers</strong>, and then <strong>Import</strong> in the panel that opens.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/325ab7bf9b1fdd44.webp",
+              "width": 540,
+              "height": 260
+            }
+          ]
+        },
+        {
+          "title": "Pick your package",
+          "layout": "image-bottom",
+          "html": "<p>Pick your client package (its name ends in <strong>_atak.zip</strong>) and click <strong>Import</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3af6a19aeac28eaf.webp",
+              "width": 596,
+              "height": 362
+            }
+          ]
+        },
+        {
+          "title": "Check the connection",
+          "layout": "image-bottom",
+          "html": "<p>Within a few seconds a green bar appears at the left end of the server row: TAKX is connected. The <strong>TAK Network Status</strong> icon at the bottom right also turns green.</p>\n<p>TAKX does not reconnect by itself after a restart. To connect again, open <strong>TAK Servers</strong> and click the button with two small computers on the server row, just left of the pencil. Its tooltip reads <strong>Connect</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/cf75645707839f67.webp",
+              "width": 540,
+              "height": 260
+            }
+          ]
+        },
+        {
+          "title": "See who is online",
+          "layout": "image-bottom",
+          "html": "<p><strong>Home</strong> > <strong>Contacts</strong> lists the other users on the server.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f8c92e6f62d44996.webp",
+              "width": 540,
+              "height": 520
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
