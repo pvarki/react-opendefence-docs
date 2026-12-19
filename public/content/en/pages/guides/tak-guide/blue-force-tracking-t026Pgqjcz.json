@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "0d1576f8-ac1d-4b84-81ec-3e3c032243cd",
+  "slug": "blue-force-tracking-t026Pgqjcz",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Blue force tracking",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "BASIC FEATURES",
+    "Blue force tracking"
+  ],
+  "createdAt": "2026-12-19T15:45:30.194Z",
+  "updatedAt": "2026-12-19T16:06:38.243Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/blue-force-tracking-t026Pgqjcz",
+    "fi": "/fi/guides/tak-guide/omien-joukkojen-seuranta-klDWbMXwlA",
+    "sv": "/sv/guides/tak-guide/sparning-av-egna-styrkor-8uljFxy09H"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>When TAKX is connected, the map shows the users of your unit who are connected to the same server, at the positions they report.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Everyone on one map",
+          "layout": "image-bottom",
+          "html": "<p>Your own position is the blue arrow. Other users are dots in their team's colour, with their callsign next to the dot.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/0699ea1ced1ecbb5.webp",
+              "width": 600,
+              "height": 320
+            }
+          ]
+        },
+        {
+          "title": "Contacts",
+          "layout": "image-bottom",
+          "html": "<p>Click <strong>Contacts</strong> on the Home toolbar. The panel lists the chat rooms, groups and teams, and the users on the server. A green dot on a user's icon means they are online and their position is known.</p>\n<p>The button with lines next to a user shows them on the map and opens their details. The speech bubble starts a chat (see <strong>Use chat</strong>).</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/e912846a236d5c64.webp",
+              "width": 302,
+              "height": 330
+            }
+          ]
+        },
+        {
+          "title": "Keep your own position on the map",
+          "layout": "text",
+          "html": "<p>A computer has no GPS, so others see you only after you set your location in <strong>Settings</strong> > <strong>My Preferences</strong> > <strong>Location Preferences</strong> (see <strong>Set your callsign and location</strong>). If a teammate is missing from the map, they may not be connected yet, or their position may be unknown.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

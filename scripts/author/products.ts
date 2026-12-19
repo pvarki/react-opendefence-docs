@@ -108,6 +108,21 @@ export const PRODUCTS: Record<string, ProductTarget> = {
         label: "TAK Tracker - Apple",
         organizerId: "2afa861e-7e13-4521-b433-48ab08d9a86f",
       },
+      {
+        key: "takaware",
+        label: "TAK Aware",
+        organizerId: "6a3fbee0-bb27-46c6-8690-34d2f7fde19a",
+      },
+      {
+        key: "takx-windows",
+        label: "TAKX - Windows",
+        organizerId: "dad70e37-1075-4eed-b8e6-9797db80ffd8",
+      },
+      {
+        key: "takx-linux",
+        label: "TAKX - Linux",
+        organizerId: "79bbbf26-7800-435e-aa90-397d461b2ab5",
+      },
     ],
   },
   matrix: {

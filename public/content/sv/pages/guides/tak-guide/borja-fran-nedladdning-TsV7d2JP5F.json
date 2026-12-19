@@ -12,7 +12,7 @@
     "Börja från nedladdning"
   ],
   "createdAt": "2026-06-18T19:35:29.937Z",
-  "updatedAt": "2026-11-01T21:35:08.229Z",
+  "updatedAt": "2026-12-19T15:07:30.597Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/start-from-download-vQGTWj6wET",
@@ -20,6 +20,10 @@
     "sv": "/sv/guides/tak-guide/borja-fran-nedladdning-TsV7d2JP5F"
   },
   "blocks": [
+    {
+      "type": "html",
+      "html": "<p>På iPhone erbjuder <strong>TAK</strong>-sidan i Deploy App TAK Aware först. TAK Aware använder samma klientpaket som ATAK. Vill du använda den följer du <a href=\"/sv/guides/tak-guide/ladda-ner-tak-aware-ZbTlXi9nxr\">Ladda ner TAK Aware</a>.</p>\n<p>iTAK behöver ett eget klientpaket. Ladda ner det under <strong>Använder du iTAK?</strong> längst ner på TAK-sidan. Paketets namn slutar på <strong>_itak.zip</strong>.</p>"
+    },
     {
       "type": "slideset",
       "source": "legacy",
