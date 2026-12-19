@@ -12,7 +12,7 @@
     "Tuo palvelinyhteys Deploy Appista"
   ],
   "createdAt": "2026-12-19T03:59:43.835Z",
-  "updatedAt": "2026-12-19T17:17:57.519Z",
+  "updatedAt": "2026-12-19T17:39:41.359Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz",
@@ -43,7 +43,7 @@
         {
           "title": "Napauta OK kummassakin ilmoituksessa",
           "layout": "image-bottom",
-          "html": "<p>TAK Aware tuo pakettisi ja näyttää kaksi ilmoitusta. Napauta kummassakin <strong>OK</strong>. Ensimmäinen, <strong>Pref file imported with errors</strong>, on odotettu: TAK Aware ohittaa asetukset, joita vain ATAK käyttää. Toisessa lukee <strong>Data package processed successfully!</strong></p>\n<p>Linkki toimii 5 minuuttia. Jos se ei enää toimi, napauta <strong>Avaa pakettisi TAK Awaressa</strong> uudelleen.</p>",
+          "html": "<p>TAK Aware tuo pakettisi ja näyttää kaksi ilmoitusta. Napauta kummassakin <strong>OK</strong>. Ensimmäinen, <strong>Pref file imported with errors</strong>, on odotettu. TAK Aware ohittaa asetukset, joita vain ATAK käyttää. Toisessa lukee <strong>Data package processed successfully!</strong></p>\n<p>Linkki toimii 5 minuuttia. Jos se ei enää toimi, napauta <strong>Avaa pakettisi TAK Awaressa</strong> uudelleen.</p>",
           "images": [
             {
               "src": "/content/images/fi/attachments/7188657498fe0de5.webp",
@@ -67,7 +67,7 @@
         {
           "title": "Jaa paketti TAK Awareen",
           "layout": "image-bottom",
-          "html": "<p>Paina Tiedostot-apissa pakettia pitkään, napauta <strong>Jaa</strong> ja valitse <strong>TAK Aware</strong>. Älä vain napauta zip-tiedostoa: Tiedostot purkaisi sen, ja TAK Aware tarvitsee itse zip-tiedoston.</p>\n<p>TAK Aware avautuu ja näyttää kaksi ilmoitusta: odotetun <strong>Pref file imported with errors</strong> ja <strong>Data package processed successfully!</strong> Napauta kummassakin <strong>OK</strong>.</p>",
+          "html": "<p>Paina Tiedostot-apissa pakettia pitkään, napauta <strong>Jaa</strong> ja valitse <strong>TAK Aware</strong>. Älä vain napauta zip-tiedostoa. Tiedostot purkaisi sen, ja TAK Aware tarvitsee itse zip-tiedoston.</p>\n<p>TAK Aware avautuu ja näyttää kaksi ilmoitusta: odotetun <strong>Pref file imported with errors</strong> ja <strong>Data package processed successfully!</strong> Napauta kummassakin <strong>OK</strong>.</p>",
           "images": [
             {
               "src": "/content/images/fi/attachments/7188657498fe0de5.webp",

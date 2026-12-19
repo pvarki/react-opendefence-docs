@@ -12,7 +12,7 @@
     "Importera serveranslutning från Deploy App"
   ],
   "createdAt": "2026-12-19T03:59:44.022Z",
-  "updatedAt": "2026-12-19T17:17:58.007Z",
+  "updatedAt": "2026-12-19T17:39:45.343Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz",
@@ -43,7 +43,7 @@
         {
           "title": "Tryck på OK i båda meddelandena",
           "layout": "image-bottom",
-          "html": "<p>TAK Aware importerar ditt paket och visar två meddelanden. Tryck på <strong>OK</strong> i båda. Det första, <strong>Pref file imported with errors</strong>, är väntat: TAK Aware hoppar över inställningar som bara ATAK använder. I det andra står det <strong>Data package processed successfully!</strong></p>\n<p>Länken fungerar i 5 minuter. Om den har slutat fungera trycker du på <strong>Öppna ditt paket i TAK Aware</strong> igen.</p>",
+          "html": "<p>TAK Aware importerar ditt paket och visar två meddelanden. Tryck på <strong>OK</strong> i båda. Det första, <strong>Pref file imported with errors</strong>, är väntat. TAK Aware hoppar över inställningar som bara ATAK använder. I det andra står det <strong>Data package processed successfully!</strong></p>\n<p>Länken fungerar i 5 minuter. Om den har slutat fungera trycker du på <strong>Öppna ditt paket i TAK Aware</strong> igen.</p>",
           "images": [
             {
               "src": "/content/images/sv/attachments/7188657498fe0de5.webp",
@@ -67,7 +67,7 @@
         {
           "title": "Dela paketet till TAK Aware",
           "layout": "image-bottom",
-          "html": "<p>Håll fingret på paketet i appen Filer, tryck på <strong>Dela</strong> och välj <strong>TAK Aware</strong>. Tryck inte bara på zip-filen: då packar Filer upp den, och TAK Aware behöver själva zip-filen.</p>\n<p>TAK Aware öppnas och visar två meddelanden: <strong>Pref file imported with errors</strong>, som är väntat, och <strong>Data package processed successfully!</strong> Tryck på <strong>OK</strong> i båda.</p>",
+          "html": "<p>Håll fingret på paketet i appen Filer, tryck på <strong>Dela</strong> och välj <strong>TAK Aware</strong>. Tryck inte bara på zip-filen. Då packar Filer upp den, och TAK Aware behöver själva zip-filen.</p>\n<p>TAK Aware öppnas och visar två meddelanden: <strong>Pref file imported with errors</strong>, som är väntat, och <strong>Data package processed successfully!</strong> Tryck på <strong>OK</strong> i båda.</p>",
           "images": [
             {
               "src": "/content/images/sv/attachments/7188657498fe0de5.webp",

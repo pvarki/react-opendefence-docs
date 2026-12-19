@@ -12,7 +12,7 @@
     "Import server connection from Deploy App"
   ],
   "createdAt": "2026-12-19T03:59:40.374Z",
-  "updatedAt": "2026-12-19T17:17:56.990Z",
+  "updatedAt": "2026-12-19T17:39:32.041Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz",
@@ -43,7 +43,7 @@
         {
           "title": "Tap OK on both messages",
           "layout": "image-bottom",
-          "html": "<p>TAK Aware imports your package and shows two messages. Tap <strong>OK</strong> on both. The first, <strong>Pref file imported with errors</strong>, is expected: TAK Aware skips the settings that only ATAK uses. The second reads <strong>Data package processed successfully!</strong></p>\n<p>The link works for 5 minutes. If it has stopped working, tap <strong>Open your package in TAK Aware</strong> again.</p>",
+          "html": "<p>TAK Aware imports your package and shows two messages. Tap <strong>OK</strong> on both. The first, <strong>Pref file imported with errors</strong>, is expected. TAK Aware skips the settings that only ATAK uses. The second reads <strong>Data package processed successfully!</strong></p>\n<p>The link works for 5 minutes. If it has stopped working, tap <strong>Open your package in TAK Aware</strong> again.</p>",
           "images": [
             {
               "src": "/content/images/en/attachments/7188657498fe0de5.webp",
@@ -67,7 +67,7 @@
         {
           "title": "Share the package to TAK Aware",
           "layout": "image-bottom",
-          "html": "<p>In Files, touch and hold the package, tap <strong>Share</strong> and choose <strong>TAK Aware</strong>. Do not just tap the zip: Files would unpack it, and TAK Aware needs the zip itself.</p>\n<p>TAK Aware opens and shows two messages: <strong>Pref file imported with errors</strong>, which is expected, and <strong>Data package processed successfully!</strong> Tap <strong>OK</strong> on both.</p>",
+          "html": "<p>In Files, touch and hold the package, tap <strong>Share</strong> and choose <strong>TAK Aware</strong>. Do not just tap the zip. Files would unpack it, and TAK Aware needs the zip itself.</p>\n<p>TAK Aware opens and shows two messages: <strong>Pref file imported with errors</strong>, which is expected, and <strong>Data package processed successfully!</strong> Tap <strong>OK</strong> on both.</p>",
           "images": [
             {
               "src": "/content/images/en/attachments/7188657498fe0de5.webp",
@@ -79,7 +79,7 @@
         {
           "title": "Check the connection",
           "layout": "image-bottom",
-          "html": "<p>The box at the bottom right of the map reads <strong>CONNECTED</strong> and shows your callsign and position. Other users appear on the map.</p>\n<p>The first icon in the row at the top, two people, opens <strong>Contacts</strong>: the users who are online.</p>",
+          "html": "<p>The box at the bottom right of the map reads <strong>CONNECTED</strong> and shows your callsign and position. Other users appear on the map.</p>\n<p>The first icon in the row at the top, two people, opens <strong>Contacts</strong>. It lists the users who are online.</p>",
           "images": [
             {
               "src": "/content/images/en/attachments/421b4352c3021936.webp",

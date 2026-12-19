@@ -12,7 +12,7 @@
     "Lataa ja asenna TAKX Windowsiin"
   ],
   "createdAt": "2026-12-19T04:00:40.480Z",
-  "updatedAt": "2026-12-19T17:17:47.218Z",
+  "updatedAt": "2026-12-19T17:39:38.414Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc",
@@ -43,13 +43,13 @@
         {
           "title": "Suorita asennusohjelma",
           "layout": "text",
-          "html": "<p>Kaksoisnapsauta lataamaasi asennusohjelmaa. Tarvitset tietokoneeseen järjestelmänvalvojan oikeudet.</p>\n<p>Windows voi varoittaa tiedostosta tai kysyä, saako asennusohjelma tehdä muutoksia laitteeseesi. Jatka vain, jos julkaisijaksi näytetään <strong>PLANNED SYSTEMS INTERNATIONAL, INC.</strong> Jos Microsoft Defender SmartScreen varoittaa, näet julkaisijan valitsemalla <strong>Lisätietoja</strong>; valitse sitten <strong>Suorita silti</strong>. Jos julkaisija on jokin muu tai tuntematon, älä suorita tiedostoa vaan ilmoita ylläpitäjälle.</p>",
+          "html": "<p>Kaksoisnapsauta lataamaasi asennusohjelmaa. Tarvitset tietokoneeseen järjestelmänvalvojan oikeudet.</p>\n<p>Windows voi varoittaa tiedostosta tai kysyä, saako asennusohjelma tehdä muutoksia laitteeseesi. Jatka vain, jos julkaisijaksi näytetään <strong>PLANNED SYSTEMS INTERNATIONAL, INC.</strong> Jos Microsoft Defender SmartScreen varoittaa, näet julkaisijan valitsemalla <strong>Lisätietoja</strong>. Valitse sitten <strong>Suorita silti</strong>. Jos julkaisija on jokin muu tai tuntematon, älä suorita tiedostoa vaan ilmoita ylläpitäjälle.</p>",
           "images": []
         },
         {
           "title": "Viimeistele asennus",
           "layout": "text",
-          "html": "<p>Asennusohjelma kysyy, kuinka tehokas tietokoneen grafiikka on: valitse useimmille kannettaville <strong>SMALL</strong> ja pöytäkoneille <strong>MEDIUM</strong>. Pidä muut oletusvalinnat. Asennusohjelma voi asentaa myös Microsoft Visual C++ Redistributablen ja pyytää sinua hyväksymään sen lisenssin.</p>\n<p>Kun Windows kysyy, saako TAKX käyttää verkkoja, salli se. Muuten TAKX ei saa yhteyttä palvelimeen.</p>",
+          "html": "<p>Asennusohjelma kysyy, kuinka tehokas tietokoneen grafiikka on. Valitse useimmille kannettaville <strong>SMALL</strong> ja pöytäkoneille <strong>MEDIUM</strong>. Pidä muut oletusvalinnat. Asennusohjelma voi asentaa myös Microsoft Visual C++ Redistributablen ja pyytää sinua hyväksymään sen lisenssin.</p>\n<p>Kun Windows kysyy, saako TAKX käyttää verkkoja, salli se. Muuten TAKX ei saa yhteyttä palvelimeen.</p>",
           "images": []
         }
       ]

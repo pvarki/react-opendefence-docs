@@ -12,7 +12,7 @@
     "Ladda ner och installera TAKX på Windows"
   ],
   "createdAt": "2026-12-19T04:00:41.082Z",
-  "updatedAt": "2026-12-19T17:17:47.818Z",
+  "updatedAt": "2026-12-19T17:39:46.330Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc",
@@ -43,13 +43,13 @@
         {
           "title": "Kör installationsprogrammet",
           "layout": "text",
-          "html": "<p>Dubbelklicka på installationsprogrammet du laddade ner. Du behöver administratörsrättigheter på datorn.</p>\n<p>Windows kan varna för filen eller fråga om installationsprogrammet får göra ändringar på din enhet. Fortsätt bara om utgivaren som visas är <strong>PLANNED SYSTEMS INTERNATIONAL, INC.</strong> Om Microsoft Defender SmartScreen varnar ser du utgivaren när du väljer <strong>Mer information</strong>; välj sedan <strong>Kör ändå</strong>. Om utgivaren är en annan eller okänd ska du inte köra filen utan meddela administratören.</p>",
+          "html": "<p>Dubbelklicka på installationsprogrammet du laddade ner. Du behöver administratörsrättigheter på datorn.</p>\n<p>Windows kan varna för filen eller fråga om installationsprogrammet får göra ändringar på din enhet. Fortsätt bara om utgivaren som visas är <strong>PLANNED SYSTEMS INTERNATIONAL, INC.</strong> Om Microsoft Defender SmartScreen varnar ser du utgivaren när du väljer <strong>Mer information</strong>. Välj sedan <strong>Kör ändå</strong>. Om utgivaren är en annan eller okänd ska du inte köra filen utan meddela administratören.</p>",
           "images": []
         },
         {
           "title": "Slutför installationen",
           "layout": "text",
-          "html": "<p>Installationsprogrammet frågar hur kraftfull datorns grafik är: välj <strong>SMALL</strong> för de flesta bärbara datorer och <strong>MEDIUM</strong> för stationära. Behåll övriga standardval. Installationsprogrammet kan också installera Microsoft Visual C++ Redistributable och be dig godkänna dess licens.</p>\n<p>När Windows frågar om TAKX får använda nätverk tillåter du det. Annars når TAKX inte servern.</p>",
+          "html": "<p>Installationsprogrammet frågar hur kraftfull datorns grafik är. Välj <strong>SMALL</strong> för de flesta bärbara datorer och <strong>MEDIUM</strong> för stationära. Behåll övriga standardval. Installationsprogrammet kan också installera Microsoft Visual C++ Redistributable och be dig godkänna dess licens.</p>\n<p>När Windows frågar om TAKX får använda nätverk tillåter du det. Annars når TAKX inte servern.</p>",
           "images": []
         }
       ]
