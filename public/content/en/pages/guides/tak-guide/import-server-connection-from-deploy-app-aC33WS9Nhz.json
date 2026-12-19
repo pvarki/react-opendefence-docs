@@ -12,7 +12,7 @@
     "Import server connection from Deploy App"
   ],
   "createdAt": "2026-12-19T03:59:40.374Z",
-  "updatedAt": "2026-12-19T15:05:38.217Z",
+  "updatedAt": "2026-12-19T17:17:56.990Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz",
@@ -22,7 +22,7 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>Connect TAK Aware to the server with your client package from Deploy App. Tap <strong>Open in TAK Aware</strong>. You can also import the package from a file.</p>"
+      "html": "<p>Connect TAK Aware to the server with your client package from Deploy App. Tap <strong>Open your package in TAK Aware</strong>. You can also import the package from a file.</p>"
     },
     {
       "type": "slideset",
@@ -31,10 +31,10 @@
         {
           "title": "Open your package in TAK Aware",
           "layout": "image-bottom",
-          "html": "<p>Do this on your iPhone. On the <strong>TAK</strong> page of Deploy App, tap <strong>Open in TAK Aware</strong>.</p>\n<p>In the window that opens, tap <strong>Open TAK Aware</strong>. When Safari asks whether to open the page in TAK Aware, tap <strong>Open</strong>. If Safari names another app, such as iTAK, tap <strong>Cancel</strong> and import the package from a file instead.</p>",
+          "html": "<p>Do this on your iPhone. On the <strong>TAK</strong> page of Deploy App, tap <strong>Open your package in TAK Aware</strong>.</p>\n<p>In the window that opens, tap <strong>Open TAK Aware</strong>. When Safari asks whether to open the page in TAK Aware, tap <strong>Open</strong>. If Safari names another app, such as iTAK, tap <strong>Cancel</strong> and import the package from a file instead.</p>",
           "images": [
             {
-              "src": "/content/images/en/attachments/4c9d34469da6e941.webp",
+              "src": "/content/images/en/attachments/9f1c0d0e807683a9.webp",
               "width": 1600,
               "height": 900
             }
@@ -43,7 +43,7 @@
         {
           "title": "Tap OK on both messages",
           "layout": "image-bottom",
-          "html": "<p>TAK Aware imports your package and shows two messages. Tap <strong>OK</strong> on both. The first, <strong>Pref file imported with errors</strong>, is expected: TAK Aware skips the settings that only ATAK uses. The second reads <strong>Data package processed successfully!</strong></p>\n<p>The link works for 5 minutes. If it has stopped working, tap <strong>Open in TAK Aware</strong> again.</p>",
+          "html": "<p>TAK Aware imports your package and shows two messages. Tap <strong>OK</strong> on both. The first, <strong>Pref file imported with errors</strong>, is expected: TAK Aware skips the settings that only ATAK uses. The second reads <strong>Data package processed successfully!</strong></p>\n<p>The link works for 5 minutes. If it has stopped working, tap <strong>Open your package in TAK Aware</strong> again.</p>",
           "images": [
             {
               "src": "/content/images/en/attachments/7188657498fe0de5.webp",
@@ -55,7 +55,7 @@
         {
           "title": "If the link does not work: download the package",
           "layout": "image-bottom",
-          "html": "<p>On your iPhone, open the <strong>TAK</strong> page of Deploy App. Under <strong>Download the zip package:</strong>, tap the button whose name ends in <strong>_atak.zip</strong>. Do not use the <strong>_itak.zip</strong> package under <strong>Using iTAK?</strong>. It is made for iTAK only. Your package contains your own certificate, so do not share it.</p>\n<p>Safari saves the package in the <strong>Downloads</strong> folder of the Files app.</p>",
+          "html": "<p>On your iPhone, open the <strong>TAK</strong> page of Deploy App. Under <strong>Or import the package yourself</strong>, tap the button whose name ends in <strong>_atak.zip</strong>. Do not use the <strong>_itak.zip</strong> package under <strong>Using iTAK?</strong>. It is made for iTAK only. Your package contains your own certificate, so do not share it.</p>\n<p>Safari saves the package in the <strong>Downloads</strong> folder of the Files app.</p>",
           "images": [
             {
               "src": "/content/images/en/attachments/f973c8795b0d153f.webp",

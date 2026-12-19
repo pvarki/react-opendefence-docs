@@ -12,7 +12,7 @@
     "Ladda ner och installera WinTAK"
   ],
   "createdAt": "2026-06-18T19:32:28.113Z",
-  "updatedAt": "2026-12-19T15:07:31.643Z",
+  "updatedAt": "2026-12-19T17:17:52.055Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/download-install-wintak-qfu2aB0W9u",
@@ -22,7 +22,7 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>WinTAK använder samma klientpaket som ATAK och TAKX. Paketet laddar du ner från <strong>TAK</strong>-sidan i Deploy App. Själva WinTAK finns inte på den sidan: hämta det från den plats du har blivit anvisad.</p>\n<p>Du kan använda TAKX i stället, med samma klientpaket. Följ <a href=\"/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-windows-Pp9EVJ7j3W\">Ladda ner och installera TAKX på Windows</a>.</p>"
+      "html": "<p>WinTAK använder samma klientpaket som ATAK och TAKX. På <strong>TAK</strong>-sidan i Deploy App finns både WinTAK och ditt klientpaket.</p>\n<p>Du kan använda TAKX i stället, med samma klientpaket. Följ <a href=\"/sv/guides/tak-guide/ladda-ner-och-installera-takx-pa-windows-Pp9EVJ7j3W\">Ladda ner och installera TAKX på Windows</a>.</p>"
     },
     {
       "type": "slideset",
@@ -30,20 +30,26 @@
       "slides": [
         {
           "title": "Öppna Deploy Apps TAK-sida",
-          "layout": "text",
+          "layout": "image-bottom",
           "html": "<p>Öppna Deploy App på datorn och gå till <strong>TAK</strong>-sidan. Kontrollera att plattformen är <strong>TAKX / WinTAK (Windows)</strong>.</p>",
-          "images": []
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7e01444f6fac9c40.webp",
+              "width": 1760,
+              "height": 895
+            }
+          ]
         },
         {
           "title": "Ladda ner WinTAK",
           "layout": "text",
-          "html": "<p>Ladda ner WinTAK från <strong>Försvarsmaktens anvisade plats</strong>. Länken finns i Deploy Apps WinTAK-instruktioner: klicka på <strong>Öppna WinTAK-instruktioner</strong> under <strong>Föredrar du WinTAK?</strong> på <strong>TAK</strong>-sidan.</p>\n<p>Viktigt: ladda endast ner Windows-applikationer från den anvisade platsen.</p>",
+          "html": "<p>Klicka under <strong>Installera TAKX eller WinTAK</strong> på <strong>Ladda ner WinTAK</strong>. Filen kommer från Försvarsmaktens anvisade plats.</p>\n<p>Viktigt: ladda endast ner Windows-applikationer från den anvisade platsen.</p>",
           "images": []
         },
         {
           "title": "Ladda ner ditt Client Package",
           "layout": "text",
-          "html": "<p>Klicka under <strong>Ladda ner ditt klientpaket:</strong> på knappen vars namn slutar på <strong>_atak.zip</strong> och spara filen. Du importerar den till WinTAK efter installationen. Paketet innehåller ditt eget certifikat, så dela det inte med någon.</p>",
+          "html": "<p>Klicka under <strong>Ladda ner ditt klientpaket och importera det i appen</strong> på knappen vars namn slutar på <strong>_atak.zip</strong> och spara filen. Du importerar den till WinTAK efter installationen. Paketet innehåller ditt eget certifikat, så dela det inte med någon.</p>",
           "images": []
         },
         {

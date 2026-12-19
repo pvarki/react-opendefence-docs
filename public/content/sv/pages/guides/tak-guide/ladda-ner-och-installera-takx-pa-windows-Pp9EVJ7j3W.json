@@ -12,7 +12,7 @@
     "Ladda ner och installera TAKX på Windows"
   ],
   "createdAt": "2026-12-19T04:00:41.082Z",
-  "updatedAt": "2026-12-19T15:07:01.524Z",
+  "updatedAt": "2026-12-19T17:17:47.818Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc",
@@ -22,7 +22,7 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>TAKX är en TAK-app för Windowsdatorer. Den använder samma klientpaket som ATAK. På <strong>TAK</strong>-sidan i Deploy App finns installationsprogrammet för TAKX och ditt klientpaket.</p>\n<p>Du kan använda WinTAK i stället, med samma klientpaket. Själva WinTAK finns inte i Deploy App: hämta det från den plats du har blivit anvisad. Följ sedan WinTAK-guiden från dess första sida, <a href=\"/sv/guides/tak-guide/stall-in-sprak-och-lokalisering-for-wintak-20Oabj2Esq\">Ställ in språk och lokalisering för WinTAK</a>.</p>"
+      "html": "<p>TAKX är en TAK-app för Windowsdatorer. Den använder samma klientpaket som ATAK. På <strong>TAK</strong>-sidan i Deploy App finns installationsprogrammet för TAKX och ditt klientpaket.</p>\n<p>Du kan använda WinTAK i stället, med samma klientpaket. Den laddar du ner från samma sida, bredvid TAKX. Följ sedan WinTAK-guiden från dess första sida, <a href=\"/sv/guides/tak-guide/stall-in-sprak-och-lokalisering-for-wintak-20Oabj2Esq\">Ställ in språk och lokalisering för WinTAK</a>.</p>"
     },
     {
       "type": "slideset",
@@ -34,9 +34,9 @@
           "html": "<p>Öppna Deploy App på datorn och gå till <strong>TAK</strong>-sidan. Kontrollera att plattformen är <strong>TAKX / WinTAK (Windows)</strong> och klicka på <strong>Ladda ner TAKX 5.9.0</strong>. Under knappen ser du filens storlek och dess SHA-256-kontrollsumma. Om sidan säger att installationsprogrammet för TAKX inte finns på den här servern ber du administratören om det.</p>\n<p>Installationsprogrammet innehåller den Java som TAKX behöver, så du behöver inte installera Java själv.</p>",
           "images": [
             {
-              "src": "/content/images/sv/attachments/1f58387136e7b1d2.webp",
+              "src": "/content/images/sv/attachments/609446f9d642d3d8.webp",
               "width": 1760,
-              "height": 990
+              "height": 1212
             }
           ]
         },

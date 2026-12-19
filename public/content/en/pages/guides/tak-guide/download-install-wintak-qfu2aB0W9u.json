@@ -12,7 +12,7 @@
     "Download & install WinTAK"
   ],
   "createdAt": "2026-06-14T14:29:35.209Z",
-  "updatedAt": "2026-12-19T15:07:30.955Z",
+  "updatedAt": "2026-12-19T17:17:50.523Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/download-install-wintak-qfu2aB0W9u",
@@ -22,7 +22,7 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>WinTAK uses the same client package as ATAK and TAKX. You download the package from the <strong>TAK</strong> page of Deploy App. WinTAK itself is not on that page: get it from the location you have been told to use.</p>\n<p>You can use TAKX instead, with the same client package. Follow <a href=\"/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc\">Download &#x26; install TAKX on Windows</a>.</p>"
+      "html": "<p>WinTAK uses the same client package as ATAK and TAKX. The <strong>TAK</strong> page of Deploy App has both WinTAK and your client package.</p>\n<p>You can use TAKX instead, with the same client package. Follow <a href=\"/en/guides/tak-guide/download-install-takx-on-windows-tlZlkjaMjc\">Download &#x26; install TAKX on Windows</a>.</p>"
     },
     {
       "type": "slideset",
@@ -30,20 +30,26 @@
       "slides": [
         {
           "title": "Open Deploy App's TAK page",
-          "layout": "text",
+          "layout": "image-bottom",
           "html": "<p>Open Deploy App on your computer and go to the <strong>TAK</strong> page. Check that the platform is <strong>TAKX / WinTAK (Windows)</strong>.</p>",
-          "images": []
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7e01444f6fac9c40.webp",
+              "width": 1760,
+              "height": 895
+            }
+          ]
         },
         {
           "title": "Download WinTAK",
           "layout": "text",
-          "html": "<p>Download WinTAK from the <strong>Defence Forces' designated location</strong>. The link is in the WinTAK instructions of Deploy App: on the <strong>TAK</strong> page, under <strong>Prefer WinTAK?</strong>, click <strong>Open WinTAK instructions</strong>.</p>\n<p>Important: only download Windows applications from the instructed location.</p>",
+          "html": "<p>Under <strong>Install TAKX or WinTAK</strong>, click <strong>Download WinTAK</strong>. The file comes from the Defence Forces' designated location.</p>\n<p>Important: only download Windows applications from the instructed location.</p>",
           "images": []
         },
         {
           "title": "Download your Client Package",
           "layout": "text",
-          "html": "<p>Under <strong>Download your client package:</strong>, click the button whose name ends in <strong>_atak.zip</strong> and save the file. You import it into WinTAK after the installation. It contains your own certificate, so do not share it.</p>",
+          "html": "<p>Under <strong>Download your client package and import it in the app</strong>, click the button whose name ends in <strong>_atak.zip</strong> and save the file. You import it into WinTAK after the installation. It contains your own certificate, so do not share it.</p>",
           "images": []
         },
         {

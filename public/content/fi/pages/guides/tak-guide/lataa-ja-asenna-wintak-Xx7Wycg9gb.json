@@ -12,7 +12,7 @@
     "Lataa ja asenna WinTAK"
   ],
   "createdAt": "2026-06-18T19:32:27.789Z",
-  "updatedAt": "2026-12-19T15:07:31.304Z",
+  "updatedAt": "2026-12-19T17:17:51.031Z",
   "headings": [],
   "translations": {
     "en": "/en/guides/tak-guide/download-install-wintak-qfu2aB0W9u",
@@ -22,7 +22,7 @@
   "blocks": [
     {
       "type": "html",
-      "html": "<p>WinTAK käyttää samaa asiakaspakettia kuin ATAK ja TAKX. Paketti ladataan Deploy Appin <strong>TAK</strong>-sivulta. Itse WinTAKia sivulla ei ole: lataa se siitä paikasta, joka sinulle on ohjeistettu.</p>\n<p>Voit käyttää WinTAKin sijaan TAKX:ää samalla asiakaspaketilla. Seuraa ohjetta <a href=\"/fi/guides/tak-guide/lataa-ja-asenna-takx-windowsiin-HyNky1TE3d\">Lataa ja asenna TAKX Windowsiin</a>.</p>"
+      "html": "<p>WinTAK käyttää samaa asiakaspakettia kuin ATAK ja TAKX. Deploy Appin <strong>TAK</strong>-sivulta saat sekä WinTAKin että asiakaspakettisi.</p>\n<p>Voit käyttää WinTAKin sijaan TAKX:ää samalla asiakaspaketilla. Seuraa ohjetta <a href=\"/fi/guides/tak-guide/lataa-ja-asenna-takx-windowsiin-HyNky1TE3d\">Lataa ja asenna TAKX Windowsiin</a>.</p>"
     },
     {
       "type": "slideset",
@@ -30,20 +30,26 @@
       "slides": [
         {
           "title": "Avaa Deploy Appin TAK-sivu",
-          "layout": "text",
+          "layout": "image-bottom",
           "html": "<p>Avaa Deploy App tietokoneella ja siirry <strong>TAK</strong>-sivulle. Tarkista, että alustaksi on valittu <strong>TAKX / WinTAK (Windows)</strong>.</p>",
-          "images": []
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7e01444f6fac9c40.webp",
+              "width": 1760,
+              "height": 895
+            }
+          ]
         },
         {
           "title": "Lataa WinTAK",
           "layout": "text",
-          "html": "<p>Lataa WinTAK <strong>Puolustusvoimien osoittamasta sijainnista</strong>. Linkki on Deploy Appin WinTAK-ohjeissa: napsauta <strong>TAK</strong>-sivun kohdassa <strong>Käytätkö mieluummin WinTAKia?</strong> painiketta <strong>Avaa WinTAKin ohjeet</strong>.</p>\n<p>Tärkeää: lataa Windows-sovelluksia vain ohjeistetusta sijainnista.</p>",
+          "html": "<p>Napsauta kohdassa <strong>Asenna TAKX tai WinTAK</strong> painiketta <strong>Lataa WinTAK</strong>. Tiedosto tulee Puolustusvoimien osoittamasta sijainnista.</p>\n<p>Tärkeää: lataa Windows-sovelluksia vain ohjeistetusta sijainnista.</p>",
           "images": []
         },
         {
           "title": "Lataa henkilökohtainen Client Package",
           "layout": "text",
-          "html": "<p>Napsauta kohdassa <strong>Lataa asiakaspakettisi:</strong> painiketta, jonka nimen lopussa on <strong>_atak.zip</strong>, ja tallenna tiedosto. Tuot sen WinTAKiin asennuksen jälkeen. Paketissa on oma varmenteesi, joten älä jaa sitä muille.</p>",
+          "html": "<p>Napsauta kohdassa <strong>Lataa asiakaspakettisi ja tuo se sovellukseen</strong> painiketta, jonka nimen lopussa on <strong>_atak.zip</strong>, ja tallenna tiedosto. Tuot sen WinTAKiin asennuksen jälkeen. Paketissa on oma varmenteesi, joten älä jaa sitä muille.</p>",
           "images": []
         },
         {
