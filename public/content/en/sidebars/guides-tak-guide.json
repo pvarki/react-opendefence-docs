@@ -541,6 +541,86 @@
     },
     {
       "type": "toporg",
+      "id": "start-connect-umfLulZoxG",
+      "label": "START & CONNECT",
+      "clientId": "takx-windows-n67KwJkTPR",
+      "children": [
+        {
+          "type": "doc",
+          "id": "download-install-takx-on-windows-tlZlkjaMjc",
+          "label": "Download & install TAKX on Windows",
+          "slug": "download-install-takx-on-windows-tlZlkjaMjc"
+        },
+        {
+          "type": "doc",
+          "id": "set-your-callsign-and-location-hHoZPDO3VL",
+          "label": "Set your callsign and location",
+          "slug": "set-your-callsign-and-location-hHoZPDO3VL"
+        },
+        {
+          "type": "doc",
+          "id": "import-the-client-package-to-takx-2CEIEkixVP",
+          "label": "Import the client package to TAKX",
+          "slug": "import-the-client-package-to-takx-2CEIEkixVP"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "basic-features-lwirOVNPgc",
+      "label": "BASIC FEATURES",
+      "clientId": "takx-windows-n67KwJkTPR",
+      "children": [
+        {
+          "type": "doc",
+          "id": "data-sync-scx3c65kGw",
+          "label": "Data Sync",
+          "slug": "data-sync-scx3c65kGw"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "start-connect-yoId5acjrM",
+      "label": "START & CONNECT",
+      "clientId": "takx-linux-R1Z2kNt6d1",
+      "children": [
+        {
+          "type": "doc",
+          "id": "download-install-takx-on-linux-V3AfcnYzEc",
+          "label": "Download & install TAKX on Linux",
+          "slug": "download-install-takx-on-linux-V3AfcnYzEc"
+        },
+        {
+          "type": "doc",
+          "id": "set-your-callsign-and-location-oSx8cxh23i",
+          "label": "Set your callsign and location",
+          "slug": "set-your-callsign-and-location-oSx8cxh23i"
+        },
+        {
+          "type": "doc",
+          "id": "import-the-client-package-to-takx-H4dKsMRHpd",
+          "label": "Import the client package to TAKX",
+          "slug": "import-the-client-package-to-takx-H4dKsMRHpd"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "basic-features-tw7vrpBRZT",
+      "label": "BASIC FEATURES",
+      "clientId": "takx-linux-R1Z2kNt6d1",
+      "children": [
+        {
+          "type": "doc",
+          "id": "data-sync-iIdwmOctNs",
+          "label": "Data Sync",
+          "slug": "data-sync-iIdwmOctNs"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
       "id": "start-connect-c27Zc4YePw",
       "label": "START & CONNECT",
       "clientId": "wintak-w8mKUfaRBP",
@@ -788,7 +868,41 @@
       ]
     },
     {
-      "type": "group",
+      "type": "toporg",
+      "id": "start-connect-NewlgBkNmY",
+      "label": "START & CONNECT",
+      "clientId": "tak-aware-ocAXRZRCUm",
+      "children": [
+        {
+          "type": "doc",
+          "id": "download-tak-aware-z35WGL1MyP",
+          "label": "Download TAK Aware",
+          "slug": "download-tak-aware-z35WGL1MyP"
+        },
+        {
+          "type": "doc",
+          "id": "import-server-connection-from-deploy-app-aC33WS9Nhz",
+          "label": "Import server connection from Deploy App",
+          "slug": "import-server-connection-from-deploy-app-aC33WS9Nhz"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "basic-features-2afK496Jbl",
+      "label": "BASIC FEATURES",
+      "clientId": "tak-aware-ocAXRZRCUm",
+      "children": [
+        {
+          "type": "doc",
+          "id": "data-sync-eS3QwjaWoK",
+          "label": "Data Sync",
+          "slug": "data-sync-eS3QwjaWoK"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
       "id": "start-sLRG2uavSv",
       "label": "Start",
       "clientId": "itak-bwDYWvqdnY",
@@ -808,7 +922,7 @@
       ]
     },
     {
-      "type": "group",
+      "type": "toporg",
       "id": "basic-features-StHwTheTn5",
       "label": "Basic Features",
       "clientId": "itak-bwDYWvqdnY",

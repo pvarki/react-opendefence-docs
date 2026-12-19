@@ -541,6 +541,86 @@
     },
     {
       "type": "toporg",
+      "id": "aloita-ja-yhdista-ldw4SvEFKB",
+      "label": "ALOITA JA YHDISTÄ",
+      "clientId": "takx-windows-Fxv2SWVm83",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lataa-ja-asenna-takx-windowsiin-HyNky1TE3d",
+          "label": "Lataa ja asenna TAKX Windowsiin",
+          "slug": "lataa-ja-asenna-takx-windowsiin-HyNky1TE3d"
+        },
+        {
+          "type": "doc",
+          "id": "aseta-kutsutunnus-ja-sijainti-fejjrdhgMm",
+          "label": "Aseta kutsutunnus ja sijainti",
+          "slug": "aseta-kutsutunnus-ja-sijainti-fejjrdhgMm"
+        },
+        {
+          "type": "doc",
+          "id": "tuo-asiakaspaketti-takxaan-SeYZSslPyp",
+          "label": "Tuo asiakaspaketti TAKX:ään",
+          "slug": "tuo-asiakaspaketti-takxaan-SeYZSslPyp"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "perustoiminnot-jOMqbzpyNU",
+      "label": "PERUSTOIMINNOT",
+      "clientId": "takx-windows-Fxv2SWVm83",
+      "children": [
+        {
+          "type": "doc",
+          "id": "data-sync-4pizux0PzX",
+          "label": "Data Sync",
+          "slug": "data-sync-4pizux0PzX"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "aloita-ja-yhdista-3dU5agBJ8s",
+      "label": "ALOITA JA YHDISTÄ",
+      "clientId": "takx-linux-brtXgZFK8X",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lataa-ja-asenna-takx-linuxiin-zjgcPPB47B",
+          "label": "Lataa ja asenna TAKX Linuxiin",
+          "slug": "lataa-ja-asenna-takx-linuxiin-zjgcPPB47B"
+        },
+        {
+          "type": "doc",
+          "id": "aseta-kutsutunnus-ja-sijainti-4l52ekdlID",
+          "label": "Aseta kutsutunnus ja sijainti",
+          "slug": "aseta-kutsutunnus-ja-sijainti-4l52ekdlID"
+        },
+        {
+          "type": "doc",
+          "id": "tuo-asiakaspaketti-takxaan-RZ4KlPhbWN",
+          "label": "Tuo asiakaspaketti TAKX:ään",
+          "slug": "tuo-asiakaspaketti-takxaan-RZ4KlPhbWN"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "perustoiminnot-zrIW81TleZ",
+      "label": "PERUSTOIMINNOT",
+      "clientId": "takx-linux-brtXgZFK8X",
+      "children": [
+        {
+          "type": "doc",
+          "id": "data-sync-88bHlIDPN4",
+          "label": "Data Sync",
+          "slug": "data-sync-88bHlIDPN4"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
       "id": "aloita-ja-yhdista-ChEG1h3e8E",
       "label": "ALOITA JA YHDISTÄ",
       "clientId": "wintak-gOdRRMN4lI",
@@ -788,7 +868,41 @@
       ]
     },
     {
-      "type": "group",
+      "type": "toporg",
+      "id": "aloita-ja-yhdista-zHwMJhevDo",
+      "label": "ALOITA JA YHDISTÄ",
+      "clientId": "tak-aware-JhXScsdDUR",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lataa-tak-aware-dKOsaDtptv",
+          "label": "Lataa TAK Aware",
+          "slug": "lataa-tak-aware-dKOsaDtptv"
+        },
+        {
+          "type": "doc",
+          "id": "tuo-palvelinyhteys-deploy-appista-jmjrRejJVF",
+          "label": "Tuo palvelinyhteys Deploy Appista",
+          "slug": "tuo-palvelinyhteys-deploy-appista-jmjrRejJVF"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "perustoiminnot-XBo75xxKRy",
+      "label": "PERUSTOIMINNOT",
+      "clientId": "tak-aware-JhXScsdDUR",
+      "children": [
+        {
+          "type": "doc",
+          "id": "data-sync-DsF7ALbI9B",
+          "label": "Data Sync",
+          "slug": "data-sync-DsF7ALbI9B"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
       "id": "aloitus-r6ZvF4Ztdj",
       "label": "Aloitus",
       "clientId": "itak-pzOFxqFSem",
@@ -808,7 +922,7 @@
       ]
     },
     {
-      "type": "group",
+      "type": "toporg",
       "id": "perustoiminnot-AR7DoihPBU",
       "label": "Perustoiminnot",
       "clientId": "itak-pzOFxqFSem",
