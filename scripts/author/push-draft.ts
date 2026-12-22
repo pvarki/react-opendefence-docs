@@ -6,7 +6,7 @@
  * the right platform organizer. The existing `pnpm sync` then pulls it into the
  * app — this script only writes to Outline.
  *
- *   pnpm author:push <draftDir> [--chapter "Title"] [--append] [--publish] [--dry-run]
+ *   pnpm author:push <draftDir> [--locale en|fi|sv] [--chapter "Title"] [--append] [--publish] [--dry-run]
  *
  * --append adds the draft's `## ` slides to an existing same-titled page instead
  * of replacing its body — used to augment a chapter while keeping its current
@@ -34,7 +34,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { isAbsolute, join, resolve, sep } from "node:path";
 
 import { createOutlineClient } from "../lib/outline-api";
-import { getPlatform, getProduct } from "./products";
+import { findLocaleRoot, getPlatform, getProduct } from "./products";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -48,13 +48,22 @@ const append = args.includes("--append");
 const chapterIdx = args.indexOf("--chapter");
 const chapter = chapterIdx >= 0 ? args[chapterIdx + 1] : undefined;
 const chapterValueIdx = chapterIdx >= 0 ? chapterIdx + 1 : -1;
+const localeIdx = args.indexOf("--locale");
+const locale = localeIdx >= 0 ? args[localeIdx + 1]?.toLowerCase() : "en";
+if (!locale || !["en", "fi", "sv"].includes(locale)) {
+  console.error("--locale must be en, fi, or sv");
+  process.exit(1);
+}
 const draftArg = args.find(
-  (a, i) => !a.startsWith("--") && i !== chapterValueIdx,
+  (a, i) =>
+    !a.startsWith("--") &&
+    i !== chapterValueIdx &&
+    (localeIdx < 0 || i !== localeIdx + 1),
 );
 
 if (!draftArg) {
   console.error(
-    'Usage: pnpm author:push <draftDir> [--chapter "Title"] [--append] [--publish] [--dry-run]',
+    'Usage: pnpm author:push <draftDir> [--locale en|fi|sv] [--chapter "Title"] [--append] [--publish] [--dry-run]',
   );
   process.exit(1);
 }
@@ -71,10 +80,21 @@ if (dIdx < 0 || segments.length < dIdx + 4) {
   process.exit(1);
 }
 const [productKey, platformKey] = segments.slice(dIdx + 1, dIdx + 4);
+if (locale !== "en" && platformKey !== "_") {
+  console.error(
+    "--locale fi|sv currently supports platform-agnostic books only",
+  );
+  process.exit(1);
+}
 
-const guidePath = join(draftDir, "guide.md");
+const guidePath = join(
+  draftDir,
+  locale === "en" ? "guide.md" : `guide.${locale}.md`,
+);
 if (!existsSync(guidePath)) {
-  console.error(`No guide.md in ${draftDir}`);
+  console.error(
+    `No ${locale === "en" ? "guide.md" : `guide.${locale}.md`} in ${draftDir}`,
+  );
   process.exit(1);
 }
 
@@ -112,19 +132,17 @@ const client = createOutlineClient();
 
 async function resolveParentId(): Promise<string> {
   if (platformKey === "_") {
-    // Platform-agnostic: hang off the En locale root.
+    // Platform-agnostic: hang off the selected locale root.
     const tops = await client.getCollectionDocuments(product.collectionId);
-    const en =
-      tops.find((d) => /^en$/i.test(d.title.trim())) ??
-      (tops.length === 1 ? tops[0] : undefined);
-    if (!en) {
+    const root = findLocaleRoot(tops, localeIdx < 0 ? undefined : locale);
+    if (!root) {
       throw new Error(
-        `Could not find an "en" locale root in collection ${product.collectionId}. Top-level docs: ${tops
+        `Could not find a "${locale}" locale root in collection ${product.collectionId}. Top-level docs: ${tops
           .map((d) => d.title)
           .join(", ")}`,
       );
     }
-    return en.id;
+    return root.id;
   }
   return getPlatform(product, platformKey).organizerId;
 }
@@ -145,6 +163,7 @@ async function main() {
   console.log(`Draft:    ${draftArg}`);
   console.log(`Product:  ${product.key} (${product.collectionId})`);
   console.log(`Platform: ${platformKey}`);
+  console.log(`Locale:   ${locale}`);
   console.log(`Title:    ${title}`);
   if (chapter) console.log(`Chapter:  ${chapter}`);
   console.log(

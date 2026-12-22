@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "label": "BattleLog Guide",
+  "slug": "guides/battlelog-guide",
+  "items": [
+    {
+      "type": "toporg",
+      "id": "yhdista-palvelimeen-8c8WlP4vM4",
+      "label": "Yhdistä palvelimeen",
+      "children": [
+        {
+          "type": "doc",
+          "id": "avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+          "label": "Avaa BattleLog",
+          "slug": "avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
+          "label": "Avaa BattleLog",
+          "slug": "avaa-battlelog-mobiili-tagios-tagandroid-bi7gKYFFET",
+          "platforms": [
+            "ios",
+            "android"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "perustoiminnot-FCkofKsEEP",
+      "label": "Perustoiminnot",
+      "children": [
+        {
+          "type": "doc",
+          "id": "kirjaa-raportti-08ydCTw2wr",
+          "label": "Kirjaa raportti",
+          "slug": "kirjaa-raportti-08ydCTw2wr"
+        },
+        {
+          "type": "doc",
+          "id": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz",
+          "label": "Etsi tapahtuma ja tarkista sen historia",
+          "slug": "etsi-tapahtuma-ja-tarkista-sen-historia-ev3kq3kVpz"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "kaytto-yksikossa-nwXrhC6leC",
+      "label": "Käyttö yksikössä",
+      "children": [
+        {
+          "type": "doc",
+          "id": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG",
+          "label": "Luo näkymä ja lisää tapahtumasyöte",
+          "slug": "luo-nakyma-ja-lisaa-tapahtumasyote-7aO86iQbuG"
+        }
+      ]
+    }
+  ]
+}

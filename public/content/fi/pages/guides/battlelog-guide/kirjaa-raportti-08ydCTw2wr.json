@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "d33011e9-d0f1-4f52-aede-fe9da68ae65b",
+  "slug": "kirjaa-raportti-08ydCTw2wr",
+  "collection": "guides/battlelog-guide",
+  "locale": "fi",
+  "title": "Kirjaa raportti",
+  "breadcrumb": [
+    "Perustoiminnot",
+    "Kirjaa raportti"
+  ],
+  "createdAt": "2026-12-05T23:23:23.708Z",
+  "updatedAt": "2026-12-05T23:24:20.235Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/submit-a-report-CM7hQDg65b",
+    "fi": "/fi/guides/battlelog-guide/kirjaa-raportti-08ydCTw2wr",
+    "sv": "/sv/guides/battlelog-guide/registrera-en-rapport-kz0BEC67HY"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Avaa ryhmän näkymä, jossa on raporttilomake. Esimerkissä työpajan vastaanottaja pyytää lisää tuoleja ja tarkistaa, että pyyntö kirjautui yhteiseen lokiin.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Kuvaile tapahtuma",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita <strong>Header</strong>-kenttään (1) lyhyt otsikko, esimerkiksi <strong>Extra chairs requested</strong>. Täytä aika ja paikka, jos kentät ovat lomakkeessa. Kirjoita <strong>Tags</strong>-kenttään (2) <strong>workshop</strong> ja vahvista tunniste painamalla <strong>Enter</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7d4f413ab92d2226.webp",
+              "width": 657,
+              "height": 756
+            }
+          ]
+        },
+        {
+          "title": "Lähetä raportti",
+          "layout": "image-bottom",
+          "html": "<p>Valitse <strong>Submit</strong> ja odota kuittausta <strong>Sent ✓</strong>. Esimerkissä uusi otsikko näkyy <strong>Workshop reports</strong> -syötteessä. Jos omassa syötteessäsi on eri rajaukset, voit tarkistaa kirjauksen suoraan <strong>Event Explorer</strong> -haussa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/3524d5a3802ed4e4.webp",
+              "width": 960,
+              "height": 150
+            }
+          ]
+        },
+        {
+          "title": "Tarkista tallennettu kirjaus",
+          "layout": "image-bottom",
+          "html": "<p>Avaa <strong>Event Explorer</strong>, kirjoita <strong>Header contains…</strong> -kenttään <strong>Extra chairs</strong> ja valitse oikea otsikko. Vertaa tapahtumahetkeä <strong>Event time</strong> (1) ja kirjausaikaa <strong>Logged</strong> (2). Tarkista, että paikkana on <strong>Main hall</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/71abf42626358f34.webp",
+              "width": 675,
+              "height": 422
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

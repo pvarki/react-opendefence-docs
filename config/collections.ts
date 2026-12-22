@@ -56,6 +56,13 @@ export const GUIDE_COLLECTIONS: CollectionConfig[] = [
     description: "Learn how to use Matrix for secure messaging with Deploy App",
   },
   {
+    collectionId: "8761c4e5-e7a0-4373-bb33-ba1fce01d47c",
+    label: "BattleLog Guide",
+    slug: "guides/battlelog-guide",
+    section: "guides",
+    description: "Learn how to track events and use shared views in BattleLog",
+  },
+  {
     collectionId: "1fa15405-4e21-4d83-be45-f0d263e2c790",
     label: "CryptPad Guide",
     slug: "guides/cryptpad-guide",

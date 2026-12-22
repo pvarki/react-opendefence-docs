@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "0996cfd2-e67f-4dcf-a856-d7da5d6de6b2",
+  "slug": "avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+  "collection": "guides/battlelog-guide",
+  "locale": "fi",
+  "title": "Avaa BattleLog (työpöytä)",
+  "breadcrumb": [
+    "Yhdistä palvelimeen",
+    "Avaa BattleLog (työpöytä)"
+  ],
+  "createdAt": "2026-12-05T18:58:49.746Z",
+  "updatedAt": "2026-12-05T21:46:45.441Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Aloita Deploy Appista tietokoneella, johon olet asentanut käyttäjävarmenteesi. BattleLogin näkymä koostuu pienoisohjelmista eli widgeteistä. Esimerkin <strong>Open day handover</strong> on yhteinen näkymä, joka näyttää vastaanottopisteen tilannepäivitykset.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa BattleLogin ohjeet",
+          "layout": "image-bottom",
+          "html": "<p>Valitse Deploy Appin etusivulta BattleLog-kortin <strong>Käynnistä</strong>. Ohjeet avautuvat Deploy Appissa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f41cd7e633afe6ef.webp",
+              "width": 522,
+              "height": 468
+            }
+          ]
+        },
+        {
+          "title": "Avaa tapahtumaloki",
+          "layout": "image-bottom",
+          "html": "<p>Valitse <strong>Avaa BattleLog</strong>. Jos aloitusopas avautuu ensimmäisellä käyttökerralla, voit avata BattleLogin myös oppaan samannimisestä painikkeesta. Tapahtumaloki avautuu uuteen välilehteen. Jos selain pyytää varmennetta, valitse tämän ympäristön käyttäjävarmenteesi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/8be3408260302661.webp",
+              "width": 888,
+              "height": 396
+            }
+          ]
+        },
+        {
+          "title": "Etsi ryhmäsi näkymä",
+          "layout": "image-bottom",
+          "html": "<p>Valitse vasemmasta paneelista <strong>All</strong>. Kirjoita <strong>Search</strong>-kenttään osa näkymän nimestä (1) ja valitse hakutuloksista haluamasi näkymä (2). Jos ryhmällä ei vielä ole näkymiä, seuraa ohjetta <em>Luo näkymä ja lisää tapahtumasyöte</em>.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/66270379de2fbe98.webp",
+              "width": 390,
+              "height": 203
+            }
+          ]
+        },
+        {
+          "title": "Lue tapahtumasyötettä",
+          "layout": "image-bottom",
+          "html": "<p><strong>Welcome desk updates</strong> näyttää kunkin syötteeseen kuuluvan tapahtuman ajan, otsikon ja tyypin. Avaa syöte koko näyttöön valitsemalla oikean yläkulman nelikulmainen kuvake. Muissa näkymissä voi olla erilaisia widgetejä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/c083e235dfab09ed.webp",
+              "width": 1127,
+              "height": 317
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

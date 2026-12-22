@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "aa1d0c5f-148e-45bc-8c5e-b22e38a30d53",
+  "slug": "oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK",
+  "collection": "guides/battlelog-guide",
+  "locale": "sv",
+  "title": "Öppna BattleLog (skrivbord)",
+  "breadcrumb": [
+    "Anslut till servern",
+    "Öppna BattleLog (skrivbord)"
+  ],
+  "createdAt": "2026-12-05T18:59:33.544Z",
+  "updatedAt": "2026-12-05T21:46:46.283Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/battlelog-guide/open-battlelog-desktop-tagwindows-tagmacos-taglinux-gfu9EcoiEY",
+    "fi": "/fi/guides/battlelog-guide/avaa-battlelog-tyopoyta-tagwindows-tagmacos-taglinux-eDFRROakm7",
+    "sv": "/sv/guides/battlelog-guide/oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Börja i Deploy App på en dator där ditt klientcertifikat är installerat. En vy i BattleLog är en översikt som består av widgetar. I exemplet visar den gemensamma vyn <strong>Open day handover</strong> uppdateringar från en reception.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Öppna instruktionerna för BattleLog",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>Starta</strong> på BattleLog-kortet på startsidan i Deploy App. Instruktionerna öppnas i Deploy App.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/aa7d3b8544a3c5d5.webp",
+              "width": 522,
+              "height": 434
+            }
+          ]
+        },
+        {
+          "title": "Öppna händelseloggen",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>Öppna BattleLog</strong>. Om kom igång-guiden visas vid ditt första besök kan du använda samma knapp där. Händelseloggen öppnas i en ny flik. Om webbläsaren frågar efter ett certifikat väljer du det som hör till ditt konto i den här miljön.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/feba5052223d48a9.webp",
+              "width": 888,
+              "height": 396
+            }
+          ]
+        },
+        {
+          "title": "Hitta gruppens vy",
+          "layout": "image-bottom",
+          "html": "<p>Välj <strong>All</strong> i den vänstra panelen. Skriv en del av vyns namn i <strong>Search</strong> (1) och välj rätt namn i sökresultatet (2). Om gruppen ännu saknar vyer kan du följa <em>Skapa en vy med ett händelseflöde</em>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/66270379de2fbe98.webp",
+              "width": 390,
+              "height": 203
+            }
+          ]
+        },
+        {
+          "title": "Läs händelseflödet",
+          "layout": "image-bottom",
+          "html": "<p>Widgeten <strong>Welcome desk updates</strong> visar tid, rubrik och typ för varje händelse som matchar flödet. Välj ikonen med fyra hörn för att öppna flödet i helskärm. Andra vyer kan innehålla andra widgetar.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/c083e235dfab09ed.webp",
+              "width": 1127,
+              "height": 317
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

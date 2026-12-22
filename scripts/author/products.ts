@@ -19,9 +19,23 @@ const takCollectionId = GUIDE_COLLECTIONS.find(
 const matrixCollectionId = GUIDE_COLLECTIONS.find(
   (c) => c.slug === "guides/matrix-guide",
 )!.collectionId;
+const battlelogCollectionId = GUIDE_COLLECTIONS.find(
+  (c) => c.slug === "guides/battlelog-guide",
+)!.collectionId;
 const cryptpadCollectionId = GUIDE_COLLECTIONS.find(
   (c) => c.slug === "guides/cryptpad-guide",
 )!.collectionId;
+
+export function findLocaleRoot(
+  roots: { id: string; title: string }[],
+  locale?: string,
+) {
+  return (
+    roots.find(
+      (root) => root.title.trim().toLowerCase() === (locale ?? "en"),
+    ) ?? (locale === undefined && roots.length === 1 ? roots[0] : undefined)
+  );
+}
 
 export interface PlatformTarget {
   /** Platform/client key used on the CLI (e.g. "android", "atak"). */
@@ -115,6 +129,12 @@ export const PRODUCTS: Record<string, ProductTarget> = {
     label: "Matrix Guide",
     collectionId: matrixCollectionId,
     // Platform-agnostic: pages hang off the En locale root.
+    platforms: [],
+  },
+  battlelog: {
+    key: "battlelog",
+    label: "BattleLog Guide",
+    collectionId: battlelogCollectionId,
     platforms: [],
   },
   cryptpad: {

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "label": "BattleLog Guide",
+  "slug": "guides/battlelog-guide",
+  "items": [
+    {
+      "type": "toporg",
+      "id": "anslut-till-servern-o4azrjasoO",
+      "label": "Anslut till servern",
+      "children": [
+        {
+          "type": "doc",
+          "id": "oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK",
+          "label": "Öppna BattleLog",
+          "slug": "oppna-battlelog-skrivbord-tagwindows-tagmacos-taglinux-zvGgTUxXIK",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0",
+          "label": "Öppna BattleLog",
+          "slug": "oppna-battlelog-mobil-tagios-tagandroid-Op42581YC0",
+          "platforms": [
+            "ios",
+            "android"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "grundfunktioner-mSsIgltM5A",
+      "label": "Grundfunktioner",
+      "children": [
+        {
+          "type": "doc",
+          "id": "registrera-en-rapport-kz0BEC67HY",
+          "label": "Registrera en rapport",
+          "slug": "registrera-en-rapport-kz0BEC67HY"
+        },
+        {
+          "type": "doc",
+          "id": "hitta-en-handelse-och-las-dess-historik-fJI935axXs",
+          "label": "Hitta en händelse och läs dess historik",
+          "slug": "hitta-en-handelse-och-las-dess-historik-fJI935axXs"
+        }
+      ]
+    },
+    {
+      "type": "toporg",
+      "id": "anvandning-i-enheten-oFJ3bz6ACF",
+      "label": "Användning i enheten",
+      "children": [
+        {
+          "type": "doc",
+          "id": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM",
+          "label": "Skapa en vy med ett händelseflöde",
+          "slug": "skapa-en-vy-med-ett-handelseflode-LYrxT8ffVM"
+        }
+      ]
+    }
+  ]
+}
