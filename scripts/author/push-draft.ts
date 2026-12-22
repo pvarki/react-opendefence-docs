@@ -34,7 +34,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { isAbsolute, join, resolve, sep } from "node:path";
 
 import { createOutlineClient } from "../lib/outline-api";
-import { getPlatform, getProduct } from "./products";
+import { findLocaleRoot, getPlatform, getProduct } from "./products";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -134,9 +134,7 @@ async function resolveParentId(): Promise<string> {
   if (platformKey === "_") {
     // Platform-agnostic: hang off the selected locale root.
     const tops = await client.getCollectionDocuments(product.collectionId);
-    const root =
-      tops.find((d) => d.title.trim().toLowerCase() === locale) ??
-      (tops.length === 1 ? tops[0] : undefined);
+    const root = findLocaleRoot(tops, localeIdx < 0 ? undefined : locale);
     if (!root) {
       throw new Error(
         `Could not find a "${locale}" locale root in collection ${product.collectionId}. Top-level docs: ${tops

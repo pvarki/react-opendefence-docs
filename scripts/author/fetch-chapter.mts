@@ -16,7 +16,7 @@
 import "dotenv/config";
 
 import { createOutlineClient } from "../lib/outline-api";
-import { getPlatform, getProduct } from "./products";
+import { findLocaleRoot, getPlatform, getProduct } from "./products";
 
 const argv = process.argv.slice(2);
 const canonical = argv.includes("--canonical");
@@ -109,9 +109,7 @@ async function main() {
   let parentId: string;
   if (platformKey === "_") {
     const tops = await client.getCollectionDocuments(product.collectionId);
-    const en =
-      tops.find((d) => /^en$/i.test(d.title.trim())) ??
-      (tops.length === 1 ? tops[0] : undefined);
+    const en = findLocaleRoot(tops);
     if (!en) throw new Error("No en locale root found");
     parentId = en.id;
   } else {

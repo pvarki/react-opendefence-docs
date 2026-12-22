@@ -26,6 +26,17 @@ const cryptpadCollectionId = GUIDE_COLLECTIONS.find(
   (c) => c.slug === "guides/cryptpad-guide",
 )!.collectionId;
 
+export function findLocaleRoot(
+  roots: { id: string; title: string }[],
+  locale?: string,
+) {
+  return (
+    roots.find(
+      (root) => root.title.trim().toLowerCase() === (locale ?? "en"),
+    ) ?? (locale === undefined && roots.length === 1 ? roots[0] : undefined)
+  );
+}
+
 export interface PlatformTarget {
   /** Platform/client key used on the CLI (e.g. "android", "atak"). */
   key: string;
