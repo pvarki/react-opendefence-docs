@@ -1,11 +1,62 @@
 {
-  "generatedAt": "2026-11-03T22:32:58.354Z",
+  "generatedAt": "2026-12-26T22:31:36.590Z",
   "components": [
     {
       "id": "opendefence-platform",
       "name": "OpenDefence Platform (K8s)",
       "repo": "pvarki/opendefence-platform",
-      "releases": []
+      "releases": [
+        {
+          "file": "v2026.12.11.json",
+          "tag": "v2026.12.11",
+          "publishedAt": "2026-12-22T13:34:43Z"
+        },
+        {
+          "file": "v2026.12.9.json",
+          "tag": "v2026.12.9",
+          "publishedAt": "2026-12-21T19:03:45Z"
+        },
+        {
+          "file": "v2026.12.8.json",
+          "tag": "v2026.12.8",
+          "publishedAt": "2026-12-21T18:50:25Z"
+        },
+        {
+          "file": "v2026.12.7.json",
+          "tag": "v2026.12.7",
+          "publishedAt": "2026-12-21T12:52:15Z"
+        },
+        {
+          "file": "v2026.12.6.json",
+          "tag": "v2026.12.6",
+          "publishedAt": "2026-12-18T19:56:34Z"
+        },
+        {
+          "file": "v2026.12.5.json",
+          "tag": "v2026.12.5",
+          "publishedAt": "2026-12-11T18:43:48Z"
+        },
+        {
+          "file": "v2026.12.4.json",
+          "tag": "v2026.12.4",
+          "publishedAt": "2026-12-09T23:37:32Z"
+        },
+        {
+          "file": "v2026.09.7.json",
+          "tag": "v2026.09.7",
+          "publishedAt": "2026-09-22T15:55:52Z"
+        },
+        {
+          "file": "v2026.09.4.json",
+          "tag": "v2026.09.4",
+          "publishedAt": "2026-09-12T08:07:38Z"
+        },
+        {
+          "file": "v2026.08.7.json",
+          "tag": "v2026.08.7",
+          "publishedAt": "2026-08-23T11:22:07Z"
+        }
+      ]
     },
     {
       "id": "python-integration-template",
@@ -18,6 +69,41 @@
       "name": "TAK Integration",
       "repo": "pvarki/python-tak-rmapi",
       "releases": [
+        {
+          "file": "v1.23.0-261220.json",
+          "tag": "v1.23.0+261220",
+          "publishedAt": "2026-12-22T11:54:59Z"
+        },
+        {
+          "file": "v1.22.0-261220.json",
+          "tag": "v1.22.0+261220",
+          "publishedAt": "2026-12-22T11:55:21Z"
+        },
+        {
+          "file": "v1.21.0-261219.json",
+          "tag": "v1.21.0+261219",
+          "publishedAt": "2026-12-22T11:54:03Z"
+        },
+        {
+          "file": "v1.20.2-261221.json",
+          "tag": "v1.20.2+261221",
+          "publishedAt": "2026-12-21T21:29:31Z"
+        },
+        {
+          "file": "v1.20.0-261206.json",
+          "tag": "v1.20.0+261206",
+          "publishedAt": "2026-12-06T13:45:19Z"
+        },
+        {
+          "file": "v1.19.0-261205.json",
+          "tag": "v1.19.0+261205",
+          "publishedAt": "2026-12-05T21:56:00Z"
+        },
+        {
+          "file": "v1.18.1-261102.json",
+          "tag": "v1.18.1+261102",
+          "publishedAt": "2026-11-16T09:37:57Z"
+        },
         {
           "file": "v1.18.0-261027.json",
           "tag": "v1.18.0+261027",
@@ -32,26 +118,6 @@
           "file": "v1.17.2-261028.json",
           "tag": "v1.17.2+261028",
           "publishedAt": "2026-10-28T16:42:33Z"
-        },
-        {
-          "file": "v1.17.1-261027.json",
-          "tag": "v1.17.1+261027",
-          "publishedAt": "2026-10-27T21:40:53Z"
-        },
-        {
-          "file": "v1.17.0-260921.json",
-          "tag": "v1.17.0+260921",
-          "publishedAt": "2026-09-24T06:17:07Z"
-        },
-        {
-          "file": "v1.17.0-260916.json",
-          "tag": "v1.17.0+260916",
-          "publishedAt": "2026-09-21T10:59:23Z"
-        },
-        {
-          "file": "v1.16.1-260915.json",
-          "tag": "v1.16.1+260915",
-          "publishedAt": "2026-09-16T06:39:08Z"
         }
       ]
     },
@@ -60,6 +126,26 @@
       "name": "MediaMTX Integration",
       "repo": "pvarki/python-mediamtx-rmmtxauthz",
       "releases": [
+        {
+          "file": "v1.8.1-261222.json",
+          "tag": "v1.8.1+261222",
+          "publishedAt": "2026-12-22T12:53:30Z"
+        },
+        {
+          "file": "v1.8.0-261220.json",
+          "tag": "v1.8.0+261220",
+          "publishedAt": "2026-12-22T11:59:59Z"
+        },
+        {
+          "file": "v1.7.3-261205.json",
+          "tag": "v1.7.3+261205",
+          "publishedAt": "2026-12-05T21:53:07Z"
+        },
+        {
+          "file": "v1.7.2-261031.json",
+          "tag": "v1.7.2+261031",
+          "publishedAt": "2026-11-16T09:38:03Z"
+        },
         {
           "file": "v1.7.1-261027.json",
           "tag": "v1.7.1+261027",
@@ -87,6 +173,21 @@
       "name": "Matrix Integration",
       "repo": "pvarki/python-matrix-rmapi",
       "releases": [
+        {
+          "file": "v1.6.0.json",
+          "tag": "v1.6.0",
+          "publishedAt": "2026-12-22T12:15:41Z"
+        },
+        {
+          "file": "v1.5.2.json",
+          "tag": "v1.5.2",
+          "publishedAt": "2026-12-19T09:53:38Z"
+        },
+        {
+          "file": "v1.5.1.json",
+          "tag": "v1.5.1",
+          "publishedAt": "2026-12-05T23:21:56Z"
+        },
         {
           "file": "v1.5.0.json",
           "tag": "v1.5.0",
@@ -121,16 +222,6 @@
           "file": "v1.2.1.json",
           "tag": "v1.2.1",
           "publishedAt": "2026-06-14T13:48:54Z"
-        },
-        {
-          "file": "v1.2.0.json",
-          "tag": "v1.2.0",
-          "publishedAt": "2026-06-14T13:16:33Z"
-        },
-        {
-          "file": "v1.1.2.json",
-          "tag": "v1.1.2",
-          "publishedAt": "2026-06-09T19:29:41Z"
         }
       ],
       "changelogFile": "changelog.json"

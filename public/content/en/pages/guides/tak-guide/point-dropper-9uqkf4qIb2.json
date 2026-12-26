@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "54e4f852-818f-4263-bf8b-2545ca1306b6",
+  "slug": "point-dropper-9uqkf4qIb2",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Point Dropper",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "BASIC FEATURES",
+    "Point Dropper"
+  ],
+  "createdAt": "2026-12-20T11:46:05.099Z",
+  "updatedAt": "2026-12-20T12:25:16.942Z",
+  "headings": [
+    {
+      "depth": 2,
+      "text": "Open Point Dropper",
+      "id": "open-point-dropper"
+    },
+    {
+      "depth": 2,
+      "text": "Drop the marker",
+      "id": "drop-the-marker"
+    },
+    {
+      "depth": 2,
+      "text": "Open the marker details",
+      "id": "open-the-marker-details"
+    },
+    {
+      "depth": 2,
+      "text": "Edit Marker",
+      "id": "edit-marker"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Point Dropper draws markers on the map. A marker you draw stays on your phone until you send it. See <strong>Sending a Marker</strong> on the next page.</p>\n<h2 id=\"open-point-dropper\"><a href=\"#open-point-dropper\">Open Point Dropper</a></h2>"
+    },
+    {
+      "type": "image",
+      "src": "/content/images/en/attachments/5a758b7cd69bdd5a.webp",
+      "alt": "Point Dropper",
+      "width": 476,
+      "height": 470
+    },
+    {
+      "type": "html",
+      "html": "<p>Tap <strong>Point Dropper</strong> in the top bar, the map pin with a plus.</p>\n<p>Choose the <strong>Iconset</strong> and <strong>Subgroup</strong>. Then tap the marker type: friendly, hostile, neutral, unknown.</p>\n<h2 id=\"drop-the-marker\"><a href=\"#drop-the-marker\">Drop the marker</a></h2>"
+    },
+    {
+      "type": "image",
+      "src": "/content/images/en/attachments/87be8f0a25fd49c9.webp",
+      "alt": "",
+      "width": 476,
+      "height": 640
+    },
+    {
+      "type": "html",
+      "html": "<p><strong>Dropping</strong> appears at the top of the map. Close the Point Dropper menu. Tap the map where you want the marker. You can drop more than one. Tap <strong>Cancel</strong> at the top right when you are done.</p>\n<h2 id=\"open-the-marker-details\"><a href=\"#open-the-marker-details\">Open the marker details</a></h2>"
+    },
+    {
+      "type": "image",
+      "src": "/content/images/en/attachments/50e351946c354935.webp",
+      "alt": "The selected marker with its action bar and info box",
+      "width": 365,
+      "height": 320
+    },
+    {
+      "type": "html",
+      "html": "<p>Tap the marker. An action bar opens above it, and its name and position appear at the top right. Tap the first icon on the left of the action bar to open the details.</p>\n<p>[KUVA: 05-markers_05-marker-details.png | alt: Marker details with Location, Remarks and the Edit, Send and Broadcast buttons]</p>\n<p>The details show the name, <strong>Location</strong>, <strong>Remarks</strong> and <strong>Attached Items</strong>. At the bottom are <strong>Edit</strong>, <strong>Send</strong> and <strong>Broadcast</strong>.</p>\n<h2 id=\"edit-marker\"><a href=\"#edit-marker\">Edit Marker</a></h2>"
+    },
+    {
+      "type": "image",
+      "src": "/content/images/en/attachments/54a366a6fd3f7fde.webp",
+      "alt": "",
+      "width": 310,
+      "height": 274
+    },
+    {
+      "type": "html",
+      "html": "<p>Tap <strong>Edit</strong> to add what you saw in Remarks. You can also A<strong>dd</strong> Attachments to a Marker (Picture from the camera, a picture/file from a device).</p>"
+    }
+  ]
+}

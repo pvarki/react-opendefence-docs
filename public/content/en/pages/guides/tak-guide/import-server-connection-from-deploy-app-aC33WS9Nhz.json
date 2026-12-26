@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "97e0f806-2eb8-4970-bca9-6eef8bdf1ca0",
+  "slug": "import-server-connection-from-deploy-app-aC33WS9Nhz",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Import server connection from Deploy App",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "START & CONNECT",
+    "Import server connection from Deploy App"
+  ],
+  "createdAt": "2026-12-19T03:59:40.374Z",
+  "updatedAt": "2026-12-20T11:43:02.296Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz",
+    "fi": "/fi/guides/tak-guide/tuo-palvelinyhteys-deploy-appista-jmjrRejJVF",
+    "sv": "/sv/guides/tak-guide/importera-serveranslutning-fran-deploy-app-KlfCyE8LCJ"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Connect TAK Aware to the server with your client package from Deploy App. Tap <strong>Open your package in TAK Aware</strong>. You can also import the package from a file.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open your package in TAK Aware",
+          "layout": "image-bottom",
+          "html": "<p>Do this on your iPhone. On the <strong>TAK</strong> page of Deploy App, tap <strong>Open your package in TAK Aware</strong>.</p>\n<p>In the window that opens, tap <strong>Open TAK Aware</strong>. When Safari asks whether to open the page in TAK Aware, tap <strong>Open</strong>. If Safari names another app, such as TAK tracker or iTAK, tap <strong>Cancel</strong> and import the package from a file instead or uninstall other Apps.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9f1c0d0e807683a9.webp",
+              "width": 1600,
+              "height": 900
+            }
+          ]
+        },
+        {
+          "title": "Import the Package",
+          "layout": "image-bottom",
+          "html": "<p><strong>Remote File Import</strong> asks whether to import a file from your server. Check that the address is your unit's server, then tap <strong>Import</strong>.</p>\n<p>The link works for 5 minutes. If it has stopped working, tap <strong>Open your package in TAK Aware</strong> again. If the link does not work <a href=\"/en/guides/tak-guide/import-server-connection-from-deploy-app-aC33WS9Nhz#h-if-the-link-does-not-work-download-the-package\">Import server connection from Deploy App</a></p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/5e6b1e7d42a06093.webp",
+              "width": 416,
+              "height": 317
+            }
+          ]
+        },
+        {
+          "title": "**Accept your callsign**",
+          "layout": "image-bottom",
+          "html": "<p>TAK Aware reports included User Callsign. Tap <strong><strong>Accept</strong></strong>. If callsign is wrong contact Admin user.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8e35034a23e53a0d.webp",
+              "width": 438,
+              "height": 277
+            }
+          ]
+        },
+        {
+          "title": "**You are connected**",
+          "layout": "image-bottom",
+          "html": "<p>When TAK Aware reports <strong>User information applied</strong>, tap <strong>Close</strong> on both windows. The box at the bottom right shows <strong>CONNECTED</strong> and your callsign. Other users appear on the map.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/76213cee81d662ee.webp",
+              "width": 438,
+              "height": 630
+            }
+          ]
+        },
+        {
+          "title": "If the link does not work: download the package",
+          "layout": "image-bottom",
+          "html": "<p>On your iPhone, open the <strong>TAK</strong> page of Deploy App. Under <strong>Or import the package yourself</strong>, tap the button whose name ends in <strong>_atak.zip</strong>. Do not use the <strong>_itak.zip</strong> package under <strong>Using iTAK?</strong>. It is made for iTAK only. Your package contains your own certificate, so do not share it.</p>\n<p>Safari saves the package in the <strong>Downloads</strong> folder of the Files app.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f973c8795b0d153f.webp",
+              "width": 600,
+              "height": 547
+            }
+          ]
+        },
+        {
+          "title": "Share the package to TAK Aware",
+          "layout": "image-bottom",
+          "html": "",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/5e6b1e7d42a06093.webp",
+              "width": 416,
+              "height": 317
+            }
+          ]
+        },
+        {
+          "title": "**You are connected**",
+          "layout": "image-bottom",
+          "html": "<p>When TAK Aware reports <strong>User information applied</strong>, tap <strong>Close</strong> on both windows. The box at the bottom right shows <strong>CONNECTED</strong> and your callsign. Other users appear on the map.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/76213cee81d662ee.webp",
+              "width": 438,
+              "height": 630
+            }
+          ]
+        },
+        {
+          "title": "Switch the coordinates to MGRS",
+          "layout": "image-bottom",
+          "html": "<p>Tap the box at the bottom right of the map. A menu opens. Tap <strong>Next Unit</strong> until the coordinates are in MGRS.</p>\n<p>The other choices: <strong>Choose Location</strong> moves your position to a place you pick, <strong>Go Invisible</strong> hides your position from other users and <strong>Hide User Info</strong> hides the box.</p>\n<p>The box now shows MGRS coordinates, for example <strong>35V LG</strong> and the numbers.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/dd1151e7a3aecb63.webp",
+              "width": 226,
+              "height": 310
+            }
+          ]
+        },
+        {
+          "title": "Open Settings",
+          "layout": "image-bottom",
+          "html": "<p>The three-line icon at the top right opens <strong>Settings</strong>. Tap your <strong>Call Sign. C</strong>hange your team colour under <strong>Choose your team</strong> and your role under <strong>Choose your role</strong>. Go back with the arrow at the top left.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/5887f2f625e4ace4.webp",
+              "width": 476,
+              "height": 511
+            }
+          ]
+        },
+        {
+          "title": "Display Settings",
+          "layout": "image-bottom",
+          "html": "<p>In <strong>Settings</strong> tap <strong>Display Settings</strong>. Check and check the settings. Go back with the arrow at the top left.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/08d2b939d1ec3151.webp",
+              "width": 476,
+              "height": 511
+            }
+          ]
+        },
+        {
+          "title": "Base map",
+          "layout": "image-bottom",
+          "html": "<p>Tap the map icon in the top bar. <strong>Maps</strong> opens Tap Base Map. Ta map you want to use.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/ca436287029a6aac.webp",
+              "width": 476,
+              "height": 511
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

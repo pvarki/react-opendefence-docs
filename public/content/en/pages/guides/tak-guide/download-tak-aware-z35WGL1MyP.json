@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "0524ee5a-7fba-4b3f-a8a2-102e8f011b9d",
+  "slug": "download-tak-aware-z35WGL1MyP",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Download TAK Aware",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "START & CONNECT",
+    "Download TAK Aware"
+  ],
+  "createdAt": "2026-12-19T03:59:36.728Z",
+  "updatedAt": "2026-12-20T10:25:28.189Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/download-tak-aware-z35WGL1MyP",
+    "fi": "/fi/guides/tak-guide/lataa-tak-aware-dKOsaDtptv",
+    "sv": "/sv/guides/tak-guide/ladda-ner-tak-aware-ZbTlXi9nxr"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>TAK Aware is a TAK app for iPhone. It uses the same client package as ATAK. Install it and set it up, then connect it to the server on the next page.</p>\n<p>If you use iTAK instead, follow the <a href=\"/en/guides/tak-guide/start-from-download-vQGTWj6wET\">iTAK guide</a>. iTAK needs its own client package.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Install TAK Aware",
+          "layout": "image-bottom",
+          "html": "<p>Open Deploy App on your iPhone and go to the <strong>TAK</strong> page. Check that the platform is <strong>TAK Aware</strong>, then tap <strong>Download on the App Store</strong>. You can also find the app in the App Store: <a href=\"https://apps.apple.com/app/tak-aware/id6738631659\" target=\"_blank\" rel=\"noopener noreferrer\">TAK Aware</a>.</p>\n<p>TAK Aware is free and needs iOS 16.6 or later. The pictures in this guide come from an earlier version of TAK Aware, so your screens may look a little different.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/0fea25a860ad9a08.webp",
+              "width": 960,
+              "height": 540
+            }
+          ]
+        },
+        {
+          "title": "Allow location",
+          "layout": "image-bottom",
+          "html": "<p>Open TAK Aware and tap <strong>Next</strong>. When iOS asks about your location settings.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/6b21ba942984238c.webp",
+              "width": 404,
+              "height": 747
+            }
+          ]
+        },
+        {
+          "title": "Keep sending your position in the background",
+          "layout": "image-bottom",
+          "html": "<p>To keep sending your position while the app is in the background, tap <strong>Enable</strong> and then <strong>Change to Always Allow</strong>. Tap <strong>Continue</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/942ffe22f7d3cc3c.webp",
+              "width": 476,
+              "height": 520
+            }
+          ]
+        },
+        {
+          "title": "User Informatio",
+          "layout": "image-bottom",
+          "html": "<p>You do not need to fill in <strong>User Information</strong>. Your package from Deploy App sets your callsign when you connect. Pick your team colour and role if your unit uses them,  this can be updated later. Tap <strong>Continue</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/09673062c4601923.webp",
+              "width": 476,
+              "height": 640
+            }
+          ]
+        },
+        {
+          "title": "Skip the server step",
+          "layout": "image-bottom",
+          "html": "<p>Do not add a connection here. You connect to the server with your package on the next page. Tap <strong>Continue</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3f3a5d0d48484ef2.webp",
+              "width": 476,
+              "height": 170
+            }
+          ]
+        },
+        {
+          "title": "**Other preferences**",
+          "layout": "image-bottom",
+          "html": "<p>Tap <strong>Continue</strong>. You can change the coordinate and date format later in <strong>Display Settings</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8e8df2ddf1194a20.webp",
+              "width": 476,
+              "height": 675
+            }
+          ]
+        },
+        {
+          "title": "**Start TAK Aware**",
+          "layout": "image-bottom",
+          "html": "<p>Tap <strong>Start TAK Aware</strong>. TAK Aware opens its map.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/35ec6941c26d0e82.webp",
+              "width": 476,
+              "height": 220
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

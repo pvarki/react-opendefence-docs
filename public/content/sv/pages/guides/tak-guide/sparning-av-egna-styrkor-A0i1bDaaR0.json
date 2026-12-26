@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "4ed77f1b-c6e8-4284-bd9e-a1a7fdc0862f",
+  "slug": "sparning-av-egna-styrkor-A0i1bDaaR0",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Spårning av egna styrkor",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "GRUNDFUNKTIONER",
+    "Spårning av egna styrkor"
+  ],
+  "createdAt": "2026-12-19T16:06:10.129Z",
+  "updatedAt": "2026-12-19T16:06:44.529Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/blue-force-tracking-FsBE9q3XrA",
+    "fi": "/fi/guides/tak-guide/omien-joukkojen-seuranta-IeKq50eI4f",
+    "sv": "/sv/guides/tak-guide/sparning-av-egna-styrkor-A0i1bDaaR0"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>När TAKX är anslutet visar kartan de användare i ditt förband som är anslutna till samma server, på de positioner de rapporterar.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Alla på samma karta",
+          "layout": "image-bottom",
+          "html": "<p>Din egen position är den blå pilen. Andra användare är punkter i sitt teams färg, med sin anropssignal bredvid punkten.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/0699ea1ced1ecbb5.webp",
+              "width": 600,
+              "height": 320
+            }
+          ]
+        },
+        {
+          "title": "Contacts",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på <strong>Contacts</strong> i verktygsfältet Home. Panelen visar chattrummen, grupperna och teamen samt användarna på servern. En grön punkt på en användares ikon betyder att användaren är online och att positionen är känd.</p>\n<p>Knappen med linjer bredvid en användare visar användaren på kartan och öppnar detaljerna. Pratbubblan startar en chatt (se <strong>Använd chatten</strong>).</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e912846a236d5c64.webp",
+              "width": 302,
+              "height": 330
+            }
+          ]
+        },
+        {
+          "title": "Håll din egen position på kartan",
+          "layout": "text",
+          "html": "<p>En dator har ingen GPS, så andra ser dig först när du har angett din position under <strong>Settings</strong> > <strong>My Preferences</strong> > <strong>Location Preferences</strong> (se <strong>Ange anropssignal och position</strong>). Om någon saknas på kartan är hen kanske inte ansluten ännu, eller så är positionen okänd.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

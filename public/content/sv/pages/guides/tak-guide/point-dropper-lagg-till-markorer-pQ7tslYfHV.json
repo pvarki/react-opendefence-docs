@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "12b18cbe-894b-49cd-8b6f-2371a5876e82",
+  "slug": "point-dropper-lagg-till-markorer-pQ7tslYfHV",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Point Dropper - lägg till markörer",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "GRUNDFUNKTIONER",
+    "Point Dropper - lägg till markörer"
+  ],
+  "createdAt": "2026-12-19T16:06:12.434Z",
+  "updatedAt": "2026-12-19T16:06:46.536Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/point-dropper-add-markers-lZj6luRQ54",
+    "fi": "/fi/guides/tak-guide/point-dropper-lisaa-merkintoja-L8py9Kinwn",
+    "sv": "/sv/guides/tak-guide/point-dropper-lagg-till-markorer-pQ7tslYfHV"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Markera det du ser på kartan, till exempel en fiendeposition, och skicka det till andra.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Välj markör",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på <strong>Point Dropper</strong> i verktygsfältet Home och klicka på en ikon. Färgen visar andra vad markören är: gul för okänd, blå för egen, grön för neutral och röd för fientlig. <strong>Unit type</strong> väljer domän: mark, luft, sjö eller civil.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/721e10ca08053961.webp",
+              "width": 492,
+              "height": 540
+            }
+          ]
+        },
+        {
+          "title": "Placera den på kartan",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på kartan där markören ska vara. Du kan fortsätta klicka för att placera fler markörer av samma slag. Tryck på <strong>Esc</strong> när du är klar.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9edf40966bc70712.webp",
+              "width": 600,
+              "height": 320
+            }
+          ]
+        },
+        {
+          "title": "Skicka den",
+          "layout": "image-bottom",
+          "html": "<p>Dina markörer finns under <strong>Recently Added</strong>. Markera kryssrutan för markören, klicka på pilen bredvid <strong>Send</strong> och välj hur den ska skickas: <strong>As CoT</strong>, <strong>To Data Package</strong> eller <strong>To Group</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/12c4d744a7209716.webp",
+              "width": 492,
+              "height": 150
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

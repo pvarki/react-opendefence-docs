@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "632f5e65-64d8-4076-8763-30ad15e7cbbf",
+  "slug": "omien-joukkojen-seuranta-IeKq50eI4f",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Omien joukkojen seuranta",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "PERUSTOIMINNOT",
+    "Omien joukkojen seuranta"
+  ],
+  "createdAt": "2026-12-19T16:06:09.791Z",
+  "updatedAt": "2026-12-19T16:06:44.141Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/blue-force-tracking-FsBE9q3XrA",
+    "fi": "/fi/guides/tak-guide/omien-joukkojen-seuranta-IeKq50eI4f",
+    "sv": "/sv/guides/tak-guide/sparning-av-egna-styrkor-A0i1bDaaR0"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Kun TAKX on yhteydessä, kartalla näkyvät yksikkösi käyttäjät, jotka ovat yhteydessä samaan palvelimeen. He näkyvät niissä sijainneissa, jotka he ilmoittavat.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Kaikki samalla kartalla",
+          "layout": "image-bottom",
+          "html": "<p>Oma sijaintisi on sininen nuoli. Muut käyttäjät näkyvät tiiminsä värisinä pisteinä, ja pisteen vieressä on heidän kutsutunnuksensa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/0699ea1ced1ecbb5.webp",
+              "width": 600,
+              "height": 320
+            }
+          ]
+        },
+        {
+          "title": "Contacts",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta Home-työkalurivin <strong>Contacts</strong>-painiketta. Paneelissa näkyvät chat-huoneet, ryhmät ja tiimit sekä palvelimen käyttäjät. Vihreä piste käyttäjän kuvakkeessa tarkoittaa, että käyttäjä on paikalla ja hänen sijaintinsa tiedetään.</p>\n<p>Käyttäjän vieressä oleva viivapainike näyttää hänet kartalla ja avaa hänen tietonsa. Puhekupla aloittaa chatin (katso <strong>Käytä chattia</strong>).</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e912846a236d5c64.webp",
+              "width": 302,
+              "height": 330
+            }
+          ]
+        },
+        {
+          "title": "Pidä oma sijaintisi kartalla",
+          "layout": "text",
+          "html": "<p>Tietokoneessa ei ole GPS:ää, joten muut näkevät sinut vasta, kun olet asettanut sijaintisi kohdassa <strong>Settings</strong> > <strong>My Preferences</strong> > <strong>Location Preferences</strong> (katso <strong>Aseta kutsutunnus ja sijainti</strong>). Jos joku puuttuu kartalta, hän ei ehkä ole vielä yhteydessä tai hänen sijaintinsa ei ole tiedossa.</p>",
+          "images": []
+        }
+      ]
+    }
+  ]
+}

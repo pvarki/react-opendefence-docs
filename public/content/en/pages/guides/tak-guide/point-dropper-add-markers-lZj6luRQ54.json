@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "aa2f5fd6-1c06-4b6f-8327-61f3f53d2baf",
+  "slug": "point-dropper-add-markers-lZj6luRQ54",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Point Dropper - add markers",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Windows",
+    "BASIC FEATURES",
+    "Point Dropper - add markers"
+  ],
+  "createdAt": "2026-12-19T15:45:45.690Z",
+  "updatedAt": "2026-12-19T16:06:45.437Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/point-dropper-add-markers-lZj6luRQ54",
+    "fi": "/fi/guides/tak-guide/point-dropper-lisaa-merkintoja-L8py9Kinwn",
+    "sv": "/sv/guides/tak-guide/point-dropper-lagg-till-markorer-pQ7tslYfHV"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Mark what you see on the map, for example an enemy position, and send it to others.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Choose the marker",
+          "layout": "image-bottom",
+          "html": "<p>Click <strong>Point Dropper</strong> on the Home toolbar and click an icon. The colour tells others what the marker is: yellow for unknown, blue for friendly, green for neutral and red for hostile. <strong>Unit type</strong> picks the domain: ground, air, maritime or civilian.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/721e10ca08053961.webp",
+              "width": 492,
+              "height": 540
+            }
+          ]
+        },
+        {
+          "title": "Place it on the map",
+          "layout": "image-bottom",
+          "html": "<p>Click the map where the marker goes. You can keep clicking to place more markers of the same kind. Press <strong>Esc</strong> when you are done.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9edf40966bc70712.webp",
+              "width": 600,
+              "height": 320
+            }
+          ]
+        },
+        {
+          "title": "Send it",
+          "layout": "image-bottom",
+          "html": "<p>Your markers are listed under <strong>Recently Added</strong>. Tick the marker, click the arrow next to <strong>Send</strong> and choose how to send it: <strong>As CoT</strong>, <strong>To Data Package</strong> or <strong>To Group</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/12c4d744a7209716.webp",
+              "width": 492,
+              "height": 150
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
