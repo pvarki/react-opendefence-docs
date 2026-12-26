@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "62effe0c-4d33-4276-b59d-a100f251e6ee",
+  "slug": "anvand-chatten-ojKXjFfmrF",
+  "collection": "guides/tak-guide",
+  "locale": "sv",
+  "title": "Använd chatten",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "GRUNDFUNKTIONER",
+    "Använd chatten"
+  ],
+  "createdAt": "2026-12-19T16:06:08.298Z",
+  "updatedAt": "2026-12-19T16:06:42.870Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/use-chat-BBR2ldfs3I",
+    "fi": "/fi/guides/tak-guide/kayta-chattia-nW0ELIpxZt",
+    "sv": "/sv/guides/tak-guide/anvand-chatten-ojKXjFfmrF"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Skicka textmeddelanden till andra användare.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Starta en chatt",
+          "layout": "image-bottom",
+          "html": "<p>Klicka på <strong>Contacts</strong> i verktygsfältet Home och sedan på pratbubblan bredvid den användare du vill skriva till.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/525d245eb0fec274.webp",
+              "width": 302,
+              "height": 330
+            }
+          ]
+        },
+        {
+          "title": "Skriv och skicka",
+          "layout": "image-bottom",
+          "html": "<p>Chatten öppnas i samma panel. Skriv ditt meddelande i rutan längst ner och klicka på <strong>Send</strong>. Med gemet bifogar du en fil eller bild. <strong>Contacts</strong> högst upp tar dig tillbaka till listan.</p>\n<p>Ett skickat meddelande kan inte redigeras. Skicka ett nytt meddelande för att rätta det.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3e100bcc3b50bd15.webp",
+              "width": 302,
+              "height": 204
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

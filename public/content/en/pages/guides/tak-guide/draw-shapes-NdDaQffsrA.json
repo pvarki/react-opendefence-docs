@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "f32af43d-c4a7-4877-80f9-1774039115c0",
+  "slug": "draw-shapes-NdDaQffsrA",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Draw Shapes",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "BASIC FEATURES",
+    "Draw Shapes"
+  ],
+  "createdAt": "2026-12-20T12:06:02.504Z",
+  "updatedAt": "2026-12-20T14:12:24.869Z",
+  "headings": [],
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Draw circles, ellipses, rectangles and free shapes on the map. You edit, attach files to and send shapes the same way as markers.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "**Open Drawing Tools**",
+          "layout": "image-bottom",
+          "html": "<p>Open <strong>Settings</strong> (the three-line icon at the top right), Select <strong>Drawing Tools.</strong></p>\n<p>Select a shape and tap map location where tou want to draw a shape. When you have drawn shapes you need close the toolbar from <strong>×</strong>.</p>\n<p>To send a shape, tap it and follow <strong>Sending a Marker flow.</strong></p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f72995c3adc29e3c.webp",
+              "width": 476,
+              "height": 180
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

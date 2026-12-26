@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "9f9793e1-e348-44dd-941a-4a49d1d5b027",
+  "slug": "quick-pic-qnz0OofD41",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Quick Pic",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "BASIC FEATURES",
+    "Quick Pic"
+  ],
+  "createdAt": "2026-12-20T11:58:13.008Z",
+  "updatedAt": "2026-12-20T13:11:19.213Z",
+  "headings": [],
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Quick Pic takes a photo and puts it on the map as a marker, with the position and direction where you took it. You send it like any other marker.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Take a photo",
+          "layout": "image-bottom",
+          "html": "<p>Tap <strong>Quick Pic</strong>, the camera icon at the left end of the top bar. The camera opens.</p>\n<p>Take the photo. . Tap <strong>Use Photo</strong> if the photo is good, <strong>Retake</strong> to take a new one or <strong>Cancel</strong> to stop. After photo acepted Give a Name ( with the meening) to the photo. <strong>A camera marker</strong> with that name appears on the map. The blue sector shows the direction you took the photo in.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/80799663976d5788.webp",
+              "width": 442,
+              "height": 836
+            }
+          ]
+        },
+        {
+          "title": "Open the photo marker",
+          "layout": "image-bottom",
+          "html": "<p>Tap the <strong>QuickPic marker</strong> in the map , then the first icon(details) on the left of the action bar. The details show the name and a preview of the photo. At the bottom are Edit, Send and Broadcast.</p>\n<p>Send the QuickPic Marker. Process is same as with normal Marker.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/5ee4bd198d75e938.webp",
+              "width": 438,
+              "height": 870
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

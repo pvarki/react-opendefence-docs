@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "11164990-2e21-4cc6-9ef5-66094d326db0",
+  "slug": "kayta-chattia-nW0ELIpxZt",
+  "collection": "guides/tak-guide",
+  "locale": "fi",
+  "title": "Käytä chattia",
+  "breadcrumb": [
+    "Platforms",
+    "TAKX - Linux",
+    "PERUSTOIMINNOT",
+    "Käytä chattia"
+  ],
+  "createdAt": "2026-12-19T16:06:07.968Z",
+  "updatedAt": "2026-12-19T16:06:42.372Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/guides/tak-guide/use-chat-BBR2ldfs3I",
+    "fi": "/fi/guides/tak-guide/kayta-chattia-nW0ELIpxZt",
+    "sv": "/sv/guides/tak-guide/anvand-chatten-ojKXjFfmrF"
+  },
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Lähetä tekstiviestejä muille käyttäjille.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Aloita chat",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta Home-työkalurivin <strong>Contacts</strong>-painiketta ja sitten puhekuplaa sen käyttäjän vieressä, jolle haluat kirjoittaa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/525d245eb0fec274.webp",
+              "width": 302,
+              "height": 330
+            }
+          ]
+        },
+        {
+          "title": "Kirjoita ja lähetä",
+          "layout": "image-bottom",
+          "html": "<p>Chat avautuu samaan paneeliin. Kirjoita viesti alareunan kenttään ja napsauta <strong>Send</strong>. Paperiliittimellä liität tiedoston tai kuvan. Yläreunan <strong>Contacts</strong> vie takaisin listaan.</p>\n<p>Lähetettyä viestiä ei voi muokata. Korjaa virhe lähettämällä uusi viesti.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/3e100bcc3b50bd15.webp",
+              "width": 302,
+              "height": 204
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

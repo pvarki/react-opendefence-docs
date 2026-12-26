@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "e3339215-ab14-4c65-997c-1ee49749fd9c",
+  "slug": "sending-a-marker-3hTV3uUESb",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Sending a marker",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "BASIC FEATURES",
+    "Sending a marker"
+  ],
+  "createdAt": "2026-12-20T11:49:30.337Z",
+  "updatedAt": "2026-12-20T12:58:02.468Z",
+  "headings": [],
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>Send a marker to a feed, a team, a role or a single user. Only the recipients you choose get it.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Choose the recipient",
+          "layout": "image-bottom",
+          "html": "<p>In the <strong>marker details</strong>, tap <strong>Send</strong>. Contacts opens. Choose the <strong>recipient</strong>. Tap <strong>Send</strong>.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/907c1a421df10865.webp",
+              "width": 476,
+              "height": 760
+            }
+          ]
+        },
+        {
+          "title": "Send the attachments too",
+          "layout": "image-bottom",
+          "html": "<p>If the marker has attachments, TAK Aware asks <strong>Include attachments?</strong> Tap <strong>Send as data package</strong> to send the marker and its attachments together. Tap <strong>Close</strong> when you are done.</p>\n<p>Do not use <strong>Broadcast</strong>. It sends the marker to everyone, and your server may block it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/0351b49263eb7796.webp",
+              "width": 476,
+              "height": 760
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

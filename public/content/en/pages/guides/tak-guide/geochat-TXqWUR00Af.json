@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "f395ffc4-1ff7-4bbb-b114-821080664a00",
+  "slug": "geochat-TXqWUR00Af",
+  "collection": "guides/tak-guide",
+  "locale": "en",
+  "title": "Geochat",
+  "breadcrumb": [
+    "Platforms",
+    "TAK Aware",
+    "BASIC FEATURES",
+    "Geochat"
+  ],
+  "createdAt": "2026-12-20T11:59:59.162Z",
+  "updatedAt": "2026-12-20T13:15:04.407Z",
+  "headings": [],
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<p>GeoChat sends messages to everyone on the server, to a feed or to a single user.</p>"
+    },
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open a chat",
+          "layout": "image-bottom",
+          "html": "<p>[KUVA: 08-geochat_01-contacts.png | alt: Contacts with Server Wide, Mission Chats and Contacts]</p>\n<p>Tap <strong>Contacts</strong>, the icon with three people in the top bar. Choose where to chat:</p>\n<ul>\n<li><strong>Server Wide</strong>:  different user groups, example <strong>HQ</strong>, or team <strong>Cyan</strong></li>\n<li><strong>Mission Chats</strong>: the chat of a feed, for example <strong>RECON</strong></li>\n<li><strong>Contacts</strong>: a single user. Tap the speech bubble at the right end of their row.</li>\n</ul>\n<p>Write your message and send it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8ed15c95c1a7f682.webp",
+              "width": 476,
+              "height": 490
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
