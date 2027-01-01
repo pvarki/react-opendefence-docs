@@ -33,13 +33,13 @@
       "johtamisjärjestelmä"
     ],
     "titleSuffix": "yksikkösi käyttöön.",
-    "subtitle": "Käytössä 15 minuutissa, erillisverkossa tai pilvessä. Ohjeet Deploy Appin käyttöön, ylläpitoon ja kehittämiseen.",
+    "subtitle": "Käytössä 15 minuutissa, erillisverkossa tai pilvessä. Ohjeet OpenDefence-alustan käyttöön, ylläpitoon ja kehittämiseen.",
     "demo": {
       "eyebrow": "Live-demo",
       "title": "Uusi täällä? Kokeile Deploy Appia ensin",
       "desc": "Klikkaile toimivaa Deploy Appia selaimessasi ja näe, mitä yksikkösi saa käyttöönsä. Mitään ei tarvitse asentaa.",
       "cta": "Avaa demo",
-      "short": "Näe, mitä yksikkösi saa – suoraan selaimessa.",
+      "short": "Näe suoraan selaimessa, mitä yksikkösi saa.",
       "phoneAlt": "Deploy Appin aloitusnäkymä puhelimessa"
     },
     "searchPlaceholder": "Hae oppaista ja sovelluksista",
@@ -382,6 +382,7 @@
     "apps": {
       "eyebrow": "Sovellukset",
       "title": "Deploy Appin palvelut",
+      "sub": "Viralliset tuoteintegraatiot",
       "all": "Kaikki oppaat",
       "cardEyebrow": "Sovellus",
       "cta": "Opas",
@@ -403,8 +404,7 @@
       }
     },
     "videos": {
-      "eyebrow": "Video-oppaat",
-      "title": "Katso, miten se toimii",
+      "title": "Katso videot",
       "playlist": "Avaa YouTubessa",
       "play": "Toista: {{title}}",
       "watch": "Katso",

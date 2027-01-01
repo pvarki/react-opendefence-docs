@@ -107,7 +107,6 @@ export function VideoGuides({ id, locale }: { id: string; locale: string }) {
     <>
       <SectionHeader
         id={id}
-        eyebrow={t("home.videos.eyebrow")}
         title={t("home.videos.title")}
         action={
           playlist ? (
