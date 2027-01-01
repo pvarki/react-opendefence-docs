@@ -144,3 +144,101 @@ describe("rebuildLocaleManifest", () => {
     expect(await rebuildLocaleManifest(publicDir, "sv")).toBeUndefined();
   });
 });
+
+describe("rebuildLocaleManifest and the repo books", () => {
+  const BOOK = "capabilities/c2";
+  let publicDir: string;
+  let previous: LocaleManifest;
+  let manifest: LocaleManifest | undefined;
+
+  beforeAll(async () => {
+    publicDir = await fs.mkdtemp(path.join(os.tmpdir(), "rebuild-repo-"));
+    const fi = path.join(publicDir, "content", "fi");
+    await writeJson(
+      path.join(fi, "pages", "deploy-app", "a-Aa11111111.json"),
+      page({ id: "id-a", slug: "a-Aa11111111", locale: "fi" }),
+    );
+    // The book's page on disk says one thing, its manifest entry another:
+    // the manifest is what the book's own script wrote, and it stays.
+    await writeJson(
+      path.join(fi, "pages", BOOK, "tiimi-Tt44444444.json"),
+      page({
+        id: "id-tiimi-Tt44444444",
+        slug: "tiimi-Tt44444444",
+        collection: BOOK,
+        locale: "fi",
+        title: "Disk title",
+      }),
+    );
+    const entry = (slug: string, order: number, drafting?: true) => ({
+      id: `id-${slug}`,
+      slug,
+      collection: BOOK,
+      title: `Manifest ${slug}`,
+      breadcrumb: ["Kartta", `Manifest ${slug}`],
+      path: `/content/fi/pages/${BOOK}/${slug}.json`,
+      updatedAt: NOW,
+      order,
+      ...(drafting ? { underDevelopment: true as const } : {}),
+    });
+    previous = {
+      schemaVersion: 1,
+      locale: "fi",
+      generatedAt: NOW,
+      collections: [
+        {
+          slug: BOOK,
+          label: "Yksikön johtaminen",
+          description: "Näe ryhmäsi.",
+          section: "capabilities",
+          order: 7,
+        },
+      ],
+      pages: [
+        entry("tiimi-Tt44444444", 0),
+        entry("tyon-alla-Uu55555555", 1, true),
+      ],
+    };
+    await writeJson(path.join(fi, "manifest.json"), previous);
+    manifest = await rebuildLocaleManifest(publicDir, "fi");
+  });
+
+  afterAll(async () => {
+    await fs.rm(publicDir, { recursive: true, force: true });
+  });
+
+  it("keeps the book's entry and pages as the manifest on disk has them, drafts too", () => {
+    const book = manifest!.collections.find((c) => c.slug === BOOK);
+    expect(book).toEqual({ ...previous.collections[0], order: 1 });
+    expect(manifest!.pages.filter((p) => p.collection === BOOK)).toEqual(
+      previous.pages,
+    );
+    expect(
+      manifest!.pages.find((p) => p.slug === "tyon-alla-Uu55555555")
+        ?.underDevelopment,
+    ).toBe(true);
+  });
+
+  it("still rebuilds the other books from their pages, and lists the repo book last", () => {
+    expect(manifest!.collections.map((c) => c.slug)).toEqual([
+      "deploy-app",
+      BOOK,
+    ]);
+    expect(manifest!.pages.map((p) => p.slug)).toEqual([
+      "a-Aa11111111",
+      "tiimi-Tt44444444",
+      "tyon-alla-Uu55555555",
+    ]);
+  });
+
+  it("leaves the book out when the manifest has lost it, rather than guess its words", async () => {
+    const lost = { ...previous, collections: [], pages: [] };
+    await writeJson(
+      path.join(publicDir, "content", "fi", "manifest.json"),
+      lost,
+    );
+    const again = await rebuildLocaleManifest(publicDir, "fi");
+    expect(again!.collections.map((c) => c.slug)).toEqual(["deploy-app"]);
+    expect(again!.pages.map((p) => p.collection)).toEqual(["deploy-app"]);
+  });
+});

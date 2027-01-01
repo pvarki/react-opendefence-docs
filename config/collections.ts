@@ -9,9 +9,18 @@
  * 3. Pick the section: which tab the book lives under.
  * 4. Add an entry below and include it in ALL_COLLECTIONS.
  * 5. Run `pnpm sync:outline` and open a PR.
+ *
+ * A book with `source: "repo"` is built from files in this repository, not
+ * from Outline (see CAPABILITY_COLLECTIONS). The sync, the backup and the
+ * posting scripts leave it alone, and its manifest entries are kept as they are.
  */
 
-export type Section = "deploy-app" | "guides" | "dev" | "wikis";
+export type Section =
+  | "deploy-app"
+  | "guides"
+  | "dev"
+  | "wikis"
+  | "capabilities";
 
 export interface CollectionConfig {
   /** Outline collection UUID. */
@@ -23,6 +32,12 @@ export interface CollectionConfig {
   description: string;
   /** Set when a collection has no en/fi/sv locale root docs (treated as en). */
   noLocale?: boolean;
+  /**
+   * "repo": the book is built from files in this repository, not synced from
+   * Outline. Absent means Outline. Its `collectionId` is made up, not an
+   * Outline id.
+   */
+  source?: "repo";
 }
 
 export const MAIN_COLLECTION: CollectionConfig = {
@@ -168,11 +183,41 @@ export const DEV_BOOK_COLLECTIONS: CollectionConfig[] = [
   },
 ];
 
+/**
+ * One guide book per capability, on the Capabilities shelf. Built by
+ * `pnpm build:capability-books` from src/lib/capabilities.ts and the locale
+ * files, so the weekly Outline sync leaves them alone. The ids are made up for
+ * this purpose: they are not Outline ids. Label and description are the
+ * capability's English title and sentence.
+ */
+export const CAPABILITY_COLLECTIONS: CollectionConfig[] = [
+  {
+    collectionId: "0c2b0a11-6f1e-4c55-9d3a-5b7e2a9c1c20",
+    label: "Unit command and control",
+    slug: "capabilities/c2",
+    section: "capabilities",
+    description:
+      "See your team, share what you see and talk to each other on one phone.",
+    source: "repo",
+  },
+  {
+    collectionId: "0c2b0a11-6f1e-4c55-9d3a-5b7e2a9c1a57",
+    label: "UAV operations",
+    slug: "capabilities/uav",
+    section: "capabilities",
+    description:
+      "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
+    source: "repo",
+  },
+];
+
+// The repo books come last, so no other book's `order` changes.
 export const ALL_COLLECTIONS: CollectionConfig[] = [
   MAIN_COLLECTION,
   ...GUIDE_COLLECTIONS,
   ...WIKI_COLLECTIONS,
   ...DEV_BOOK_COLLECTIONS,
+  ...CAPABILITY_COLLECTIONS,
   // FOR_DEVELOPERS_COLLECTION dropped from the site (superseded by the 5
   // dev books above). Its Outline collection is left intact.
 ];

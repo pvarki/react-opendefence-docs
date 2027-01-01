@@ -6,6 +6,8 @@ import path from "node:path";
 import {
   parseSyncArgs,
   collectionMatchesFilter,
+  splitCollectionsByFilter,
+  repoBooksLine,
   shouldSyncDoc,
   buildBookManifestPages,
   buildLocaleManifest,
@@ -38,6 +40,15 @@ const TAK: CollectionConfig = {
   slug: "guides/tak-guide",
   section: "guides",
   description: "",
+};
+
+const CAPABILITY: CollectionConfig = {
+  collectionId: "0c2b0a11-6f1e-4c55-9d3a-5b7e2a9c1c20",
+  label: "Unit command and control",
+  slug: "capabilities/c2",
+  section: "capabilities",
+  description: "See your team.",
+  source: "repo",
 };
 
 function ref(slug: string, title = slug): BookPageRef {
@@ -88,6 +99,32 @@ describe("collectionMatchesFilter", () => {
     expect(collectionMatchesFilter(TAK, "tak")).toBe(true);
     expect(collectionMatchesFilter(TAK, "TAK Guide")).toBe(true);
     expect(collectionMatchesFilter(DEPLOY, "guides")).toBe(false);
+  });
+});
+
+describe("splitCollectionsByFilter", () => {
+  const all = [DEPLOY, TAK, CAPABILITY];
+
+  it("drops repo books from what Outline syncs, with or without a filter", () => {
+    expect(splitCollectionsByFilter(all).outline).toEqual([DEPLOY, TAK]);
+    expect(splitCollectionsByFilter(all, "guides").outline).toEqual([TAK]);
+    expect(splitCollectionsByFilter(all, "capabilities").outline).toEqual([]);
+  });
+
+  it("names the repo books a filter matches, and none without a filter", () => {
+    expect(splitCollectionsByFilter(all).repo).toEqual([]);
+    expect(splitCollectionsByFilter(all, "c2").repo).toEqual([CAPABILITY]);
+    expect(splitCollectionsByFilter(all, "capabilities").repo).toEqual([
+      CAPABILITY,
+    ]);
+    expect(splitCollectionsByFilter(all, "tak").repo).toEqual([]);
+  });
+
+  it("says where a repo book is built, in one line", () => {
+    expect(repoBooksLine([CAPABILITY])).toBe(
+      "capabilities/c2 is built by `pnpm build:capability-books`, not synced from Outline.",
+    );
+    expect(repoBooksLine([CAPABILITY, CAPABILITY])).toContain(" are built by ");
   });
 });
 
@@ -230,6 +267,102 @@ describe("buildLocaleManifest", () => {
     expect(manifest.collections.map((c) => c.slug)).toEqual([
       "guides/tak-guide",
     ]);
+  });
+});
+
+describe("buildLocaleManifest repo books", () => {
+  const fiEntry = {
+    slug: "capabilities/c2",
+    label: "Yksikön johtaminen",
+    description: "Seuraa ryhmääsi.",
+    section: "capabilities" as const,
+    order: 2,
+    underDevelopment: true,
+  };
+  const previous: LocaleManifest = {
+    schemaVersion: 1,
+    locale: "fi",
+    generatedAt: "then",
+    collections: [
+      {
+        slug: "deploy-app",
+        label: "Deploy App",
+        section: "deploy-app",
+        order: 0,
+      },
+      {
+        slug: "guides/tak-guide",
+        label: "TAK Guide",
+        section: "guides",
+        order: 1,
+      },
+      fiEntry,
+    ],
+    pages: [
+      manifestPage({ id: "1", slug: "old-deploy" }),
+      manifestPage({
+        id: "2",
+        slug: "old-tak",
+        collection: "guides/tak-guide",
+      }),
+      manifestPage({
+        id: "3",
+        slug: "kartta-aB3dE5fG7h",
+        collection: "capabilities/c2",
+        path: "/content/fi/pages/capabilities/c2/kartta-aB3dE5fG7h.json",
+        underDevelopment: true,
+      }),
+    ],
+  };
+
+  it("passes a repo book's entry and pages through as written", () => {
+    const manifest = buildLocaleManifest({
+      locale: "fi",
+      collections: [DEPLOY, TAK, CAPABILITY],
+      syncedPages: new Map(),
+      previous,
+      generatedAt: "now",
+    });
+    expect(manifest.collections.map((c) => c.slug)).toEqual([
+      "deploy-app",
+      "guides/tak-guide",
+      "capabilities/c2",
+    ]);
+    expect(manifest.collections[2]).toEqual(fiEntry);
+    expect(manifest.pages).toEqual(previous.pages);
+  });
+
+  it("keeps the repo book's own label and description while Outline books sync", () => {
+    const manifest = buildLocaleManifest({
+      locale: "fi",
+      collections: [DEPLOY, TAK, CAPABILITY],
+      syncedPages: new Map([
+        ["deploy-app", [manifestPage({ id: "4", slug: "new-deploy" })]],
+      ]),
+      previous,
+      generatedAt: "now",
+    });
+    expect(manifest.collections[2]).toEqual(fiEntry);
+    expect(manifest.pages.map((p) => p.slug)).toEqual([
+      "new-deploy",
+      "old-tak",
+      "kartta-aB3dE5fG7h",
+    ]);
+  });
+
+  it("only renumbers the repo book when an Outline book leaves the manifest", () => {
+    const manifest = buildLocaleManifest({
+      locale: "fi",
+      collections: [DEPLOY, TAK, CAPABILITY],
+      syncedPages: new Map([["guides/tak-guide", [] as ManifestPage[]]]),
+      previous,
+      generatedAt: "now",
+    });
+    expect(manifest.collections.map((c) => [c.slug, c.order])).toEqual([
+      ["deploy-app", 0],
+      ["capabilities/c2", 1],
+    ]);
+    expect(manifest.collections[1]).toEqual({ ...fiEntry, order: 1 });
   });
 });
 

@@ -255,7 +255,7 @@ export const ManifestCollectionSchema = z.object({
   slug: z.string(),
   label: z.string(),
   description: z.string().optional(),
-  section: z.enum(["deploy-app", "guides", "dev", "wikis"]),
+  section: z.enum(["deploy-app", "guides", "dev", "wikis", "capabilities"]),
   order: z.number().int().nonnegative(),
   /** Clients this book is authored for (absent = platform-agnostic book). */
   clients: z.array(ClientInfoSchema).optional(),

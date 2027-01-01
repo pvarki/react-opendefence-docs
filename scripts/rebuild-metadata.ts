@@ -9,6 +9,10 @@
  * (depth-first doc items); pages missing from a sidebar fall back to the
  * existing manifest's order field and finally to slug order.
  *
+ * Books built from files in the repository (`source: "repo"`, the capability
+ * books) are not rebuilt here: their entries stay in the manifest as they are
+ * on disk, and `pnpm build:capability-books` is what writes them.
+ *
  * Usage:
  *   pnpm rebuild:meta
  */
@@ -126,6 +130,29 @@ export async function rebuildLocaleManifest(
     byCollection.set(page.collection, group);
   }
 
+  // A repo book is built by its own script, in every locale, with that
+  // locale's words: its entry and its pages stay as the manifest has them.
+  const repoBooks = new Set(
+    ALL_COLLECTIONS.filter((c) => c.source === "repo").map((c) => c.slug),
+  );
+  const kept = {
+    collections: (previous?.collections ?? []).filter((c) =>
+      repoBooks.has(c.slug),
+    ),
+    pages: (previous?.pages ?? []).filter((p) => repoBooks.has(p.collection)),
+  };
+  for (const slug of repoBooks) {
+    if (
+      byCollection.has(slug) &&
+      !kept.pages.some((p) => p.collection === slug)
+    ) {
+      console.warn(
+        `  ⚠ ${slug} is not in the manifest: run \`pnpm build:capability-books\`.`,
+      );
+    }
+    byCollection.delete(slug);
+  }
+
   const FALLBACK = 1_000_000;
   for (const [collectionSlug, group] of byCollection) {
     const sidebarOrder = sidebarOrders.get(collectionSlug);
@@ -168,7 +195,7 @@ export async function rebuildLocaleManifest(
     locale,
     collections: ALL_COLLECTIONS,
     syncedPages,
-    previous: undefined,
+    previous: previous && { ...previous, ...kept },
     generatedAt: new Date().toISOString(),
   });
 

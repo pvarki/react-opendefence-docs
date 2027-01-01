@@ -342,6 +342,8 @@ async function main() {
 
   for (const [slug, draftFolder] of guideEntries) {
     const collection = ALL_COLLECTIONS.find((c) => c.slug === slug);
+    // A book built from files in this repository has no Outline collection.
+    if (collection?.source === "repo") continue;
     if (!collection) {
       log(`\n⚠  No collection config found for slug "${slug}", skipping.`);
       continue;

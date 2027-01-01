@@ -113,6 +113,32 @@ export function collectionMatchesFilter(
   );
 }
 
+/**
+ * Which collections a run works on. Books built from files in this repository
+ * (`source: "repo"`) are never Outline's to sync, back up or post to: they are
+ * left out of `outline`, whatever the filter. With a filter, the repo books it
+ * names come back in `repo`, so the caller can say where they are built. Without
+ * one, `repo` is empty: skipping them is silent.
+ */
+export function splitCollectionsByFilter(
+  collections: readonly CollectionConfig[],
+  filter?: string,
+): { outline: CollectionConfig[]; repo: CollectionConfig[] } {
+  const named = filter
+    ? collections.filter((c) => collectionMatchesFilter(c, filter))
+    : collections;
+  return {
+    outline: named.filter((c) => c.source !== "repo"),
+    repo: filter ? named.filter((c) => c.source === "repo") : [],
+  };
+}
+
+/** The one line a script prints when `--collection` names a repo book. */
+export function repoBooksLine(books: readonly CollectionConfig[]): string {
+  const slugs = books.map((c) => c.slug).join(", ");
+  return `${slugs} ${books.length === 1 ? "is" : "are"} built by \`pnpm build:capability-books\`, not synced from Outline.`;
+}
+
 // ---------------------------------------------------------------------------
 // Incremental check
 // ---------------------------------------------------------------------------
@@ -253,6 +279,12 @@ export function buildLocaleManifest(opts: {
       const previousEntry = previous?.collections.find(
         (pc) => pc.slug === c.slug,
       );
+      // A repo book is built by its own script, in every locale, with that
+      // locale's label and description: its previous entry stays as written
+      // (only `order` follows the books present).
+      if (c.source === "repo" && previousEntry) {
+        return { ...previousEntry, order };
+      }
       const localeClients = syncedPages.has(c.slug)
         ? syncedClients?.get(c.slug)
         : previousEntry?.clients;
