@@ -1,0 +1,169 @@
+/*
+ * First light over the forest. The sky starts in the colour of the
+ * section above and the land is the colour of the section below, so the picture
+ * has no edge that reads as a stripe.
+ */
+.od-forest {
+  --above: var(--over, var(--od-bg));
+  --ground: var(--under, var(--od-bg));
+  overflow: hidden;
+  /* over the hairlines of both neighbours */
+  margin-block: -1px;
+  padding-block: 2.25rem 5.25rem;
+  background: linear-gradient(var(--above), var(--od-bg) 45%);
+}
+
+/* A section without a colour of its own brings a wide margin: take some back. */
+.od-forest[data-title-open] {
+  margin-bottom: -2rem;
+}
+
+.od-forest h2 {
+  max-width: 17em;
+  /* two lines at most on a narrow phone */
+  font-size: min(1.875rem, 8.8vw);
+  font-weight: 650;
+}
+
+/* The letters are lit from below, by the same light as the sky. */
+.od-forest h2 {
+  padding-bottom: 0.1em;
+  background: linear-gradient(
+    var(--od-text) 42%,
+    color-mix(in oklab, var(--od-eyebrow) 40%, var(--od-text)) 92%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.od-forest-art,
+.od-forest-art > i {
+  position: absolute;
+  z-index: -1;
+  inset-inline: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+/* The light lies along the horizon, the whole width, strongest in the middle. */
+.od-forest-art {
+  top: 0;
+  background:
+    radial-gradient(
+      58% 50% at 50% calc(100% - 2.5rem),
+      color-mix(in oklab, var(--od-eyebrow) 28%, transparent),
+      color-mix(in oklab, var(--od-eyebrow) 11%, transparent) 40%,
+      transparent
+    ),
+    linear-gradient(
+      to top,
+      color-mix(in oklab, var(--od-accent) 36%, transparent) 2rem,
+      color-mix(in oklab, var(--od-accent) 15%, transparent) 38%,
+      color-mix(in oklab, var(--od-accent) 6%, transparent) 60%,
+      color-mix(in oklab, var(--od-accent) 1.5%, transparent) 78%,
+      transparent
+    );
+}
+
+.od-forest-art > i {
+  --url: url("/images/titles/ridge-mid.svg");
+  height: 6rem;
+  mask: var(--url) repeat-x calc(var(--i) * -23rem) 100% / auto 100%;
+}
+
+.od-forest-art > .od-forest-far {
+  --url: url("/images/titles/ridge-far.svg");
+  mask-position: calc(var(--i) * -17rem) 100%;
+  background: color-mix(in oklab, var(--od-accent) 38%, var(--ground));
+}
+
+.od-forest-art > .od-forest-mid {
+  background: color-mix(in oklab, var(--od-accent) 18%, var(--ground));
+}
+
+/* The same ridge again, lower and moved on: the land itself. */
+.od-forest-art > .od-forest-near {
+  bottom: -0.75rem;
+  mask-position: calc(var(--i) * -31rem - 13rem) 100%;
+  background: var(--ground);
+}
+
+/* Tall trees at both sides only, so the ridge stays low under the words. */
+.od-forest-art > .od-forest-flank {
+  --url: url("/images/titles/ridge-flank.svg");
+  width: 50%;
+  height: 5.5rem;
+  background: var(--ground);
+  mask-repeat: no-repeat;
+  mask-position: calc(var(--i) * -1.5rem) 100%;
+}
+
+.od-forest-art > .od-forest-left {
+  right: auto;
+}
+
+.od-forest-art > .od-forest-right {
+  left: auto;
+  scale: -1 1;
+  mask-position: calc(var(--i) * -2.5rem) 100%;
+}
+
+/* Below 1024 px the platform banner's film reaches the banners' edges. */
+@media (max-width: 1023px) {
+  /* The film's foot, under the banner's dark text gradient. */
+  .od-forest[data-title-name="can"] {
+    --above: color-mix(in srgb, black 92%, var(--od-code));
+  }
+  /* A deeper land before the film starts. */
+  .od-forest[data-title-name="what"] {
+    padding-bottom: 6rem;
+  }
+  .od-forest[data-title-name="what"] .od-forest-art > i {
+    translate: 0 -0.75rem;
+  }
+  .od-forest[data-title-name="what"] .od-forest-art::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 0.75rem;
+    background: var(--ground);
+  }
+}
+
+@media (min-width: 768px) {
+  .od-forest {
+    padding: 3rem 2rem 7.5rem;
+  }
+  .od-forest[data-title-open] {
+    margin-bottom: -2.5rem;
+  }
+  .od-forest h2 {
+    font-size: 2.5rem;
+  }
+  .od-forest-art > i {
+    height: 8rem;
+  }
+  .od-forest-art > .od-forest-flank {
+    height: 8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .od-forest h2 {
+    font-size: 3.125rem;
+  }
+}
+
+/* The neighbours: their contour lines fade out before the sky and the land. */
+.od-hero-art {
+  mask-image: linear-gradient(to top, transparent, #000 9rem);
+}
+
+.od-band-art {
+  mask-image: linear-gradient(
+    transparent,
+    #000 9rem calc(100% - 9rem),
+    transparent
+  );
+}
