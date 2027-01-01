@@ -502,6 +502,10 @@
   animation: pb-gone 0.5s ease-out 0.35s backwards;
 }
 
+.pb-fillbar {
+  animation: pb-fill 8s linear;
+}
+
 /* Every animation of the banner stands still with it. `!important`: the rules
    that start them are more specific, and their shorthand sets them running. */
 .pb-paused * {
@@ -607,6 +611,12 @@
 @keyframes pb-gone {
   from {
     opacity: 1;
+  }
+}
+
+@keyframes pb-fill {
+  from {
+    transform: scaleX(0);
   }
 }
 
