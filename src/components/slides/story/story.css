@@ -1,0 +1,231 @@
+/*
+ * The story laid over the capability books' slide decks (useSlideStory): a
+ * phone-frame or browser-window picture, a red ring where the finger taps, the
+ * picture's entrance and a clip over the picture. Colours come from the theme
+ * tokens; motion is transform and opacity only, and only while
+ * `data-motion="on"` (no reduced motion, no Data Saver).
+ */
+
+[data-story] {
+  --story-red: #ff3b30; /* the site's red */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ---- The picture ---- */
+
+/* The room the deck gives the picture: the frame is as large as it lets it be. */
+.story-stage {
+  container-type: size;
+  min-width: 0;
+  min-height: 0;
+}
+.story-frame {
+  --b: 6px; /* the phone's bezel: in px, so a large text size leaves the picture alone */
+  /* The picture, as large as the room allows, never cropped. */
+  --w: max(
+    1rem,
+    min(calc(100cqw - 2 * var(--b)), calc((100cqh - 2 * var(--b)) * var(--r)))
+  );
+  position: relative;
+  flex: none;
+  box-sizing: content-box;
+  width: var(--w);
+  aspect-ratio: var(--r);
+  padding: var(--b);
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 18px;
+  background: #000;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.15);
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* A desk screenshot or a diagram: as it is, no phone around it. */
+.story-frame[data-shape="plain"] {
+  --b: 0px;
+  border-radius: 0.375rem;
+  background: transparent;
+  box-shadow: none;
+}
+/* A desk screenshot: in a browser window, so that it reads as a computer. */
+.story-frame[data-shape="desk"] {
+  --b: 4px;
+  --bar: 18px;
+  --w: max(
+    1rem,
+    min(
+      calc(100cqw - 2 * var(--b)),
+      calc((100cqh - var(--bar) - 2 * var(--b)) * var(--r))
+    )
+  );
+  padding-top: calc(var(--bar) + var(--b));
+  border-radius: 8px;
+  background: var(--muted);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.25);
+}
+/* The window's three buttons and its address field. */
+.story-frame[data-shape="desk"]::before,
+.story-frame[data-shape="desk"]::after {
+  content: "";
+  position: absolute;
+}
+.story-frame[data-shape="desk"]::before {
+  top: 8px;
+  left: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--muted-foreground);
+  box-shadow:
+    10px 0 0 var(--muted-foreground),
+    20px 0 0 var(--muted-foreground);
+}
+.story-frame[data-shape="desk"]::after {
+  top: 6px;
+  left: 44px;
+  width: 45%;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--background);
+}
+.story-screen {
+  position: absolute;
+  inset: var(--b);
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: calc(18px - var(--b));
+}
+.story-frame[data-shape="plain"] .story-screen {
+  border-radius: 0.375rem;
+}
+.story-frame[data-shape="desk"] .story-screen {
+  top: calc(var(--bar) + var(--b));
+  border-radius: 2px;
+}
+/* A desk picture never moves, so nothing needs clipping: a ring round a
+   control at the window's edge stays whole. */
+.story-frame[data-shape="desk"],
+.story-frame[data-shape="desk"] .story-screen {
+  overflow: visible;
+}
+
+.story-pic {
+  position: absolute;
+  inset: 0;
+  transform-origin: var(--ox, 50%) var(--oy, 50%);
+}
+.story-pic > img {
+  display: block;
+  object-fit: contain;
+  -webkit-user-drag: none;
+}
+
+/* A clip plays over the picture, which is its poster until it plays. */
+.story-clip {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 150ms linear;
+  pointer-events: none;
+}
+.story-clip[data-live] {
+  opacity: 1;
+}
+
+/*
+ * The picture's entrance, and you can see it, with an ease-out. With a tap
+ * point the screen comes on close to the control and draws back to the whole
+ * picture, so it rests uncropped while the reader looks. Without one the whole
+ * frame breathes and holds, so nothing at the edge of the screen is cropped. A
+ * slide that comes on show again switches names, and the motion starts over.
+ */
+[data-story][data-motion="on"]
+  .story-frame[data-move="tap"][data-phase="a"]
+  .story-pic {
+  animation: story-drift-a 3s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+[data-story][data-motion="on"]
+  .story-frame[data-move="tap"][data-phase="b"]
+  .story-pic {
+  animation: story-drift-b 3s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+[data-story][data-motion="on"] .story-frame[data-move="frame"][data-phase="a"] {
+  animation: story-breathe-a 3s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+[data-story][data-motion="on"] .story-frame[data-move="frame"][data-phase="b"] {
+  animation: story-breathe-b 3s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes story-drift-a {
+  from {
+    transform: scale(1.1);
+  }
+}
+@keyframes story-drift-b {
+  from {
+    transform: scale(1.1);
+  }
+}
+@keyframes story-breathe-a {
+  to {
+    transform: scale(1.035);
+  }
+}
+@keyframes story-breathe-b {
+  to {
+    transform: scale(1.035);
+  }
+}
+
+/* Where the finger taps: a ring that draws in at the tap point and pulses. */
+.story-tap {
+  position: absolute;
+  width: max(17%, 34px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+/* A browser window's controls are small beside its width: a smaller ring. */
+.story-frame[data-shape="desk"] .story-tap,
+.story-frame[data-shape="plain"] .story-tap {
+  width: max(5%, 34px);
+}
+.story-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid var(--story-red);
+  /* A dark edge on both sides: it reads on any map. */
+  box-shadow:
+    0 0 0 1.5px rgb(0 0 0 / 0.6),
+    inset 0 0 0 1.5px rgb(0 0 0 / 0.6),
+    0 0 14px 2px rgb(255 59 48 / 0.35);
+}
+[data-story][data-motion="on"] .story-ring {
+  animation:
+    story-ring-in 260ms cubic-bezier(0.2, 0.9, 0.3, 1.2) 1s backwards,
+    story-ring-pulse 1000ms ease-in-out 1260ms infinite;
+}
+@keyframes story-ring-in {
+  from {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes story-ring-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.14);
+  }
+}

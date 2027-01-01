@@ -114,12 +114,38 @@ export const SlideImageSchema = z.object({
 });
 export type SlideImage = z.infer<typeof SlideImageSchema>;
 
+/** A point on a picture, as fractions of its width and height (0 to 1). */
+export const SlideTapSchema = z.object({
+  x: z.number().min(0).max(1),
+  y: z.number().min(0).max(1),
+});
+export type SlideTap = z.infer<typeof SlideTapSchema>;
+
+/** A button under a slide's text that goes to a page. */
+export const SlideLinkSchema = z.object({
+  label: z.string().min(1),
+  href: z.string().min(1),
+});
+export type SlideLink = z.infer<typeof SlideLinkSchema>;
+
 export const SlideSchema = z.object({
   title: z.string().optional(),
   layout: SlideLayoutSchema,
   /** Slide body rendered to sanitized HTML at build time. */
   html: z.string(),
   images: z.array(SlideImageSchema),
+  /**
+   * Where the finger taps on the slide's first picture. The story of a
+   * capability page draws a ring there and the tap that opens the next slide.
+   */
+  tap: SlideTapSchema.optional(),
+  /** A button under the slide's text, for example the job's full guide. */
+  link: SlideLinkSchema.optional(),
+  /**
+   * Path of a short silent video that plays in place of the first picture
+   * while the slide shows; the picture is its poster.
+   */
+  clip: z.string().min(1).optional(),
 });
 export type Slide = z.infer<typeof SlideSchema>;
 

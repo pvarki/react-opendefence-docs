@@ -430,3 +430,12 @@
     opacity: 0;
   }
 }
+
+/* A fitted caption (useFitText) is measured right after its size is set: no
+   size in it may ease there. A button's `transition-all`, and reduced motion's
+   0.01 ms on every property, would leave the old size in place. */
+[data-fit],
+[data-fit] * {
+  transition-property:
+    color, background-color, border-color, box-shadow !important;
+}

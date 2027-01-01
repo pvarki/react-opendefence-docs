@@ -12,14 +12,27 @@ import { useFitText } from "@/components/slides/useFitText";
 import { useTextScaleMult } from "@/lib/textScale";
 import { usePane } from "@/components/reader/paneContext";
 import { GUIDE_BLEED } from "@/lib/pageFrame";
+import { SlideLink } from "@/components/slides/SlideLink";
+import { StoryDot } from "@/components/slides/story/StoryControls";
+import { StoryPicture } from "@/components/slides/story/StoryPicture";
+import { shapeOf } from "@/components/slides/story/storyModel";
+import {
+  useSlideStory,
+  type SlideStoryProps,
+} from "@/components/slides/story/useSlideStory";
 
 interface SlideDeckProps {
   block: SlidesetBlock;
   /** Only the first slideset on a page binds the ?slide=N search param. */
   bindSlideParam?: boolean;
+  /**
+   * The deck tells a story (the capability books): taps on the picture, a ring
+   * where to tap, clips. A product guide's deck does not.
+   */
+  story?: boolean;
 }
 
-type Enlarged = { src: string; alt?: string };
+type Enlarged = { src: string; alt?: string; wide?: boolean };
 
 /**
  * Desktop rendering of a slideset: an Embla deck inside the page swiper.
@@ -31,7 +44,11 @@ type Enlarged = { src: string; alt?: string };
  * On a guide page the deck is a flex item that fills the rest of the first
  * screen (PagePane); the height below only applies outside one.
  */
-export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
+export function SlideDeck({
+  block,
+  bindSlideParam = false,
+  story: storyOn = false,
+}: SlideDeckProps) {
   const { t } = useTranslation();
   const count = block.slides.length;
   const {
@@ -49,6 +66,7 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
   } = useDeck(count, { bindSlideParam, duration: 25 });
   const [fullscreen, setFullscreen] = useState(false);
   const [enlarged, setEnlarged] = useState<Enlarged>();
+  const story = useSlideStory({ on: storyOn, selected, goTo });
 
   // The page's main deck keeps its "Steps" rail in step.
   const pane = usePane();
@@ -118,6 +136,7 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
       aria-label={block.title}
       tabIndex={0}
       onKeyDown={onKeyDown}
+      {...story.section}
       className={cn(
         // A container itself: the control row adapts to the deck's width.
         "@container mt-1 mb-2 flex h-[70dvh] min-h-[min(22rem,60cqh)] flex-[1_1_0px] flex-col rounded-xl border border-border bg-card outline-none focus-visible:ring-2 focus-visible:ring-ring",
@@ -149,8 +168,10 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
             >
               <SlideContent
                 slide={slide}
+                index={i}
                 fullscreen={fullscreen}
                 onEnlarge={setEnlarged}
+                {...story.slideProps(i)}
               />
             </div>
           ))}
@@ -181,22 +202,34 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
             role="tablist"
             aria-label={stepOf}
           >
-            {block.slides.map((_, i) => (
-              <button
-                key={i}
-                type="button"
-                role="tab"
-                aria-selected={i === selected}
-                aria-label={`${i + 1}`}
-                onClick={() => goTo(i)}
-                className={cn(
-                  "size-2 shrink-0 rounded-full transition-all",
-                  i === selected
-                    ? "w-5 bg-primary"
-                    : "bg-muted hover:bg-muted-foreground",
-                )}
-              />
-            ))}
+            {block.slides.map((_, i) =>
+              story.on ? (
+                <StoryDot
+                  key={i}
+                  story={story}
+                  index={i}
+                  role="tab"
+                  aria-selected={i === selected}
+                  aria-label={`${i + 1}`}
+                  onClick={() => goTo(i)}
+                />
+              ) : (
+                <button
+                  key={i}
+                  type="button"
+                  role="tab"
+                  aria-selected={i === selected}
+                  aria-label={`${i + 1}`}
+                  onClick={() => goTo(i)}
+                  className={cn(
+                    "size-2 shrink-0 rounded-full transition-all",
+                    i === selected
+                      ? "w-5 bg-primary"
+                      : "bg-muted hover:bg-muted-foreground",
+                  )}
+                />
+              ),
+            )}
           </div>
         </div>
         <Button
@@ -225,6 +258,7 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
       <Lightbox
         src={enlarged?.src}
         alt={enlarged?.alt}
+        wide={enlarged?.wide}
         onClose={() => setEnlarged(undefined)}
       />
     </section>
@@ -234,14 +268,21 @@ export function SlideDeck({ block, bindSlideParam = false }: SlideDeckProps) {
 // Memoized: a slide change re-renders the deck, not every slide's content.
 const SlideContent = memo(function SlideContent({
   slide,
+  index,
   fullscreen,
   onEnlarge,
-}: {
+  ...storyProps
+}: SlideStoryProps & {
   slide: Slide;
+  index: number;
   fullscreen: boolean;
   onEnlarge: (image: Enlarged) => void;
 }) {
+  const { t } = useTranslation();
+  const story = storyProps.story;
   const image = slide.images[0];
+  // A desk screenshot in a story: wider than a phone, and enlargeable.
+  const desk = !!story && !!image && shapeOf(image) === "desk";
   // Desktop guide slides standardize on image-left/text-right; only the
   // explicit image-right, grid and text layouts deviate.
   const sideBySide =
@@ -249,8 +290,9 @@ const SlideContent = memo(function SlideContent({
 
   // Image always gets the major golden-ratio column (~62 %). For image-right
   // the children are swapped so we flip the template accordingly.
-  const columns =
-    slide.layout === "image-right"
+  const columns = desk
+    ? "grid-cols-[minmax(0,2.4fr)_minmax(0,1fr)]"
+    : slide.layout === "image-right"
       ? "grid-cols-[minmax(0,1fr)_minmax(0,1.618fr)]"
       : "grid-cols-[minmax(0,1.618fr)_minmax(0,1fr)]";
 
@@ -260,27 +302,60 @@ const SlideContent = memo(function SlideContent({
   // headlines; fullscreen gets more room. The clamps follow the global
   // text-size control so deck captions scale too.
   const textScale = useTextScaleMult();
+  // A story's text keeps to its column and shrinks with it: at a large text
+  // size it grows only as far as the slide has room for.
   const { boxRef, contentRef, fontSize } = useFitText({
-    min: Math.round(13 * textScale),
+    min: story ? 12 : Math.round(13 * textScale),
     max: Math.round((fullscreen ? 24 : 19) * textScale),
   });
 
-  const imageEl = (img: Slide["images"][number]) => (
-    <button
-      key={img.src}
-      type="button"
-      // A narrow deck stacks: the picture first, whichever side it was on.
-      className="group relative flex h-full min-h-0 w-full min-w-0 cursor-zoom-in items-center justify-center rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring @max-2xl:order-first"
-      onClick={() => onEnlarge({ src: img.src, alt: img.alt })}
-    >
-      <SlideImage
-        image={img}
-        fallbackAlt={slide.title}
-        className="max-h-full max-w-full rounded-md duration-300"
-        spinnerClassName="size-8"
-      />
-    </button>
-  );
+  const imageEl = (img: Slide["images"][number]) =>
+    story ? (
+      // A story: the picture takes the taps (see StoryPicture); it is not a
+      // button to enlarge, except a desk screenshot in the middle and by its
+      // corner button. The bar's expand button takes the reader fullscreen.
+      <div
+        key={img.src}
+        className="relative h-full min-h-0 w-full min-w-0 @max-[640px]:order-first"
+      >
+        <StoryPicture
+          slide={slide}
+          image={img}
+          index={index}
+          onEnlarge={() =>
+            onEnlarge({ src: img.src, alt: img.alt, wide: true })
+          }
+          {...storyProps}
+        />
+        {desk && (
+          <button
+            type="button"
+            onClick={() =>
+              onEnlarge({ src: img.src, alt: img.alt, wide: true })
+            }
+            aria-label={t("slides.enlarge")}
+            className="absolute right-0 bottom-0 z-10 rounded-md bg-black/60 p-1.5 text-white outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            <Maximize2 className="size-4" />
+          </button>
+        )}
+      </div>
+    ) : (
+      <button
+        key={img.src}
+        type="button"
+        // A narrow deck stacks: the picture first, whichever side it was on.
+        className="group relative flex h-full min-h-0 w-full min-w-0 cursor-zoom-in items-center justify-center rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring @max-2xl:order-first"
+        onClick={() => onEnlarge({ src: img.src, alt: img.alt })}
+      >
+        <SlideImage
+          image={img}
+          fallbackAlt={slide.title}
+          className="max-h-full max-w-full rounded-md duration-300"
+          spinnerClassName="size-8"
+        />
+      </button>
+    );
 
   // Auto-fitted caption: the outer box has a definite height and scrolls only
   // as a last resort; the inner wrapper centres the text vertically.
@@ -289,6 +364,7 @@ const SlideContent = memo(function SlideContent({
       <div className="flex min-h-full flex-col justify-center">
         <div
           ref={contentRef}
+          data-fit
           className={contentClass}
           style={{ fontSize: `${fontSize}px` }}
         >
@@ -299,9 +375,15 @@ const SlideContent = memo(function SlideContent({
           )}
           <div
             style={{ fontSize: "inherit" }}
-            className="slide-prose prose prose-invert max-w-none leading-snug"
+            className={cn(
+              "slide-prose prose prose-invert max-w-none leading-snug",
+              // The button brings its own space above it (`!`: the site's
+              // unlayered `.prose p` margin wins over any utility).
+              slide.link && "[&>:last-child]:mb-0!",
+            )}
             dangerouslySetInnerHTML={{ __html: slide.html }}
           />
+          {slide.link && <SlideLink link={slide.link} />}
         </div>
       </div>
     </div>
@@ -337,7 +419,13 @@ const SlideContent = memo(function SlideContent({
           columns,
           // Too narrow for side by side (a tablet beside the sidebar): the
           // picture above, the caption in a band below it.
-          "@max-2xl:grid-cols-1 @max-2xl:grid-rows-[minmax(0,3fr)_minmax(0,2fr)] @max-2xl:gap-4",
+          // A story's caption may carry a button: it gets 9rem at least, the
+          // picture takes what is left.
+          // A story stacks by px, not rem: a large text size alone must not
+          // turn a desktop deck into text across the whole slide.
+          story
+            ? "@max-[640px]:grid-cols-1 @max-[640px]:grid-rows-[minmax(0,1fr)_minmax(0,max(40%,9rem))] @max-[640px]:gap-4"
+            : "@max-2xl:grid-cols-1 @max-2xl:grid-rows-[minmax(0,3fr)_minmax(0,2fr)] @max-2xl:gap-4",
         )}
       >
         {slide.layout === "image-right" ? (
