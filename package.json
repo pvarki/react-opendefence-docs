@@ -20,6 +20,7 @@
     "fetch:release-docs": "tsx scripts/fetch-release-docs.ts",
     "validate:docs": "tsx scripts/validate-docs.ts",
     "build:capability-books": "tsx scripts/build-capability-books.ts",
+    "import:capability-shots": "tsx scripts/import-capability-shots.ts",
     "rebuild:meta": "tsx scripts/rebuild-metadata.ts",
     "search:index": "tsx scripts/build-search-index.ts",
     "sync": "pnpm sync:outline && pnpm fetch:api-specs && pnpm fetch:release-docs && pnpm validate:docs",
