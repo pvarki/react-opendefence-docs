@@ -7,6 +7,7 @@
   "suggestEdit": "Föreslå en ändring →",
   "nav": {
     "home": "Hem",
+    "capabilities": "Förmågor",
     "deployApp": "Deploy App",
     "guides": "Guider",
     "develop": "Utveckling",
@@ -828,6 +829,13 @@
     "advancedDescription": "Teknisk referens för avancerade användare av TAK, MediaMTX och de andra tjänsterna i Deploy App: inställningar, tillägg och avancerade arbetsflöden.",
     "aboutDescription": "Vem som bygger OpenDefence och Deploy App, vem som underhåller dokumentationen och hur du kan bidra, integrera din produkt eller driva den i ditt förband.",
     "searchDescription": "Sök i OpenDefence-guiderna för Deploy App, TAK, Matrix, MediaMTX och CryptPad."
+  },
+  "capabilities": {
+    "shelf": {
+      "intro": "Välj en uppgift och se hur den utförs, steg för steg.",
+      "openGuide": "Öppna guiden",
+      "seoDescription": "Vad ett förband kan göra med OpenDefence. En guide steg för steg för varje uppgift."
+    }
   },
   "offline": {
     "settings": "Använd offline",

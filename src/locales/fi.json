@@ -7,6 +7,7 @@
   "suggestEdit": "Ehdota muokkausta →",
   "nav": {
     "home": "Etusivu",
+    "capabilities": "Suorituskyvyt",
     "deployApp": "Deploy App",
     "guides": "Oppaat",
     "develop": "Kehitys",
@@ -828,6 +829,13 @@
     "advancedDescription": "Tekninen käsikirja TAKin, MediaMTX:n ja muiden Deploy Appin palveluiden edistyneille käyttäjille: asetukset, lisäosat ja edistyneet työnkulut.",
     "aboutDescription": "Ketkä rakentavat OpenDefenceä ja Deploy Appia, kuka ylläpitää näitä ohjeita ja miten voit osallistua, integroida tuotteesi tai ottaa sen käyttöön yksikössäsi.",
     "searchDescription": "Hae OpenDefencen ohjeista: Deploy App, TAK, Matrix, MediaMTX ja CryptPad."
+  },
+  "capabilities": {
+    "shelf": {
+      "intro": "Valitse tehtävä ja katso, miten se tehdään vaihe vaiheelta.",
+      "openGuide": "Avaa opas",
+      "seoDescription": "Mitä yksikkö voi tehdä OpenDefencellä. Vaiheittainen opas jokaiseen tehtävään."
+    }
   },
   "offline": {
     "settings": "Käytä ilman verkkoa",

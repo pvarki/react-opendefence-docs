@@ -7,6 +7,7 @@
   "suggestEdit": "Suggest an edit →",
   "nav": {
     "home": "Home",
+    "capabilities": "Capabilities",
     "deployApp": "Deploy App",
     "guides": "Guides",
     "develop": "Develop",
@@ -811,6 +812,13 @@
     "advancedDescription": "Technical reference for power users of TAK, MediaMTX and the other services in Deploy App: settings, plugins and advanced workflows.",
     "aboutDescription": "Who builds OpenDefence and Deploy App, who maintains these docs, and how to contribute, integrate your product or run it for your unit.",
     "searchDescription": "Search the OpenDefence guides for Deploy App, TAK, Matrix, MediaMTX and CryptPad."
+  },
+  "capabilities": {
+    "shelf": {
+      "intro": "Pick a job and see how it is done, step by step.",
+      "openGuide": "Open the guide",
+      "seoDescription": "What a unit can do with OpenDefence, with a step by step guide for every job."
+    }
   },
   "offline": {
     "settings": "Use offline",

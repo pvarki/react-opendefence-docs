@@ -17,6 +17,7 @@ import { Route as LocaleAboutRouteImport } from './routes/$locale/about'
 import { Route as LocaleSplatRouteImport } from './routes/$locale/$'
 import { Route as LocaleGuidesIndexRouteImport } from './routes/$locale/guides/index'
 import { Route as LocaleDevIndexRouteImport } from './routes/$locale/dev/index'
+import { Route as LocaleCapabilitiesIndexRouteImport } from './routes/$locale/capabilities/index'
 import { Route as LocaleAdvancedIndexRouteImport } from './routes/$locale/advanced/index'
 import { Route as LocaleDevReleasesRouteImport } from './routes/$locale/dev/releases'
 import { Route as LocaleDevApiRouteImport } from './routes/$locale/dev/api'
@@ -62,6 +63,11 @@ const LocaleDevIndexRoute = LocaleDevIndexRouteImport.update({
   path: '/dev/',
   getParentRoute: () => LocaleRouteRoute,
 } as any)
+const LocaleCapabilitiesIndexRoute = LocaleCapabilitiesIndexRouteImport.update({
+  id: '/capabilities/',
+  path: '/capabilities/',
+  getParentRoute: () => LocaleRouteRoute,
+} as any)
 const LocaleAdvancedIndexRoute = LocaleAdvancedIndexRouteImport.update({
   id: '/advanced/',
   path: '/advanced/',
@@ -93,6 +99,7 @@ export interface FileRoutesByFullPath {
   '/$locale/dev/api': typeof LocaleDevApiRoute
   '/$locale/dev/releases': typeof LocaleDevReleasesRoute
   '/$locale/advanced/': typeof LocaleAdvancedIndexRoute
+  '/$locale/capabilities/': typeof LocaleCapabilitiesIndexRoute
   '/$locale/dev/': typeof LocaleDevIndexRoute
   '/$locale/guides/': typeof LocaleGuidesIndexRoute
   '/$locale/dev/$book/$view': typeof LocaleDevBookViewRoute
@@ -106,6 +113,7 @@ export interface FileRoutesByTo {
   '/$locale/dev/api': typeof LocaleDevApiRoute
   '/$locale/dev/releases': typeof LocaleDevReleasesRoute
   '/$locale/advanced': typeof LocaleAdvancedIndexRoute
+  '/$locale/capabilities': typeof LocaleCapabilitiesIndexRoute
   '/$locale/dev': typeof LocaleDevIndexRoute
   '/$locale/guides': typeof LocaleGuidesIndexRoute
   '/$locale/dev/$book/$view': typeof LocaleDevBookViewRoute
@@ -121,6 +129,7 @@ export interface FileRoutesById {
   '/$locale/dev/api': typeof LocaleDevApiRoute
   '/$locale/dev/releases': typeof LocaleDevReleasesRoute
   '/$locale/advanced/': typeof LocaleAdvancedIndexRoute
+  '/$locale/capabilities/': typeof LocaleCapabilitiesIndexRoute
   '/$locale/dev/': typeof LocaleDevIndexRoute
   '/$locale/guides/': typeof LocaleGuidesIndexRoute
   '/$locale/dev/$book/$view': typeof LocaleDevBookViewRoute
@@ -137,6 +146,7 @@ export interface FileRouteTypes {
     | '/$locale/dev/api'
     | '/$locale/dev/releases'
     | '/$locale/advanced/'
+    | '/$locale/capabilities/'
     | '/$locale/dev/'
     | '/$locale/guides/'
     | '/$locale/dev/$book/$view'
@@ -150,6 +160,7 @@ export interface FileRouteTypes {
     | '/$locale/dev/api'
     | '/$locale/dev/releases'
     | '/$locale/advanced'
+    | '/$locale/capabilities'
     | '/$locale/dev'
     | '/$locale/guides'
     | '/$locale/dev/$book/$view'
@@ -164,6 +175,7 @@ export interface FileRouteTypes {
     | '/$locale/dev/api'
     | '/$locale/dev/releases'
     | '/$locale/advanced/'
+    | '/$locale/capabilities/'
     | '/$locale/dev/'
     | '/$locale/guides/'
     | '/$locale/dev/$book/$view'
@@ -232,6 +244,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocaleDevIndexRouteImport
       parentRoute: typeof LocaleRouteRoute
     }
+    '/$locale/capabilities/': {
+      id: '/$locale/capabilities/'
+      path: '/capabilities'
+      fullPath: '/$locale/capabilities/'
+      preLoaderRoute: typeof LocaleCapabilitiesIndexRouteImport
+      parentRoute: typeof LocaleRouteRoute
+    }
     '/$locale/advanced/': {
       id: '/$locale/advanced/'
       path: '/advanced'
@@ -271,6 +290,7 @@ interface LocaleRouteRouteChildren {
   LocaleDevApiRoute: typeof LocaleDevApiRoute
   LocaleDevReleasesRoute: typeof LocaleDevReleasesRoute
   LocaleAdvancedIndexRoute: typeof LocaleAdvancedIndexRoute
+  LocaleCapabilitiesIndexRoute: typeof LocaleCapabilitiesIndexRoute
   LocaleDevIndexRoute: typeof LocaleDevIndexRoute
   LocaleGuidesIndexRoute: typeof LocaleGuidesIndexRoute
   LocaleDevBookViewRoute: typeof LocaleDevBookViewRoute
@@ -284,6 +304,7 @@ const LocaleRouteRouteChildren: LocaleRouteRouteChildren = {
   LocaleDevApiRoute: LocaleDevApiRoute,
   LocaleDevReleasesRoute: LocaleDevReleasesRoute,
   LocaleAdvancedIndexRoute: LocaleAdvancedIndexRoute,
+  LocaleCapabilitiesIndexRoute: LocaleCapabilitiesIndexRoute,
   LocaleDevIndexRoute: LocaleDevIndexRoute,
   LocaleGuidesIndexRoute: LocaleGuidesIndexRoute,
   LocaleDevBookViewRoute: LocaleDevBookViewRoute,
