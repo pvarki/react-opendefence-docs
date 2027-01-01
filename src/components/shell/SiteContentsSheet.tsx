@@ -5,7 +5,7 @@ import {
   BookOpen,
   BookText,
   Code2,
-  Smartphone,
+  LayoutGrid,
   type LucideIcon,
 } from "lucide-react";
 import type {
@@ -16,7 +16,7 @@ import type {
 import { bookDescription } from "@/lib/bookDescription";
 import { loadManifest } from "@/lib/content/loader";
 import { devNavSections } from "@/lib/devNav";
-import { siteSections } from "@/lib/siteSections";
+import { contentsSheetSections } from "@/lib/siteSections";
 import { stripBase } from "@/lib/base";
 import { useShelfContext } from "@/lib/useShelfContext";
 import { cn } from "@/lib/utils";
@@ -78,7 +78,7 @@ export function SiteContentsSheet({
         <DrawerDescription className="sr-only" />
         <nav className="overflow-y-auto px-3 pb-6">
           {manifest &&
-            siteSections(manifest)
+            contentsSheetSections(manifest)
               .filter((section) => isHome || section.shelf === shelf.key)
               .map((section) => {
                 const heading = t(section.titleKey);
@@ -136,7 +136,7 @@ export function SiteContentsSheet({
 }
 
 const SECTION_ICONS: Record<string, LucideIcon> = {
-  "nav.deployApp": Smartphone,
+  "sections.capabilityGuides": LayoutGrid,
   "sections.products": BookOpen,
   "nav.advanced": BookText,
   "sections.developer": Code2,

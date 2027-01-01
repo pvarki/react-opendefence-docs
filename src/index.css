@@ -275,7 +275,7 @@
   overflow-x: auto;
 }
 
-/* ── Bookshelf-level swipe (Home ⇄ Deploy App ⇄ Guides ⇄ Advanced ⇄ Develop) ──
+/* ── Bookshelf-level swipe (Home ⇄ Capabilities ⇄ Guides ⇄ Advanced ⇄ Develop) ──
    Naming <main> isolates it into its own View Transition group, so only the
    content slides while the header and bottom bar stay put. The slide direction
    comes from the navigation's `viewTransition` type (set in useShelfSwipe). */
