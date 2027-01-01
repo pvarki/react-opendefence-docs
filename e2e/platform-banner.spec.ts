@@ -609,13 +609,18 @@ test.describe("with motion", () => {
     await open(page);
     await expect(banner(page)).toHaveAttribute("data-pb-motion", "run");
     const before = (await segment(page, 5).boundingBox())!;
+    const x = before.x + before.width / 2;
+    const y = before.y + before.height / 2;
+    // A finger's own events: Input.synthesizeScrollGesture scrolls nothing in headless Chromium on Linux.
     const cdp = await page.context().newCDPSession(page);
-    await cdp.send("Input.synthesizeScrollGesture", {
-      x: before.x + before.width / 2,
-      y: before.y + before.height / 2,
-      yDistance: -300,
-      gestureSourceType: "touch",
-    });
+    const touch = (type: string, to?: number) =>
+      cdp.send("Input.dispatchTouchEvent", {
+        type: type as "touchStart",
+        touchPoints: to === undefined ? [] : [{ x, y: to }],
+      });
+    await touch("touchStart", y);
+    for (let n = 1; n <= 15; n++) await touch("touchMove", y - n * 20);
+    await touch("touchEnd");
     await expect
       .poll(async () => (await segment(page, 5).boundingBox())!.y)
       .toBeLessThan(before.y - 100);
