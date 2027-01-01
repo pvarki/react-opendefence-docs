@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useNavigate } from "@tanstack/react-router";
+import { useNavigate, useRouter } from "@tanstack/react-router";
 import useEmblaCarousel from "embla-carousel-react";
 import { usePane, type SlideParam } from "@/components/reader/paneContext";
 import { useEdgePageFlow } from "@/components/slides/useEdgePageFlow";
@@ -35,6 +35,8 @@ export function useDeck(
 ) {
   const pane = usePane();
   const navigate = useNavigate();
+  const router = useRouter();
+  const ownSlug = pane?.position.page.slug;
   const sectionRef = useRef<HTMLElement>(null);
   const dotsRef = useRef<HTMLDivElement>(null);
   const isCurrent = pane?.isCurrent ?? true;
@@ -94,6 +96,10 @@ export function useDeck(
     const step = selected + 1;
     if (slide === step || (slide === undefined && selected === 0)) return;
     const timer = setTimeout(() => {
+      // The reader may have asked for another page that has not rendered yet:
+      // `to: "."` would write this deck's slide onto that one.
+      const path = router.history.location.pathname.replace(/\/$/, "");
+      if (ownSlug && !decodeURIComponent(path).endsWith(`/${ownSlug}`)) return;
       void navigate({
         to: ".",
         search: (prev: Record<string, unknown>) => ({ ...prev, slide: step }),
@@ -101,7 +107,7 @@ export function useDeck(
       });
     }, URL_WRITE_DELAY_MS);
     return () => clearTimeout(timer);
-  }, [bindSlideParam, isCurrent, selected, slide, navigate]);
+  }, [bindSlideParam, isCurrent, selected, slide, navigate, router, ownSlug]);
 
   const stepPage = useCallback(
     (dir: 1 | -1, cut: boolean) => {
