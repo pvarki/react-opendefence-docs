@@ -1,0 +1,106 @@
+/* The phone screen of the banner's front page shot (DeployScreen.tsx). As the
+   rest of the banner: without motion it is the end state, and `.pb-anim` plays
+   it from the start. */
+.pb-screen {
+  background: #141216;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.28),
+    0 0 0 5px rgb(0 0 0 / 0.55),
+    0 28px 70px 6px rgb(0 0 0 / 0.75),
+    0 8px 22px rgb(0 0 0 / 0.6);
+}
+
+/* The shot behind the screen, out of focus. Scaled up so that the blur's soft
+   edges fall outside the stage. */
+.pb-vid.pb-back {
+  filter: blur(9px) brightness(0.55) saturate(0.85);
+  transform: scale(1.06);
+}
+
+/* When the screen goes, the picture behind it stays soft until it has faded. */
+.pb-anim .pb-vid {
+  transition:
+    opacity 0.5s ease,
+    filter 0s 0.5s,
+    transform 0s 0.5s;
+}
+
+.pb-anim .pb-vid.pb-back {
+  transition: opacity 0.5s ease;
+  animation: pb-back 0.9s ease-in-out var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-screen {
+  animation: pb-screen 1s cubic-bezier(0.45, 0, 0.2, 1) var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-scroll {
+  animation: pb-scroll var(--t, 1.6s) cubic-bezier(0.65, 0, 0.3, 1) var(--d, 0s)
+    backwards;
+}
+
+/* A tag whose card the page scrolls away goes with it. */
+.pb-leave {
+  opacity: 0;
+}
+
+.pb-anim .pb-leave {
+  animation: pb-leave 0.35s ease-in var(--out, 0s) both;
+}
+
+/* The screen and its tags draw back and fade before the next shot. */
+.pb-anim .pb-out {
+  animation: pb-out var(--t, 0.45s) ease-in var(--d, 0s) forwards;
+}
+
+@keyframes pb-back {
+  from {
+    filter: blur(0) brightness(1) saturate(1);
+    transform: none;
+  }
+}
+
+@keyframes pb-screen {
+  from {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) scale(0.18);
+  }
+  25% {
+    opacity: 1;
+  }
+}
+
+@keyframes pb-scroll {
+  from {
+    transform: none;
+  }
+}
+
+@keyframes pb-leave {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes pb-out {
+  to {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+
+/* The drawing after the screen comes in over the soldier as he fades. */
+.pb-stage.pb-anim .pb-vid.pb-push[data-on] {
+  animation:
+    pb-push var(--dur, 9s) linear forwards,
+    pb-arrive 0.7s ease-in-out;
+}
+
+@keyframes pb-arrive {
+  from {
+    opacity: 0;
+  }
+}
