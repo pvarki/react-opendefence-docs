@@ -155,7 +155,7 @@ export function SiteFooter({
             <SectionLabel className="pb-2">
               {t("siteFooter.organization")}
             </SectionLabel>
-            <address className="space-y-0.5 text-xs leading-relaxed text-muted-foreground not-italic">
+            <address className="space-y-0.5 text-xs leading-relaxed text-muted-foreground not-italic [overflow-wrap:anywhere]">
               <p className="text-foreground">{FOUNDATION.project}</p>
               <p>{FOUNDATION.name}</p>
               <p>{FOUNDATION.localName}</p>
