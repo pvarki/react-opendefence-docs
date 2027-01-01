@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "c867725e-ad22-5f60-96aa-3c8c924dfe67",
+  "slug": "ask-for-a-drone-RY4op0Z69U",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "Ask for a drone",
+  "breadcrumb": [
+    "Request",
+    "Ask for a drone"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/ask-for-a-drone-RY4op0Z69U",
+    "fi": "/fi/capabilities/uav/pyyda-lennokki-5C37tZul5M",
+    "sv": "/sv/capabilities/uav/begar-en-dronare-2QkftyCl3O"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ask for a drone",
+          "layout": "image-bottom",
+          "html": "<p>You want a drone to look at the vehicle. Tap its mark on the map.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-ask-1.webp",
+              "alt": "Ask for a drone. You want a drone to look at the vehicle. Tap its mark on the map.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5231,
+            "y": 0.6162
+          }
+        },
+        {
+          "title": "Pick the Vehicle",
+          "layout": "image-bottom",
+          "html": "<p>ATAK lists Lake North and Vehicle. Tap Vehicle.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-ask-2.webp",
+              "alt": "Pick the Vehicle. ATAK lists Lake North and Vehicle. Tap Vehicle.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1889,
+            "y": 0.5885
+          }
+        },
+        {
+          "title": "The crosshair button",
+          "layout": "image-bottom",
+          "html": "<p>A ring of buttons opens round the mark. Tap the crosshair beside the bin.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-ask-3.webp",
+              "alt": "The crosshair button. A ring of buttons opens round the mark. Tap the crosshair beside the bin.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4148,
+            "y": 0.5821
+          }
+        },
+        {
+          "title": "Choose Recon",
+          "layout": "image-bottom",
+          "html": "<p>Pick what the drone should do. Tap Recon.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-ask-4.webp",
+              "alt": "Choose Recon. Pick what the drone should do. Tap Recon.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7093,
+            "y": 0.4184
+          }
+        },
+        {
+          "title": "Ask HQ",
+          "layout": "image-bottom",
+          "html": "<p>Any would go to every drone team. Tap HQ to let HQ decide.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-ask-5.webp",
+              "alt": "Ask HQ. Any would go to every drone team. Tap HQ to let HQ decide.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6056
+          }
+        },
+        {
+          "title": "Send the request",
+          "layout": "image-bottom",
+          "html": "<p>Recon, Normal priority, to HQ. Tap Send.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-ask-6.webp",
+              "alt": "Send the request. Recon, Normal priority, to HQ. Tap Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.713,
+            "y": 0.7179
+          }
+        },
+        {
+          "title": "HQ gets it",
+          "layout": "image-bottom",
+          "html": "<p>The request waits in HQ's Requests, asked by ALPHA1.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-ask-7.webp",
+              "alt": "HQ gets it. The request waits in HQ's Requests, asked by ALPHA1.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

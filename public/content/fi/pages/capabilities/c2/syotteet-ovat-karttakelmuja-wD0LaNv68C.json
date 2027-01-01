@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "002023c4-b314-5381-a9e8-fb1a4235fb75",
+  "slug": "syotteet-ovat-karttakelmuja-wD0LaNv68C",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Syötteet ovat karttakelmuja",
+  "breadcrumb": [
+    "Tilannekuva",
+    "Syötteet ovat karttakelmuja"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/feeds-are-map-layers-xaNWoeJ50Z",
+    "fi": "/fi/capabilities/c2/syotteet-ovat-karttakelmuja-wD0LaNv68C",
+    "sv": "/sv/capabilities/c2/floden-ar-kartlager-S91ktlL59I"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Kolme syötettä kartallasi",
+          "layout": "image-bottom",
+          "html": "<p>Joukkueesi ilmoitukset, esikunnan tarkistamat merkit ja lennokin lento näkyvät yhdellä kartalla. Napauta Data Sync -kuvaketta, kahta nuolta.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-layers-1.webp",
+              "alt": "Kolme syötettä kartallasi. Joukkueesi ilmoitukset, esikunnan tarkistamat merkit ja lennokin lento näkyvät yhdellä kartalla. Napauta Data Sync -kuvaketta, kahta nuolta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5324,
+            "y": 0.0812
+          }
+        },
+        {
+          "title": "Omat syötteesi",
+          "layout": "image-bottom",
+          "html": "<p>Jokaisella seuraamallasi syötteellä on silmä. Napauta silmää rivillä uav, lennokkiryhmän syötteellä.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-layers-2.webp",
+              "alt": "Omat syötteesi. Jokaisella seuraamallasi syötteellä on silmä. Napauta silmää rivillä uav, lennokkiryhmän syötteellä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.7145
+          }
+        },
+        {
+          "title": "Lennokkityö piiloutuu",
+          "layout": "image-bottom",
+          "html": "<p>Käytävä ja lentoreitti ovat piilossa. Napauta silmää rivillä platoon1.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-layers-3.webp",
+              "alt": "Lennokkityö piiloutuu. Käytävä ja lentoreitti ovat piilossa. Napauta silmää rivillä platoon1.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.5684
+          }
+        },
+        {
+          "title": "Mitä esikunta on tarkistanut",
+          "layout": "image-bottom",
+          "html": "<p>Jäljellä on vain RECON: Truck, jonka esikunta on tarkistanut, ja esikunnan Shelter. Napauta silmää uudelleen rivillä uav.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-layers-4.webp",
+              "alt": "Mitä esikunta on tarkistanut. Jäljellä on vain RECON: Truck, jonka esikunta on tarkistanut, ja esikunnan Shelter. Napauta silmää uudelleen rivillä uav.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.7145
+          },
+          "clip": "/videos/capabilities/story/c2-picture-layers-4.mp4"
+        },
+        {
+          "title": "Omat karttakelmusi",
+          "layout": "image-bottom",
+          "html": "<p>Kun lista on suljettu, esikunnan merkit ja lennokkityö näkyvät yhdessä. Avaa Data Sync ja tuo syöte takaisin napauttamalla silmää.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-layers-5.webp",
+              "alt": "Omat karttakelmusi. Kun lista on suljettu, esikunnan merkit ja lennokkityö näkyvät yhdessä. Avaa Data Sync ja tuo syöte takaisin napauttamalla silmää.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Feeds with Data Sync",
+            "href": "/fi/guides/tak-guide/feeds-with-data-sync-EMnuDBTzRY"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

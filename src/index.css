@@ -439,3 +439,10 @@
   transition-property:
     color, background-color, border-color, box-shadow !important;
 }
+
+/* The map credit at the foot of a capability guide page: one small muted line. */
+.prose .map-credit {
+  margin-block: 1.5rem 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}

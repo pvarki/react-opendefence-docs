@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "label": "Unit command and control",
+  "slug": "capabilities/c2",
+  "items": [
+    {
+      "type": "group",
+      "id": "c2-map",
+      "label": "Map",
+      "children": [
+        {
+          "type": "doc",
+          "id": "your-team-on-one-map-93AIlxCG1L",
+          "label": "Your team on one map",
+          "slug": "your-team-on-one-map-93AIlxCG1L"
+        },
+        {
+          "type": "doc",
+          "id": "mark-what-you-see-XmlWLj6f5B",
+          "label": "Mark what you see",
+          "slug": "mark-what-you-see-XmlWLj6f5B"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-picture",
+      "label": "Situation",
+      "children": [
+        {
+          "type": "doc",
+          "id": "the-nearest-threat-first-r8HTM9rX1G",
+          "label": "The nearest threat first",
+          "slug": "the-nearest-threat-first-r8HTM9rX1G"
+        },
+        {
+          "type": "doc",
+          "id": "feeds-are-map-layers-xaNWoeJ50Z",
+          "label": "Feeds are map layers",
+          "slug": "feeds-are-map-layers-xaNWoeJ50Z"
+        },
+        {
+          "type": "doc",
+          "id": "layers-on-a-big-screen-0A8FiXeG7R",
+          "label": "Layers on a big screen",
+          "slug": "layers-on-a-big-screen-0A8FiXeG7R"
+        },
+        {
+          "type": "doc",
+          "id": "ask-what-the-unit-knows-KPI3od2S4E",
+          "label": "Ask what the unit knows",
+          "slug": "ask-what-the-unit-knows-KPI3od2S4E"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-comms",
+      "label": "Comms",
+      "children": [
+        {
+          "type": "doc",
+          "id": "four-ways-to-talk-rLohdHnu9N",
+          "label": "Four ways to talk",
+          "slug": "four-ways-to-talk-rLohdHnu9N"
+        },
+        {
+          "type": "doc",
+          "id": "chat-beside-the-map-pmVCqZu27F",
+          "label": "Chat beside the map",
+          "slug": "chat-beside-the-map-pmVCqZu27F"
+        },
+        {
+          "type": "doc",
+          "id": "hold-to-talk-8NDSJEoK7M",
+          "label": "Hold to talk",
+          "slug": "hold-to-talk-8NDSJEoK7M"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-video",
+      "label": "Video",
+      "children": [
+        {
+          "type": "doc",
+          "id": "send-live-video-5LRDZQyw0F",
+          "label": "Send live video",
+          "slug": "send-live-video-5LRDZQyw0F"
+        },
+        {
+          "type": "doc",
+          "id": "stream-a-drone-from-atak-OY0aPwuP2K",
+          "label": "Stream a drone from ATAK",
+          "slug": "stream-a-drone-from-atak-OY0aPwuP2K"
+        },
+        {
+          "type": "doc",
+          "id": "watch-in-a-browser-NKHOZTLA8Q",
+          "label": "Watch in a browser",
+          "slug": "watch-in-a-browser-NKHOZTLA8Q"
+        },
+        {
+          "type": "doc",
+          "id": "watch-beside-the-map-TeK0k5Lg6M",
+          "label": "Watch beside the map",
+          "slug": "watch-beside-the-map-TeK0k5Lg6M"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-files",
+      "label": "Files",
+      "children": [
+        {
+          "type": "doc",
+          "id": "share-files-on-the-fly-3bpbNSxg8L",
+          "label": "Share files on the fly",
+          "slug": "share-files-on-the-fly-3bpbNSxg8L"
+        },
+        {
+          "type": "doc",
+          "id": "send-a-photo-or-a-file-jZ4bIBlL8Q",
+          "label": "Send a photo or a file",
+          "slug": "send-a-photo-or-a-file-jZ4bIBlL8Q"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-manage",
+      "label": "Manage",
+      "children": [
+        {
+          "type": "doc",
+          "id": "add-soldiers-by-invite-code-6Z2yEh1I5X",
+          "label": "Add soldiers by invite code",
+          "slug": "add-soldiers-by-invite-code-6Z2yEh1I5X"
+        },
+        {
+          "type": "doc",
+          "id": "your-own-server-zWLqxgrd7K",
+          "label": "Your own server",
+          "slug": "your-own-server-zWLqxgrd7K"
+        },
+        {
+          "type": "doc",
+          "id": "link-with-other-units-Ydq9YqOa9X",
+          "label": "Link with other units",
+          "slug": "link-with-other-units-Ydq9YqOa9X"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-more",
+      "label": "What do you need?",
+      "children": [
+        {
+          "type": "doc",
+          "id": "one-base-for-every-app-WdJW0Qq17T",
+          "label": "One base for every app",
+          "slug": "one-base-for-every-app-WdJW0Qq17T"
+        },
+        {
+          "type": "doc",
+          "id": "bring-what-you-use-FkyTdSZW0T",
+          "label": "Bring what you use",
+          "slug": "bring-what-you-use-FkyTdSZW0T"
+        },
+        {
+          "type": "doc",
+          "id": "build-what-is-missing-QjJX9INi1H",
+          "label": "Build what is missing",
+          "slug": "build-what-is-missing-QjJX9INi1H"
+        }
+      ]
+    }
+  ]
+}

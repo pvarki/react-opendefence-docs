@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "label": "Lennokkitoiminta",
+  "slug": "capabilities/uav",
+  "items": [
+    {
+      "type": "group",
+      "id": "uav-request",
+      "label": "Pyyntö",
+      "children": [
+        {
+          "type": "doc",
+          "id": "pyyda-lennokki-5C37tZul5M",
+          "label": "Pyydä lennokki",
+          "slug": "pyyda-lennokki-5C37tZul5M"
+        },
+        {
+          "type": "doc",
+          "id": "esikunta-ja-toc-osoittavat-lennot-08h1krIr9V",
+          "label": "Esikunta ja TOC osoittavat lennot",
+          "slug": "esikunta-ja-toc-osoittavat-lennot-08h1krIr9V"
+        },
+        {
+          "type": "doc",
+          "id": "anna-yksikolle-paivakiintio-qGSh7qh38N",
+          "label": "Anna yksikölle päiväkiintiö",
+          "slug": "anna-yksikolle-paivakiintio-qGSh7qh38N"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "uav-plan",
+      "label": "Suunnittelu",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lenna-kaytavassa-C98yO6br1P",
+          "label": "Lennä käytävässä",
+          "slug": "lenna-kaytavassa-C98yO6br1P"
+        },
+        {
+          "type": "doc",
+          "id": "listaa-lennokkisi-9L9kYS6q3Q",
+          "label": "Listaa lennokkisi",
+          "slug": "listaa-lennokkisi-9L9kYS6q3Q"
+        },
+        {
+          "type": "doc",
+          "id": "suunnittele-lento-L2JU6oGe1E",
+          "label": "Suunnittele lento",
+          "slug": "suunnittele-lento-L2JU6oGe1E"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "uav-fly",
+      "label": "Lento",
+      "children": [
+        {
+          "type": "doc",
+          "id": "katso-suorana-X522PD2X9F",
+          "label": "Katso suorana",
+          "slug": "katso-suorana-X522PD2X9F"
+        },
+        {
+          "type": "doc",
+          "id": "raportoi-tulos-i789c6tR1A",
+          "label": "Raportoi tulos",
+          "slug": "raportoi-tulos-i789c6tR1A"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "uav-browser",
+      "label": "Selain",
+      "children": [
+        {
+          "type": "doc",
+          "id": "sama-tyo-selaimessa-XIe5vAUo2F",
+          "label": "Sama työ selaimessa",
+          "slug": "sama-tyo-selaimessa-XIe5vAUo2F"
+        },
+        {
+          "type": "doc",
+          "id": "kaytavat-isolla-naytolla-lTDTWfXj2I",
+          "label": "Käytävät isolla näytöllä",
+          "slug": "kaytavat-isolla-naytolla-lTDTWfXj2I"
+        }
+      ]
+    }
+  ]
+}

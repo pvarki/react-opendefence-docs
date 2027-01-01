@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "92a5cc82-8fd1-59bd-8b6a-7130f53bdbfb",
+  "slug": "se-det-direkt-Jtuex7EO2C",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Se det direkt",
+  "breadcrumb": [
+    "Flygning",
+    "Se det direkt"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/watch-it-live-DlHwM7uL4D",
+    "fi": "/fi/capabilities/uav/katso-suorana-X522PD2X9F",
+    "sv": "/sv/capabilities/uav/se-det-direkt-Jtuex7EO2C"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Drönaren lyfter",
+          "layout": "image-bottom",
+          "html": "<p>När drönaren är uppe, tryck på Took off på uppdragskortet.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-1.webp",
+              "alt": "Drönaren lyfter. När drönaren är uppe, tryck på Took off på uppdragskortet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7185,
+            "y": 0.741
+          }
+        },
+        {
+          "title": "Publicera i flödet",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync frågar om Recon 1 Executing ska publiceras i flödet uav. Tryck på OK.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-2.webp",
+              "alt": "Publicera i flödet. Data Sync frågar om Recon 1 Executing ska publiceras i flödet uav. Tryck på OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "Visa drönaren",
+          "layout": "image-bottom",
+          "html": "<p>Drone track på kortet öppnar den här listan. Tryck på By hand för att flytta en markör själv.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-3.webp",
+              "alt": "Visa drönaren. Drone track på kortet öppnar den här listan. Tryck på By hand för att flytta en markör själv.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.15,
+            "y": 0.5991
+          }
+        },
+        {
+          "title": "Publicera en gång till",
+          "layout": "image-bottom",
+          "html": "<p>När Drone 1 är placerad frågar Data Sync igen. Tryck på OK.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-4.webp",
+              "alt": "Publicera en gång till. När Drone 1 är placerad frågar Data Sync igen. Tryck på OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "Rita flygspåret",
+          "layout": "image-bottom",
+          "html": "<p>Drone 1 väntar vid Start. Tryck på Draw track på uppdragskortet.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-5.webp",
+              "alt": "Rita flygspåret. Drone 1 väntar vid Start. Tryck på Draw track på uppdragskortet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2796,
+            "y": 0.8641
+          }
+        },
+        {
+          "title": "Visa var den flyger",
+          "layout": "image-bottom",
+          "html": "<p>Panelen krymper till Draw track och Marker. Tryck på kartan där drönaren är.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-6.webp",
+              "alt": "Visa var den flyger. Panelen krymper till Draw track och Marker. Tryck på kartan där drönaren är.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.313,
+            "y": 0.3846
+          }
+        },
+        {
+          "title": "HQ tittar",
+          "layout": "image-bottom",
+          "html": "<p>ECHO5 har redan klistrat in videons adress i Settings, så flygningen har knappen Watch. Tryck på Watch.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-7.webp",
+              "alt": "HQ tittar. ECHO5 har redan klistrat in videons adress i Settings, så flygningen har knappen Watch. Tryck på Watch.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5333,
+            "y": 0.7679
+          },
+          "clip": "/videos/capabilities/story/uav-fly-watch-7.mp4"
+        },
+        {
+          "title": "Livevideo i ATAK",
+          "layout": "image-bottom",
+          "html": "<p>Drönarens livevideo spelas under kartan, skickad via ditt förbands server.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-watch-8.webp",
+              "alt": "Livevideo i ATAK. Drönarens livevideo spelas under kartan, skickad via ditt förbands server.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Spela upp och fånga video",
+            "href": "/sv/guides/tak-guide/spela-upp-och-fanga-video-2fFwRMj9g4"
+          },
+          "clip": "/videos/capabilities/story/uav-fly-watch-8.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

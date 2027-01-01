@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "2f6f57c8-f1b9-5a4b-a9c7-51572a88ceb7",
+  "slug": "lisaa-sotilaat-kutsukoodilla-CNUdIwZa3Y",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Lisää sotilaat kutsukoodilla",
+  "breadcrumb": [
+    "Hallinta",
+    "Lisää sotilaat kutsukoodilla"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/add-soldiers-by-invite-code-6Z2yEh1I5X",
+    "fi": "/fi/capabilities/c2/lisaa-sotilaat-kutsukoodilla-CNUdIwZa3Y",
+    "sv": "/sv/capabilities/c2/lagg-till-soldater-med-inbjudningskod-VGXFgBy51T"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Tee kutsukoodi",
+          "layout": "image-bottom",
+          "html": "<p>Avaa ylläpitäjänä valikko, sitten User Management ja Add Users. Napauta Create.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-users-1.webp",
+              "alt": "Tee kutsukoodi. Avaa ylläpitäjänä valikko, sitten User Management ja Add Users. Napauta Create.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5417,
+            "y": 0.3812
+          }
+        },
+        {
+          "title": "Vahvista koodi",
+          "layout": "image-bottom",
+          "html": "<p>Deploy App kysyy vielä kerran. Napauta Create New Invite Code.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-users-2.webp",
+              "alt": "Vahvista koodi. Deploy App kysyy vielä kerran. Napauta Create New Invite Code.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Jaa kutsu",
+          "layout": "image-bottom",
+          "html": "<p>Uusi sotilas voi lukea QR-koodin, tai voit napauttaa Copy invite link ja lähettää linkin. Kutsukoodi ja QR-koodi on piilotettu tästä kuvasta.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-users-3.webp",
+              "alt": "Jaa kutsu. Uusi sotilas voi lukea QR-koodin, tai voit napauttaa Copy invite link ja lähettää linkin. Kutsukoodi ja QR-koodi on piilotettu tästä kuvasta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.9282
+          }
+        },
+        {
+          "title": "Valitse kutsutunnus",
+          "layout": "image-bottom",
+          "html": "<p>Linkki aukeaa uuden sotilaan puhelimessa, koodi (piilotettu kuvasta) valmiiksi täytettynä. Hän kirjoittaa kutsutunnuksen ja napauttaa Continue.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-users-4.webp",
+              "alt": "Valitse kutsutunnus. Linkki aukeaa uuden sotilaan puhelimessa, koodi (piilotettu kuvasta) valmiiksi täytettynä. Hän kirjoittaa kutsutunnuksen ja napauttaa Continue.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5954,
+            "y": 0.7201
+          }
+        },
+        {
+          "title": "Odota hyväksyntää",
+          "layout": "image-bottom",
+          "html": "<p>Uusi sotilas napauttaa Send link ja lähettää sinulle, ylläpitäjälle, hyväksymislinkin. QR-koodi on piilotettu tästä kuvasta.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-users-5.webp",
+              "alt": "Odota hyväksyntää. Uusi sotilas napauttaa Send link ja lähettää sinulle, ylläpitäjälle, hyväksymislinkin. QR-koodi on piilotettu tästä kuvasta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5889,
+            "y": 0.7209
+          }
+        },
+        {
+          "title": "Hyväksy sotilas",
+          "layout": "image-bottom",
+          "html": "<p>Linkki aukeaa puhelimessasi, ja kutsutunnus sekä hyväksymiskoodi (piilotettu kuvasta) on täytetty valmiiksi. Napauta Approve.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-users-6.webp",
+              "alt": "Hyväksy sotilas. Linkki aukeaa puhelimessasi, ja kutsutunnus sekä hyväksymiskoodi (piilotettu kuvasta) on täytetty valmiiksi. Napauta Approve.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7009,
+            "y": 0.6709
+          }
+        },
+        {
+          "title": "Sotilas on hyväksytty",
+          "layout": "image-bottom",
+          "html": "<p>Uuden sotilaan sivu etenee itsestään. Seuraavaksi hän napauttaa Download key ja saa avaimen, joka avaa kaikki sovellukset.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-users-7.webp",
+              "alt": "Sotilas on hyväksytty. Uuden sotilaan sivu etenee itsestään. Seuraavaksi hän napauttaa Download key ja saa avaimen, joka avaa kaikki sovellukset.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Lisää käyttäjiä",
+            "href": "/fi/deploy-app/lisaa-kayttajia-CPoyZ94C7z"
+          }
+        }
+      ]
+    }
+  ]
+}

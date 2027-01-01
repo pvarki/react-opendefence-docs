@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "096cbfe5-c9e4-5da4-9d95-7141170cfb2c",
+  "slug": "link-with-other-units-Ydq9YqOa9X",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Link with other units",
+  "breadcrumb": [
+    "Manage",
+    "Link with other units"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/link-with-other-units-Ydq9YqOa9X",
+    "fi": "/fi/capabilities/c2/yhdista-muihin-yksikoihin-mIDegHAC7B",
+    "sv": "/sv/capabilities/c2/lanka-till-andra-forband-nG97NtQ44J"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Two units, two servers",
+          "layout": "image-bottom",
+          "html": "<p>Each unit has its own server. Linking two of them is being built.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/diagrams/c2-manage-next-1.en.svg",
+              "alt": "Two units, two servers. Each unit has its own server. Linking two of them is being built.",
+              "width": 1080,
+              "height": 1440
+            }
+          ]
+        },
+        {
+          "title": "Share what you choose",
+          "layout": "image-bottom",
+          "html": "<p>Linked servers will share the parts you choose, with one list of groups and roles for every app.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/diagrams/c2-manage-next-2.en.svg",
+              "alt": "Share what you choose. Linked servers will share the parts you choose, with one list of groups and roles for every app.",
+              "width": 1080,
+              "height": 1440
+            }
+          ],
+          "link": {
+            "label": "Full guide: Managing Users",
+            "href": "/en/deploy-app/managing-users-V110s1QF2l"
+          }
+        }
+      ]
+    }
+  ]
+}

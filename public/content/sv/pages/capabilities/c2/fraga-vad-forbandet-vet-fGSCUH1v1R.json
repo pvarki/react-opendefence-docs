@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "f559181e-efc7-5150-ac8a-154af1dbc178",
+  "slug": "fraga-vad-forbandet-vet-fGSCUH1v1R",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Fråga vad förbandet vet",
+  "breadcrumb": [
+    "Lägesbild",
+    "Fråga vad förbandet vet"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/ask-what-the-unit-knows-KPI3od2S4E",
+    "fi": "/fi/capabilities/c2/kysy-mita-yksikko-tietaa-oIoWX2rt9M",
+    "sv": "/sv/capabilities/c2/fraga-vad-forbandet-vet-fGSCUH1v1R"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Fråga vad vi vet",
+          "layout": "image-bottom",
+          "html": "<p>AI:n i Know svarar utifrån markeringarna nära dig. Skriv en fråga och tryck på skicka.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/diagrams/c2-picture-know-1.sv.svg",
+              "alt": "Fråga vad vi vet. AI:n i Know svarar utifrån markeringarna nära dig. Skriv en fråga och tryck på skicka.",
+              "width": 1080,
+              "height": 1440
+            }
+          ]
+        },
+        {
+          "title": "Svar från rapporter",
+          "layout": "image-bottom",
+          "html": "<p>Svaret nämner markeringarna det använde. Know finns ännu inte bland de släppta tilläggen.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/diagrams/c2-picture-know-2.sv.svg",
+              "alt": "Svar från rapporter. Svaret nämner markeringarna det använde. Know finns ännu inte bland de släppta tilläggen.",
+              "width": 1080,
+              "height": 1440
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

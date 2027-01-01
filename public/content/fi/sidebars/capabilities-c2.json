@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "label": "Yksikön johtaminen",
+  "slug": "capabilities/c2",
+  "items": [
+    {
+      "type": "group",
+      "id": "c2-map",
+      "label": "Kartta",
+      "children": [
+        {
+          "type": "doc",
+          "id": "ryhmasi-yhdella-kartalla-Q7jkzM2b3D",
+          "label": "Ryhmäsi yhdellä kartalla",
+          "slug": "ryhmasi-yhdella-kartalla-Q7jkzM2b3D"
+        },
+        {
+          "type": "doc",
+          "id": "merkitse-havaintosi-6IE8vgS95U",
+          "label": "Merkitse havaintosi",
+          "slug": "merkitse-havaintosi-6IE8vgS95U"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-picture",
+      "label": "Tilannekuva",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lahin-uhka-ensin-IUSjFp5P9F",
+          "label": "Lähin uhka ensin",
+          "slug": "lahin-uhka-ensin-IUSjFp5P9F"
+        },
+        {
+          "type": "doc",
+          "id": "syotteet-ovat-karttakelmuja-wD0LaNv68C",
+          "label": "Syötteet ovat karttakelmuja",
+          "slug": "syotteet-ovat-karttakelmuja-wD0LaNv68C"
+        },
+        {
+          "type": "doc",
+          "id": "karttakelmut-isolla-naytolla-4Ln17N0Y3U",
+          "label": "Karttakelmut isolla näytöllä",
+          "slug": "karttakelmut-isolla-naytolla-4Ln17N0Y3U"
+        },
+        {
+          "type": "doc",
+          "id": "kysy-mita-yksikko-tietaa-oIoWX2rt9M",
+          "label": "Kysy, mitä yksikkö tietää",
+          "slug": "kysy-mita-yksikko-tietaa-oIoWX2rt9M"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-comms",
+      "label": "Viestintä",
+      "children": [
+        {
+          "type": "doc",
+          "id": "nelja-tapaa-pitaa-yhteytta-v435We7Y9E",
+          "label": "Neljä tapaa pitää yhteyttä",
+          "slug": "nelja-tapaa-pitaa-yhteytta-v435We7Y9E"
+        },
+        {
+          "type": "doc",
+          "id": "keskustelu-kartan-vieressa-KvIBK3OF9C",
+          "label": "Keskustelu kartan vieressä",
+          "slug": "keskustelu-kartan-vieressa-KvIBK3OF9C"
+        },
+        {
+          "type": "doc",
+          "id": "paina-ja-puhu-0M61Zz8P4C",
+          "label": "Paina ja puhu",
+          "slug": "paina-ja-puhu-0M61Zz8P4C"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-video",
+      "label": "Video",
+      "children": [
+        {
+          "type": "doc",
+          "id": "laheta-suoraa-videota-NxeQW12b2N",
+          "label": "Lähetä suoraa videota",
+          "slug": "laheta-suoraa-videota-NxeQW12b2N"
+        },
+        {
+          "type": "doc",
+          "id": "laheta-lennokin-video-atakista-bwGpMTpz0C",
+          "label": "Lähetä lennokin video ATAKista",
+          "slug": "laheta-lennokin-video-atakista-bwGpMTpz0C"
+        },
+        {
+          "type": "doc",
+          "id": "katso-selaimessa-KYOx1KiQ3G",
+          "label": "Katso selaimessa",
+          "slug": "katso-selaimessa-KYOx1KiQ3G"
+        },
+        {
+          "type": "doc",
+          "id": "katso-kartan-vieressa-foW6JgCj5M",
+          "label": "Katso kartan vieressä",
+          "slug": "katso-kartan-vieressa-foW6JgCj5M"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-files",
+      "label": "Tiedostot",
+      "children": [
+        {
+          "type": "doc",
+          "id": "jaa-tiedostot-saman-tien-xObevv5G3E",
+          "label": "Jaa tiedostot saman tien",
+          "slug": "jaa-tiedostot-saman-tien-xObevv5G3E"
+        },
+        {
+          "type": "doc",
+          "id": "laheta-valokuva-tai-tiedosto-snsx1Ptw2T",
+          "label": "Lähetä valokuva tai tiedosto",
+          "slug": "laheta-valokuva-tai-tiedosto-snsx1Ptw2T"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-manage",
+      "label": "Hallinta",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lisaa-sotilaat-kutsukoodilla-CNUdIwZa3Y",
+          "label": "Lisää sotilaat kutsukoodilla",
+          "slug": "lisaa-sotilaat-kutsukoodilla-CNUdIwZa3Y"
+        },
+        {
+          "type": "doc",
+          "id": "oma-palvelin-rE3OQu4G9X",
+          "label": "Oma palvelin",
+          "slug": "oma-palvelin-rE3OQu4G9X"
+        },
+        {
+          "type": "doc",
+          "id": "yhdista-muihin-yksikoihin-mIDegHAC7B",
+          "label": "Yhdistä muihin yksiköihin",
+          "slug": "yhdista-muihin-yksikoihin-mIDegHAC7B"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-more",
+      "label": "Mitä tarvitset?",
+      "children": [
+        {
+          "type": "doc",
+          "id": "yksi-perusta-kaikille-sovelluksille-aR2yqHlQ3E",
+          "label": "Yksi perusta kaikille sovelluksille",
+          "slug": "yksi-perusta-kaikille-sovelluksille-aR2yqHlQ3E"
+        },
+        {
+          "type": "doc",
+          "id": "tuo-omat-valineesi-9A1mYTc64B",
+          "label": "Tuo omat välineesi",
+          "slug": "tuo-omat-valineesi-9A1mYTc64B"
+        },
+        {
+          "type": "doc",
+          "id": "rakenna-puuttuva-7MINt17M0E",
+          "label": "Rakenna puuttuva",
+          "slug": "rakenna-puuttuva-7MINt17M0E"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "label": "UAV operations",
+  "slug": "capabilities/uav",
+  "items": [
+    {
+      "type": "group",
+      "id": "uav-request",
+      "label": "Request",
+      "children": [
+        {
+          "type": "doc",
+          "id": "ask-for-a-drone-RY4op0Z69U",
+          "label": "Ask for a drone",
+          "slug": "ask-for-a-drone-RY4op0Z69U"
+        },
+        {
+          "type": "doc",
+          "id": "hq-and-toc-assign-flights-F5iKnfcz5Y",
+          "label": "HQ and TOC assign flights",
+          "slug": "hq-and-toc-assign-flights-F5iKnfcz5Y"
+        },
+        {
+          "type": "doc",
+          "id": "set-a-units-daily-quota-zoFyBka39K",
+          "label": "Set a unit's daily quota",
+          "slug": "set-a-units-daily-quota-zoFyBka39K"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "uav-plan",
+      "label": "Plan",
+      "children": [
+        {
+          "type": "doc",
+          "id": "fly-inside-the-corridor-ZVcSEN4P6B",
+          "label": "Fly inside the corridor",
+          "slug": "fly-inside-the-corridor-ZVcSEN4P6B"
+        },
+        {
+          "type": "doc",
+          "id": "list-your-drones-2DsIScwC1B",
+          "label": "List your drones",
+          "slug": "list-your-drones-2DsIScwC1B"
+        },
+        {
+          "type": "doc",
+          "id": "plan-the-flight-0B2ktmv66V",
+          "label": "Plan the flight",
+          "slug": "plan-the-flight-0B2ktmv66V"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "uav-fly",
+      "label": "Fly",
+      "children": [
+        {
+          "type": "doc",
+          "id": "watch-it-live-DlHwM7uL4D",
+          "label": "Watch it live",
+          "slug": "watch-it-live-DlHwM7uL4D"
+        },
+        {
+          "type": "doc",
+          "id": "report-the-result-qjgS5o056E",
+          "label": "Report the result",
+          "slug": "report-the-result-qjgS5o056E"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "uav-browser",
+      "label": "Browser",
+      "children": [
+        {
+          "type": "doc",
+          "id": "same-work-in-a-browser-0rwUXTtP4M",
+          "label": "Same work in a browser",
+          "slug": "same-work-in-a-browser-0rwUXTtP4M"
+        },
+        {
+          "type": "doc",
+          "id": "corridors-on-a-big-screen-1JQX2KrZ7P",
+          "label": "Corridors on a big screen",
+          "slug": "corridors-on-a-big-screen-1JQX2KrZ7P"
+        }
+      ]
+    }
+  ]
+}

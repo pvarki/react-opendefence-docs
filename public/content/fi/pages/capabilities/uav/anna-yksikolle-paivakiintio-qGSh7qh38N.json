@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "d4ba9652-21fc-571a-a3ad-867f4661fcec",
+  "slug": "anna-yksikolle-paivakiintio-qGSh7qh38N",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Anna yksikölle päiväkiintiö",
+  "breadcrumb": [
+    "Pyyntö",
+    "Anna yksikölle päiväkiintiö"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/set-a-units-daily-quota-zoFyBka39K",
+    "fi": "/fi/capabilities/uav/anna-yksikolle-paivakiintio-qGSh7qh38N",
+    "sv": "/sv/capabilities/uav/ge-ett-forband-en-dagskvot-NcQh4gMK2D"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Aseta kiintiö",
+          "layout": "image-bottom",
+          "html": "<p>Avaa Quotas paneelissa Drones. Napauta oikealta ylhäältä New quota.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-quota-1.webp",
+              "alt": "Aseta kiintiö. Avaa Quotas paneelissa Drones. Napauta oikealta ylhäältä New quota.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7222,
+            "y": 0.5581
+          }
+        },
+        {
+          "title": "Täytä kiintiö",
+          "layout": "image-bottom",
+          "html": "<p>Valitse, kuka saa pyytää ja mikä ryhmä lentää. Aseta määrä päivää kohti sekä alku- ja loppuaika, napauta sitten Send.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-quota-2.webp",
+              "alt": "Täytä kiintiö. Valitse, kuka saa pyytää ja mikä ryhmä lentää. Aseta määrä päivää kohti sekä alku- ja loppuaika, napauta sitten Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Suoraan ryhmälle",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:n seuraava pyyntö menee suoraan ryhmälle 2R/1J. Ikkuna näyttää, montako on jäljellä tänään.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-quota-3.webp",
+              "alt": "Suoraan ryhmälle. ALPHA1:n seuraava pyyntö menee suoraan ryhmälle 2R/1J. Ikkuna näyttää, montako on jäljellä tänään.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

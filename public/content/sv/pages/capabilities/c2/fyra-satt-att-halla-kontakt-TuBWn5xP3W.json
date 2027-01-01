@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "7f0f2bd8-9ba8-579c-9fd8-7df69fb17373",
+  "slug": "fyra-satt-att-halla-kontakt-TuBWn5xP3W",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Fyra sätt att hålla kontakt",
+  "breadcrumb": [
+    "Samband",
+    "Fyra sätt att hålla kontakt"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/four-ways-to-talk-rLohdHnu9N",
+    "fi": "/fi/capabilities/c2/nelja-tapaa-pitaa-yhteytta-v435We7Y9E",
+    "sv": "/sv/capabilities/c2/fyra-satt-att-halla-kontakt-TuBWn5xP3W"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Håll kontakt från kartan",
+          "layout": "image-bottom",
+          "html": "<p>Chat och Voice finns i fältet vid kartans kant. Tryck på Chat för att skriva.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-ways-1.webp",
+              "alt": "Håll kontakt från kartan. Chat och Voice finns i fältet vid kartans kant. Tryck på Chat för att skriva.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0657,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Chattar och samtal",
+          "layout": "image-bottom",
+          "html": "<p>Dina rum listas här. Element X öppnar samma chattar och ringer röst- och videosamtal.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-ways-2.webp",
+              "alt": "Chattar och samtal. Dina rum listas här. Element X öppnar samma chattar och ringer röst- och videosamtal.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Meddelanden i Matrix",
+            "href": "/sv/guides/matrix-guide/meddelanden-i-matrix-YJPlgJrmpr"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "8c88d8eb-339f-5c6d-87ca-f5a185d4dee4",
+  "slug": "rapportera-resultatet-h0uLQIgm0W",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Rapportera resultatet",
+  "breadcrumb": [
+    "Flygning",
+    "Rapportera resultatet"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/report-the-result-qjgS5o056E",
+    "fi": "/fi/capabilities/uav/raportoi-tulos-i789c6tR1A",
+    "sv": "/sv/capabilities/uav/rapportera-resultatet-h0uLQIgm0W"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Tillbaka på marken",
+          "layout": "image-bottom",
+          "html": "<p>När drönaren är nere, tryck på Landed.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-1.webp",
+              "alt": "Tillbaka på marken. När drönaren är nere, tryck på Landed.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2796,
+            "y": 0.7402
+          }
+        },
+        {
+          "title": "Publicera i flödet",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync frågar om Recon 1 Landed ska publiceras i flödet uav. Tryck på OK.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-2.webp",
+              "alt": "Publicera i flödet. Data Sync frågar om Recon 1 Landed ska publiceras i flödet uav. Tryck på OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "Rapportera vad du såg",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på Report på uppdragskortet.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-3.webp",
+              "alt": "Rapportera vad du såg. Tryck på Report på uppdragskortet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7185,
+            "y": 0.8175
+          }
+        },
+        {
+          "title": "Välj resultatet",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på Done as planned. De två andra är Partly done och Nothing seen.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-4.webp",
+              "alt": "Välj resultatet. Tryck på Done as planned. De två andra är Partly done och Nothing seen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.187,
+            "y": 0.6184
+          }
+        },
+        {
+          "title": "Skriv en kommentar",
+          "layout": "image-bottom",
+          "html": "<p>Done as planned är valt och Send är aktiv. Tryck på fältet Comment.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-5.webp",
+              "alt": "Skriv en kommentar. Done as planned är valt och Send är aktiv. Tryck på fältet Comment.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7009
+          }
+        },
+        {
+          "title": "Skriv vad den såg",
+          "layout": "image-bottom",
+          "html": "<p>Skriv vad drönaren såg och tryck sedan på bocken på tangentbordet.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-6.webp",
+              "alt": "Skriv vad den såg. Skriv vad drönaren såg och tryck sedan på bocken på tangentbordet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9194,
+            "y": 0.906
+          }
+        },
+        {
+          "title": "Skicka rapporten",
+          "layout": "image-bottom",
+          "html": "<p>Resultatet och kommentaren är ifyllda. Tryck på Send.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-7.webp",
+              "alt": "Skicka rapporten. Resultatet och kommentaren är ifyllda. Tryck på Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Publicera rapporten",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync frågar om Recon 1 Done ska publiceras i flödet uav. Tryck på OK.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-8.webp",
+              "alt": "Publicera rapporten. Data Sync frågar om Recon 1 Done ska publiceras i flödet uav. Tryck på OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "Resultatet på kortet",
+          "layout": "image-bottom",
+          "html": "<p>Kortet visar Done as planned, med din kommentar sist.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-9.webp",
+              "alt": "Resultatet på kortet. Kortet visar Done as planned, med din kommentar sist.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "ALPHA1 öppnar Inbox",
+          "layout": "image-bottom",
+          "html": "<p>Rapporten har kommit till ALPHA1. Tryck på Inbox.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-10.webp",
+              "alt": "ALPHA1 öppnar Inbox. Rapporten har kommit till ALPHA1. Tryck på Inbox.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0667,
+            "y": 0.8171
+          }
+        },
+        {
+          "title": "ALPHA1 får resultatet",
+          "layout": "image-bottom",
+          "html": "<p>Resultatet syns i ALPHA1:s Inbox, på begäran som ALPHA1 skickade.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-fly-report-11.webp",
+              "alt": "ALPHA1 får resultatet. Resultatet syns i ALPHA1:s Inbox, på begäran som ALPHA1 skickade.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

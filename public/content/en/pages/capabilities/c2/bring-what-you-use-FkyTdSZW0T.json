@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "30a7aaf2-bbf5-5541-8ac5-62019c8be4b9",
+  "slug": "bring-what-you-use-FkyTdSZW0T",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Bring what you use",
+  "breadcrumb": [
+    "What do you need?",
+    "Bring what you use"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/bring-what-you-use-FkyTdSZW0T",
+    "fi": "/fi/capabilities/c2/tuo-omat-valineesi-9A1mYTc64B",
+    "sv": "/sv/capabilities/c2/ta-med-det-du-anvander-0B9z6zXj6N"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Other map apps",
+          "layout": "image-bottom",
+          "html": "<p>Other map apps join the same server. Tap Choose your platform.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-bring-1.webp",
+              "alt": "Other map apps. Other map apps join the same server. Tap Choose your platform.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5385
+          }
+        },
+        {
+          "title": "Pick the app",
+          "layout": "image-bottom",
+          "html": "<p>Tap TAK Aware for an iPhone.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-bring-2.webp",
+              "alt": "Pick the app. Tap TAK Aware for an iPhone.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.3102,
+            "y": 0.6274
+          }
+        },
+        {
+          "title": "Get the package",
+          "layout": "image-bottom",
+          "html": "<p>Download your client package, then tap Open instructions. Its name is hidden in this picture.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-bring-3.webp",
+              "alt": "Get the package. Download your client package, then tap Open instructions. Its name is hidden in this picture.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.3889,
+            "y": 0.4838
+          }
+        },
+        {
+          "title": "Follow the guide",
+          "layout": "image-bottom",
+          "html": "<p>The instructions open as a five-step guide. Step 1 installs TAK Aware, and Next takes you on.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-bring-4.webp",
+              "alt": "Follow the guide. The instructions open as a five-step guide. Step 1 installs TAK Aware, and Next takes you on.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: What is TAK?",
+            "href": "/en/guides/tak-guide/what-is-tak-Vy8mUPLS87"
+          }
+        }
+      ]
+    }
+  ]
+}

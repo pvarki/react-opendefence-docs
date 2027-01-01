@@ -243,6 +243,20 @@
       "description": "The Matrix messaging integration: architecture and internals",
       "section": "dev",
       "order": 15
+    },
+    {
+      "slug": "capabilities/c2",
+      "label": "Unit command and control",
+      "description": "See your team, share what you see and talk to each other on one phone.",
+      "section": "capabilities",
+      "order": 16
+    },
+    {
+      "slug": "capabilities/uav",
+      "label": "UAV operations",
+      "description": "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
+      "section": "capabilities",
+      "order": 17
     }
   ],
   "pages": [
@@ -5184,6 +5198,415 @@
       "path": "/content/en/pages/matrix/matrix-stack-kubernetes-KULarUCYri.json",
       "updatedAt": "2026-07-15T19:33:07.538Z",
       "order": 1
+    },
+    {
+      "id": "e993f526-1ac7-54ae-82c1-26ef36421218",
+      "slug": "your-team-on-one-map-93AIlxCG1L",
+      "collection": "capabilities/c2",
+      "title": "Your team on one map",
+      "breadcrumb": [
+        "Map",
+        "Your team on one map"
+      ],
+      "path": "/content/en/pages/capabilities/c2/your-team-on-one-map-93AIlxCG1L.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 0
+    },
+    {
+      "id": "ad13cd06-6d1a-5c12-ab45-37c23ff28867",
+      "slug": "mark-what-you-see-XmlWLj6f5B",
+      "collection": "capabilities/c2",
+      "title": "Mark what you see",
+      "breadcrumb": [
+        "Map",
+        "Mark what you see"
+      ],
+      "path": "/content/en/pages/capabilities/c2/mark-what-you-see-XmlWLj6f5B.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 1
+    },
+    {
+      "id": "e4214187-0c4c-583e-9bd8-5683db8abe77",
+      "slug": "the-nearest-threat-first-r8HTM9rX1G",
+      "collection": "capabilities/c2",
+      "title": "The nearest threat first",
+      "breadcrumb": [
+        "Situation",
+        "The nearest threat first"
+      ],
+      "path": "/content/en/pages/capabilities/c2/the-nearest-threat-first-r8HTM9rX1G.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 2
+    },
+    {
+      "id": "d94de622-897f-5646-a3c6-5e64c4af5afd",
+      "slug": "feeds-are-map-layers-xaNWoeJ50Z",
+      "collection": "capabilities/c2",
+      "title": "Feeds are map layers",
+      "breadcrumb": [
+        "Situation",
+        "Feeds are map layers"
+      ],
+      "path": "/content/en/pages/capabilities/c2/feeds-are-map-layers-xaNWoeJ50Z.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 3
+    },
+    {
+      "id": "d4d6d42f-ad7a-50c9-bdca-a374f3b28efc",
+      "slug": "layers-on-a-big-screen-0A8FiXeG7R",
+      "collection": "capabilities/c2",
+      "title": "Layers on a big screen",
+      "breadcrumb": [
+        "Situation",
+        "Layers on a big screen"
+      ],
+      "path": "/content/en/pages/capabilities/c2/layers-on-a-big-screen-0A8FiXeG7R.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 4,
+      "underDevelopment": true
+    },
+    {
+      "id": "f3f5c95d-1240-57d9-9dd1-e5623bc43869",
+      "slug": "ask-what-the-unit-knows-KPI3od2S4E",
+      "collection": "capabilities/c2",
+      "title": "Ask what the unit knows",
+      "breadcrumb": [
+        "Situation",
+        "Ask what the unit knows"
+      ],
+      "path": "/content/en/pages/capabilities/c2/ask-what-the-unit-knows-KPI3od2S4E.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 5,
+      "underDevelopment": true
+    },
+    {
+      "id": "3511225a-ab83-5272-8f12-0615f67f5f49",
+      "slug": "four-ways-to-talk-rLohdHnu9N",
+      "collection": "capabilities/c2",
+      "title": "Four ways to talk",
+      "breadcrumb": [
+        "Comms",
+        "Four ways to talk"
+      ],
+      "path": "/content/en/pages/capabilities/c2/four-ways-to-talk-rLohdHnu9N.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 6
+    },
+    {
+      "id": "d58dda0f-280b-5e8e-8422-21c588d554ac",
+      "slug": "chat-beside-the-map-pmVCqZu27F",
+      "collection": "capabilities/c2",
+      "title": "Chat beside the map",
+      "breadcrumb": [
+        "Comms",
+        "Chat beside the map"
+      ],
+      "path": "/content/en/pages/capabilities/c2/chat-beside-the-map-pmVCqZu27F.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 7
+    },
+    {
+      "id": "23d93e28-0f98-59b6-945d-06476dbe2ef1",
+      "slug": "hold-to-talk-8NDSJEoK7M",
+      "collection": "capabilities/c2",
+      "title": "Hold to talk",
+      "breadcrumb": [
+        "Comms",
+        "Hold to talk"
+      ],
+      "path": "/content/en/pages/capabilities/c2/hold-to-talk-8NDSJEoK7M.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 8
+    },
+    {
+      "id": "f1652110-305d-5732-8e6c-4ebe64f79984",
+      "slug": "send-live-video-5LRDZQyw0F",
+      "collection": "capabilities/c2",
+      "title": "Send live video",
+      "breadcrumb": [
+        "Video",
+        "Send live video"
+      ],
+      "path": "/content/en/pages/capabilities/c2/send-live-video-5LRDZQyw0F.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 9
+    },
+    {
+      "id": "c96c483e-8041-59aa-9931-61adfcdb66cb",
+      "slug": "stream-a-drone-from-atak-OY0aPwuP2K",
+      "collection": "capabilities/c2",
+      "title": "Stream a drone from ATAK",
+      "breadcrumb": [
+        "Video",
+        "Stream a drone from ATAK"
+      ],
+      "path": "/content/en/pages/capabilities/c2/stream-a-drone-from-atak-OY0aPwuP2K.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 10
+    },
+    {
+      "id": "1761bcdf-993b-5037-a34f-e6fa5752fbf6",
+      "slug": "watch-in-a-browser-NKHOZTLA8Q",
+      "collection": "capabilities/c2",
+      "title": "Watch in a browser",
+      "breadcrumb": [
+        "Video",
+        "Watch in a browser"
+      ],
+      "path": "/content/en/pages/capabilities/c2/watch-in-a-browser-NKHOZTLA8Q.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 11
+    },
+    {
+      "id": "197d18d2-ea5d-5eaf-b079-b8bfe1956b78",
+      "slug": "watch-beside-the-map-TeK0k5Lg6M",
+      "collection": "capabilities/c2",
+      "title": "Watch beside the map",
+      "breadcrumb": [
+        "Video",
+        "Watch beside the map"
+      ],
+      "path": "/content/en/pages/capabilities/c2/watch-beside-the-map-TeK0k5Lg6M.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 12
+    },
+    {
+      "id": "7d61a367-59d0-50e3-804e-9248a12c2926",
+      "slug": "share-files-on-the-fly-3bpbNSxg8L",
+      "collection": "capabilities/c2",
+      "title": "Share files on the fly",
+      "breadcrumb": [
+        "Files",
+        "Share files on the fly"
+      ],
+      "path": "/content/en/pages/capabilities/c2/share-files-on-the-fly-3bpbNSxg8L.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 13
+    },
+    {
+      "id": "2f3b542f-c59d-5d26-986f-909de46caccb",
+      "slug": "send-a-photo-or-a-file-jZ4bIBlL8Q",
+      "collection": "capabilities/c2",
+      "title": "Send a photo or a file",
+      "breadcrumb": [
+        "Files",
+        "Send a photo or a file"
+      ],
+      "path": "/content/en/pages/capabilities/c2/send-a-photo-or-a-file-jZ4bIBlL8Q.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 14
+    },
+    {
+      "id": "1f8f0f1f-0d31-5870-9a28-df9e3bc7be4b",
+      "slug": "add-soldiers-by-invite-code-6Z2yEh1I5X",
+      "collection": "capabilities/c2",
+      "title": "Add soldiers by invite code",
+      "breadcrumb": [
+        "Manage",
+        "Add soldiers by invite code"
+      ],
+      "path": "/content/en/pages/capabilities/c2/add-soldiers-by-invite-code-6Z2yEh1I5X.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 15
+    },
+    {
+      "id": "4bcdc36d-dee0-590d-8efd-10f51e277bf7",
+      "slug": "your-own-server-zWLqxgrd7K",
+      "collection": "capabilities/c2",
+      "title": "Your own server",
+      "breadcrumb": [
+        "Manage",
+        "Your own server"
+      ],
+      "path": "/content/en/pages/capabilities/c2/your-own-server-zWLqxgrd7K.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 16
+    },
+    {
+      "id": "096cbfe5-c9e4-5da4-9d95-7141170cfb2c",
+      "slug": "link-with-other-units-Ydq9YqOa9X",
+      "collection": "capabilities/c2",
+      "title": "Link with other units",
+      "breadcrumb": [
+        "Manage",
+        "Link with other units"
+      ],
+      "path": "/content/en/pages/capabilities/c2/link-with-other-units-Ydq9YqOa9X.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 17,
+      "underDevelopment": true
+    },
+    {
+      "id": "7a4e6536-1805-5b5a-ac96-421a97362264",
+      "slug": "one-base-for-every-app-WdJW0Qq17T",
+      "collection": "capabilities/c2",
+      "title": "One base for every app",
+      "breadcrumb": [
+        "What do you need?",
+        "One base for every app"
+      ],
+      "path": "/content/en/pages/capabilities/c2/one-base-for-every-app-WdJW0Qq17T.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 18
+    },
+    {
+      "id": "30a7aaf2-bbf5-5541-8ac5-62019c8be4b9",
+      "slug": "bring-what-you-use-FkyTdSZW0T",
+      "collection": "capabilities/c2",
+      "title": "Bring what you use",
+      "breadcrumb": [
+        "What do you need?",
+        "Bring what you use"
+      ],
+      "path": "/content/en/pages/capabilities/c2/bring-what-you-use-FkyTdSZW0T.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 19
+    },
+    {
+      "id": "258e0f53-2430-5d02-83cb-7b116a370203",
+      "slug": "build-what-is-missing-QjJX9INi1H",
+      "collection": "capabilities/c2",
+      "title": "Build what is missing",
+      "breadcrumb": [
+        "What do you need?",
+        "Build what is missing"
+      ],
+      "path": "/content/en/pages/capabilities/c2/build-what-is-missing-QjJX9INi1H.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 20,
+      "underDevelopment": true
+    },
+    {
+      "id": "c867725e-ad22-5f60-96aa-3c8c924dfe67",
+      "slug": "ask-for-a-drone-RY4op0Z69U",
+      "collection": "capabilities/uav",
+      "title": "Ask for a drone",
+      "breadcrumb": [
+        "Request",
+        "Ask for a drone"
+      ],
+      "path": "/content/en/pages/capabilities/uav/ask-for-a-drone-RY4op0Z69U.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 0
+    },
+    {
+      "id": "dcf3c03c-55a7-5df7-9910-a4213265b0e5",
+      "slug": "hq-and-toc-assign-flights-F5iKnfcz5Y",
+      "collection": "capabilities/uav",
+      "title": "HQ and TOC assign flights",
+      "breadcrumb": [
+        "Request",
+        "HQ and TOC assign flights"
+      ],
+      "path": "/content/en/pages/capabilities/uav/hq-and-toc-assign-flights-F5iKnfcz5Y.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 1
+    },
+    {
+      "id": "4ce73abe-2186-5f40-bfac-03d14fb72993",
+      "slug": "set-a-units-daily-quota-zoFyBka39K",
+      "collection": "capabilities/uav",
+      "title": "Set a unit's daily quota",
+      "breadcrumb": [
+        "Request",
+        "Set a unit's daily quota"
+      ],
+      "path": "/content/en/pages/capabilities/uav/set-a-units-daily-quota-zoFyBka39K.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 2
+    },
+    {
+      "id": "24a792d4-9a8f-5db0-b320-be8ca9578257",
+      "slug": "fly-inside-the-corridor-ZVcSEN4P6B",
+      "collection": "capabilities/uav",
+      "title": "Fly inside the corridor",
+      "breadcrumb": [
+        "Plan",
+        "Fly inside the corridor"
+      ],
+      "path": "/content/en/pages/capabilities/uav/fly-inside-the-corridor-ZVcSEN4P6B.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 3
+    },
+    {
+      "id": "aea4fdf9-725c-5acd-9e9e-64f001537090",
+      "slug": "list-your-drones-2DsIScwC1B",
+      "collection": "capabilities/uav",
+      "title": "List your drones",
+      "breadcrumb": [
+        "Plan",
+        "List your drones"
+      ],
+      "path": "/content/en/pages/capabilities/uav/list-your-drones-2DsIScwC1B.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 4
+    },
+    {
+      "id": "21f5a309-2618-55a4-aa15-8157d8be6798",
+      "slug": "plan-the-flight-0B2ktmv66V",
+      "collection": "capabilities/uav",
+      "title": "Plan the flight",
+      "breadcrumb": [
+        "Plan",
+        "Plan the flight"
+      ],
+      "path": "/content/en/pages/capabilities/uav/plan-the-flight-0B2ktmv66V.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 5
+    },
+    {
+      "id": "c89c7c5f-1729-5cdc-ade5-e8cb35d95d13",
+      "slug": "watch-it-live-DlHwM7uL4D",
+      "collection": "capabilities/uav",
+      "title": "Watch it live",
+      "breadcrumb": [
+        "Fly",
+        "Watch it live"
+      ],
+      "path": "/content/en/pages/capabilities/uav/watch-it-live-DlHwM7uL4D.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 6
+    },
+    {
+      "id": "308d070a-08a0-5457-a0fd-b07cbba1be2b",
+      "slug": "report-the-result-qjgS5o056E",
+      "collection": "capabilities/uav",
+      "title": "Report the result",
+      "breadcrumb": [
+        "Fly",
+        "Report the result"
+      ],
+      "path": "/content/en/pages/capabilities/uav/report-the-result-qjgS5o056E.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 7
+    },
+    {
+      "id": "287f85f8-4b2b-58ba-9c35-72749e254630",
+      "slug": "same-work-in-a-browser-0rwUXTtP4M",
+      "collection": "capabilities/uav",
+      "title": "Same work in a browser",
+      "breadcrumb": [
+        "Browser",
+        "Same work in a browser"
+      ],
+      "path": "/content/en/pages/capabilities/uav/same-work-in-a-browser-0rwUXTtP4M.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 8,
+      "underDevelopment": true
+    },
+    {
+      "id": "cdb66733-bf91-5c15-b598-073b29962b67",
+      "slug": "corridors-on-a-big-screen-1JQX2KrZ7P",
+      "collection": "capabilities/uav",
+      "title": "Corridors on a big screen",
+      "breadcrumb": [
+        "Browser",
+        "Corridors on a big screen"
+      ],
+      "path": "/content/en/pages/capabilities/uav/corridors-on-a-big-screen-1JQX2KrZ7P.json",
+      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "order": 9,
+      "underDevelopment": true
     }
   ]
 }

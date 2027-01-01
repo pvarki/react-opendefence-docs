@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "aea4fdf9-725c-5acd-9e9e-64f001537090",
+  "slug": "list-your-drones-2DsIScwC1B",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "List your drones",
+  "breadcrumb": [
+    "Plan",
+    "List your drones"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/list-your-drones-2DsIScwC1B",
+    "fi": "/fi/capabilities/uav/listaa-lennokkisi-9L9kYS6q3Q",
+    "sv": "/sv/capabilities/uav/lista-dina-dronare-aGw64pq78V"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "List your drones",
+          "layout": "image-bottom",
+          "html": "<p>List your team's drones before the first request comes. Tap + Add drone.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-1.webp",
+              "alt": "List your drones. List your team's drones before the first request comes. Tap + Add drone.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.713,
+            "y": 0.5577
+          }
+        },
+        {
+          "title": "A new type",
+          "layout": "image-bottom",
+          "html": "<p>Tap New type to describe a drone you have.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-2.webp",
+              "alt": "A new type. Tap New type to describe a drone you have.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1537,
+            "y": 0.5748
+          }
+        },
+        {
+          "title": "Range and limits",
+          "layout": "image-bottom",
+          "html": "<p>Fill in the range, flight time, wind and cold. Tap Save.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-3.webp",
+              "alt": "Range and limits. Fill in the range, flight time, wind and cold. Tap Save.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "On your list",
+          "layout": "image-bottom",
+          "html": "<p>Scout joins Wing and Lift. Plus and minus set how many you have.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-4.webp",
+              "alt": "On your list. Scout joins Wing and Lift. Plus and minus set how many you have.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

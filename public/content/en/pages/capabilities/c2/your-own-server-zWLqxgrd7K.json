@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "4bcdc36d-dee0-590d-8efd-10f51e277bf7",
+  "slug": "your-own-server-zWLqxgrd7K",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Your own server",
+  "breadcrumb": [
+    "Manage",
+    "Your own server"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/your-own-server-zWLqxgrd7K",
+    "fi": "/fi/capabilities/c2/oma-palvelin-rE3OQu4G9X",
+    "sv": "/sv/capabilities/c2/din-egen-server-06E7Rqrd7C"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Your unit's services",
+          "layout": "image-bottom",
+          "html": "<p>Your unit's server runs these services. Tap Online at the top.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-server-1.webp",
+              "alt": "Your unit's services. Your unit's server runs these services. Tap Online at the top.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8426,
+            "y": 0.1598
+          }
+        },
+        {
+          "title": "All running",
+          "layout": "image-bottom",
+          "html": "<p>Each service on your unit's server shows OPERATIONAL while it runs.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-manage-server-2.webp",
+              "alt": "All running. Each service on your unit's server shows OPERATIONAL while it runs.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Introduction",
+            "href": "/en/deploy-app/introduction-d1XzfzOkpz"
+          }
+        }
+      ]
+    }
+  ]
+}

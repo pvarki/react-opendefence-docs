@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "d680cb44-71da-589f-aedd-98481341619a",
+  "slug": "katso-selaimessa-KYOx1KiQ3G",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Katso selaimessa",
+  "breadcrumb": [
+    "Video",
+    "Katso selaimessa"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/watch-in-a-browser-NKHOZTLA8Q",
+    "fi": "/fi/capabilities/c2/katso-selaimessa-KYOx1KiQ3G",
+    "sv": "/sv/capabilities/c2/titta-i-webblasaren-mqTRlUnB8T"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Valitse videolähetys",
+          "layout": "image-bottom",
+          "html": "<p>Jokainen ruutu on yksi suora lähetys, nimetty lähettäjänsä mukaan. Napauta CHARLIE3.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-browser-1.webp",
+              "alt": "Valitse videolähetys. Jokainen ruutu on yksi suora lähetys, nimetty lähettäjänsä mukaan. Napauta CHARLIE3.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1407,
+            "y": 0.7303
+          }
+        },
+        {
+          "title": "Toista se",
+          "layout": "image-bottom",
+          "html": "<p>Lähetyksen sivu aukeaa. Napauta Play stream.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-browser-2.webp",
+              "alt": "Toista se. Lähetyksen sivu aukeaa. Napauta Play stream.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6162
+          }
+        },
+        {
+          "title": "Katso suorana",
+          "layout": "image-bottom",
+          "html": "<p>Lennokin video toistuu selaimessa. Jokainen, jolla on tili palvelimellasi, voi katsoa sitä.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-browser-3.webp",
+              "alt": "Katso suorana. Lennokin video toistuu selaimessa. Jokainen, jolla on tili palvelimellasi, voi katsoa sitä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Selain",
+            "href": "/fi/guides/mtx-guide/selain-0MrE4uNLAM"
+          },
+          "clip": "/videos/capabilities/story/c2-video-browser-3.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

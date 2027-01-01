@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "dc2ae508-57c4-5dbb-9199-a80293a0bd44",
+  "slug": "planera-flygningen-2RcDmmig1R",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Planera flygningen",
+  "breadcrumb": [
+    "Planering",
+    "Planera flygningen"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/plan-the-flight-0B2ktmv66V",
+    "fi": "/fi/capabilities/uav/suunnittele-lento-L2JU6oGe1E",
+    "sv": "/sv/capabilities/uav/planera-flygningen-2RcDmmig1R"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Planera flygningen",
+          "layout": "image-bottom",
+          "html": "<p>Din grupp har fordonsbegäran. Tryck på den.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-1.webp",
+              "alt": "Planera flygningen. Din grupp har fordonsbegäran. Tryck på den.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.8098
+          }
+        },
+        {
+          "title": "Tryck på Plan",
+          "layout": "image-bottom",
+          "html": "<p>Kartan visar målet. Tryck på Plan.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-2.webp",
+              "alt": "Tryck på Plan. Kartan visar målet. Tryck på Plan.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.812,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Kontrollera och skicka",
+          "layout": "image-bottom",
+          "html": "<p>Planen kontrollerar väder, räckvidd och korridoren Lake North. Vädret visar No go, så tryck på Send för att se varför.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-3.webp",
+              "alt": "Kontrollera och skicka. Planen kontrollerar väder, räckvidd och korridoren Lake North. Vädret visar No go, så tryck på Send för att se varför.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Kontrollera före sändning",
+          "layout": "image-bottom",
+          "html": "<p>Appen listar vad som är fel och frågar en gång till. Tryck på Send anyway, eller på Change plan för att rätta det.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-4.webp",
+              "alt": "Kontrollera före sändning. Appen listar vad som är fel och frågar en gång till. Tryck på Send anyway, eller på Change plan för att rätta det.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2648,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "ALPHA1 ser planen",
+          "layout": "image-bottom",
+          "html": "<p>I ALPHA1:s Inbox står begäran nu som Planned, med flygfönstret.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-5.webp",
+              "alt": "ALPHA1 ser planen. I ALPHA1:s Inbox står begäran nu som Planned, med flygfönstret.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

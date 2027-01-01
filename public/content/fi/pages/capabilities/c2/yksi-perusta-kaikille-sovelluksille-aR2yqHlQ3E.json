@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "d252fabf-943d-5335-9205-91981e1abadb",
+  "slug": "yksi-perusta-kaikille-sovelluksille-aR2yqHlQ3E",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Yksi perusta kaikille sovelluksille",
+  "breadcrumb": [
+    "Mitä tarvitset?",
+    "Yksi perusta kaikille sovelluksille"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/one-base-for-every-app-WdJW0Qq17T",
+    "fi": "/fi/capabilities/c2/yksi-perusta-kaikille-sovelluksille-aR2yqHlQ3E",
+    "sv": "/sv/capabilities/c2/en-grund-for-alla-appar-f7NzG3Sw5A"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Yksi tili",
+          "layout": "image-bottom",
+          "html": "<p>Deploy Appissa ovat tilisi ja yksikkösi sovellukset. Napauta valikkoa vasemmalla ylhäällä.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-platform-1.webp",
+              "alt": "Yksi tili. Deploy Appissa ovat tilisi ja yksikkösi sovellukset. Napauta valikkoa vasemmalla ylhäällä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.088,
+            "y": 0.1603
+          }
+        },
+        {
+          "title": "Jokainen sovellus liittyy mukaan",
+          "layout": "image-bottom",
+          "html": "<p>Yksikkösi sovellukset on listattu kohdassa Home. Napauta Team Awareness Kit.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-platform-2.webp",
+              "alt": "Jokainen sovellus liittyy mukaan. Yksikkösi sovellukset on listattu kohdassa Home. Napauta Team Awareness Kit.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.3333,
+            "y": 0.3308
+          }
+        },
+        {
+          "title": "Ei toista kirjautumista",
+          "layout": "image-bottom",
+          "html": "<p>Karttasovelluksen sivu aukeaa Deploy Appin sisällä samalla kirjautumisella.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-platform-3.webp",
+              "alt": "Ei toista kirjautumista. Karttasovelluksen sivu aukeaa Deploy Appin sisällä samalla kirjautumisella.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Johdanto",
+            "href": "/fi/deploy-app/johdanto-pVdcEzIB4j"
+          }
+        }
+      ]
+    }
+  ]
+}

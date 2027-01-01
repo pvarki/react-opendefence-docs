@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "24a792d4-9a8f-5db0-b320-be8ca9578257",
+  "slug": "fly-inside-the-corridor-ZVcSEN4P6B",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "Fly inside the corridor",
+  "breadcrumb": [
+    "Plan",
+    "Fly inside the corridor"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/fly-inside-the-corridor-ZVcSEN4P6B",
+    "fi": "/fi/capabilities/uav/lenna-kaytavassa-C98yO6br1P",
+    "sv": "/sv/capabilities/uav/flyg-i-korridoren-Y8F26pkV2U"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Draw a corridor",
+          "layout": "image-bottom",
+          "html": "<p>Before any flight, HQ decides where drones may fly. Tap New corridor.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-corridors-1.webp",
+              "alt": "Draw a corridor. Before any flight, HQ decides where drones may fly. Tap New corridor.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7065,
+            "y": 0.5577
+          }
+        },
+        {
+          "title": "Tap the corners",
+          "layout": "image-bottom",
+          "html": "<p>Tap the corners of the area on the map. Tap the first corner again to close it.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-corridors-2.webp",
+              "alt": "Tap the corners. Tap the corners of the area on the map. Tap the first corner again to close it.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2907,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Name it and send",
+          "layout": "image-bottom",
+          "html": "<p>Name the corridor, pick the team and when it starts and ends. Tap Send.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-corridors-3.webp",
+              "alt": "Name it and send. Name the corridor, pick the team and when it starts and ends. Tap Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "The team sees it",
+          "layout": "image-bottom",
+          "html": "<p>The corridor shows as a blue area on the drone team's map.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-corridors-4.webp",
+              "alt": "The team sees it. The corridor shows as a blue area on the drone team's map.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "3d85ffab-8618-5a86-a899-31f8ec004ac6",
+  "slug": "rakenna-puuttuva-7MINt17M0E",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Rakenna puuttuva",
+  "breadcrumb": [
+    "Mitä tarvitset?",
+    "Rakenna puuttuva"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/build-what-is-missing-QjJX9INi1H",
+    "fi": "/fi/capabilities/c2/rakenna-puuttuva-7MINt17M0E",
+    "sv": "/sv/capabilities/c2/bygg-det-som-saknas-gVp2L02D4G"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Lisäosat palkissa",
+          "layout": "image-bottom",
+          "html": "<p>Jokainen OpenDefence-lisäosa tuo palkkiin oman painikkeen. Napauta Drones.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-build-1.webp",
+              "alt": "Lisäosat palkissa. Jokainen OpenDefence-lisäosa tuo palkkiin oman painikkeen. Napauta Drones.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1907,
+            "y": 0.8803
+          }
+        },
+        {
+          "title": "Oma paneeli",
+          "layout": "image-bottom",
+          "html": "<p>Lennokkilisäosa avaa oman paneelinsa. Uusia lisäosia rakennetaan liittymään palkkiin samalla tavalla.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-more-build-2.webp",
+              "alt": "Oma paneeli. Lennokkilisäosa avaa oman paneelinsa. Uusia lisäosia rakennetaan liittymään palkkiin samalla tavalla.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

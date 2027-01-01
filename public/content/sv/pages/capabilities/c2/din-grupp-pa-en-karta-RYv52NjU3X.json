@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "207c05ec-9967-5149-b412-b3cd039f17b1",
+  "slug": "din-grupp-pa-en-karta-RYv52NjU3X",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Din grupp på en karta",
+  "breadcrumb": [
+    "Karta",
+    "Din grupp på en karta"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/your-team-on-one-map-93AIlxCG1L",
+    "fi": "/fi/capabilities/c2/ryhmasi-yhdella-kartalla-Q7jkzM2b3D",
+    "sv": "/sv/capabilities/c2/din-grupp-pa-en-karta-RYv52NjU3X"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Din grupp på kartan",
+          "layout": "image-bottom",
+          "html": "<p>Varje prick är en soldat nära dig, med anropssignal. Tryck på CHARLIE3, drönargruppen.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-map-team-1.webp",
+              "alt": "Din grupp på kartan. Varje prick är en soldat nära dig, med anropssignal. Tryck på CHARLIE3, drönargruppen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7852,
+            "y": 0.5205
+          }
+        },
+        {
+          "title": "Öppna detaljerna",
+          "layout": "image-bottom",
+          "html": "<p>En ring av knappar öppnas runt CHARLIE3. Tryck på kartnålen med streck längst ned.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-map-team-2.webp",
+              "alt": "Öppna detaljerna. En ring av knappar öppnas runt CHARLIE3. Tryck på kartnålen med streck längst ned.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5944,
+            "y": 0.5803
+          }
+        },
+        {
+          "title": "Vem och när",
+          "layout": "image-bottom",
+          "html": "<p>Du ser CHARLIE3:s lagfärg och roll, och hur länge sedan den senast rapporterade.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-map-team-3.webp",
+              "alt": "Vem och när. Du ser CHARLIE3:s lagfärg och roll, och hur länge sedan den senast rapporterade.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Blue Force Tracking",
+            "href": "/sv/guides/tak-guide/blue-force-tracking-8BMZxsbnV0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

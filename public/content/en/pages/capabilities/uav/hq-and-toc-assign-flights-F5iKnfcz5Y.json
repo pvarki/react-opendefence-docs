@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "dcf3c03c-55a7-5df7-9910-a4213265b0e5",
+  "slug": "hq-and-toc-assign-flights-F5iKnfcz5Y",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "HQ and TOC assign flights",
+  "breadcrumb": [
+    "Request",
+    "HQ and TOC assign flights"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/hq-and-toc-assign-flights-F5iKnfcz5Y",
+    "fi": "/fi/capabilities/uav/esikunta-ja-toc-osoittavat-lennot-08h1krIr9V",
+    "sv": "/sv/capabilities/uav/hq-och-toc-tilldelar-flygningarna-57ORXOzk1F"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "HQ's requests",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1's request waits in HQ's list. Tap it.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-1.webp",
+              "alt": "HQ's requests. ALPHA1's request waits in HQ's list. Tap it.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.606
+          }
+        },
+        {
+          "title": "Assign it",
+          "layout": "image-bottom",
+          "html": "<p>The map shows the target. Tap Assign.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-2.webp",
+              "alt": "Assign it. The map shows the target. Tap Assign.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.813,
+            "y": 0.7038
+          }
+        },
+        {
+          "title": "Give it to the platoon",
+          "layout": "image-bottom",
+          "html": "<p>Tap 1J, the platoon, then Assign to 1J. The platoon's TOC picks the team.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-3.webp",
+              "alt": "Give it to the platoon. Tap 1J, the platoon, then Assign to 1J. The platoon's TOC picks the team.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.8748
+          }
+        },
+        {
+          "title": "The TOC gets it",
+          "layout": "image-bottom",
+          "html": "<p>DELTA4 at the platoon's TOC now has the request. Tap it.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-4.webp",
+              "alt": "The TOC gets it. DELTA4 at the platoon's TOC now has the request. Tap it.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.6201
+          }
+        },
+        {
+          "title": "Assign a team",
+          "layout": "image-bottom",
+          "html": "<p>Tap Assign to choose one of your drone teams.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-5.webp",
+              "alt": "Assign a team. Tap Assign to choose one of your drone teams.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.7128
+          }
+        },
+        {
+          "title": "Pick the drone team",
+          "layout": "image-bottom",
+          "html": "<p>Tap 2R/1J, then Assign to 2R/1J.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-6.webp",
+              "alt": "Pick the drone team. Tap 2R/1J, then Assign to 2R/1J.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.8748
+          }
+        },
+        {
+          "title": "The team has it",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1's vehicle request is on CHARLIE3's list, with the truck request.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-7.webp",
+              "alt": "The team has it. ALPHA1's vehicle request is on CHARLIE3's list, with the truck request.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

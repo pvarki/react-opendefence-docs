@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "e993f526-1ac7-54ae-82c1-26ef36421218",
+  "slug": "your-team-on-one-map-93AIlxCG1L",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Your team on one map",
+  "breadcrumb": [
+    "Map",
+    "Your team on one map"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/your-team-on-one-map-93AIlxCG1L",
+    "fi": "/fi/capabilities/c2/ryhmasi-yhdella-kartalla-Q7jkzM2b3D",
+    "sv": "/sv/capabilities/c2/din-grupp-pa-en-karta-RYv52NjU3X"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Your team on the map",
+          "layout": "image-bottom",
+          "html": "<p>Each dot is a soldier near you, with a callsign. Tap CHARLIE3, the drone team.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-map-team-1.webp",
+              "alt": "Your team on the map. Each dot is a soldier near you, with a callsign. Tap CHARLIE3, the drone team.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7852,
+            "y": 0.5205
+          }
+        },
+        {
+          "title": "Open the details",
+          "layout": "image-bottom",
+          "html": "<p>A ring of buttons opens round CHARLIE3. Tap the pin with lines, at the bottom.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-map-team-2.webp",
+              "alt": "Open the details. A ring of buttons opens round CHARLIE3. Tap the pin with lines, at the bottom.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5944,
+            "y": 0.5803
+          }
+        },
+        {
+          "title": "Who and when",
+          "layout": "image-bottom",
+          "html": "<p>You see CHARLIE3's team colour and role, and how long ago it last reported.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-map-team-3.webp",
+              "alt": "Who and when. You see CHARLIE3's team colour and role, and how long ago it last reported.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Blue force tracking",
+            "href": "/en/guides/tak-guide/blue-force-tracking-vZTVlgAzX8"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "a465e4fb-db21-5b21-9374-65c2f5e9f571",
+  "slug": "lanka-till-andra-forband-nG97NtQ44J",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Länka till andra förband",
+  "breadcrumb": [
+    "Administration",
+    "Länka till andra förband"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/link-with-other-units-Ydq9YqOa9X",
+    "fi": "/fi/capabilities/c2/yhdista-muihin-yksikoihin-mIDegHAC7B",
+    "sv": "/sv/capabilities/c2/lanka-till-andra-forband-nG97NtQ44J"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Två förband, två servrar",
+          "layout": "image-bottom",
+          "html": "<p>Varje förband har sin egen server. Att länka två av dem är under uppbyggnad.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/diagrams/c2-manage-next-1.sv.svg",
+              "alt": "Två förband, två servrar. Varje förband har sin egen server. Att länka två av dem är under uppbyggnad.",
+              "width": 1080,
+              "height": 1440
+            }
+          ]
+        },
+        {
+          "title": "Dela det du väljer",
+          "layout": "image-bottom",
+          "html": "<p>Länkade servrar kommer att dela det du väljer, med en lista över grupper och roller för alla appar.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/diagrams/c2-manage-next-2.sv.svg",
+              "alt": "Dela det du väljer. Länkade servrar kommer att dela det du väljer, med en lista över grupper och roller för alla appar.",
+              "width": 1080,
+              "height": 1440
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Hantera användare",
+            "href": "/sv/deploy-app/hantera-anvandare-ROwlDqFUYe"
+          }
+        }
+      ]
+    }
+  ]
+}

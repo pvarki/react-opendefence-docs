@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "label": "Ledning av förbandet",
+  "slug": "capabilities/c2",
+  "items": [
+    {
+      "type": "group",
+      "id": "c2-map",
+      "label": "Karta",
+      "children": [
+        {
+          "type": "doc",
+          "id": "din-grupp-pa-en-karta-RYv52NjU3X",
+          "label": "Din grupp på en karta",
+          "slug": "din-grupp-pa-en-karta-RYv52NjU3X"
+        },
+        {
+          "type": "doc",
+          "id": "markera-det-du-ser-CL7YinoG7Q",
+          "label": "Markera det du ser",
+          "slug": "markera-det-du-ser-CL7YinoG7Q"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-picture",
+      "label": "Lägesbild",
+      "children": [
+        {
+          "type": "doc",
+          "id": "narmaste-hot-forst-3nMMzUXr1X",
+          "label": "Närmaste hot först",
+          "slug": "narmaste-hot-forst-3nMMzUXr1X"
+        },
+        {
+          "type": "doc",
+          "id": "floden-ar-kartlager-S91ktlL59I",
+          "label": "Flöden är kartlager",
+          "slug": "floden-ar-kartlager-S91ktlL59I"
+        },
+        {
+          "type": "doc",
+          "id": "kartlager-pa-en-stor-skarm-98dkRpSX8Q",
+          "label": "Kartlager på en stor skärm",
+          "slug": "kartlager-pa-en-stor-skarm-98dkRpSX8Q"
+        },
+        {
+          "type": "doc",
+          "id": "fraga-vad-forbandet-vet-fGSCUH1v1R",
+          "label": "Fråga vad förbandet vet",
+          "slug": "fraga-vad-forbandet-vet-fGSCUH1v1R"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-comms",
+      "label": "Samband",
+      "children": [
+        {
+          "type": "doc",
+          "id": "fyra-satt-att-halla-kontakt-TuBWn5xP3W",
+          "label": "Fyra sätt att hålla kontakt",
+          "slug": "fyra-satt-att-halla-kontakt-TuBWn5xP3W"
+        },
+        {
+          "type": "doc",
+          "id": "chatt-bredvid-kartan-740FO4Xo5M",
+          "label": "Chatt bredvid kartan",
+          "slug": "chatt-bredvid-kartan-740FO4Xo5M"
+        },
+        {
+          "type": "doc",
+          "id": "hall-in-och-tala-FCSolwAZ9B",
+          "label": "Håll in och tala",
+          "slug": "hall-in-och-tala-FCSolwAZ9B"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-video",
+      "label": "Video",
+      "children": [
+        {
+          "type": "doc",
+          "id": "skicka-livevideo-xQzkWA9s6K",
+          "label": "Skicka livevideo",
+          "slug": "skicka-livevideo-xQzkWA9s6K"
+        },
+        {
+          "type": "doc",
+          "id": "skicka-dronarvideo-fran-atak-hW2b5WgA7V",
+          "label": "Skicka drönarvideo från ATAK",
+          "slug": "skicka-dronarvideo-fran-atak-hW2b5WgA7V"
+        },
+        {
+          "type": "doc",
+          "id": "titta-i-webblasaren-mqTRlUnB8T",
+          "label": "Titta i webbläsaren",
+          "slug": "titta-i-webblasaren-mqTRlUnB8T"
+        },
+        {
+          "type": "doc",
+          "id": "titta-bredvid-kartan-ztGcnLeF9Y",
+          "label": "Titta bredvid kartan",
+          "slug": "titta-bredvid-kartan-ztGcnLeF9Y"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-files",
+      "label": "Filer",
+      "children": [
+        {
+          "type": "doc",
+          "id": "dela-filer-direkt-tF0dRkm16A",
+          "label": "Dela filer direkt",
+          "slug": "dela-filer-direkt-tF0dRkm16A"
+        },
+        {
+          "type": "doc",
+          "id": "skicka-ett-foto-eller-en-fil-aFhyncMP7S",
+          "label": "Skicka ett foto eller en fil",
+          "slug": "skicka-ett-foto-eller-en-fil-aFhyncMP7S"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-manage",
+      "label": "Administration",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lagg-till-soldater-med-inbjudningskod-VGXFgBy51T",
+          "label": "Lägg till soldater med inbjudningskod",
+          "slug": "lagg-till-soldater-med-inbjudningskod-VGXFgBy51T"
+        },
+        {
+          "type": "doc",
+          "id": "din-egen-server-06E7Rqrd7C",
+          "label": "Din egen server",
+          "slug": "din-egen-server-06E7Rqrd7C"
+        },
+        {
+          "type": "doc",
+          "id": "lanka-till-andra-forband-nG97NtQ44J",
+          "label": "Länka till andra förband",
+          "slug": "lanka-till-andra-forband-nG97NtQ44J"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "c2-more",
+      "label": "Vad behöver du?",
+      "children": [
+        {
+          "type": "doc",
+          "id": "en-grund-for-alla-appar-f7NzG3Sw5A",
+          "label": "En grund för alla appar",
+          "slug": "en-grund-for-alla-appar-f7NzG3Sw5A"
+        },
+        {
+          "type": "doc",
+          "id": "ta-med-det-du-anvander-0B9z6zXj6N",
+          "label": "Ta med det du använder",
+          "slug": "ta-med-det-du-anvander-0B9z6zXj6N"
+        },
+        {
+          "type": "doc",
+          "id": "bygg-det-som-saknas-gVp2L02D4G",
+          "label": "Bygg det som saknas",
+          "slug": "bygg-det-som-saknas-gVp2L02D4G"
+        }
+      ]
+    }
+  ]
+}

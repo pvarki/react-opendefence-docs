@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "2de9f4da-db45-54bc-8da4-c6e78b0ea01c",
+  "slug": "hq-och-toc-tilldelar-flygningarna-57ORXOzk1F",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "HQ och TOC tilldelar flygningarna",
+  "breadcrumb": [
+    "Begäran",
+    "HQ och TOC tilldelar flygningarna"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/hq-and-toc-assign-flights-F5iKnfcz5Y",
+    "fi": "/fi/capabilities/uav/esikunta-ja-toc-osoittavat-lennot-08h1krIr9V",
+    "sv": "/sv/capabilities/uav/hq-och-toc-tilldelar-flygningarna-57ORXOzk1F"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "HQ:s begäranden",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:s begäran väntar i HQ:s lista. Tryck på den.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-1.webp",
+              "alt": "HQ:s begäranden. ALPHA1:s begäran väntar i HQ:s lista. Tryck på den.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.606
+          }
+        },
+        {
+          "title": "Tilldela den",
+          "layout": "image-bottom",
+          "html": "<p>Kartan visar målet. Tryck på Assign.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-2.webp",
+              "alt": "Tilldela den. Kartan visar målet. Tryck på Assign.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.813,
+            "y": 0.7038
+          }
+        },
+        {
+          "title": "Ge den till plutonen",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på 1J, plutonen, och sedan på Assign to 1J. Plutonens TOC väljer grupp.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-3.webp",
+              "alt": "Ge den till plutonen. Tryck på 1J, plutonen, och sedan på Assign to 1J. Plutonens TOC väljer grupp.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.8748
+          }
+        },
+        {
+          "title": "TOC får den",
+          "layout": "image-bottom",
+          "html": "<p>DELTA4 på plutonens TOC har nu begäran. Tryck på den.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-4.webp",
+              "alt": "TOC får den. DELTA4 på plutonens TOC har nu begäran. Tryck på den.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.6201
+          }
+        },
+        {
+          "title": "Tilldela en grupp",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på Assign för att välja en av dina drönargrupper.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-5.webp",
+              "alt": "Tilldela en grupp. Tryck på Assign för att välja en av dina drönargrupper.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.7128
+          }
+        },
+        {
+          "title": "Välj drönargruppen",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på 2R/1J och sedan på Assign to 2R/1J.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-6.webp",
+              "alt": "Välj drönargruppen. Tryck på 2R/1J och sedan på Assign to 2R/1J.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.8748
+          }
+        },
+        {
+          "title": "Gruppen har den",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:s fordonsbegäran finns i CHARLIE3:s lista, tillsammans med lastbilsbegäran.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-request-assign-7.webp",
+              "alt": "Gruppen har den. ALPHA1:s fordonsbegäran finns i CHARLIE3:s lista, tillsammans med lastbilsbegäran.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "dd9932c2-1054-51af-a55b-216a74ede7ff",
+  "slug": "listaa-lennokkisi-9L9kYS6q3Q",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Listaa lennokkisi",
+  "breadcrumb": [
+    "Suunnittelu",
+    "Listaa lennokkisi"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/list-your-drones-2DsIScwC1B",
+    "fi": "/fi/capabilities/uav/listaa-lennokkisi-9L9kYS6q3Q",
+    "sv": "/sv/capabilities/uav/lista-dina-dronare-aGw64pq78V"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Listaa lennokkisi",
+          "layout": "image-bottom",
+          "html": "<p>Listaa ryhmäsi lennokit ennen ensimmäistä pyyntöä. Napauta + Add drone.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-1.webp",
+              "alt": "Listaa lennokkisi. Listaa ryhmäsi lennokit ennen ensimmäistä pyyntöä. Napauta + Add drone.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.713,
+            "y": 0.5577
+          }
+        },
+        {
+          "title": "Uusi tyyppi",
+          "layout": "image-bottom",
+          "html": "<p>Napauta New type, niin voit kuvailla lennokkisi.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-2.webp",
+              "alt": "Uusi tyyppi. Napauta New type, niin voit kuvailla lennokkisi.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1537,
+            "y": 0.5748
+          }
+        },
+        {
+          "title": "Kantama ja rajat",
+          "layout": "image-bottom",
+          "html": "<p>Täytä kantama, lentoaika, tuuliraja ja pakkasraja. Napauta Save.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-3.webp",
+              "alt": "Kantama ja rajat. Täytä kantama, lentoaika, tuuliraja ja pakkasraja. Napauta Save.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Se on listallasi",
+          "layout": "image-bottom",
+          "html": "<p>Listalla ovat nyt Wing, Lift ja Scout. Plus- ja miinuspainikkeilla asetat, montako sinulla on.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-drones-4.webp",
+              "alt": "Se on listallasi. Listalla ovat nyt Wing, Lift ja Scout. Plus- ja miinuspainikkeilla asetat, montako sinulla on.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

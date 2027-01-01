@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "e4214187-0c4c-583e-9bd8-5683db8abe77",
+  "slug": "the-nearest-threat-first-r8HTM9rX1G",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "The nearest threat first",
+  "breadcrumb": [
+    "Situation",
+    "The nearest threat first"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/the-nearest-threat-first-r8HTM9rX1G",
+    "fi": "/fi/capabilities/c2/lahin-uhka-ensin-IUSjFp5P9F",
+    "sv": "/sv/capabilities/c2/narmaste-hot-forst-3nMMzUXr1X"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open the Inbox",
+          "layout": "image-bottom",
+          "html": "<p>The Inbox, above the bar on the left, counts new reports. Tap Inbox.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-inbox-1.webp",
+              "alt": "Open the Inbox. The Inbox, above the bar on the left, counts new reports. Tap Inbox.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0657,
+            "y": 0.8179
+          }
+        },
+        {
+          "title": "Nearest threat first",
+          "layout": "image-bottom",
+          "html": "<p>The report nearest to you comes first, with its distance. Tap Newest to sort by time.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-inbox-2.webp",
+              "alt": "Nearest threat first. The report nearest to you comes first, with its distance. Tap Newest to sort by time.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7102,
+            "y": 0.4321
+          }
+        },
+        {
+          "title": "Newest first",
+          "layout": "image-bottom",
+          "html": "<p>Now the newest report is on top. Tap the vehicle to find it on the map.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-inbox-3.webp",
+              "alt": "Newest first. Now the newest report is on top. Tap the vehicle to find it on the map.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.544
+          }
+        },
+        {
+          "title": "Find it on the map",
+          "layout": "image-bottom",
+          "html": "<p>The map flies to the vehicle. Back takes you to the Inbox again.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-picture-inbox-4.webp",
+              "alt": "Find it on the map. The map flies to the vehicle. Back takes you to the Inbox again.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

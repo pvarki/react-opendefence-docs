@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "287f85f8-4b2b-58ba-9c35-72749e254630",
+  "slug": "same-work-in-a-browser-0rwUXTtP4M",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "Same work in a browser",
+  "breadcrumb": [
+    "Browser",
+    "Same work in a browser"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/same-work-in-a-browser-0rwUXTtP4M",
+    "fi": "/fi/capabilities/uav/sama-tyo-selaimessa-XIe5vAUo2F",
+    "sv": "/sv/capabilities/uav/samma-arbete-i-webblasaren-P8KY0yHB4Y"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "The TOC's view",
+          "layout": "image-bottom",
+          "html": "<p>BattleLog has views for HQ, the TOC and the drone team. Click Resurssoi (TOC).</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-browser-browser-1.webp",
+              "alt": "The TOC's view. BattleLog has views for HQ, the TOC and the drone team. Click Resurssoi (TOC).",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0819,
+            "y": 0.1311
+          }
+        },
+        {
+          "title": "The same requests",
+          "layout": "image-bottom",
+          "html": "<p>Tehtäväjono lists the requests from ATAK. Click the first row, ALPHA1's truck request.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-browser-browser-2.webp",
+              "alt": "The same requests. Tehtäväjono lists the requests from ATAK. Click the first row, ALPHA1's truck request.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2778,
+            "y": 0.2911
+          }
+        },
+        {
+          "title": "The request in BattleLog",
+          "layout": "image-bottom",
+          "html": "<p>The TOC sees ALPHA1's request, with its target and its time. The views are in Finnish.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-browser-browser-3.webp",
+              "alt": "The request in BattleLog. The TOC sees ALPHA1's request, with its target and its time. The views are in Finnish.",
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Map data © National Land Survey of Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

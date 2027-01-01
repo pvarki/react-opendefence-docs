@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "21f5a309-2618-55a4-aa15-8157d8be6798",
+  "slug": "plan-the-flight-0B2ktmv66V",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "Plan the flight",
+  "breadcrumb": [
+    "Plan",
+    "Plan the flight"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/plan-the-flight-0B2ktmv66V",
+    "fi": "/fi/capabilities/uav/suunnittele-lento-L2JU6oGe1E",
+    "sv": "/sv/capabilities/uav/planera-flygningen-2RcDmmig1R"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Plan the flight",
+          "layout": "image-bottom",
+          "html": "<p>Your team has the vehicle request. Tap it.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-1.webp",
+              "alt": "Plan the flight. Your team has the vehicle request. Tap it.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.8098
+          }
+        },
+        {
+          "title": "Tap Plan",
+          "layout": "image-bottom",
+          "html": "<p>The map shows the target. Tap Plan.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-2.webp",
+              "alt": "Tap Plan. The map shows the target. Tap Plan.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.812,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Check, then send",
+          "layout": "image-bottom",
+          "html": "<p>The plan checks weather, range and the corridor Lake North. The weather reads No go, so tap Send to see what is wrong.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-3.webp",
+              "alt": "Check, then send. The plan checks weather, range and the corridor Lake North. The weather reads No go, so tap Send to see what is wrong.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Check before sending",
+          "layout": "image-bottom",
+          "html": "<p>The app lists what is wrong and asks once more. Tap Send anyway, or Change plan to fix it.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-4.webp",
+              "alt": "Check before sending. The app lists what is wrong and asks once more. Tap Send anyway, or Change plan to fix it.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2648,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "ALPHA1 sees the plan",
+          "layout": "image-bottom",
+          "html": "<p>In ALPHA1's Inbox the request now reads Planned, with the flight window.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/uav-plan-plan-5.webp",
+              "alt": "ALPHA1 sees the plan. In ALPHA1's Inbox the request now reads Planned, with the flight window.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

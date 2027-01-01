@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "7d61a367-59d0-50e3-804e-9248a12c2926",
+  "slug": "share-files-on-the-fly-3bpbNSxg8L",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Share files on the fly",
+  "breadcrumb": [
+    "Files",
+    "Share files on the fly"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/share-files-on-the-fly-3bpbNSxg8L",
+    "fi": "/fi/capabilities/c2/jaa-tiedostot-saman-tien-xObevv5G3E",
+    "sv": "/sv/capabilities/c2/dela-filer-direkt-tF0dRkm16A"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open CryptPad",
+          "layout": "image-bottom",
+          "html": "<p>CryptPad keeps your unit's documents. Tap LAUNCH on CryptPad.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-files-files-1.webp",
+              "alt": "Open CryptPad. CryptPad keeps your unit's documents. Tap LAUNCH on CryptPad.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4915
+          }
+        },
+        {
+          "title": "Log in once",
+          "layout": "image-bottom",
+          "html": "<p>Your certificate signs you in. Tap Open CryptPad.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-files-files-2.webp",
+              "alt": "Log in once. Your certificate signs you in. Tap Open CryptPad.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.297
+          }
+        },
+        {
+          "title": "The platoon's files",
+          "layout": "image-bottom",
+          "html": "<p>Operation PIKE holds eight items. Tap Drive to go up.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-files-files-3.webp",
+              "alt": "The platoon's files. Operation PIKE holds eight items. Tap Drive to go up.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0889,
+            "y": 0.2419
+          }
+        },
+        {
+          "title": "Share the folder",
+          "layout": "image-bottom",
+          "html": "<p>On a computer, right-click the folder and choose Share.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-files-files-4.webp",
+              "alt": "Share the folder. On a computer, right-click the folder and choose Share.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.687,
+            "y": 0.453
+          }
+        },
+        {
+          "title": "Copy the link",
+          "layout": "image-bottom",
+          "html": "<p>Choose View, then tap COPY LINK.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-files-files-5.webp",
+              "alt": "Copy the link. Choose View, then tap COPY LINK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7648,
+            "y": 0.8256
+          }
+        },
+        {
+          "title": "Send it to the room",
+          "layout": "image-bottom",
+          "html": "<p>Paste the link in the room and tap the send arrow. The link is hidden in this picture.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-files-files-6.webp",
+              "alt": "Send it to the room. Paste the link in the room and tap the send arrow. The link is hidden in this picture.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9352,
+            "y": 0.5769
+          }
+        },
+        {
+          "title": "The same folder",
+          "layout": "image-bottom",
+          "html": "<p>Copy the link from the room and open it in Chrome. The folder opens read-only.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-files-files-7.webp",
+              "alt": "The same folder. Copy the link from the room and open it in Chrome. The folder opens read-only.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Getting started with CryptPad",
+            "href": "/en/guides/cryptpad-guide/getting-started-with-cryptpad-JznoTt1R8B"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Map data © National Land Survey of Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

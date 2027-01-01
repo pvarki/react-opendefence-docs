@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "314e9e56-4b6a-5bfa-a0f6-9dbde765da72",
+  "slug": "chatt-bredvid-kartan-740FO4Xo5M",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Chatt bredvid kartan",
+  "breadcrumb": [
+    "Samband",
+    "Chatt bredvid kartan"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/chat-beside-the-map-pmVCqZu27F",
+    "fi": "/fi/capabilities/c2/keskustelu-kartan-vieressa-KvIBK3OF9C",
+    "sv": "/sv/capabilities/c2/chatt-bredvid-kartan-740FO4Xo5M"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Starta ett rum",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på New message högst upp för att starta ett rum åt din pluton.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-chat-1.webp",
+              "alt": "Starta ett rum. Tryck på New message högst upp för att starta ett rum åt din pluton.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.6713,
+            "y": 0.5124
+          }
+        },
+        {
+          "title": "Ett rum för plutonen",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på New room för att skapa ett rum som alla på din server kan hitta.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-chat-2.webp",
+              "alt": "Ett rum för plutonen. Tryck på New room för att skapa ett rum som alla på din server kan hitta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4463,
+            "y": 0.5761
+          }
+        },
+        {
+          "title": "Ge det ett namn",
+          "layout": "image-bottom",
+          "html": "<p>Skriv 1st Platoon som rumsnamn. Tryck på Create.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-chat-3.webp",
+              "alt": "Ge det ett namn. Skriv 1st Platoon som rumsnamn. Tryck på Create.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8926,
+            "y": 0.5124
+          }
+        },
+        {
+          "title": "Skriv i rummet",
+          "layout": "image-bottom",
+          "html": "<p>Skriv vad du ser och tryck på skicka-pilen.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-chat-4.webp",
+              "alt": "Skriv i rummet. Skriv vad du ser och tryck på skicka-pilen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.938,
+            "y": 0.5979
+          }
+        },
+        {
+          "title": "BRAVO2 går med",
+          "layout": "image-bottom",
+          "html": "<p>På BRAVO2:s telefon syns det nya rummet under More rooms. Tryck på Join.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-chat-5.webp",
+              "alt": "BRAVO2 går med. På BRAVO2:s telefon syns det nya rummet under More rooms. Tryck på Join.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9065,
+            "y": 0.8795
+          }
+        },
+        {
+          "title": "Läs och svara",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:s meddelande finns här. Skriv ett svar och tryck på skicka-pilen.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-chat-6.webp",
+              "alt": "Läs och svara. ALPHA1:s meddelande finns här. Skriv ett svar och tryck på skicka-pilen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.938,
+            "y": 0.5979
+          }
+        },
+        {
+          "title": "Svaret kommer fram",
+          "layout": "image-bottom",
+          "html": "<p>BRAVO2:s svar syns på din telefon, med platsen det skickades från.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-comms-chat-7.webp",
+              "alt": "Svaret kommer fram. BRAVO2:s svar syns på din telefon, med platsen det skickades från.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Meddelanden i Matrix",
+            "href": "/sv/guides/matrix-guide/meddelanden-i-matrix-YJPlgJrmpr"
+          },
+          "clip": "/videos/capabilities/story/c2-comms-chat-7.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

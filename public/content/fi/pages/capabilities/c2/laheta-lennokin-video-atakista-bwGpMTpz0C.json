@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "420e564a-808a-5fc1-97f3-3d7310709470",
+  "slug": "laheta-lennokin-video-atakista-bwGpMTpz0C",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Lähetä lennokin video ATAKista",
+  "breadcrumb": [
+    "Video",
+    "Lähetä lennokin video ATAKista"
+  ],
+  "createdAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/stream-a-drone-from-atak-OY0aPwuP2K",
+    "fi": "/fi/capabilities/c2/laheta-lennokin-video-atakista-bwGpMTpz0C",
+    "sv": "/sv/capabilities/c2/skicka-dronarvideo-fran-atak-hW2b5WgA7V"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Myös lennokin video",
+          "layout": "image-bottom",
+          "html": "<p>Lennokkisi voi lähettää myös videota. Avaa MediaMTX Deploy Appissa ja napauta Start Broadcasting.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-uas-1.webp",
+              "alt": "Myös lennokin video. Lennokkisi voi lähettää myös videota. Avaa MediaMTX Deploy Appissa ja napauta Start Broadcasting.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Valitse UAS Tool",
+          "layout": "image-bottom",
+          "html": "<p>UAS Tool on ATAKin lennokkityökalu. Napauta UAS Tool.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-uas-2.webp",
+              "alt": "Valitse UAS Tool. UAS Tool on ATAKin lennokkityökalu. Napauta UAS Tool.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.162,
+            "y": 0.8171
+          }
+        },
+        {
+          "title": "Tuo asetukset",
+          "layout": "image-bottom",
+          "html": "<p>Napauta Import Settings. ATAK saa lennokkisi videoasetukset.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-uas-3.webp",
+              "alt": "Tuo asetukset. Napauta Import Settings. ATAK saa lennokkisi videoasetukset.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5462
+          }
+        },
+        {
+          "title": "Hyväksy ATAKissa",
+          "layout": "image-bottom",
+          "html": "<p>ATAK kysyy ennen kuin ottaa asetukset käyttöön. Napauta Yes.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-uas-4.webp",
+              "alt": "Hyväksy ATAKissa. ATAK kysyy ennen kuin ottaa asetukset käyttöön. Napauta Yes.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6034
+          }
+        },
+        {
+          "title": "Lennä ja lähetä",
+          "layout": "image-bottom",
+          "html": "<p>Valitse lennokkisi työkalussa UAS Tool ja kytke Broadcast päälle. Vaihe on piirretty, koska se vaatii oikean lennokin.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/diagrams/c2-video-uas-5.fi.svg",
+              "alt": "Lennä ja lähetä. Valitse lennokkisi työkalussa UAS Tool ja kytke Broadcast päälle. Vaihe on piirretty, koska se vaatii oikean lennokin.",
+              "width": 1080,
+              "height": 1440
+            }
+          ]
+        },
+        {
+          "title": "Lähetys näkyy",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:n puhelimessa lennokkiryhmän lähetys näkyy nimellä CHARLIE3.</p>",
+          "images": [
+            {
+              "src": "/images/capabilities/story/c2-video-uas-6.webp",
+              "alt": "Lähetys näkyy. ALPHA1:n puhelimessa lennokkiryhmän lähetys näkyy nimellä CHARLIE3.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: UAS Tool",
+            "href": "/fi/guides/mtx-guide/uas-tool-CX4y0uY0IF"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

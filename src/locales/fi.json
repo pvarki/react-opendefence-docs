@@ -745,6 +745,10 @@
     "wikis": {
       "tak": "TAK – tekninen käsikirja",
       "mtx": "MTX – tekninen käsikirja"
+    },
+    "capabilities": {
+      "c2": "Seuraa ryhmääsi, jaa havaintosi ja pidä yhteyttä yhdellä puhelimella.",
+      "uav": "Pyydä lennokki, lennä tehtävä ja raportoi. Kaikki toimivat samalla kartalla."
     }
   },
   "guideFooter": {
@@ -807,6 +811,7 @@
   },
   "cover": {
     "eyebrow": {
+      "capabilities": "Suorituskykyopas",
       "deploy-app": "Tuoteopas",
       "guides": "Sovellusopas",
       "wikis": "Viitewiki",
