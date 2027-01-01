@@ -50,6 +50,209 @@
       "offlineMaps": "Offline-kartat"
     },
     "updated": "Ohjeet päivitetty {{date}}",
+    "capabilities": {
+      "eyebrow": "Suorituskyvyt",
+      "official": "Viralliset suorituskyvyt",
+      "title": "Mitä yksikkösi voi tehdä",
+      "open": "Katso suorituskykyjen opas",
+      "credit": "© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)",
+      "creditMml": "Karttatiedot © Maanmittauslaitos (CC BY 4.0).",
+      "demo": {
+        "play": "Toista esittelyvideo",
+        "pause": "Keskeytä esittelyvideo",
+        "scene": "{{title}}, {{n}}/{{total}}",
+        "soon": "Esittelyvideo"
+      },
+      "book": {
+        "fullGuide": "Koko opas: {{title}}"
+      },
+      "art": {
+        "map": "Kartta",
+        "chat": "Viestit",
+        "voice": "Puhe",
+        "video": "Video",
+        "files": "Tiedostot",
+        "users": "Käyttäjät",
+        "ask": "Pyydä",
+        "assign": "Osoita",
+        "plan": "Suunnittele",
+        "fly": "Lennä",
+        "report": "Raportoi"
+      },
+      "c2": {
+        "title": "Yksikön johtaminen",
+        "desc": "Seuraa ryhmääsi, jaa havaintosi ja pidä yhteyttä yhdellä puhelimella.",
+        "chapters": {
+          "map": {
+            "label": "Kartta"
+          },
+          "picture": {
+            "label": "Tilannekuva"
+          },
+          "comms": {
+            "label": "Viestintä"
+          },
+          "video": {
+            "label": "Video"
+          },
+          "files": {
+            "label": "Tiedostot"
+          },
+          "manage": {
+            "label": "Hallinta"
+          },
+          "more": {
+            "label": "Mitä tarvitset?"
+          }
+        },
+        "points": {
+          "team": {
+            "title": "Ryhmäsi yhdellä kartalla",
+            "text": "ATAK-karttasovellus näyttää jokaisessa puhelimessa, missä omat ovat juuri nyt."
+          },
+          "mark": {
+            "title": "Merkitse havaintosi",
+            "text": "Napauta karttaa, valitse, mitä näet, ja lähetä se syötteeseen. Jokainen, joka seuraa syötettä, saa sen kartalleen."
+          },
+          "inbox": {
+            "title": "Lähin uhka ensin",
+            "text": "ATAKin Inbox listaa puhelimeesi tulevat ilmoitukset. Voit näyttää ensin lähimmän uhan tai uusimman ilmoituksen."
+          },
+          "layers": {
+            "title": "Syötteet ovat karttakelmuja",
+            "text": "Syöte tuo merkit, käytävät ja tehtävät jokaiseen puhelimeen, joka seuraa sitä. Esikunta tarkistaa ilmoitukset ja lähettää tarkistamansa merkit syötteen kautta."
+          },
+          "desk": {
+            "title": "Karttakelmut isolla näytöllä",
+            "text": "BattleLog näyttää syötteet karttakelmuina selaimessa. Johtopaikka piirtää käytävät niiden päälle."
+          },
+          "know": {
+            "title": "Kysy, mitä yksikkö tietää",
+            "text": "Know on ATAKin työkalu, joka lukee puhelimesi ilmoitukset. Kysy sen tekoälyltä jotain, niin se vastaa lähelläsi olevien merkkien pohjalta."
+          },
+          "ways": {
+            "title": "Neljä tapaa pitää yhteyttä",
+            "text": "Keskustelu ja tangenttipuhe toimivat ATAKissa. Ääni- ja videopuhelut toimivat viestisovelluksessa Element X."
+          },
+          "chat": {
+            "title": "Keskustelu kartan vieressä",
+            "text": "Keskusteluhuoneet joukkueellesi ja yksityisviestit ATAKissa. Samat keskustelut aukeavat Element X:ssä millä tahansa puhelimella."
+          },
+          "voice": {
+            "title": "Paina ja puhu",
+            "text": "Puhekanavat toimivat kuin radio. Ne pysyvät päällä, vaikka puhelin on lukittu."
+          },
+          "send": {
+            "title": "Lähetä suoraa videota",
+            "text": "Puhelin, toimintakamera tai lennokki lähettää suoraa videota yksikkösi palvelimelle. Deploy App täyttää puhelimesi kamerasovelluksen asetukset puolestasi."
+          },
+          "uas": {
+            "title": "Lähetä lennokin video ATAKista",
+            "text": "ATAKin UAS Tool näyttää lennokin kameran kuvan ja lähettää videon eteenpäin. Yksi tuonti Deploy Appista täyttää asetukset."
+          },
+          "browser": {
+            "title": "Katso selaimessa",
+            "text": "Avaa Deploy App ja valitse videolähetys. Jokainen, jolla on tili palvelimellasi, voi katsoa."
+          },
+          "atak": {
+            "title": "Katso kartan vieressä",
+            "text": "Lennokin video aukeaa ATAKin omassa videosoittimessa. Kun lennokki lähettää sijaintinsa, se liikkuu kartalla katsoessasi."
+          },
+          "files": {
+            "title": "Jaa tiedostot saman tien",
+            "text": "CryptPad säilyttää asiakirjat, taulut ja tiedostot niin, että koko yksikkö voi muokata niitä. Ne aukeavat selaimessa millä tahansa puhelimella tai tietokoneella."
+          },
+          "share": {
+            "title": "Lähetä valokuva tai tiedosto",
+            "text": "Valokuva, videoleike tai tiedosto menee suoraan joukkueesi keskusteluhuoneeseen ATAKissa."
+          },
+          "users": {
+            "title": "Lisää sotilaat kutsukoodilla",
+            "text": "Ylläpitäjä jakaa kutsukoodin ja hyväksyy liittyjät. Yksi tili avaa kaikki sovellukset."
+          },
+          "server": {
+            "title": "Oma palvelin",
+            "text": "Jokaisella yksiköllä on oma palvelin, verkossa tai erillisverkossa."
+          },
+          "next": {
+            "title": "Yhdistä muihin yksiköihin",
+            "text": "Yhdistä palvelimesi toisen yksikön palvelimeen ja valitse, mitä jaat. Määritä käyttäjäryhmät ja roolit kerran kaikille sovelluksille."
+          },
+          "platform": {
+            "title": "Yksi perusta kaikille sovelluksille",
+            "text": "Deploy App on perusta: siinä ovat yksikkösi käyttäjät ja heidän kirjautumisensa. TAK-karttapalvelin, keskustelu, puhe, tiedostot ja video liittyvät siihen, ja jokainen saa tiedon, kun sotilas liittyy tai poistuu."
+          },
+          "bring": {
+            "title": "Tuo omat välineesi",
+            "text": "Muut karttasovellukset (WinTAK Windowsissa, TAK Aware tai iTAK iPhonessa, TAK Tracker) liittyvät samaan palvelimeen Deploy Appin yhteyspaketilla. Kamera tai lennokki voi lähettää videonsa palvelimellesi, jos se käyttää vakiomuotoista videovirtaa (RTSPS, RTMPS tai SRT)."
+          },
+          "build": {
+            "title": "Rakenna puuttuva",
+            "text": "Uusi sovellus liittyy perustaan kuten muutkin, ja uusi ATAK-lisäosa saa painikkeen OpenDefence-palkkiin kartan reunaan. Nykyisin uusi sovellus tulee alustan uuden version mukana, ja kehittäjän opas ja mallipohjat ovat vielä kesken."
+          }
+        }
+      },
+      "uav": {
+        "title": "Lennokkitoiminta",
+        "desc": "Pyydä lennokki, lennä tehtävä ja raportoi. Kaikki toimivat samalla kartalla.",
+        "chapters": {
+          "request": {
+            "label": "Pyyntö"
+          },
+          "plan": {
+            "label": "Suunnittelu"
+          },
+          "fly": {
+            "label": "Lento"
+          },
+          "browser": {
+            "label": "Selain"
+          }
+        },
+        "points": {
+          "ask": {
+            "title": "Pyydä lennokki",
+            "text": "Napauta maalia kartalla ja valitse Strike tai Recon. Lähetä pyyntö esikunnalle, yhdelle lennokkiryhmälle tai mille tahansa ryhmälle."
+          },
+          "assign": {
+            "title": "Esikunta ja TOC osoittavat lennot",
+            "text": "Esikunta antaa pyynnön joukkueelle, ja sen TOC valitsee lennokkiryhmän. Pyyntö mille tahansa ryhmälle menee ensimmäiselle ryhmälle, joka suunnittelee sen."
+          },
+          "quota": {
+            "title": "Anna yksikölle päiväkiintiö",
+            "text": "Kiintiö ohjaa yhden sotilaan tai koko yksikön pyynnöt suoraan yhdelle lennokkiryhmälle. Asetat määrän päivää kohti sekä alkamis- ja päättymisajan."
+          },
+          "plan": {
+            "title": "Suunnittele lento",
+            "text": "Suunnitelma tarkistaa lennokin kantaman, tuulen, lentokäytävän ja muiden ryhmien lennot. Se varoittaa ennen lähettämistä, mutta päätät silti itse."
+          },
+          "corridors": {
+            "title": "Lennä käytävässä",
+            "text": "Esikunta tai TOC piirtää, missä ja milloin lennokkiryhmä saa lentää. Suunnitelma varoittaa, jos reitti poistuu käytävästä."
+          },
+          "drones": {
+            "title": "Listaa lennokkisi",
+            "text": "Kirjaa jokaisen lennokkityypin kantama, lentoaika ja rajat. Suunnitelma käyttää niitä, ja esikunta näkee, mitä ryhmälläsi on."
+          },
+          "watch": {
+            "title": "Katso suorana",
+            "text": "Napauta Watch, niin lennokin suora video aukeaa ATAKissa yksikkösi palvelimen videopalvelun MediaMTX:n kautta. Kun lennokki lähettää sijaintinsa, se liikkuu kaikkien kartalla."
+          },
+          "report": {
+            "title": "Raportoi tulos",
+            "text": "Napauta, mitä maalissa tapahtui, ja lähetä. Pyynnön tehnyt sotilas näkee tuloksen Inbox-näkymässä."
+          },
+          "browser": {
+            "title": "Sama työ selaimessa",
+            "text": "BattleLog tuo lennokkitoiminnan tietokoneelle, ja siinä on näkymät esikunnalle, TOC:lle ja lennokkiryhmälle. Niissä näkyvät samat pyynnöt ja tehtävät kuin ATAKissa."
+          },
+          "desk": {
+            "title": "Käytävät isolla näytöllä",
+            "text": "BattleLog piirtää käytävät ja lennokkisyötteen tehtävät yhdelle kartalle. Esikunta ja TOC työskentelevät sen pohjalta."
+          }
+        }
+      }
+    },
     "start": {
       "eyebrow": "Aloita",
       "title": "Käyttöön kolmessa vaiheessa",

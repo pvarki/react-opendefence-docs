@@ -50,6 +50,209 @@
       "offlineMaps": "Offlinekartor"
     },
     "updated": "Dokumentationen uppdaterad {{date}}",
+    "capabilities": {
+      "eyebrow": "Förmågor",
+      "official": "Officiella förmågor",
+      "title": "Vad ditt förband kan göra",
+      "open": "Se guiden till förmågorna",
+      "credit": "© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)",
+      "creditMml": "Kartdata © Lantmäteriverket i Finland (CC BY 4.0).",
+      "demo": {
+        "play": "Spela upp demovideon",
+        "pause": "Pausa demovideon",
+        "scene": "{{title}}, {{n}} av {{total}}",
+        "soon": "Demovideo"
+      },
+      "book": {
+        "fullGuide": "Hela guiden: {{title}}"
+      },
+      "art": {
+        "map": "Karta",
+        "chat": "Chatt",
+        "voice": "Röst",
+        "video": "Video",
+        "files": "Filer",
+        "users": "Användare",
+        "ask": "Begär",
+        "assign": "Tilldela",
+        "plan": "Planera",
+        "fly": "Flyg",
+        "report": "Rapportera"
+      },
+      "c2": {
+        "title": "Ledning av förbandet",
+        "desc": "Se din grupp, dela det du ser och håll kontakten i en och samma telefon.",
+        "chapters": {
+          "map": {
+            "label": "Karta"
+          },
+          "picture": {
+            "label": "Lägesbild"
+          },
+          "comms": {
+            "label": "Samband"
+          },
+          "video": {
+            "label": "Video"
+          },
+          "files": {
+            "label": "Filer"
+          },
+          "manage": {
+            "label": "Administration"
+          },
+          "more": {
+            "label": "Vad behöver du?"
+          }
+        },
+        "points": {
+          "team": {
+            "title": "Din grupp på en karta",
+            "text": "Kartappen ATAK visar på varje telefon var de egna är just nu."
+          },
+          "mark": {
+            "title": "Markera det du ser",
+            "text": "Tryck på kartan, välj vad du ser och skicka det till ett flöde. Alla som följer flödet får det på sin karta."
+          },
+          "inbox": {
+            "title": "Närmaste hot först",
+            "text": "Inbox i ATAK listar de rapporter som når din telefon. Visa det närmaste hotet först, eller den senaste rapporten."
+          },
+          "layers": {
+            "title": "Flöden är kartlager",
+            "text": "Ett flöde för fram markeringar, korridorer och uppdrag till varje telefon som följer det. HQ kontrollerar rapporterna och skickar sina kontrollerade markeringar i ett flöde."
+          },
+          "desk": {
+            "title": "Kartlager på en stor skärm",
+            "text": "BattleLog visar flödena som kartlager i en webbläsare. Ledningsplatsen ritar korridorer ovanpå dem."
+          },
+          "know": {
+            "title": "Fråga vad förbandet vet",
+            "text": "Know är ett verktyg i ATAK som läser rapporterna på din telefon. Ställ en fråga till dess AI, så svarar den utifrån markeringarna närmast dig."
+          },
+          "ways": {
+            "title": "Fyra sätt att hålla kontakt",
+            "text": "Chatt och push-to-talk fungerar i ATAK. Röst- och videosamtal fungerar i chattappen Element X."
+          },
+          "chat": {
+            "title": "Chatt bredvid kartan",
+            "text": "Chattrum för din pluton och direktmeddelanden i ATAK. Samma chattar öppnas i appen Element X på vilken telefon som helst."
+          },
+          "voice": {
+            "title": "Håll in och tala",
+            "text": "Röstnäten fungerar som en radio. De fortsätter även när telefonen är låst."
+          },
+          "send": {
+            "title": "Skicka livevideo",
+            "text": "En telefon, en actionkamera eller en drönare skickar livevideo till ditt förbands server. Deploy App fyller i telefonens kameraapp åt dig."
+          },
+          "uas": {
+            "title": "Skicka drönarvideo från ATAK",
+            "text": "ATAK:s UAS Tool visar drönarens kamera och skickar videon vidare. En import från Deploy App fyller i inställningarna."
+          },
+          "browser": {
+            "title": "Titta i webbläsaren",
+            "text": "Öppna Deploy App och välj en videoström. Alla med ett konto på din server kan titta."
+          },
+          "atak": {
+            "title": "Titta bredvid kartan",
+            "text": "Drönarvideon öppnas i ATAK:s egen videospelare. När drönaren skickar sin position rör den sig på kartan medan du tittar."
+          },
+          "files": {
+            "title": "Dela filer direkt",
+            "text": "CryptPad lagrar dokument, tavlor och filer så att hela förbandet kan redigera dem. De öppnas i en webbläsare på vilken telefon eller dator som helst."
+          },
+          "share": {
+            "title": "Skicka ett foto eller en fil",
+            "text": "Ett foto, ett videoklipp eller en fil går direkt in i plutonens chattrum i ATAK."
+          },
+          "users": {
+            "title": "Lägg till soldater med inbjudningskod",
+            "text": "Administratören delar en inbjudningskod och godkänner dem som går med. Ett konto öppnar alla appar."
+          },
+          "server": {
+            "title": "Din egen server",
+            "text": "Varje förband driver sin egen server, uppkopplad eller avskild från internet."
+          },
+          "next": {
+            "title": "Länka till andra förband",
+            "text": "Länka din server till ett annat förbands och välj vad du delar. Ställ in användargrupper och roller en gång för alla appar."
+          },
+          "platform": {
+            "title": "En grund för alla appar",
+            "text": "Deploy App är grunden: i den finns ditt förbands användare och deras inloggning. TAK-kartservern, chatt, röst, filer och video kopplas in i den, och var och en får veta när en soldat går med eller lämnar."
+          },
+          "bring": {
+            "title": "Ta med det du använder",
+            "text": "Andra kartappar (WinTAK på Windows, TAK Aware eller iTAK på iPhone, TAK Tracker) ansluter till samma server med ett anslutningspaket från Deploy App. En kamera eller drönare med en standardvideoström (RTSPS, RTMPS eller SRT) kan skicka sin video till din server."
+          },
+          "build": {
+            "title": "Bygg det som saknas",
+            "text": "En ny app kopplas in i grunden som de andra, och ett nytt ATAK-tillägg får en knapp i OpenDefence-fältet vid kartans kant. I dag kommer en ny app med en ny version av plattformen, och utvecklarens guide och mallar skrivs fortfarande."
+          }
+        }
+      },
+      "uav": {
+        "title": "UAV-verksamhet",
+        "desc": "Begär en drönare, flyg uppdraget och rapportera. Alla arbetar på samma karta.",
+        "chapters": {
+          "request": {
+            "label": "Begäran"
+          },
+          "plan": {
+            "label": "Planering"
+          },
+          "fly": {
+            "label": "Flygning"
+          },
+          "browser": {
+            "label": "Webbläsare"
+          }
+        },
+        "points": {
+          "ask": {
+            "title": "Begär en drönare",
+            "text": "Tryck på ett mål på kartan och välj Strike eller Recon. Skicka begäran till HQ, till en drönargrupp eller till vilken grupp som helst."
+          },
+          "assign": {
+            "title": "HQ och TOC tilldelar flygningarna",
+            "text": "HQ ger begäran till en pluton, och dess TOC väljer drönargrupp. En begäran till vilken grupp som helst går till den första gruppen som planerar den."
+          },
+          "quota": {
+            "title": "Ge ett förband en dagskvot",
+            "text": "En kvot skickar begäranden från en soldat eller ett helt förband direkt till en drönargrupp. Du ställer in hur många per dag och från när till när."
+          },
+          "plan": {
+            "title": "Planera flygningen",
+            "text": "Planen kontrollerar drönarens räckvidd, vinden, korridoren du får flyga i och andra gruppers flygningar. Den varnar innan du skickar, och du bestämmer ändå själv."
+          },
+          "corridors": {
+            "title": "Flyg i korridoren",
+            "text": "HQ eller TOC ritar var och när en drönargrupp får flyga. Planen varnar när en rutt lämnar korridoren."
+          },
+          "drones": {
+            "title": "Lista dina drönare",
+            "text": "Ange räckvidd, flygtid och gränser för varje drönartyp. Planen använder dem, och HQ ser vad ni har."
+          },
+          "watch": {
+            "title": "Se det direkt",
+            "text": "Tryck på Watch så öppnas drönarens livevideo i ATAK, via videotjänsten MediaMTX på ditt förbands server. När drönaren skickar sin position rör den sig på allas karta."
+          },
+          "report": {
+            "title": "Rapportera resultatet",
+            "text": "Tryck på det som hände vid målet och skicka. Soldaten som begärde ser resultatet i Inbox."
+          },
+          "browser": {
+            "title": "Samma arbete i webbläsaren",
+            "text": "BattleLog tar drönarverksamheten till en dator, med vyer för HQ, TOC och drönargruppen. De visar samma begäranden och uppdrag som ATAK."
+          },
+          "desk": {
+            "title": "Korridorer på en stor skärm",
+            "text": "BattleLog ritar korridorerna och drönarflödets uppdrag på en karta. HQ och TOC arbetar utifrån den."
+          }
+        }
+      }
+    },
     "start": {
       "eyebrow": "Kom igång",
       "title": "Igång i tre steg",

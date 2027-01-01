@@ -50,6 +50,209 @@
       "offlineMaps": "Offline maps"
     },
     "updated": "Docs updated {{date}}",
+    "capabilities": {
+      "eyebrow": "Capabilities",
+      "official": "Official capabilities",
+      "title": "What your unit can do",
+      "open": "See guide to the capabilities",
+      "credit": "© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)",
+      "creditMml": "Map data © National Land Survey of Finland (CC BY 4.0).",
+      "demo": {
+        "play": "Play the demo video",
+        "pause": "Pause the demo video",
+        "scene": "{{title}}, {{n}} of {{total}}",
+        "soon": "Demo video"
+      },
+      "book": {
+        "fullGuide": "Full guide: {{title}}"
+      },
+      "art": {
+        "map": "Map",
+        "chat": "Chat",
+        "voice": "Voice",
+        "video": "Video",
+        "files": "Files",
+        "users": "Users",
+        "ask": "Ask",
+        "assign": "Assign",
+        "plan": "Plan",
+        "fly": "Fly",
+        "report": "Report"
+      },
+      "c2": {
+        "title": "Unit command and control",
+        "desc": "See your team, share what you see and talk to each other on one phone.",
+        "chapters": {
+          "map": {
+            "label": "Map"
+          },
+          "picture": {
+            "label": "Situation"
+          },
+          "comms": {
+            "label": "Comms"
+          },
+          "video": {
+            "label": "Video"
+          },
+          "files": {
+            "label": "Files"
+          },
+          "manage": {
+            "label": "Manage"
+          },
+          "more": {
+            "label": "What do you need?"
+          }
+        },
+        "points": {
+          "team": {
+            "title": "Your team on one map",
+            "text": "The ATAK map app on every phone shows where your people are right now."
+          },
+          "mark": {
+            "title": "Mark what you see",
+            "text": "Tap the map, pick what you see and send it to a feed. Everyone who follows that feed gets it on their map."
+          },
+          "inbox": {
+            "title": "The nearest threat first",
+            "text": "The Inbox in ATAK lists the reports that reach your phone. Show the nearest threat first, or the newest report."
+          },
+          "layers": {
+            "title": "Feeds are map layers",
+            "text": "A feed carries marks, corridors and missions to every phone that follows it. HQ checks the reports and sends its checked marks on a feed."
+          },
+          "desk": {
+            "title": "Layers on a big screen",
+            "text": "BattleLog shows the feeds as map layers in a browser. The command post draws corridors on top of them."
+          },
+          "know": {
+            "title": "Ask what the unit knows",
+            "text": "Know is a tool in ATAK that reads the reports on your phone. Ask its AI a question and it answers from the marks nearest you."
+          },
+          "ways": {
+            "title": "Four ways to talk",
+            "text": "Chat and push-to-talk work in ATAK. Voice and video calls work in the Element X chat app."
+          },
+          "chat": {
+            "title": "Chat beside the map",
+            "text": "Chat rooms for your platoon and direct messages, inside ATAK. The same chats open in the Element X app on any phone."
+          },
+          "voice": {
+            "title": "Hold to talk",
+            "text": "Voice nets work like a radio. They keep going when the phone is locked."
+          },
+          "send": {
+            "title": "Send live video",
+            "text": "A phone, an action camera or a drone sends live video to your unit's server. Deploy App fills in the phone's camera app for you."
+          },
+          "uas": {
+            "title": "Stream a drone from ATAK",
+            "text": "ATAK's UAS Tool shows your drone's camera and sends the video on. One import from Deploy App fills in the settings."
+          },
+          "browser": {
+            "title": "Watch in a browser",
+            "text": "Open Deploy App and pick a stream. Everyone with an account on your server can watch."
+          },
+          "atak": {
+            "title": "Watch beside the map",
+            "text": "Drone video opens in ATAK's own player. When the drone sends its position, it moves on the map while you watch."
+          },
+          "files": {
+            "title": "Share files on the fly",
+            "text": "CryptPad keeps documents, boards and files where the whole unit can edit them. They open in a browser on any phone or computer."
+          },
+          "share": {
+            "title": "Send a photo or a file",
+            "text": "A photo, a video clip or a file goes straight into your platoon's room in ATAK."
+          },
+          "users": {
+            "title": "Add soldiers by invite code",
+            "text": "The admin shares an invite code and approves who joins. One account opens every app."
+          },
+          "server": {
+            "title": "Your own server",
+            "text": "Each unit runs its own server, online or cut off from the internet."
+          },
+          "next": {
+            "title": "Link with other units",
+            "text": "Link your server with another unit's and choose what you share. Set user groups and roles once for every app."
+          },
+          "platform": {
+            "title": "One base for every app",
+            "text": "Deploy App is the base: it holds your unit's users and their sign-in. The TAK map server, chat, voice, files and video plug into it, and each hears when a soldier joins or leaves."
+          },
+          "bring": {
+            "title": "Bring what you use",
+            "text": "Other map apps (WinTAK on Windows, TAK Aware or iTAK on iPhone, TAK Tracker) join the same server with a connection package from Deploy App. A camera or drone with a standard video stream (RTSPS, RTMPS or SRT) can send its video to your server."
+          },
+          "build": {
+            "title": "Build what is missing",
+            "text": "A new app plugs into the base like the others, and a new ATAK plugin gets a button on the OpenDefence bar at the edge of the map. Today a new app arrives with a new version of the platform, and the developer's guide and templates are still being written."
+          }
+        }
+      },
+      "uav": {
+        "title": "UAV operations",
+        "desc": "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
+        "chapters": {
+          "request": {
+            "label": "Request"
+          },
+          "plan": {
+            "label": "Plan"
+          },
+          "fly": {
+            "label": "Fly"
+          },
+          "browser": {
+            "label": "Browser"
+          }
+        },
+        "points": {
+          "ask": {
+            "title": "Ask for a drone",
+            "text": "Tap a target on the map and choose Strike or Recon. Send the request to HQ, to one drone team or to any team."
+          },
+          "assign": {
+            "title": "HQ and TOC assign flights",
+            "text": "HQ gives the request to a platoon, and its TOC picks the drone team. A request to any team goes to the first team that plans it."
+          },
+          "quota": {
+            "title": "Set a unit's daily quota",
+            "text": "A quota sends the requests of one soldier or a whole unit straight to one drone team. You set how many a day and from when to when."
+          },
+          "plan": {
+            "title": "Plan the flight",
+            "text": "The plan checks your drone's range, the wind, the corridor you may fly in and other teams' flights. It warns you before you send, and you still decide."
+          },
+          "corridors": {
+            "title": "Fly inside the corridor",
+            "text": "HQ or the TOC draws where and when a team may fly. The plan warns when a route leaves it."
+          },
+          "drones": {
+            "title": "List your drones",
+            "text": "List each drone type with its range, flight time and limits. The plan uses them and HQ sees what you have."
+          },
+          "watch": {
+            "title": "Watch it live",
+            "text": "Tap Watch and the drone's live video opens in ATAK, served by the video service MediaMTX on your unit's server. When the drone sends its position, it moves on everyone's map."
+          },
+          "report": {
+            "title": "Report the result",
+            "text": "Tap what happened at the target and send. The soldier who asked sees the result in the Inbox."
+          },
+          "browser": {
+            "title": "Same work in a browser",
+            "text": "BattleLog brings the drone work to a computer, with views for HQ, the TOC and the drone team. They show the same requests and missions as ATAK."
+          },
+          "desk": {
+            "title": "Corridors on a big screen",
+            "text": "BattleLog draws the corridors and the drone feed's missions on one map. HQ and the TOC work from it."
+          }
+        }
+      }
+    },
     "start": {
       "eyebrow": "Get started",
       "title": "Up and running in three steps",

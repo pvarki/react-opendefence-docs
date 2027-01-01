@@ -1,0 +1,1089 @@
+{
+  "c2.map.team": [
+    {
+      "id": "c2-map-team-1",
+      "title": "Din grupp på kartan",
+      "text": "Varje prick är en soldat nära dig, med anropssignal. Tryck på CHARLIE3, drönargruppen.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-team-2",
+      "title": "Öppna detaljerna",
+      "text": "En ring av knappar öppnas runt CHARLIE3. Tryck på kartnålen med streck längst ned.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-team-3",
+      "title": "Vem och när",
+      "text": "Du ser CHARLIE3:s lagfärg och roll, och hur länge sedan den senast rapporterade.",
+      "phone": "ALPHA1",
+      "map": true
+    }
+  ],
+  "c2.map.mark": [
+    {
+      "id": "c2-map-mark-1",
+      "title": "Markera det du ser",
+      "text": "Ett fordon står vid vägkorsningen. Tryck på Markers, den sista knappen i fältet.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-mark-2",
+      "title": "Välj symbol",
+      "text": "Välj Unknown och symbolen Vehicle. Skriv ett namn och tryck sedan på Place.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-mark-3",
+      "title": "Tryck på platsen",
+      "text": "Tryck på korsningen på kartan, där fordonet står.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-mark-4",
+      "title": "Skicka vidare",
+      "text": "Markeringen finns på din karta men är ännu NOT SENT. Tryck på Send to… på kortet.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-mark-5",
+      "title": "Välj ett flöde",
+      "text": "Ett flöde för fram markeringar till alla som följer det. Tryck på Feed.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-mark-6",
+      "title": "Välj platoon1",
+      "text": "Din plutons flöde är platoon1. Tryck på det för att skicka.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-map-mark-7",
+      "title": "BRAVO2 får den",
+      "text": "Fordonet syns på BRAVO2:s karta. Kortet visar avståndet och förbandet som såg det.",
+      "phone": "BRAVO2",
+      "map": true
+    }
+  ],
+  "c2.picture.inbox": [
+    {
+      "id": "c2-picture-inbox-1",
+      "title": "Öppna Inbox",
+      "text": "Inbox ovanför fältet till vänster räknar nya rapporter. Tryck på Inbox.",
+      "phone": "BRAVO2",
+      "map": true
+    },
+    {
+      "id": "c2-picture-inbox-2",
+      "title": "Närmaste hot först",
+      "text": "Rapporten närmast dig kommer först, med sitt avstånd. Tryck på Newest för att sortera efter tid.",
+      "phone": "BRAVO2",
+      "map": true
+    },
+    {
+      "id": "c2-picture-inbox-3",
+      "title": "Senaste först",
+      "text": "Nu ligger den senaste rapporten överst. Tryck på fordonet för att hitta det på kartan.",
+      "phone": "BRAVO2",
+      "map": true
+    },
+    {
+      "id": "c2-picture-inbox-4",
+      "title": "Hitta det på kartan",
+      "text": "Kartan flyttar sig till fordonet. Back tar dig tillbaka till Inbox.",
+      "phone": "BRAVO2",
+      "map": true
+    }
+  ],
+  "c2.picture.layers": [
+    {
+      "id": "c2-picture-layers-1",
+      "title": "Tre flöden på din karta",
+      "text": "Plutonens rapporter, HQ:s kontrollerade markeringar och drönarflygningen syns på en karta. Tryck på Data Sync-ikonen, de två pilarna.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-picture-layers-2",
+      "title": "Dina flöden",
+      "text": "Varje flöde du följer har ett öga. Tryck på ögat vid uav, drönargruppens flöde.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-picture-layers-3",
+      "title": "Drönararbetet göms",
+      "text": "Korridoren och flygrutten är dolda. Tryck på ögat vid platoon1.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-picture-layers-4",
+      "title": "Det HQ har kontrollerat",
+      "text": "Bara RECON är kvar: Truck som HQ har kontrollerat och HQ:s Shelter. Tryck på ögat vid uav igen.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-picture-layers-5",
+      "title": "Dina egna lager",
+      "text": "När listan är stängd syns HQ:s markeringar och drönararbetet tillsammans. Öppna Data Sync och tryck på ett öga för att få tillbaka flödet.",
+      "phone": "ALPHA1",
+      "map": true
+    }
+  ],
+  "c2.picture.desk": [
+    {
+      "id": "c2-picture-desk-1",
+      "title": "Flöden på en stor skärm",
+      "text": "BattleLog visar TAK-kartan i en webbläsare. Klicka på Data Sync i sidofältet till vänster.",
+      "phone": "ECHO5 desk",
+      "mml": true
+    },
+    {
+      "id": "c2-picture-desk-2",
+      "title": "Slå på ett flöde",
+      "text": "Dina flöden listas med ett öga var. Klicka på ögat vid platoon1.",
+      "phone": "ECHO5 desk"
+    },
+    {
+      "id": "c2-picture-desk-3",
+      "title": "Plutonens rapporter",
+      "text": "Plutonens rapporter syns på kartan. Klicka på ögat vid uav.",
+      "phone": "ECHO5 desk",
+      "mml": true
+    },
+    {
+      "id": "c2-picture-desk-4",
+      "title": "Korridorer överst",
+      "text": "Korridoren och flygrutterna läggs till bland rapporterna. HQ ritar korridorer här med Draw.",
+      "phone": "ECHO5 desk",
+      "mml": true
+    }
+  ],
+  "c2.picture.know": [
+    {
+      "id": "c2-picture-know-1",
+      "title": "Fråga vad vi vet",
+      "text": "AI:n i Know svarar utifrån markeringarna nära dig. Skriv en fråga och tryck på skicka.",
+      "phone": "ALPHA1 (drawn)",
+      "drawn": "Know's Ask page in ATAK, half under the map, with the question 'What is on the track near us?' typed and the send button"
+    },
+    {
+      "id": "c2-picture-know-2",
+      "title": "Svar från rapporter",
+      "text": "Svaret nämner markeringarna det använde. Know finns ännu inte bland de släppta tilläggen.",
+      "phone": "ALPHA1 (drawn)",
+      "drawn": "Know's answer card under the map naming the Vehicle and the Truck with a button for each"
+    }
+  ],
+  "c2.comms.ways": [
+    {
+      "id": "c2-comms-ways-1",
+      "title": "Håll kontakt från kartan",
+      "text": "Chat och Voice finns i fältet vid kartans kant. Tryck på Chat för att skriva.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-ways-2",
+      "title": "Chattar och samtal",
+      "text": "Dina rum listas här. Element X öppnar samma chattar och ringer röst- och videosamtal.",
+      "phone": "ALPHA1",
+      "map": true
+    }
+  ],
+  "c2.comms.chat": [
+    {
+      "id": "c2-comms-chat-1",
+      "title": "Starta ett rum",
+      "text": "Tryck på New message högst upp för att starta ett rum åt din pluton.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-chat-2",
+      "title": "Ett rum för plutonen",
+      "text": "Tryck på New room för att skapa ett rum som alla på din server kan hitta.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-chat-3",
+      "title": "Ge det ett namn",
+      "text": "Skriv 1st Platoon som rumsnamn. Tryck på Create.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-chat-4",
+      "title": "Skriv i rummet",
+      "text": "Skriv vad du ser och tryck på skicka-pilen.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-chat-5",
+      "title": "BRAVO2 går med",
+      "text": "På BRAVO2:s telefon syns det nya rummet under More rooms. Tryck på Join.",
+      "phone": "BRAVO2",
+      "map": true
+    },
+    {
+      "id": "c2-comms-chat-6",
+      "title": "Läs och svara",
+      "text": "ALPHA1:s meddelande finns här. Skriv ett svar och tryck på skicka-pilen.",
+      "phone": "BRAVO2",
+      "map": true
+    },
+    {
+      "id": "c2-comms-chat-7",
+      "title": "Svaret kommer fram",
+      "text": "BRAVO2:s svar syns på din telefon, med platsen det skickades från.",
+      "phone": "ALPHA1",
+      "map": true
+    }
+  ],
+  "c2.comms.voice": [
+    {
+      "id": "c2-comms-voice-1",
+      "title": "Öppna Voice",
+      "text": "Tryck på Voice i fältet vid kartans kant.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-voice-2",
+      "title": "Välj ett nät",
+      "text": "Voice är ansluten. Tryck på nätets namn för att byta nät.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-voice-3",
+      "title": "Gå med i 1st Platoon",
+      "text": "Nät för varje förband finns under Units. Tryck på Join vid 1st Platoon.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-voice-4",
+      "title": "Håll in och tala",
+      "text": "Håll knappen nedtryckt medan du talar, som i en radio. Den blir röd och det står TRANSMITTING.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-comms-voice-5",
+      "title": "BRAVO2 hör dig",
+      "text": "BRAVO2 är i samma nät. Nätet visar vem som talar: ALPHA1.",
+      "phone": "BRAVO2",
+      "map": true
+    }
+  ],
+  "c2.video.send": [
+    {
+      "id": "c2-video-send-1",
+      "title": "Öppna MediaMTX",
+      "text": "Öppna Deploy App i telefonens webbläsare och tryck på LAUNCH vid MediaMTX.",
+      "phone": "BRAVO2"
+    },
+    {
+      "id": "c2-video-send-2",
+      "title": "Börja sända",
+      "text": "Ingen skickar video än. Tryck på Start Broadcasting.",
+      "phone": "BRAVO2"
+    },
+    {
+      "id": "c2-video-send-3",
+      "title": "Välj avsändare",
+      "text": "Tryck på OpenTAK ICU. GoPro är för en actionkamera, UAS Tool för en drönare.",
+      "phone": "BRAVO2"
+    },
+    {
+      "id": "c2-video-send-4",
+      "title": "Ställ in kameraappen",
+      "text": "Installera OpenTAK ICU först. Tryck sedan på Import Settings.",
+      "phone": "BRAVO2"
+    },
+    {
+      "id": "c2-video-send-5",
+      "title": "Redo att sända",
+      "text": "Starta strömmen i OpenTAK ICU så kan alla på din server titta. Steget är ritat eftersom appen inte finns på demotelefonerna.",
+      "phone": "BRAVO2 (drawn)",
+      "drawn": "OpenTAK ICU on a phone after Deploy App's import: camera view, record button, server filled in, no address or password readable"
+    }
+  ],
+  "c2.video.uas": [
+    {
+      "id": "c2-video-uas-1",
+      "title": "Även drönarvideo",
+      "text": "Din drönare kan skicka video också. Öppna MediaMTX i Deploy App och tryck på Start Broadcasting.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "c2-video-uas-2",
+      "title": "Välj UAS Tool",
+      "text": "UAS Tool är ATAK:s drönarverktyg. Tryck på UAS Tool.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "c2-video-uas-3",
+      "title": "Importera inställningarna",
+      "text": "Tryck på Import Settings. ATAK får videoinställningarna för din drönare.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "c2-video-uas-4",
+      "title": "Säg ja i ATAK",
+      "text": "ATAK frågar innan den tar emot inställningarna. Tryck på Yes.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "c2-video-uas-5",
+      "title": "Flyg och sänd",
+      "text": "Välj din drönare i UAS Tool och slå på Broadcast. Steget är ritat eftersom det kräver en riktig drönare.",
+      "phone": "CHARLIE3 (drawn)",
+      "drawn": "ATAK's UAS Tool in portrait with the drone's camera view of the junction and Broadcast on"
+    },
+    {
+      "id": "c2-video-uas-6",
+      "title": "Strömmen finns där",
+      "text": "På ALPHA1:s telefon visas drönargruppens ström som CHARLIE3.",
+      "phone": "ALPHA1"
+    }
+  ],
+  "c2.video.browser": [
+    {
+      "id": "c2-video-browser-1",
+      "title": "Välj en ström",
+      "text": "Varje ruta är en livevideoström som är uppkallad efter avsändaren. Tryck på CHARLIE3.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-video-browser-2",
+      "title": "Spela upp den",
+      "text": "Strömmens sida öppnas. Tryck på Play stream.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-video-browser-3",
+      "title": "Titta direkt",
+      "text": "Drönarens video spelas i webbläsaren. Alla med ett konto på din server kan titta.",
+      "phone": "ALPHA1",
+      "mml": true
+    }
+  ],
+  "c2.video.atak": [
+    {
+      "id": "c2-video-atak-1",
+      "title": "Titta på den i ATAK",
+      "text": "För att titta i ATAK behöver telefonen strömmens adress en gång. Tryck på Connection Options.",
+      "phone": "ALPHA1",
+      "mml": true
+    },
+    {
+      "id": "c2-video-atak-2",
+      "title": "Öppna Advanced Links",
+      "text": "Panelen visar dina inloggningsuppgifter och filer att ladda ner. Tryck på Advanced Links.",
+      "phone": "ALPHA1",
+      "mml": true
+    },
+    {
+      "id": "c2-video-atak-3",
+      "title": "Rulla till RTMPS",
+      "text": "Advanced Links visar HLS, WEBRTC, RTSPS, RTMPS och SRT. Rulla ner till RTMPS.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-video-atak-4",
+      "title": "Kopiera adressen",
+      "text": "Tryck på kopieringsikonen vid RTMPS. Serverns namn är dolt i den här bilden.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-video-atak-5",
+      "title": "Tillbaka på kartan",
+      "text": "Drönargruppens rutt slutar vid ditt fordon. Tryck på Drones i fältet.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-video-atak-6",
+      "title": "Öppna Settings",
+      "text": "Panelen Drones öppnas på Requests. Tryck på Settings.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-video-atak-7",
+      "title": "Rulla till Video",
+      "text": "Settings börjar med din roll och ditt förband. Rulla ner till Video.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-video-atak-8",
+      "title": "Håll in fingret",
+      "text": "Håll fingret på fältet Watch video from.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-video-atak-9",
+      "title": "Klistra in en gång",
+      "text": "Tryck på Paste. Adressen sparas åt dig och bara servern visas.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-video-atak-10",
+      "title": "En inklistring räcker",
+      "text": "Under Watch video from står nu serverns adress, dold i den här bilden. Tryck på Missions.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-video-atak-11",
+      "title": "Hitta flygningen",
+      "text": "Det pågående uppdraget har nu knappen Watch. Tryck på Watch.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-video-atak-12",
+      "title": "Video bredvid kartan",
+      "text": "Livevideon spelas under kartan, med Drone 1 på kartan ovanför.",
+      "phone": "ALPHA1",
+      "map": true,
+      "mml": true
+    }
+  ],
+  "c2.files.files": [
+    {
+      "id": "c2-files-files-1",
+      "title": "Öppna CryptPad",
+      "text": "CryptPad lagrar ditt förbands dokument. Tryck på LAUNCH vid CryptPad.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-files-files-2",
+      "title": "Logga in en gång",
+      "text": "Ditt certifikat loggar in dig. Tryck på Open CryptPad.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-files-files-3",
+      "title": "Plutonens filer",
+      "text": "Operation PIKE innehåller åtta objekt. Tryck på Drive för att gå upp en nivå.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-files-files-4",
+      "title": "Dela mappen",
+      "text": "Högerklicka på mappen på en dator och välj Share.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-files-files-5",
+      "title": "Kopiera länken",
+      "text": "Välj View och tryck sedan på COPY LINK.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-files-files-6",
+      "title": "Skicka den till rummet",
+      "text": "Klistra in länken i rummet och tryck på skicka-pilen. Länken är dold i den här bilden.",
+      "phone": "ALPHA1",
+      "map": true,
+      "mml": true
+    },
+    {
+      "id": "c2-files-files-7",
+      "title": "Samma mapp",
+      "text": "Kopiera länken från rummet och öppna den i Chrome. Mappen öppnas skrivskyddad.",
+      "phone": "BRAVO2"
+    }
+  ],
+  "c2.files.share": [
+    {
+      "id": "c2-files-share-1",
+      "title": "Lägg till ett foto",
+      "text": "Tryck på + till vänster om meddelandefältet.",
+      "phone": "ALPHA1",
+      "map": true,
+      "mml": true
+    },
+    {
+      "id": "c2-files-share-2",
+      "title": "Välj från galleriet",
+      "text": "Camera tar ett nytt foto och File skickar ett dokument. Tryck på Gallery.",
+      "phone": "ALPHA1",
+      "map": true,
+      "mml": true
+    },
+    {
+      "id": "c2-files-share-3",
+      "title": "Välj fotot",
+      "text": "Tryck på fotot av vägkorsningen.",
+      "phone": "ALPHA1",
+      "map": true,
+      "mml": true
+    },
+    {
+      "id": "c2-files-share-4",
+      "title": "Lägg till en bildtext",
+      "text": "Fotot väntar ovanför fältet. Skriv en bildtext och tryck på skicka-pilen.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-files-share-5",
+      "title": "I BRAVO2:s rum",
+      "text": "Fotot kommer under länken till mappen. Tryck på det.",
+      "phone": "BRAVO2",
+      "map": true,
+      "mml": true
+    },
+    {
+      "id": "c2-files-share-6",
+      "title": "I full storlek",
+      "text": "Fotot öppnas i full storlek, med avsändare, rum och tid. Tryck på Reply för att svara.",
+      "phone": "BRAVO2",
+      "mml": true
+    }
+  ],
+  "c2.manage.users": [
+    {
+      "id": "c2-manage-users-1",
+      "title": "Skapa en inbjudningskod",
+      "text": "Öppna menyn som administratör, sedan User Management och Add Users. Tryck på Create.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "c2-manage-users-2",
+      "title": "Bekräfta koden",
+      "text": "Deploy App frågar en gång till. Tryck på Create New Invite Code.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "c2-manage-users-3",
+      "title": "Dela inbjudan",
+      "text": "Den nya soldaten kan skanna QR-koden, eller så trycker du på Copy invite link och skickar länken. Koden och QR-koden är dolda i den här bilden.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "c2-manage-users-4",
+      "title": "Välj en anropssignal",
+      "text": "Länken öppnas på den nya soldatens telefon med koden (dold här) ifylld. Soldaten skriver en anropssignal och trycker på Continue.",
+      "phone": "NEWBIE6"
+    },
+    {
+      "id": "c2-manage-users-5",
+      "title": "Vänta på godkännande",
+      "text": "Den nya soldaten trycker på Send link och skickar dig, administratören, en godkännandelänk. QR-koden är dold i den här bilden.",
+      "phone": "NEWBIE6"
+    },
+    {
+      "id": "c2-manage-users-6",
+      "title": "Godkänn soldaten",
+      "text": "Länken öppnas på din telefon med anropssignalen och godkännandekoden (dold här) ifyllda. Tryck på Approve.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "c2-manage-users-7",
+      "title": "Soldaten är godkänd",
+      "text": "Den nya soldatens sida går vidare av sig själv. Sedan trycker soldaten på Download key för att få nyckeln som öppnar alla appar.",
+      "phone": "NEWBIE6"
+    }
+  ],
+  "c2.manage.server": [
+    {
+      "id": "c2-manage-server-1",
+      "title": "Ditt förbands tjänster",
+      "text": "Ditt förbands server kör de här tjänsterna. Tryck på Online högst upp.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-manage-server-2",
+      "title": "Allt är igång",
+      "text": "Varje tjänst på ditt förbands server visar OPERATIONAL medan den körs.",
+      "phone": "ALPHA1"
+    }
+  ],
+  "c2.manage.next": [
+    {
+      "id": "c2-manage-next-1",
+      "title": "Två förband, två servrar",
+      "text": "Varje förband har sin egen server. Att länka två av dem är under uppbyggnad.",
+      "phone": "drawn",
+      "drawn": "two unit servers side by side, each with map, chat and video icons, and a Link button between them"
+    },
+    {
+      "id": "c2-manage-next-2",
+      "title": "Dela det du väljer",
+      "text": "Länkade servrar kommer att dela det du väljer, med en lista över grupper och roller för alla appar.",
+      "phone": "drawn",
+      "drawn": "the same two servers linked: the map shared, chat and video each unit's own, one groups and roles list"
+    }
+  ],
+  "c2.more.platform": [
+    {
+      "id": "c2-more-platform-1",
+      "title": "Ett konto",
+      "text": "Deploy App rymmer ditt konto och ditt förbands appar. Tryck på menyn uppe till vänster.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-more-platform-2",
+      "title": "Varje app kopplas in",
+      "text": "Ditt förbands appar listas under Home. Tryck på Team Awareness Kit.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-more-platform-3",
+      "title": "Ingen ny inloggning",
+      "text": "Kartappens sida öppnas i Deploy App med samma inloggning.",
+      "phone": "ALPHA1"
+    }
+  ],
+  "c2.more.bring": [
+    {
+      "id": "c2-more-bring-1",
+      "title": "Andra kartappar",
+      "text": "Andra kartappar ansluter till samma server. Tryck på Choose your platform.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-more-bring-2",
+      "title": "Välj appen",
+      "text": "Tryck på TAK Aware för en iPhone.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-more-bring-3",
+      "title": "Hämta paketet",
+      "text": "Ladda ner ditt klientpaket och tryck sedan på Open instructions. Paketets namn är dolt i den här bilden.",
+      "phone": "ALPHA1"
+    },
+    {
+      "id": "c2-more-bring-4",
+      "title": "Följ guiden",
+      "text": "Instruktionerna öppnas som en guide i fem steg. Steg 1 installerar TAK Aware, och Next för dig vidare.",
+      "phone": "ALPHA1"
+    }
+  ],
+  "c2.more.build": [
+    {
+      "id": "c2-more-build-1",
+      "title": "Tillägg i fältet",
+      "text": "Varje OpenDefence-tillägg lägger en knapp i fältet. Tryck på Drones.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "c2-more-build-2",
+      "title": "Egen panel",
+      "text": "Drönartillägget öppnar sin egen panel. Nya tillägg byggs för att ansluta till fältet på samma sätt.",
+      "phone": "ALPHA1",
+      "map": true
+    }
+  ],
+  "uav.request.ask": [
+    {
+      "id": "uav-request-ask-1",
+      "title": "Begär en drönare",
+      "text": "Du vill att en drönare ska titta på fordonet. Tryck på dess markering på kartan.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "uav-request-ask-2",
+      "title": "Välj Vehicle",
+      "text": "ATAK listar Lake North och Vehicle. Tryck på Vehicle.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "uav-request-ask-3",
+      "title": "Knappen med hårkors",
+      "text": "En ring av knappar öppnas runt markeringen. Tryck på hårkorset bredvid papperskorgen.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "uav-request-ask-4",
+      "title": "Välj Recon",
+      "text": "Välj vad drönaren ska göra. Tryck på Recon.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "uav-request-ask-5",
+      "title": "Fråga HQ",
+      "text": "Any skulle gå till alla drönargrupper. Tryck på HQ så får HQ bestämma.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "uav-request-ask-6",
+      "title": "Skicka begäran",
+      "text": "Recon, prioritet Normal, till HQ. Tryck på Send.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "uav-request-ask-7",
+      "title": "HQ får den",
+      "text": "Begäran väntar i HQ:s Requests, begärd av ALPHA1.",
+      "phone": "ECHO5",
+      "map": true
+    }
+  ],
+  "uav.request.assign": [
+    {
+      "id": "uav-request-assign-1",
+      "title": "HQ:s begäranden",
+      "text": "ALPHA1:s begäran väntar i HQ:s lista. Tryck på den.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "uav-request-assign-2",
+      "title": "Tilldela den",
+      "text": "Kartan visar målet. Tryck på Assign.",
+      "phone": "ECHO5",
+      "map": true
+    },
+    {
+      "id": "uav-request-assign-3",
+      "title": "Ge den till plutonen",
+      "text": "Tryck på 1J, plutonen, och sedan på Assign to 1J. Plutonens TOC väljer grupp.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "uav-request-assign-4",
+      "title": "TOC får den",
+      "text": "DELTA4 på plutonens TOC har nu begäran. Tryck på den.",
+      "phone": "DELTA4"
+    },
+    {
+      "id": "uav-request-assign-5",
+      "title": "Tilldela en grupp",
+      "text": "Tryck på Assign för att välja en av dina drönargrupper.",
+      "phone": "DELTA4"
+    },
+    {
+      "id": "uav-request-assign-6",
+      "title": "Välj drönargruppen",
+      "text": "Tryck på 2R/1J och sedan på Assign to 2R/1J.",
+      "phone": "DELTA4",
+      "map": true
+    },
+    {
+      "id": "uav-request-assign-7",
+      "title": "Gruppen har den",
+      "text": "ALPHA1:s fordonsbegäran finns i CHARLIE3:s lista, tillsammans med lastbilsbegäran.",
+      "phone": "CHARLIE3",
+      "map": true
+    }
+  ],
+  "uav.request.quota": [
+    {
+      "id": "uav-request-quota-1",
+      "title": "Ställ in en kvot",
+      "text": "Öppna Quotas i panelen Drones. Tryck på New quota uppe till höger.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "uav-request-quota-2",
+      "title": "Fyll i kvoten",
+      "text": "Välj vem som får begära och gruppen som flyger. Ange hur många per dag och från när till när, tryck sedan på Send.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "uav-request-quota-3",
+      "title": "Direkt till gruppen",
+      "text": "ALPHA1:s nästa begäran går direkt till 2R/1J. Fönstret visar hur många som finns kvar i dag.",
+      "phone": "ALPHA1"
+    }
+  ],
+  "uav.plan.corridors": [
+    {
+      "id": "uav-plan-corridors-1",
+      "title": "Rita en korridor",
+      "text": "Före flygningarna bestämmer HQ var drönare får flyga. Tryck på New corridor.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "uav-plan-corridors-2",
+      "title": "Tryck på hörnen",
+      "text": "Tryck på områdets hörn på kartan. Stäng området genom att trycka på det första hörnet igen.",
+      "phone": "ECHO5",
+      "map": true
+    },
+    {
+      "id": "uav-plan-corridors-3",
+      "title": "Namnge och skicka",
+      "text": "Namnge korridoren och välj gruppen samt när den börjar och slutar. Tryck på Send.",
+      "phone": "ECHO5"
+    },
+    {
+      "id": "uav-plan-corridors-4",
+      "title": "Gruppen ser den",
+      "text": "Korridoren syns som ett blått område på drönargruppens karta.",
+      "phone": "CHARLIE3",
+      "map": true
+    }
+  ],
+  "uav.plan.drones": [
+    {
+      "id": "uav-plan-drones-1",
+      "title": "Lista dina drönare",
+      "text": "Lista gruppens drönare före den första begäran. Tryck på + Add drone.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "uav-plan-drones-2",
+      "title": "En ny typ",
+      "text": "Tryck på New type för att beskriva en drönare du har.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "uav-plan-drones-3",
+      "title": "Räckvidd och gränser",
+      "text": "Fyll i räckvidd, flygtid, vindgräns och köldgräns. Tryck på Save.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-plan-drones-4",
+      "title": "På din lista",
+      "text": "Scout finns nu med Wing och Lift. Med plus och minus ställer du in hur många du har.",
+      "phone": "CHARLIE3",
+      "map": true
+    }
+  ],
+  "uav.plan.plan": [
+    {
+      "id": "uav-plan-plan-1",
+      "title": "Planera flygningen",
+      "text": "Din grupp har fordonsbegäran. Tryck på den.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "uav-plan-plan-2",
+      "title": "Tryck på Plan",
+      "text": "Kartan visar målet. Tryck på Plan.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-plan-plan-3",
+      "title": "Kontrollera och skicka",
+      "text": "Planen kontrollerar väder, räckvidd och korridoren Lake North. Vädret visar No go, så tryck på Send för att se varför.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-plan-plan-4",
+      "title": "Kontrollera före sändning",
+      "text": "Appen listar vad som är fel och frågar en gång till. Tryck på Send anyway, eller på Change plan för att rätta det.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-plan-plan-5",
+      "title": "ALPHA1 ser planen",
+      "text": "I ALPHA1:s Inbox står begäran nu som Planned, med flygfönstret.",
+      "phone": "ALPHA1"
+    }
+  ],
+  "uav.fly.watch": [
+    {
+      "id": "uav-fly-watch-1",
+      "title": "Drönaren lyfter",
+      "text": "När drönaren är uppe, tryck på Took off på uppdragskortet.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "uav-fly-watch-2",
+      "title": "Publicera i flödet",
+      "text": "Data Sync frågar om Recon 1 Executing ska publiceras i flödet uav. Tryck på OK.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-watch-3",
+      "title": "Visa drönaren",
+      "text": "Drone track på kortet öppnar den här listan. Tryck på By hand för att flytta en markör själv.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-watch-4",
+      "title": "Publicera en gång till",
+      "text": "När Drone 1 är placerad frågar Data Sync igen. Tryck på OK.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-watch-5",
+      "title": "Rita flygspåret",
+      "text": "Drone 1 väntar vid Start. Tryck på Draw track på uppdragskortet.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-watch-6",
+      "title": "Visa var den flyger",
+      "text": "Panelen krymper till Draw track och Marker. Tryck på kartan där drönaren är.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-watch-7",
+      "title": "HQ tittar",
+      "text": "ECHO5 har redan klistrat in videons adress i Settings, så flygningen har knappen Watch. Tryck på Watch.",
+      "phone": "ECHO5",
+      "map": true
+    },
+    {
+      "id": "uav-fly-watch-8",
+      "title": "Livevideo i ATAK",
+      "text": "Drönarens livevideo spelas under kartan, skickad via ditt förbands server.",
+      "phone": "ECHO5",
+      "map": true,
+      "mml": true
+    }
+  ],
+  "uav.fly.report": [
+    {
+      "id": "uav-fly-report-1",
+      "title": "Tillbaka på marken",
+      "text": "När drönaren är nere, tryck på Landed.",
+      "phone": "CHARLIE3"
+    },
+    {
+      "id": "uav-fly-report-2",
+      "title": "Publicera i flödet",
+      "text": "Data Sync frågar om Recon 1 Landed ska publiceras i flödet uav. Tryck på OK.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-3",
+      "title": "Rapportera vad du såg",
+      "text": "Tryck på Report på uppdragskortet.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-4",
+      "title": "Välj resultatet",
+      "text": "Tryck på Done as planned. De två andra är Partly done och Nothing seen.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-5",
+      "title": "Skriv en kommentar",
+      "text": "Done as planned är valt och Send är aktiv. Tryck på fältet Comment.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-6",
+      "title": "Skriv vad den såg",
+      "text": "Skriv vad drönaren såg och tryck sedan på bocken på tangentbordet.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-7",
+      "title": "Skicka rapporten",
+      "text": "Resultatet och kommentaren är ifyllda. Tryck på Send.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-8",
+      "title": "Publicera rapporten",
+      "text": "Data Sync frågar om Recon 1 Done ska publiceras i flödet uav. Tryck på OK.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-9",
+      "title": "Resultatet på kortet",
+      "text": "Kortet visar Done as planned, med din kommentar sist.",
+      "phone": "CHARLIE3",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-10",
+      "title": "ALPHA1 öppnar Inbox",
+      "text": "Rapporten har kommit till ALPHA1. Tryck på Inbox.",
+      "phone": "ALPHA1",
+      "map": true
+    },
+    {
+      "id": "uav-fly-report-11",
+      "title": "ALPHA1 får resultatet",
+      "text": "Resultatet syns i ALPHA1:s Inbox, på begäran som ALPHA1 skickade.",
+      "phone": "ALPHA1"
+    }
+  ],
+  "uav.browser.browser": [
+    {
+      "id": "uav-browser-browser-1",
+      "title": "TOC:s vy",
+      "text": "BattleLog har vyer för HQ, TOC och drönargruppen. Klicka på Resurssoi (TOC).",
+      "phone": "DELTA4 desk"
+    },
+    {
+      "id": "uav-browser-browser-2",
+      "title": "Samma begäranden",
+      "text": "Tehtäväjono listar begäranden från ATAK. Klicka på första raden, ALPHA1:s lastbilsbegäran.",
+      "phone": "DELTA4 desk",
+      "mml": true
+    },
+    {
+      "id": "uav-browser-browser-3",
+      "title": "Begäran i BattleLog",
+      "text": "TOC ser ALPHA1:s begäran med mål och tid. Vyerna är på finska.",
+      "phone": "DELTA4 desk",
+      "mml": true
+    }
+  ],
+  "uav.browser.desk": [
+    {
+      "id": "uav-browser-desk-1",
+      "title": "Korridorer på kartan",
+      "text": "HQ följer drönararbetet på BattleLogs karta. Klicka på Drones i sidofältet till vänster.",
+      "phone": "ECHO5 desk",
+      "mml": true
+    },
+    {
+      "id": "uav-browser-desk-2",
+      "title": "Öppna korridorer",
+      "text": "Lake North är öppen nu för 2R/1J. Klicka på den.",
+      "phone": "ECHO5 desk",
+      "mml": true
+    },
+    {
+      "id": "uav-browser-desk-3",
+      "title": "En karta för HQ",
+      "text": "Lake North öppnas med tider och förband. Korridoren och uppdragsrutterna syns på samma karta.",
+      "phone": "ECHO5 desk",
+      "mml": true
+    }
+  ]
+}
