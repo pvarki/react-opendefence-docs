@@ -254,6 +254,99 @@
         }
       }
     },
+    "platform": {
+      "title": "Det här är en öppen plattform.",
+      "credit": "Video: Finlands försvarsmakt",
+      "box": "OpenDefence-plattformen",
+      "rows": {
+        "brigade": "Brigad",
+        "battalion": "Bataljon",
+        "company": "Kompani"
+      },
+      "bricks": {
+        "tak": "karta",
+        "matrix": "chatt",
+        "voice": "push-to-talk",
+        "cryptpad": "filer",
+        "mediamtx": "video",
+        "battlelog": "stor skärm",
+        "yours": "Din egen",
+        "yoursGives": "integration"
+      },
+      "scenes": {
+        "needs": {
+          "statement": "Operationer kräver verktyg som visar dig läget och låter dig leda uppdraget.",
+          "answer": "OpenDefence är en modulär plattform som gör det möjligt.",
+          "alt": "Scen 1 av 4: långsamma videobilder på tre finländska soldater, en i taget: en skytt, en spanare och eldledare med kikare och en drönarpilot. Linjer från varje soldat leder till det de behöver av sina verktyg. OpenDefence är en modulär plattform som gör det möjligt.",
+          "rifleman": {
+            "label": "Skytten behöver",
+            "pointers": {
+              "threat": "att veta var hotet finns, i luften och på marken",
+              "talk": "öppen mikrofon och push-to-talk med båda händerna på vapnet",
+              "chat": "chatt när vapnet är sänkt"
+            }
+          },
+          "observer": {
+            "label": "Spanare och eldledare behöver",
+            "pointers": {
+              "mark": "att markera iakttagelser på kartan",
+              "receive": "andras markeringar",
+              "share": "att dela video",
+              "call": "att begära eld eller drönare"
+            }
+          },
+          "drone": {
+            "label": "Drönarpiloten behöver",
+            "pointers": {
+              "fire": "eldbegäran som visar vart du ska flyga",
+              "corridors": "korridorer att flyga i",
+              "share": "att dela video och telemetri"
+            }
+          }
+        },
+        "platform": {
+          "statement": "Med OpenDefence ger du dina soldater de verktyg de behöver. En inloggning för alla verktyg, en server per förband, federera efter behov.",
+          "alt": "Scen 2 av 4: långsamma videobilder på en soldat med en telefon, med en inloggning för alla verktyg, sedan Deploy Apps förstasida på en telefonskärm, som rullar till produkterna: TAK ger en gemensam karta, MediaMTX livevideo, Matrix chatt och samtal, CryptPad delade filer, Voice push-to-talk och BattleLog en stor skärm, som ännu är under uppbyggnad. Sist en teckning av flera förband som står i skilda grupper. En plattformsserver landar ovanför varje grupp, en server per förband, och linjer förbinder några av dem: förbanden federerar med varandra.",
+          "phone": {
+            "label": "Tillgång till verktygen",
+            "pointers": {
+              "login": "OpenDefence ger ditt förband en inloggning till alla verktyg det behöver."
+            }
+          },
+          "deploy": {
+            "label": "Deploy App, ditt förbands förstasida",
+            "pointers": {
+              "tak": "gemensam karta",
+              "mediamtx": "livevideo",
+              "matrix": "chatt och samtal",
+              "cryptpad": "delade filer",
+              "voice": "push-to-talk",
+              "battlelog": "stor skärm, under uppbyggnad"
+            }
+          },
+          "units": {
+            "server": "En server per förband",
+            "federate": "Federera med varandra"
+          }
+        },
+        "bricks": {
+          "caption": "Använd de produkter du behöver.",
+          "text": "Plattformens kärna, Deploy App, har flera officiella produktintegrationer som vi har gjort. Du kan utveckla egna för dina behov.",
+          "alt": "Scen 3 av 4: byggklossar för TAK, Matrix, Voice, BattleLog, MediaMTX och CryptPad faller en i taget ner på en basplatta som heter Deploy App, inuti en låda som heter OpenDefence-plattformen. BattleLog är fortfarande under uppbyggnad. Den sista klossen är tom och din egen, för din egen integration. På stapeln står det: produkter som bygger upp förmågorna.",
+          "tag": "Produkter som bygger upp förmågorna"
+        },
+        "deploy": {
+          "caption": "Driftsätt dina suveräna servrar.",
+          "text": "Varje förband kan hantera sina användare med Deploy App.",
+          "extra": "Ingen enskild felpunkt. Decentraliserat, som det ska vara i militärt bruk.",
+          "alt": "Scen 4 av 4: lådan krymper och tar plats överst i ett organisationsträd. Sedan dyker en kopia upp på varje enhet, rad för rad: en brigad, dess bataljoner och deras kompanier."
+        }
+      },
+      "segment": "{{title}}, {{n}} av {{total}}",
+      "pause": "Pausa animationen",
+      "play": "Spela upp animationen",
+      "bar": "Plats i animationen"
+    },
     "start": {
       "eyebrow": "Kom igång",
       "title": "Igång i tre steg",

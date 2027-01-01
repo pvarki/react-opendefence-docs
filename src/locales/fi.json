@@ -254,6 +254,99 @@
         }
       }
     },
+    "platform": {
+      "title": "Tämä on avoin alusta.",
+      "credit": "Video: Puolustusvoimat",
+      "box": "OpenDefence-alusta",
+      "rows": {
+        "brigade": "Prikaati",
+        "battalion": "Pataljoona",
+        "company": "Komppania"
+      },
+      "bricks": {
+        "tak": "kartta",
+        "matrix": "keskustelu",
+        "voice": "tangenttipuhe",
+        "cryptpad": "tiedostot",
+        "mediamtx": "video",
+        "battlelog": "iso näyttö",
+        "yours": "Omasi",
+        "yoursGives": "integraatio"
+      },
+      "scenes": {
+        "needs": {
+          "statement": "Operaatioissa tarvitset työkalut, jotka näyttävät tilanteen ja joilla johdat tehtävää.",
+          "answer": "OpenDefence on modulaarinen alusta, jolla se onnistuu.",
+          "alt": "Kohtaus 1/4: hidastettua videota kolmesta suomalaisesta sotilaasta vuorotellen: kiväärimies, kiikareilla tähystävä tiedustelija tai tulenjohtaja ja lennokin ohjaaja. Kunkin sotilaan luota lähtee viivoja siihen, mitä hän tarvitsee työkaluiltaan. OpenDefence on modulaarinen alusta, jolla se onnistuu.",
+          "rifleman": {
+            "label": "Kiväärimies tarvitsee",
+            "pointers": {
+              "threat": "tiedon uhan sijainnista ilmassa ja maalla",
+              "talk": "avoimen mikin ja tangenttipuheen, kädet aseessa",
+              "chat": "viestit, kun ase on laskettu"
+            }
+          },
+          "observer": {
+            "label": "Tiedustelija tai tulenjohtaja tarvitsee",
+            "pointers": {
+              "mark": "havaintojen merkinnän kartalle",
+              "receive": "muiden merkit",
+              "share": "videon jakamisen",
+              "call": "tulen tai lennokkien pyytämisen"
+            }
+          },
+          "drone": {
+            "label": "Lennokin ohjaaja tarvitsee",
+            "pointers": {
+              "fire": "tulipyynnöt, jotka kertovat, minne lentää",
+              "corridors": "lentokäytävät",
+              "share": "videon ja telemetrian jakamisen"
+            }
+          }
+        },
+        "platform": {
+          "statement": "OpenDefencella annat joukoillesi niiden tarvitsemat työkalut. Yksi kirjautuminen kaikkiin työkaluihin, yksi palvelin yksikköä kohti, federointi tarpeen mukaan.",
+          "alt": "Kohtaus 2/4: hidastettua videota puhelinta käyttävästä sotilaasta ja yksi kirjautuminen kaikkiin työkaluihin, sitten Deploy Appin etusivu puhelimen näytöllä, joka vierii tuotteisiin: TAK antaa yhteisen kartan, MediaMTX suoran videon, Matrix viestit ja puhelut, CryptPad yhteiset tiedostot, Voice tangenttipuheen ja BattleLog ison näytön, joka on vielä työn alla. Lopuksi piirros, jossa useat yksiköt seisovat erillisinä ryhminä. Jokaisen ryhmän yläpuolelle laskeutuu alustapalvelin, palvelin joka yksikölle, ja viivat yhdistävät osan niistä: yksiköt federoivat keskenään.",
+          "phone": {
+            "label": "Pääsy työkaluihin",
+            "pointers": {
+              "login": "OpenDefencessa yksikkösi kirjautuu kerran kaikkiin työkaluihin."
+            }
+          },
+          "deploy": {
+            "label": "Deploy App, yksikkösi etusivu",
+            "pointers": {
+              "tak": "yhteinen kartta",
+              "mediamtx": "suora video",
+              "matrix": "viestit ja puhelut",
+              "cryptpad": "yhteiset tiedostot",
+              "voice": "tangenttipuhe",
+              "battlelog": "iso näyttö, työn alla"
+            }
+          },
+          "units": {
+            "server": "Palvelin joka yksikölle",
+            "federate": "Federoivat keskenään"
+          }
+        },
+        "bricks": {
+          "caption": "Käytä tarvitsemiasi tuotteita.",
+          "text": "Alustan ytimessä on Deploy App, jossa on useita itse tekemiämme virallisia tuoteintegraatioita. Voit kehittää omia tarpeisiisi.",
+          "alt": "Kohtaus 3/4: rakennuspalikat TAK, Matrix, Voice, BattleLog, MediaMTX ja CryptPad putoavat yksi kerrallaan Deploy App -nimiselle pohjalevylle OpenDefence-alusta-nimisen laatikon sisällä. BattleLog on vielä työn alla. Viimeinen palikka on tyhjä ja sinun, omaa integraatiotasi varten. Pinossa lukee: tuotteet, joista suorituskyvyt koostuvat.",
+          "tag": "Tuotteet, joista suorituskyvyt koostuvat"
+        },
+        "deploy": {
+          "caption": "Ota suvereenit palvelimesi käyttöön.",
+          "text": "Jokainen yksikkö voi hallinnoida käyttäjiään Deploy Appilla.",
+          "extra": "Mikään yksittäinen vika ei kaada kaikkea. Hajautettu, kuten sotilaskäytössä kuuluu olla.",
+          "alt": "Kohtaus 4/4: laatikko pienenee ja asettuu organisaatiopuun huipulle. Sen jälkeen jokaiselle yksikölle ilmestyy kopio rivi kerrallaan: prikaatille, sen pataljoonille ja niiden komppanioille."
+        }
+      },
+      "segment": "{{title}}, {{n}}/{{total}}",
+      "pause": "Keskeytä animaatio",
+      "play": "Toista animaatio",
+      "bar": "Kohta animaatiossa"
+    },
     "start": {
       "eyebrow": "Aloita",
       "title": "Käyttöön kolmessa vaiheessa",
