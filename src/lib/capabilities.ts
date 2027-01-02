@@ -14,19 +14,9 @@ import {
 /** `building` parts carry the site's Under construction label. */
 export type Status = "live" | "building";
 
-/**
- * Guide targets, English reader splats, in order of preference: a page
- * (`guides/tak-guide/<page>`) or a whole book (`guides/tak-guide`). The first
- * one that exists in the content manifest is the link. None existing (or an
- * empty list) means no link.
- */
-export type GuideList = string[];
-
 export interface Point {
   key: string;
   status: Status;
-  /** The guide page this point links to. */
-  guides: GuideList;
 }
 
 /** A chapter groups points in the job list, under one name and one icon. */
@@ -34,8 +24,6 @@ export interface Chapter {
   key: string;
   icon: LucideIcon;
   points: Point[];
-  /** The guide book this chapter links to. */
-  guides: GuideList;
 }
 
 /**
@@ -71,13 +59,6 @@ export interface Capability {
   demo?: Demo;
 }
 
-const PLUGINS = "wikis/opendefence-plugins";
-const TAK = "guides/tak-guide";
-const MATRIX = "guides/matrix-guide";
-const CRYPTPAD = "guides/cryptpad-guide";
-const MTX = "guides/mtx-guide";
-const DEPLOY = "deploy-app";
-
 export const CAPABILITIES: Capability[] = [
   {
     key: "c2",
@@ -101,147 +82,108 @@ export const CAPABILITIES: Capability[] = [
       {
         key: "map",
         icon: MapIcon,
-        guides: [`${PLUGINS}/introduction-qSkewIfx3U`, TAK],
         points: [
           {
             key: "team",
             status: "live",
-            guides: [`${TAK}/blue-force-tracking-vZTVlgAzX8`],
           },
           {
             key: "mark",
             status: "live",
-            guides: [
-              `${PLUGINS}/mark-an-enemy-K0Yfm70eNf`,
-              `${TAK}/point-dropper-markers-lsYmFrTvqH`,
-            ],
           },
         ],
       },
       {
         key: "picture",
         icon: Crosshair,
-        guides: [`${PLUGINS}/introduction-qSkewIfx3U`, TAK],
         points: [
           {
             key: "inbox",
             status: "live",
-            guides: [`${PLUGINS}/read-your-inbox-E7dixp7sWf`],
           },
           {
             key: "layers",
             status: "live",
-            guides: [`${TAK}/feeds-with-data-sync-thmayduqMx`],
           },
           {
             key: "desk",
             status: "building",
-            guides: [],
           },
           {
             key: "know",
             status: "building",
-            guides: [],
           },
         ],
       },
       {
         key: "comms",
         icon: MessagesSquare,
-        guides: [`${PLUGINS}/introduction-75PnjTU6LV`, MATRIX],
         points: [
           {
             key: "ways",
             status: "live",
-            guides: [
-              `${PLUGINS}/introduction-75PnjTU6LV`,
-              `${MATRIX}/messaging-in-matrix-MFNQHEi50M`,
-            ],
           },
           {
             key: "chat",
             status: "live",
-            guides: [
-              `${PLUGINS}/chat-in-a-room-Y8iK8KbVhQ`,
-              `${MATRIX}/messaging-in-matrix-MFNQHEi50M`,
-            ],
           },
           {
             key: "voice",
             status: "live",
-            guides: [`${PLUGINS}/join-a-net-and-talk-XxhpRIvhlN`],
           },
         ],
       },
       {
         key: "video",
         icon: Video,
-        guides: [MTX],
         points: [
           {
             key: "send",
             status: "live",
-            guides: [`${MTX}/deploy-app-mtx-pNYQudUcGq`],
           },
           {
             key: "uas",
             status: "live",
-            guides: [`${MTX}/uas-tool-DwT6M5lj9c`],
           },
           {
             key: "browser",
             status: "live",
-            guides: [`${MTX}/browser-OODFuhucDG`],
           },
           {
             key: "atak",
             status: "live",
-            guides: [
-              `${PLUGINS}/watch-drone-video-ZdW9in1eoq`,
-              `${TAK}/play-capture-video-hWmpN6dj9t`,
-            ],
           },
         ],
       },
       {
         key: "files",
         icon: FileLock2,
-        guides: [CRYPTPAD],
         points: [
           {
             key: "files",
             status: "live",
-            guides: [`${CRYPTPAD}/getting-started-with-cryptpad-JznoTt1R8B`],
           },
           {
             key: "share",
             status: "live",
-            guides: [
-              `${PLUGINS}/send-a-photo-or-a-file-8VARfQqA7e`,
-              `${PLUGINS}/open-photos-videos-and-files-WLfU1ePbO7`,
-            ],
           },
         ],
       },
       {
         key: "manage",
         icon: UserCog,
-        guides: [DEPLOY],
         points: [
           {
             key: "users",
             status: "live",
-            guides: [`${DEPLOY}/adding-users-GhHcn1knBJ`],
           },
           {
             key: "server",
             status: "live",
-            guides: [`${DEPLOY}/introduction-d1XzfzOkpz`],
           },
           {
             key: "next",
             status: "building",
-            guides: [`${DEPLOY}/managing-users-V110s1QF2l`],
           },
         ],
       },
@@ -270,81 +212,64 @@ export const CAPABILITIES: Capability[] = [
       {
         key: "request",
         icon: Crosshair,
-        guides: [`${PLUGINS}/introduction-j4Le2MC6ed`],
         points: [
           {
             key: "ask",
             status: "live",
-            guides: [`${PLUGINS}/ask-for-a-drone-Wm8lqKzB5v`],
           },
           {
             key: "assign",
             status: "live",
-            guides: [`${PLUGINS}/assign-requests-as-a-toc-CqK9kOFC6O`],
           },
           {
             key: "quota",
             status: "live",
-            guides: [`${PLUGINS}/give-a-quota-KEPqdB5jT4`],
           },
         ],
       },
       {
         key: "plan",
         icon: Route,
-        guides: [`${PLUGINS}/introduction-j4Le2MC6ed`],
         points: [
           {
             key: "corridors",
             status: "live",
-            guides: [`${PLUGINS}/draw-a-corridor-QLkNeobJW1`],
           },
           {
             key: "drones",
             status: "live",
-            guides: [`${PLUGINS}/set-up-your-drones-ppEaacOYMK`],
           },
           {
             key: "plan",
             status: "live",
-            guides: [`${PLUGINS}/plan-a-mission-yVGegg7DLD`],
           },
         ],
       },
       {
         key: "fly",
         icon: Drone,
-        guides: [`${PLUGINS}/introduction-j4Le2MC6ed`],
         points: [
           {
             key: "watch",
             status: "live",
-            guides: [
-              `${PLUGINS}/watch-drone-video-ZdW9in1eoq`,
-              `${TAK}/play-capture-video-hWmpN6dj9t`,
-            ],
           },
           {
             key: "report",
             status: "live",
-            guides: [`${PLUGINS}/report-a-mission-qa1Hne2kxH`],
           },
         ],
       },
       {
         key: "browser",
         icon: Monitor,
-        guides: [],
         points: [
           {
             key: "browser",
             status: "building",
-            guides: [],
           },
           {
             key: "desk",
             status: "building",
-            guides: [],
           },
         ],
       },

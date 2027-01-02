@@ -43,10 +43,9 @@ const SECTION = [
   "demo.play",
   "demo.pause",
   "demo.soon",
-  "book.fullGuide",
 ];
 
-/** The strings of the Capabilities shelf and of the capability books around it. */
+/** The strings of the Capabilities shelf and around the capability books. */
 const SHELF = [
   "capabilities.shelf.intro",
   "capabilities.shelf.openGuide",
@@ -115,14 +114,6 @@ function mp4Info(file: string) {
 
 /** A demo video is at most this big: the home page may start it on a phone. */
 const MAX_VIDEO_BYTES = 2.5 * 1024 * 1024;
-
-/** The English manifest as synced: the books and pages the guides may point at. */
-const manifest = JSON.parse(
-  readFileSync(onDisk("/content/en/manifest.json"), "utf8"),
-) as {
-  collections: { slug: string }[];
-  pages: { collection: string; slug: string }[];
-};
 
 describe("capabilities strings", () => {
   it.each(Object.entries(LOCALES))("has the section's in %s", (_l, bundle) => {
@@ -230,28 +221,6 @@ describe("capabilities data", () => {
     it("holds a point in each chapter", () => {
       for (const { points } of cap.chapters) {
         expect(points.length).toBeGreaterThanOrEqual(1);
-      }
-    });
-
-    it("lists its guides in order, each one a page or a book its manifest has", () => {
-      const books = new Set(manifest.collections.map((c) => c.slug));
-      const pages = new Set(
-        manifest.pages.map((p) => `${p.collection}/${p.slug}`),
-      );
-      const lists = [
-        ...cap.chapters.map((c) => ({ key: c.key, guides: c.guides })),
-        ...points.map((p) => ({ key: p.key, guides: p.guides })),
-      ];
-      for (const { key, guides } of lists) {
-        expect(new Set(guides).size, `${key} lists a splat twice`).toBe(
-          guides.length,
-        );
-        for (const guide of guides) {
-          if (books.has(guide) || pages.has(guide)) continue;
-          // A book this manifest lacks (still in another branch) is not judged.
-          const book = guide.slice(0, guide.lastIndexOf("/"));
-          expect(books.has(book), `${key}: ${guide}`).toBe(false);
-        }
       }
     });
   });
