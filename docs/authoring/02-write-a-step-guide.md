@@ -76,6 +76,68 @@ render as text-only.
 Validation warns about image-layout steps without an image
 (`slideset-step-missing-image`), so keep it tight.
 
+## Extra lines in a step
+
+A step can carry a tap circle, a guide button and a clip. A page can
+carry a map credit. Give each line its own paragraph: press Enter
+after it, not Shift+Enter. The site removes the line from the caption.
+
+The tap circle and the clip show only in the guides on the
+Capabilities shelf. In other guides they are removed and nothing is
+shown.
+
+### Tap circle
+
+Where the reader taps on the screenshot, counted from
+the left edge, then from the top:
+
+```
+## Open the map menu
+META: tap: 27.9% 36.2%
+```
+
+### Guide button
+
+A button under the caption that opens another page:
+
+```
+## Add your team
+META: guide: [Full guide: Managing Users](link to the page)
+```
+
+A link to a hidden page gives no button. You can write several lines,
+first choice first. The first one whose page is published wins. A
+guide line that is not written like this gives no button and no
+warning.
+
+### Map credit
+
+Shown under the steps. Write it before the first `##`:
+
+```
+META: slides
+META: credit: <credit text>
+```
+
+### Clip
+
+A link to an `.mp4` file uploaded to the page plays in place
+of the screenshot. The step must have a screenshot. It stays as the
+clip's still picture:
+
+```
+[screenshot pasted here]
+[clip](link to the uploaded mp4)
+```
+
+### Pictures in a capability guide
+
+Each picture in a capability guide has its slide id as alt text.
+Leave it as it is.
+
+If a `META:` line shows up in a caption on the site, it is mistyped.
+Validation warns about it (`mistyped-marker`).
+
 ## Converting a legacy slideshow
 
 Old guides used a code fence with `[picN]` references and a separate

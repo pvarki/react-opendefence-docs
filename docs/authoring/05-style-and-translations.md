@@ -44,6 +44,11 @@ Maintain the list in every variant (the English doc links fi and sv,
 the Finnish doc links en and sv, and so on). Use `sv` for Swedish —
 the old `se` code still works, but don't start new docs with it.
 
+The step guide lines (`META: tap:`, `META: guide:`, `META: credit:`,
+see [Write a step guide](02-write-a-step-guide.md#extra-lines-in-a-step))
+are written the same way in every language. A guide button must point
+to a page in the same language as the page it is on.
+
 ## The under-development marker
 
 Drafting in the open is fine. Add this exact phrase anywhere in the
