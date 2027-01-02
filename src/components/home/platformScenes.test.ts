@@ -160,11 +160,9 @@ describe.each(SHOTS.map((s) => [s.id, s] as [string, Shot]))(
     it.each(CROPS)("has its %s crop in place", (crop) => {
       const data = shot.crops[crop];
       if (shot.id === "units") {
-        // A drawing: a picture that the page pushes in, no clip.
+        // A drawing: no clip, no picture, nothing to credit.
         expect(data.video).toBeUndefined();
-        expect(data.poster).toMatch(
-          new RegExp(`^/images/platform/units-${crop}\\.svg$`),
-        );
+        expect(data.poster).toBeUndefined();
         expect(data.credit).toBeNull();
         return;
       }
@@ -202,7 +200,7 @@ describe.each(SHOTS.map((s) => [s.id, s] as [string, Shot]))(
         const data = shot.crops[crop];
         for (const p of Object.values(data.points))
           expect(inside(p)).toBe(true);
-        for (const p of data.blocks ?? []) expect(inside(p)).toBe(true);
+        for (const u of data.units ?? []) expect(inside(u.at)).toBe(true);
         const places = [
           ...(data.label ? [data.label] : []),
           ...(data.captions ?? []).map((c) => c.text),
@@ -398,31 +396,40 @@ describe("the units", () => {
   const units = SHOTS.find((s) => s.id === "units")!;
 
   it.each(CROPS)(
-    "joins some of the boxes of the %s crop, never all and never one to itself",
+    "joins some of the servers of the %s crop, never all and never one to itself",
     (crop) => {
-      const { blocks = [], links = [] } = units.crops[crop];
-      expect(blocks.length).toBeGreaterThanOrEqual(3);
+      const { units: on = [], links = [] } = units.crops[crop];
+      expect(on.length).toBeGreaterThanOrEqual(3);
       expect(links.length).toBeGreaterThanOrEqual(1);
       const joined = new Set(links.flat());
-      expect(joined.size).toBeLessThan(blocks.length);
+      expect(joined.size).toBeLessThan(on.length);
       for (const [a, b] of links) {
         expect(a).not.toBe(b);
-        expect(blocks[a]).toBeDefined();
-        expect(blocks[b]).toBeDefined();
+        expect(on[a]).toBeDefined();
+        expect(on[b]).toBeDefined();
       }
     },
   );
 
   it.each(CROPS)(
-    "keeps the server boxes of the %s crop on the picture",
+    "keeps the units and their servers of the %s crop on the picture",
     (crop) => {
-      const { blocks = [], box = 0 } = units.crops[crop];
-      // A box's width is a fraction of the stage's; its height follows the platform box's shape.
-      const height = box * (266 / 474) * ASPECT[crop];
-      for (const [x, y] of blocks) {
-        expect(x - box / 2).toBeGreaterThanOrEqual(0);
-        expect(x + box / 2).toBeLessThanOrEqual(1);
-        expect(y - 0.035 * ASPECT[crop] - height).toBeGreaterThanOrEqual(0);
+      const { units: on = [], frame = 0 } = units.crops[crop];
+      // A server reaches 0.65 of a frame's width past its unit's frame.
+      const reachX = frame * (0.5 + 0.65);
+      // The frame's width in crop heights.
+      const fw = frame * ASPECT[crop];
+      // The banner's text covers the lowest 38 % of the full crop.
+      const floor = crop === "full" ? 0.62 : 1;
+      for (const { at, server } of on) {
+        expect(at[0] - reachX).toBeGreaterThanOrEqual(0.02);
+        expect(at[0] + reachX).toBeLessThanOrEqual(0.98);
+        // Above: half the frame and the size mark. Below: half the frame,
+        // and the server where it stands under the unit.
+        expect(at[1] - fw * (1 / 3 + 0.24)).toBeGreaterThanOrEqual(0);
+        expect(
+          at[1] + fw * (1 / 3 + (server === "below" ? 0.65 : 0)),
+        ).toBeLessThanOrEqual(floor);
       }
     },
   );

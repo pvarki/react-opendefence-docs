@@ -93,10 +93,8 @@
 }
 
 /* The drawing after the screen comes in over the soldier as he fades. */
-.pb-stage.pb-anim .pb-vid.pb-push[data-on] {
-  animation:
-    pb-push var(--dur, 9s) linear forwards,
-    pb-arrive 0.7s ease-in-out;
+.pb-stage.pb-anim [data-pb-units] {
+  animation: pb-arrive 0.7s ease-in-out;
 }
 
 @keyframes pb-arrive {

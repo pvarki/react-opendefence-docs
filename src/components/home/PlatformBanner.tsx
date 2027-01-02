@@ -151,7 +151,7 @@ const PANEL = cn(
 /**
  * "It's an open platform.": one stage, four scenes, in a loop. Scene 1 and 2 are
  * slowed footage of Finnish soldiers with pointers that grow from them to
- * short tags (and a drawing of units with a platform server over each group);
+ * short tags (and a drawn map of units, each with its own server);
  * scene 3 drops toy bricks (the products) onto a baseplate (Deploy App) inside
  * a box (the platform); scene 4 shrinks that box and deploys a copy to every
  * unit of an organisation tree. Each scene says something (its statement);
@@ -289,10 +289,8 @@ export function PlatformBanner({ id }: { id: string }) {
         >
           <FootageVideos
             crop={crop}
-            view={view}
             scene={scene}
             shot={shot}
-            epoch={epoch}
             playing={motion === "run"}
             load={mayAnimate && seen ? shotsToLoad(scene, shot) : []}
             at={at}

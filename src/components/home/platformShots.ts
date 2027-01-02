@@ -1,6 +1,6 @@
 /**
  * The pictures of the "It's a platform" banner as data: slowed clips of the
- * Finnish Defence Forces and one drawing, each with the points a pointer may
+ * Finnish Defence Forces and one drawn map, each with the points a pointer may
  * start from and the places its texts sit. A shot is one entry: a new clip,
  * or a swap of a stand-in, changes the entry and nothing else.
  *
@@ -15,10 +15,10 @@
  * To swap a shot for a new cut, change in its entry:
  * - `seconds`, the time it takes on the stage (the clip may be shorter: its
  *   last frame holds);
- * - per crop: `video` and `poster` (a drawing has a poster only), `points`
+ * - per crop: `video` and `poster` (a drawing has neither), `points`
  *   (the measured places pointers start from, read off the poster), each
  *   pointer's `from` (a name in `points`) and `text` place, the `label` place,
- *   and for the units `captions`, `blocks` and `links`.
+ *   and for the units `captions`, `units`, `frame` and `links`.
  * A line ends on the edge of its text that faces the thing it starts on, and
  * is at most a quarter of the crop's shorter side long (the test holds both).
  * Texts are keys under `home.platform.scenes.<scene>.<shot>` in the locale files.
@@ -48,12 +48,20 @@ export interface Place {
 }
 
 /**
- * A caption on the units' drawing: its line starts on the server box `box`
- * (an index into `blocks`) or on the link `link` (an index into `links`).
+ * A caption on the units' drawing: its line starts on the server of the unit
+ * `server` (an index into `units`) or on the link `link` (into `links`). The
+ * text stands on the end of its line, centred on it (`side: "m"`, `v: "b"`).
  */
 export interface CaptionAt {
-  of: { box: number } | { link: number };
+  of: { server: number } | { link: number };
   text: Place;
+}
+
+/** A unit on the drawing: its letter, the middle of its frame and where its server stands. */
+export interface Unit {
+  name: string;
+  at: Pt;
+  server: "left" | "right" | "below";
 }
 
 /** A pointer: a dot on the picture at `points[from]`, a line that grows to its text. */
@@ -68,9 +76,9 @@ export interface PointerAt {
 }
 
 export interface ShotCrop {
-  /** Under `public/images/platform/`, from the site root. */
-  poster: string;
-  /** Under `public/videos/platform/`. A drawing has none: the page shows the picture, pushed in slowly. */
+  /** Under `public/images/platform/`, from the site root. A drawing has none. */
+  poster?: string;
+  /** Under `public/videos/platform/`. A drawing has none: the overlay draws it. */
   video?: string;
   /** Measured on the poster: where a pointer may start. */
   points: Record<string, Pt>;
@@ -80,12 +88,12 @@ export interface ShotCrop {
   pointers: PointerAt[];
   /** One per entry of the shot's `captions`, in order (the units'). */
   captions?: CaptionAt[];
-  /** The units: the top middle of each group, where a server box lands above it. */
-  blocks?: Pt[];
-  /** The units: which boxes a line joins, in the order the lines grow. */
+  /** The units: the drawing's map symbols. */
+  units?: Unit[];
+  /** The units: the width of a unit's frame, as a fraction of the crop. */
+  frame?: number;
+  /** The units: which servers a dashed line joins, in the order the lines come. */
   links?: [number, number][];
-  /** The units: the width of a server box, as a fraction of the crop. */
-  box?: number;
   /**
    * The corner the credit sits in: one that no text reaches (default `br` for
    * the wide crop, `tr` for the full one). A drawing has none.
@@ -93,8 +101,6 @@ export interface ShotCrop {
   credit?: "tl" | "tr" | "bl" | "br" | null;
   /** The credit takes two lines, to stay beside what is in the picture. */
   wrapCredit?: boolean;
-  /** A drawing's push in holds still at this place (fractions), where its groups stand. */
-  push?: Pt;
 }
 
 /** A tall picture of a phone's screen, and where its product cards are (fractions of the picture). */
@@ -361,12 +367,10 @@ const PHONE: Shot = {
 };
 
 /**
- * Scene 2, shot 2: several units standing as separate groups, drawn for this
- * site (an SVG, no footage) and shown as a picture with a slow push in. The
- * page lands a platform server box above each group, one by one, and joins
- * some of them. The blocks are the middle of the groups' upper edge, between
- * the start and the end of the push in. A photo can take its place later:
- * give the crops a `video` and a `poster`.
+ * Scene 2, shot 2: units side by side on a map, drawn for this site
+ * (`UnitsMap`, no footage). Each unit's server comes in turn, then dashed
+ * lines join some of the servers. A photo can take its place later: give the
+ * crops a `video` and a `poster` and drop the `units`.
  */
 const UNITS: Shot = {
   id: "units",
@@ -376,56 +380,52 @@ const UNITS: Shot = {
   captions: ["server", "federate"],
   crops: {
     wide: {
-      poster: "/images/platform/units-wide.svg",
       credit: null,
-      push: [0.5, 0.575],
       points: {},
       pointers: [],
       captions: [
         {
-          of: { box: 3 },
-          text: { at: [0.875, 0.33], side: "m", w: 0.22, v: "b" },
+          of: { server: 3 },
+          text: { at: [1019 / 1280, 262 / 720], side: "m", w: 0.22, v: "b" },
         },
         {
           of: { link: 0 },
-          text: { at: [0.246, 0.33], side: "m", w: 0.3, v: "b" },
+          text: { at: [388 / 1280, 178 / 720], side: "m", w: 0.3, v: "b" },
         },
       ],
-      blocks: [
-        [0.126, 0.575],
-        [0.366, 0.575],
-        [0.607, 0.575],
-        [0.875, 0.575],
+      units: [
+        { name: "A", at: [172 / 1280, 334 / 720], server: "right" },
+        { name: "B", at: [548 / 1280, 244 / 720], server: "below" },
+        { name: "C", at: [818 / 1280, 420 / 720], server: "left" },
+        { name: "D", at: [1096 / 1280, 372 / 720], server: "left" },
       ],
+      frame: 84 / 1280,
       links: [
         [0, 1],
         [1, 2],
       ],
-      box: 0.1,
     },
     full: {
-      poster: "/images/platform/units-full.svg",
       credit: null,
-      push: [0.5, 0.4],
       points: {},
       pointers: [],
       captions: [
         {
-          of: { box: 2 },
-          text: { at: [0.79, 0.24], side: "m", w: 0.36, v: "b" },
+          of: { server: 2 },
+          text: { at: [524 / 720, 650 / 1280], side: "m", w: 0.4, v: "b" },
         },
         {
           of: { link: 0 },
-          text: { at: [0.36, 0.24], side: "m", w: 0.48, v: "b" },
+          text: { at: [352 / 720, 262 / 1280], side: "m", w: 0.72, v: "b" },
         },
       ],
-      blocks: [
-        [0.21, 0.4],
-        [0.519, 0.4],
-        [0.827, 0.4],
+      units: [
+        { name: "A", at: [142 / 720, 372 / 1280], server: "right" },
+        { name: "B", at: [560 / 720, 434 / 1280], server: "left" },
+        { name: "C", at: [250 / 720, 718 / 1280], server: "right" },
       ],
+      frame: 96 / 720,
       links: [[0, 1]],
-      box: 0.2,
     },
   },
 };

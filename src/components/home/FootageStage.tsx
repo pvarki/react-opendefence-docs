@@ -9,11 +9,11 @@ import {
 import { useTranslation } from "react-i18next";
 import { withBase } from "@/lib/base";
 import { cn } from "@/lib/utils";
-import { BoxArt } from "./BoxArt";
 import { css } from "./css";
 import { DeployScreen } from "./DeployScreen";
 import { useScreenBox } from "./useScreenBox";
-import { SCENES, WIDE } from "./platformScenes";
+import { SCENES } from "./platformScenes";
+import { UnitsMap } from "./UnitsMap";
 import { PER_PAGE, across, screenLayout, seen, type View } from "./stageView";
 import { type Crop, type Place, type Pt, type Shot } from "./platformShots";
 
@@ -24,13 +24,15 @@ const LABEL_AT = 0.3;
 const FIRST_AT = 0.9;
 const POINTER_STEP = 1.5;
 /**
- * Seconds into the units: the first box lands and the gap between boxes, then
- * the first caption, the first line between boxes, the gap between lines and
+ * Seconds into the units: the first server lands and the gap between servers,
+ * then the first caption, the first link, the gap between links and
  * the second caption (its dot: the text follows at 8.2 s, so that the shot
  * holds over 3 s after it). Each caption has at least 2.5 s on its own.
  */
 const BOX_AT = 1;
 const BOX_STEP = 0.6;
+/** A server shows this long after its turn starts. */
+const LAND_AFTER = 0.45;
 const CAPTION_AT = [3.2, 6.6];
 const LINKS_AT = 5.6;
 const LINK_STEP = 0.8;
@@ -59,9 +61,6 @@ const TEXT_AFTER = 0.75;
 /** Clips run a little slow, so that a shot's tags can be read over motion; then the last frame holds. */
 const RATE = 0.95;
 
-/** Length of a server box's stem in the units, as a fraction of the stage's width. */
-const STEM = 0.035;
-
 /** The story bar's touch target ends here: the label and the credit sit under it. */
 const UNDER_BAR = "44px";
 
@@ -89,7 +88,6 @@ function Line({
   b,
   aspect,
   at: start,
-  link,
 }: {
   a: Pt;
   b: Pt;
@@ -97,8 +95,6 @@ function Line({
   aspect: number;
   /** Seconds into the shot when it starts to grow. */
   at: number;
-  /** Heavier and in the accent colour: a link between two server boxes. */
-  link?: boolean;
 }) {
   const dx = (b[0] - a[0]) * 100;
   const dy = ((b[1] - a[1]) * 100) / aspect;
@@ -114,12 +110,7 @@ function Line({
       }}
     >
       <span
-        className={cn(
-          "pb-grow absolute inset-x-0 block origin-left rounded-full shadow-[0_0_0_1px_rgb(0_0_0/0.4)]",
-          link
-            ? "-top-[1.5px] h-[3px] bg-[var(--od-eyebrow)]"
-            : "-top-px h-0.5 bg-white",
-        )}
+        className="pb-grow absolute inset-x-0 -top-px block h-0.5 origin-left rounded-full bg-white shadow-[0_0_0_1px_rgb(0_0_0/0.4)]"
         style={css({ "--d": `${start}s` })}
       />
     </span>
@@ -263,59 +254,9 @@ function Chip({
 }
 
 /**
- * The units' server box: the platform box of scene 3 in small, solid, and its
- * foot on the end of a stem that grows up from its group.
- */
-function ServerBox({
-  block,
-  crop,
-  view,
-  size,
-  order,
-}: {
-  block: Pt;
-  crop: Crop;
-  view: View;
-  /** The box's width as a fraction of the stage. */
-  size: number;
-  order: number;
-}) {
-  const { box } = WIDE;
-  const start = BOX_AT + order * BOX_STEP;
-  const top: Pt = [block[0], block[1] - STEM * view.aspect];
-  return (
-    <>
-      <Dot at={block} crop={crop} delay={start - 0.2} />
-      <Line a={block} b={top} aspect={view.aspect} at={start} />
-      <span
-        aria-hidden
-        className="pointer-events-none absolute block -translate-x-1/2 -translate-y-full"
-        style={{ left: pct(top[0]), top: pct(top[1]), width: pct(size) }}
-      >
-        <svg
-          viewBox={`${box.x - 3} ${box.y - 3} ${box.w + 6} ${box.h + 6}`}
-          className="pb-land block h-auto w-full overflow-visible"
-          style={css({ "--d": `${start + 0.45}s` })}
-          focusable="false"
-        >
-          <BoxArt geo={WIDE} labels={false} animate={false} />
-        </svg>
-      </span>
-    </>
-  );
-}
-
-/** The centre of the server box above a group, as fractions of the stage. */
-function boxCentre(block: Pt, view: View, size: number): Pt {
-  const { box } = WIDE;
-  const height = size * ((box.h + 6) / (box.w + 6)) * view.aspect;
-  return [block[0], block[1] - STEM * view.aspect - height / 2];
-}
-
-/**
  * What goes over a shot's picture: its label, its pointers (a dot, a line that
  * grows, a text on a dark chip, one after another) or, for the units, the
- * server boxes and the lines between some of them, and the credit. Its texts
+ * drawn map and its captions, and the credit. Its texts
  * are a list that stays in the page from the first frame; only their look
  * comes in with the clock. Every animation here starts with the shot and is
  * timed by its delay, so that the story bar can show any moment of it.
@@ -380,21 +321,6 @@ export function ShotOverlay({
       leaves: screen!.tops.length > 1 ? SCROLLS[pageOf(i) + 1]?.at : undefined,
     })),
   ];
-  const blocks = (data.blocks ?? []).map((b) => seen(b, view));
-  const size = across(data.box ?? 0.1, view);
-  const boxes = blocks.map((b) => boxCentre(b, view, size));
-  /** Where a caption's line starts: the top edge of a box, or the middle of a link. */
-  const captions = (data.captions ?? []).map(({ of, text: place }) => {
-    let from: Pt;
-    if ("box" in of) {
-      const [x, y] = boxes[of.box];
-      from = [x, 2 * y - (blocks[of.box][1] - STEM * view.aspect)];
-    } else {
-      const [i, j] = data.links![of.link];
-      from = [(boxes[i][0] + boxes[j][0]) / 2, (boxes[i][1] + boxes[j][1]) / 2];
-    }
-    return { from, place };
-  });
   const credit =
     data.credit === undefined ? (crop === "wide" ? "br" : "tr") : data.credit;
   return (
@@ -417,6 +343,15 @@ export function ShotOverlay({
           : undefined
       }
     >
+      {data.units && (
+        <UnitsMap
+          crop={crop}
+          data={data}
+          serversAt={(i) => BOX_AT + i * BOX_STEP + LAND_AFTER}
+          linksAt={(i) => LINKS_AT + i * LINK_STEP}
+          tagsAt={CAPTION_AT}
+        />
+      )}
       {shot.screen && screen && measured && (
         <DeployScreen
           screen={shot.screen}
@@ -454,37 +389,6 @@ export function ShotOverlay({
           )}
         </div>
       ))}
-      {(data.links ?? []).map(([i, j], n) => (
-        <Line
-          key={`link-${i}-${j}`}
-          a={boxes[i]}
-          b={boxes[j]}
-          aspect={view.aspect}
-          at={LINKS_AT + n * LINK_STEP}
-          link
-        />
-      ))}
-      {blocks.map((b, i) => (
-        <ServerBox
-          key={i}
-          block={b}
-          crop={crop}
-          view={view}
-          size={size}
-          order={i}
-        />
-      ))}
-      {captions.map(({ from, place }, i) => (
-        <Fragment key={i}>
-          <Dot at={from} crop={crop} delay={CAPTION_AT[i]} />
-          <Line
-            a={from}
-            b={seen(place.at, view)}
-            aspect={view.aspect}
-            at={CAPTION_AT[i] + 0.2}
-          />
-        </Fragment>
-      ))}
       <ul className="m-0 list-none p-0">
         {shot.label && data.label && (
           <Chip
@@ -516,7 +420,7 @@ export function ShotOverlay({
         {(shot.captions ?? []).map((key, i) => (
           <Chip
             key={key}
-            place={captions[i].place}
+            place={data.captions![i].text}
             view={view}
             delay={CAPTION_AT[i] + TEXT_AFTER}
           >
@@ -550,25 +454,19 @@ export function ShotOverlay({
  * clock of a shot is in `ShotOverlay`; here a clip only follows it: it starts
  * from its first frame when its shot starts (or from where the story bar put
  * it), plays while the banner runs and stands where a pause froze it. A clip that cannot play (a battery saver)
- * leaves its poster. A drawing has no clip: it is a picture that the stage
- * pushes in slowly while its shot runs (and not at all with reduced motion).
+ * leaves its poster. A drawing has no picture here: its overlay draws it.
  */
 export function FootageVideos({
   crop,
-  view,
   scene,
   shot,
-  epoch,
   playing,
   load,
   at,
 }: {
   crop: Crop;
-  view: View;
   scene: number;
   shot: number;
-  /** Counts the scenes started: a new one plays its first shot from the start. */
-  epoch: number;
   playing: boolean;
   /** `<scene id>/<shot id>` of the clips that may be fetched now. */
   load: readonly string[];
@@ -617,25 +515,7 @@ export function FootageVideos({
               const c = sh.crops[crop];
               const on = id === onId;
               const fetched = on || load.includes(id);
-              if (!c.video) {
-                const push = c.push ? seen(c.push, view) : [0.5, 0.5];
-                return (
-                  <img
-                    // A new scene start remounts the picture, so that its push in starts over.
-                    key={`${id}-${crop}-${on ? epoch : 0}`}
-                    data-pb-video={id}
-                    data-on={on ? "" : undefined}
-                    className="pb-vid pb-push absolute inset-0 size-full object-cover object-top"
-                    style={css({
-                      "--dur": `${sh.seconds}s`,
-                      transformOrigin: `${pct(push[0])} ${pct(push[1])}`,
-                    })}
-                    src={fetched ? withBase(c.poster) : undefined}
-                    alt=""
-                    draggable={false}
-                  />
-                );
-              }
+              if (!c.video || !c.poster) return null;
               return (
                 <Fragment key={`${id}-${crop}`}>
                   <video
