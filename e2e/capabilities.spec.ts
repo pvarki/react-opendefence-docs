@@ -13,7 +13,6 @@ test.beforeEach(async ({ page }) => {
 
 const C2 = { key: "c2", title: "Unit command and control" };
 const UAV = { key: "uav", title: "UAV operations" };
-const CHAPTERS = ["Map", "Situation", "Comms", "Video", "Files", "Manage"];
 
 /** The step the go-through shows now: the key of its point, from the step's text block. */
 const step = (scope: Page | Locator) => scope.locator("[data-cap-scene]");
@@ -85,23 +84,64 @@ async function expectGoThrough(scope: Locator, key: string) {
   return { row, segments, total };
 }
 
-/** The page of a job by its title, from the English manifest: the hash in its address is not written here. */
-async function jobPath(
+interface Job {
+  collection: string;
+  slug: string;
+  title: string;
+  breadcrumb: string[];
+  path: string;
+  underDevelopment?: boolean;
+}
+
+interface JobSlide {
+  title: string;
+  html: string;
+  images: { alt: string }[];
+  link?: { label: string; href: string };
+}
+
+// The wiki owns the books' wording, so the tests read it from the synced
+// content instead of repeating it.
+
+/** The pages of one book, in reading order, from that language's manifest. */
+async function jobsOf(
   page: Page,
   locale: string,
   book: string,
-  title: string,
-): Promise<string> {
+): Promise<Job[]> {
   const response = await page.request.get(`/content/${locale}/manifest.json`);
-  const manifest = (await response.json()) as {
-    pages: { collection: string; slug: string; title: string }[];
-  };
-  const found = manifest.pages.find(
-    (p) => p.collection === `capabilities/${book}` && p.title === title,
+  const manifest = (await response.json()) as { pages: Job[] };
+  const jobs = manifest.pages.filter(
+    (p) => p.collection === `capabilities/${book}`,
   );
-  if (!found) throw new Error(`${book} has no job called "${title}"`);
-  return `/${locale}/capabilities/${book}/${found.slug}`;
+  expect(jobs.length, book).toBeGreaterThan(0);
+  return jobs;
 }
+
+/** The slides of a job's page. */
+async function slidesOf(page: Page, job: Job): Promise<JobSlide[]> {
+  const response = await page.request.get(job.path);
+  const doc = (await response.json()) as {
+    blocks: { type: string; slides?: JobSlide[] }[];
+  };
+  const slides = doc.blocks.flatMap((b) => b.slides ?? []);
+  expect(slides.length, job.title).toBeGreaterThan(0);
+  return slides;
+}
+
+/** A slide's caption as the reader sees it. */
+function captionOf(page: Page, slide: JobSlide): Promise<string> {
+  return page.evaluate(
+    (html) =>
+      new DOMParser()
+        .parseFromString(html, "text/html")
+        .body.textContent!.trim(),
+    slide.html,
+  );
+}
+
+const urlOf = (locale: string, job: Job) =>
+  `/${locale}/${job.collection}/${job.slug}`;
 
 test.describe("the home block", () => {
   test("a card chooses a capability and the go-through follows", async ({
@@ -299,24 +339,24 @@ test.describe("a capability book", () => {
   }) => {
     await page.goto("/en/capabilities/c2");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(C2.title);
+    const [first] = await jobsOf(page, "en", "c2");
     await page.getByRole("link", { name: "Start reading" }).click();
-    await expect(page).toHaveURL(
-      /\/en\/capabilities\/c2\/your-team-on-one-map-[0-9a-zA-Z]{10}$/,
-    );
+    await expect(page).toHaveURL(urlOf("en", first));
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Your team on one map",
+      first.title,
     );
   });
 
   test("the chapter list shows the chapters", async ({ page }) => {
     await page.goto("/en/capabilities/c2");
+    const jobs = await jobsOf(page, "en", "c2");
     // A phone keeps the chapters in the Contents drawer.
     let scope: Page | Locator = page;
     if (isPhone(page)) {
       await page.getByRole("button", { name: "Contents" }).click();
       scope = page.getByRole("dialog");
     }
-    for (const chapter of CHAPTERS) {
+    for (const chapter of new Set(jobs.map((job) => job.breadcrumb[0]))) {
       await expect(
         scope.getByRole("button", { name: chapter, exact: true }),
       ).toBeVisible();
@@ -327,6 +367,8 @@ test.describe("a capability book", () => {
     page,
   }) => {
     await page.goto("/en/capabilities/uav");
+    const [first] = await jobsOf(page, "en", "uav");
+    const [one, two] = await slidesOf(page, first);
     await page.getByRole("link", { name: "Start reading" }).click();
     const pane = currentPane(page);
     await expect(pane).toHaveCount(1);
@@ -334,21 +376,17 @@ test.describe("a capability book", () => {
 
     // The picture of a tap slide says what the slide says.
     await expect(
-      pane.getByRole("heading", { level: 4, name: "Ask for a drone" }),
+      pane.getByRole("heading", { level: 4, name: one.title }),
     ).toBeVisible();
     await expect(
-      pane.getByRole("img", {
-        name: "Ask for a drone. You want a drone to look at the vehicle. Tap its mark on the map.",
-      }),
+      pane.getByRole("img", { name: one.images[0].alt }),
     ).toBeVisible();
     await next.click();
     await expect(
-      pane.getByRole("heading", { level: 4, name: "Pick the Vehicle" }),
+      pane.getByRole("heading", { level: 4, name: two.title }),
     ).toBeVisible();
     await expect(
-      pane.getByText("ATAK lists Lake North and Vehicle. Tap Vehicle.", {
-        exact: true,
-      }),
+      pane.getByText(await captionOf(page, two), { exact: true }),
     ).toBeVisible();
 
     const credit = pane.locator(".map-credit");
@@ -356,57 +394,65 @@ test.describe("a capability book", () => {
     await expectSmallLine(credit);
   });
 
-  test("a job page is slides only: a drawn job shows each slide's diagram, and the Full guide button on the last", async ({
+  test("a job page is slides only: one picture a slide, and the guide button on the last", async ({
     page,
   }) => {
-    await page.goto(await jobPath(page, "en", "c2", "Link with other units"));
+    await page.goto("/en/capabilities/c2");
+    const job = (await jobsOf(page, "en", "c2")).find(
+      (p) => p.title === "Link with other units",
+    );
+    if (!job) throw new Error('c2 has no job called "Link with other units"');
+    const content = await slidesOf(page, job);
+    const { link: guide } = content[content.length - 1];
+    if (!guide) throw new Error(`${job.title} has no guide button`);
+
+    await page.goto(urlOf("en", job));
     const pane = currentPane(page);
     await expect(pane).toHaveCount(1);
     const slides = pane.locator('[aria-roledescription="slide"]');
-    await expect(slides).toHaveCount(2);
-    // Each slide's picture is its diagram, and no text block or figure sits
-    // beside the slides.
-    for (const [i, key] of ["c2-manage-next-1", "c2-manage-next-2"].entries()) {
+    await expect(slides).toHaveCount(content.length);
+    // Each slide has its picture, and no text block or figure sits beside the
+    // slides.
+    for (const i of content.keys()) {
       await expect(
-        slides
-          .nth(i)
-          .locator(`img[src="/images/capabilities/diagrams/${key}.en.svg"]`),
+        slides.nth(i).locator('img[src^="/content/images/en/"]'),
       ).toHaveCount(1);
     }
     await expect(pane.locator("figure")).toHaveCount(0);
-    await expect(
-      pane.getByRole("heading", { level: 4, name: "Two units, two servers" }),
-    ).toBeVisible();
-
-    await pane.getByRole("button", { name: "Next step" }).click();
-    await expect(
-      pane.getByRole("heading", { level: 4, name: "Share what you choose" }),
-    ).toBeVisible();
-    const link = pane.getByRole("link", {
-      name: "Full guide: Managing Users",
-    });
+    for (const [i, slide] of content.entries()) {
+      if (i > 0) {
+        await pane.getByRole("button", { name: "Next step" }).click();
+      }
+      await expect(
+        pane.getByRole("heading", { level: 4, name: slide.title }),
+      ).toBeVisible();
+    }
+    const link = pane.getByRole("link", { name: guide.label });
     await expect(link).toBeVisible();
-    await expect(link).toHaveAttribute(
-      "href",
-      /^\/en\/deploy-app\/managing-users-/,
-    );
+    await expect(link).toHaveAttribute("href", guide.href);
     // The first click on the link lands: the story's text is not replaced
     // between the press and the release.
     await link.click();
-    await expect(page).toHaveURL(/\/en\/deploy-app\/managing-users-/);
+    await expect(page).toHaveURL(guide.href);
   });
 
   test("a job still being built shows the Under construction banner", async ({
     page,
   }) => {
-    await page.goto(await jobPath(page, "en", "c2", "Layers on a big screen"));
+    await page.goto("/en/capabilities/c2");
+    const job = (await jobsOf(page, "en", "c2")).find(
+      (p) => p.underDevelopment,
+    );
+    // With every job released there is no banner to look for.
+    test.skip(!job, "no job is under construction");
+    await page.goto(urlOf("en", job!));
     await expect(
       currentPane(page)
         .getByRole("note")
         .filter({ hasText: "Under construction" }),
     ).toBeVisible();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Layers on a big screen",
+      job!.title,
     );
   });
 
@@ -415,12 +461,13 @@ test.describe("a capability book", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "Yksikön johtaminen",
     );
+    const [first] = await jobsOf(page, "fi", "c2");
+    const [english] = await jobsOf(page, "en", "c2");
+    expect(first.title).not.toBe(english.title);
     await page.getByRole("link", { name: "Aloita lukeminen" }).click();
-    await expect(page).toHaveURL(
-      /\/fi\/capabilities\/c2\/ryhmasi-yhdella-kartalla-[0-9a-zA-Z]{10}$/,
-    );
+    await expect(page).toHaveURL(urlOf("fi", first));
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Ryhmäsi yhdellä kartalla",
+      first.title,
     );
   });
 });

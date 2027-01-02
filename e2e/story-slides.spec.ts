@@ -11,9 +11,11 @@ const expect = baseExpect.configure({ timeout: 90_000 });
 // cut by `fixture` to two short slides with their pictures and no `tap`, `link`
 // or `clip`: each test adds what it is about, so the tests do not follow the
 // page's words. One test reads the page as it is.
-// pragma: allowlist nextline secret
-const JOB = "/en/capabilities/c2/mark-what-you-see-XmlWLj6f5B";
-const JOB_JSON = "**/content/en/pages/capabilities/c2/mark-what-you-see-*.json";
+/** The job these tests play on, found by this title in the book's sidebar. */
+const JOB_TITLE = "Mark what you see";
+/** Its page address and its content file, set before each test. */
+let JOB = "";
+let JOB_JSON = "";
 const OLD_DECK = "/en/guides/tak-guide/chat-with-your-team-y6xwtxc8G9";
 
 const TAP = { x: 0.325, y: 0.94 };
@@ -57,6 +59,22 @@ const twoPlainSlides = (slides: FixtureSlide[]) =>
     return plain;
   });
 
+type SidebarItem = { label: string; slug?: string; children?: SidebarItem[] };
+
+/** Look the job up by its title: its address ending is not written here. */
+async function findJob(page: Page) {
+  const response = await page.request.get(
+    "/content/en/sidebars/capabilities-c2.json",
+  );
+  const { items } = (await response.json()) as { items: SidebarItem[] };
+  const slug = items
+    .flatMap((item) => item.children ?? [item])
+    .find((item) => item.label === JOB_TITLE)?.slug;
+  if (!slug) throw new Error(`c2 has no job called "${JOB_TITLE}"`);
+  JOB = `/en/capabilities/c2/${slug}`;
+  JOB_JSON = `**/content/en/pages/capabilities/c2/${slug}.json`;
+}
+
 /** Hand the page's two plain slides to `edit` before the app reads them. */
 async function fixture(
   page: Page,
@@ -87,6 +105,7 @@ test.beforeEach(async ({ page }, testInfo) => {
     localStorage.setItem("od-intro-seen-v1", "1");
     localStorage.setItem("od-orient-seen-v1", "1");
   });
+  await findJob(page);
   await fixture(page);
 });
 
@@ -496,7 +515,7 @@ test.describe("the picture", () => {
           ...second,
           images: [
             {
-              src: "/images/capabilities/diagrams/x.en.svg",
+              src: "/images/x.en.svg",
               alt: "x",
               width: 1080,
               height: 1440,
