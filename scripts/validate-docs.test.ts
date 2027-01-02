@@ -92,6 +92,7 @@ describe("validateDocs", () => {
           entry("slides-Ee11111111", "en", 3),
           entry("empty-Ff11111111", "en", 4),
           entry("ghost-Cc11111111", "en", 5), // missing-page-file
+          entry("story-Hh11111111", "en", 6),
         ],
         [
           {
@@ -186,6 +187,50 @@ describe("validateDocs", () => {
         ] as Block[],
       }),
     );
+    const clipDir = path.join(publicDir, "content", "clips");
+    await fs.mkdir(clipDir, { recursive: true });
+    await fs.writeFile(path.join(clipDir, "ok.mp4"), "x");
+    const slide = (over: object) => ({
+      layout: "text",
+      html: "",
+      images: [],
+      ...over,
+    });
+    await writeJson(
+      path.join(pages, "story-Hh11111111.json"),
+      page({
+        id: "id-story",
+        slug: "story-Hh11111111",
+        translations: { fi: "/fi/deploy-app/sivu-Bb22222222" },
+        blocks: [
+          {
+            type: "slideset",
+            source: "canonical",
+            slides: [
+              slide({
+                clip: "/content/clips/ok.mp4",
+                link: {
+                  label: "ok",
+                  href: "/en/deploy-app/welcome-Aa11111111",
+                },
+              }),
+              slide({
+                clip: "/content/clips/gone.mp4",
+                link: { label: "no", href: "/en/deploy-app/button-Zz99999999" },
+              }),
+              slide({ clip: "/videos/gone.mp4" }),
+              slide({ html: "<p>META: tap: 120% 5%</p>" }),
+              slide({ html: "<p>meta:tap 5 5</p>" }),
+              slide({ html: "<p>META : tap : 120% 5%</p>" }),
+              slide({ html: "<p>META : guid: x</p>" }),
+              slide({
+                html: '<p><a href="https://e.com/meta:thing">x</a></p>',
+              }),
+            ],
+          },
+        ] as Block[],
+      }),
+    );
     await writeJson(
       path.join(pages, "empty-Ff11111111.json"),
       page({ id: "id-empty", slug: "empty-Ff11111111", blocks: [] }),
@@ -227,14 +272,15 @@ describe("validateDocs", () => {
 
   it("flags broken internal links but accepts resolvable/external/anchor hrefs", () => {
     const broken = byCode("broken-internal-link");
-    expect(broken).toHaveLength(3);
-    expect(broken[0]).toMatchObject({
+    expect(broken).toHaveLength(4);
+    expect(broken.at(-1)).toMatchObject({
       level: "error",
       locale: "en",
       slug: "welcome-Aa11111111",
     });
     const messages = broken.map((i) => i.message).join("\n");
     expect(messages).toContain("/en/deploy-app/nope-Zz99999999");
+    expect(messages).toContain("/en/deploy-app/button-Zz99999999");
     expect(messages).toContain("/en/dev/architecture/nope");
     expect(messages).toContain("/en/dev/not-a-book/api");
     expect(messages).not.toContain('"/en/dev/api"');
@@ -270,8 +316,18 @@ describe("validateDocs", () => {
 
   it("flags missing image files (inline <img> included)", () => {
     const missing = byCode("missing-image");
-    expect(missing).toHaveLength(1);
-    expect(missing[0].message).toContain("missing.webp");
+    expect(missing.map((i) => i.message)).toEqual([
+      "Referenced asset /content/clips/gone.mp4 is missing on disk",
+      "Referenced asset /videos/gone.mp4 is missing on disk",
+      "Referenced asset /content/images/en/attachments/missing.webp is missing on disk",
+    ]);
+  });
+
+  it("warns about marker lines left in a slide's text", () => {
+    expect(byCode("mistyped-marker")).toMatchObject([
+      { level: "warning", slug: "story-Hh11111111" },
+    ]);
+    expect(byCode("mistyped-marker")[0].message).toContain("4 slide(s)");
   });
 
   it("flags manifest entries without page files", () => {

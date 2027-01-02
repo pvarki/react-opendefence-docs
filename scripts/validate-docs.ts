@@ -8,13 +8,14 @@
  *
  *   error    invalid-page             page JSON fails PageDocSchema
  *   error    broken-internal-link     /{locale}/... href that no manifest resolves
- *   error    missing-image            referenced /content/... asset missing on disk
+ *   error    missing-image            referenced /content/... asset or slide clip missing on disk
  *   error    missing-page-file        manifest entry whose page JSON is missing
  *   error    orphaned-page            page file on disk but not in the manifest
  *   warning  duplicate-base-slug      same slug minus shortid, same collection+locale
  *   info     missing-locale-root      collection lacking one of en/fi/sv
  *   warning  legacy-slideset-format   slideset emitted from a legacy authoring format
  *   warning  slideset-step-missing-image  non-text slide without any image
+ *   warning  mistyped-marker          META: line left in a slide's text
  *   warning  empty-doc                page with no blocks
  *   warning  unresolved-outline-link  /doc/... href the sync could not rewrite
  *   warning  cross-locale-link        link to a page in another locale
@@ -118,7 +119,7 @@ function extractAll(pattern: RegExp, html: string): string[] {
   return out;
 }
 
-/** All hrefs found in a page's html blocks and slide bodies. */
+/** All hrefs found in a page's html blocks, slide bodies and slide buttons. */
 export function collectHrefs(page: PageDoc): string[] {
   const hrefs: string[] = [];
   for (const block of page.blocks) {
@@ -127,6 +128,7 @@ export function collectHrefs(page: PageDoc): string[] {
     } else if (block.type === "slideset") {
       for (const slide of block.slides) {
         hrefs.push(...extractAll(HREF_PATTERN, slide.html));
+        if (slide.link) hrefs.push(slide.link.href);
       }
     }
   }
@@ -178,7 +180,7 @@ function collectText(page: PageDoc): string {
   return parts.join("\n").replace(TAG_PATTERN, "");
 }
 
-/** All local asset srcs (images, pdfs) referenced by a page. */
+/** All local asset srcs (images, pdfs, clips) referenced by a page. */
 export function collectAssetSrcs(page: PageDoc): string[] {
   const srcs: string[] = [];
   for (const block of page.blocks) {
@@ -188,6 +190,7 @@ export function collectAssetSrcs(page: PageDoc): string[] {
       for (const slide of block.slides) {
         srcs.push(...slide.images.map((i) => i.src));
         srcs.push(...extractAll(IMG_SRC_PATTERN, slide.html));
+        if (slide.clip) srcs.push(slide.clip);
       }
     } else if (block.type === "html" || block.type === "code") {
       srcs.push(...extractAll(IMG_SRC_PATTERN, block.html));
@@ -428,9 +431,9 @@ export async function validateDocs(
         }
       }
 
-      // missing-image (covers image blocks, slideset images, inline <img>, pdfs)
+      // missing-image (covers image blocks, slideset images, inline <img>, pdfs, clips)
       for (const src of collectAssetSrcs(page)) {
-        if (!src.startsWith("/content/")) continue; // external / data URIs
+        if (!/^\/(content|videos)\//.test(src)) continue; // external / data URIs
         if (!(await fileExists(path.join(publicDir, ...src.split("/"))))) {
           issues.push(
             issue(
@@ -475,6 +478,25 @@ export async function validateDocs(
             ),
           );
         }
+      }
+
+      // mistyped-marker: the parser removes every META: line it understands.
+      const mistyped = page.blocks
+        .flatMap((b) => (b.type === "slideset" ? b.slides : []))
+        .filter((s) =>
+          /\bmeta\s*:/i.test(s.html.replace(TAG_PATTERN, "")),
+        ).length;
+      if (mistyped > 0) {
+        issues.push(
+          issue(
+            "warning",
+            "mistyped-marker",
+            `${mistyped} slide(s) show a META: line as text; check how it is written`,
+            locale,
+            page.collection,
+            page.slug,
+          ),
+        );
       }
 
       for (const artifact of findOutlineArtifacts(page)) {
