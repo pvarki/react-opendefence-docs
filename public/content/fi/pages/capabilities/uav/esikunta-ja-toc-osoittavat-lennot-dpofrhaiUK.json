@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "2d975100-80ab-4679-b0e8-a6131c1744e4",
+  "slug": "esikunta-ja-toc-osoittavat-lennot-dpofrhaiUK",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Esikunta ja TOC osoittavat lennot",
+  "breadcrumb": [
+    "Pyyntö",
+    "Esikunta ja TOC osoittavat lennot"
+  ],
+  "createdAt": "2027-01-02T13:33:15.260Z",
+  "updatedAt": "2027-01-02T13:40:35.015Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/hq-and-toc-assign-flights-YAmdCH0YXv",
+    "sv": "/sv/capabilities/uav/hq-och-toc-tilldelar-flygningarna-vIcHT5wblI"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Esikunnan pyynnöt",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:n pyyntö odottaa esikunnan listassa. Napauta sitä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/22b898122067f21d.webp",
+              "alt": "Esikunnan pyynnöt. ALPHA1:n pyyntö odottaa esikunnan listassa. Napauta sitä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.606
+          }
+        },
+        {
+          "title": "Osoita pyyntö",
+          "layout": "image-bottom",
+          "html": "<p>Kartta näyttää maalin. Napauta Assign.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/1d569447dd4d1ac0.webp",
+              "alt": "Osoita pyyntö. Kartta näyttää maalin. Napauta Assign.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.813,
+            "y": 0.7038
+          }
+        },
+        {
+          "title": "Anna se joukkueelle",
+          "layout": "image-bottom",
+          "html": "<p>Napauta 1J, joukkuetta, ja sitten Assign to 1J. Joukkueen TOC valitsee ryhmän.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9fd95ebf12c08344.webp",
+              "alt": "Anna se joukkueelle. Napauta 1J, joukkuetta, ja sitten Assign to 1J. Joukkueen TOC valitsee ryhmän.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.8748
+          }
+        },
+        {
+          "title": "TOC saa sen",
+          "layout": "image-bottom",
+          "html": "<p>Joukkueen TOC:ssa DELTA4:llä on nyt pyyntö. Napauta sitä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/728c68941775be4c.webp",
+              "alt": "TOC saa sen. Joukkueen TOC:ssa DELTA4:llä on nyt pyyntö. Napauta sitä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1435,
+            "y": 0.6201
+          }
+        },
+        {
+          "title": "Osoita ryhmä",
+          "layout": "image-bottom",
+          "html": "<p>Napauta Assign, niin voit valita yhden lennokkiryhmistäsi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/511718969076500c.webp",
+              "alt": "Osoita ryhmä. Napauta Assign, niin voit valita yhden lennokkiryhmistäsi.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.7128
+          }
+        },
+        {
+          "title": "Valitse lennokkiryhmä",
+          "layout": "image-bottom",
+          "html": "<p>Napauta 2R/1J ja sitten Assign to 2R/1J.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f4925ef33354c257.webp",
+              "alt": "Valitse lennokkiryhmä. Napauta 2R/1J ja sitten Assign to 2R/1J.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.8748
+          }
+        },
+        {
+          "title": "Ryhmä on saanut sen",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:n ajoneuvopyyntö on CHARLIE3:n listalla kuorma-autopyynnön kanssa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f86ea45e9478ced0.webp",
+              "alt": "Ryhmä on saanut sen. ALPHA1:n ajoneuvopyyntö on CHARLIE3:n listalla kuorma-autopyynnön kanssa.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

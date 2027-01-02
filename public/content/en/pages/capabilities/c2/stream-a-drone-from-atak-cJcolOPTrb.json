@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "4846d402-d9cd-4dda-ad77-045b2778dbed",
+  "slug": "stream-a-drone-from-atak-cJcolOPTrb",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Stream a drone from ATAK",
+  "breadcrumb": [
+    "Video",
+    "Stream a drone from ATAK"
+  ],
+  "createdAt": "2027-01-02T13:24:10.044Z",
+  "updatedAt": "2027-01-02T13:39:32.525Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/laheta-lennokin-video-atakista-2iIkewOq5A",
+    "sv": "/sv/capabilities/c2/skicka-dronarvideo-fran-atak-a36QkyYLy8"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Drone video too",
+          "layout": "image-bottom",
+          "html": "<p>Your drone can send video too. Open MediaMTX in Deploy App and tap Start Broadcasting.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f16b302269ae2b5f.webp",
+              "alt": "Drone video too. Your drone can send video too. Open MediaMTX in Deploy App and tap Start Broadcasting.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Pick UAS Tool",
+          "layout": "image-bottom",
+          "html": "<p>UAS Tool is ATAK's drone tool. Tap UAS Tool.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/ffb32f47bf71238b.webp",
+              "alt": "Pick UAS Tool. UAS Tool is ATAK's drone tool. Tap UAS Tool.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.162,
+            "y": 0.8171
+          }
+        },
+        {
+          "title": "Import the settings",
+          "layout": "image-bottom",
+          "html": "<p>Tap Import Settings. ATAK gets the video settings for your drone.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/01a53e3eb23eac25.webp",
+              "alt": "Import the settings. Tap Import Settings. ATAK gets the video settings for your drone.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5462
+          }
+        },
+        {
+          "title": "Say yes in ATAK",
+          "layout": "image-bottom",
+          "html": "<p>ATAK asks before it takes the settings. Tap Yes.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/1e3a34671eec1618.webp",
+              "alt": "Say yes in ATAK. ATAK asks before it takes the settings. Tap Yes.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6034
+          }
+        },
+        {
+          "title": "Fly and broadcast",
+          "layout": "image-bottom",
+          "html": "<p>Pick your drone in UAS Tool and turn Broadcast on. This step is drawn, because it needs a real drone.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/d5935c7461f87178.webp",
+              "alt": "Fly and broadcast. Pick your drone in UAS Tool and turn Broadcast on. This step is drawn, because it needs a real drone.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        },
+        {
+          "title": "The stream is there",
+          "layout": "image-bottom",
+          "html": "<p>On ALPHA1's phone the drone team's stream shows as CHARLIE3.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9b61d1a51b108227.webp",
+              "alt": "The stream is there. On ALPHA1's phone the drone team's stream shows as CHARLIE3.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: UAS Tool",
+            "href": "/en/guides/mtx-guide/uas-tool-DwT6M5lj9c"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

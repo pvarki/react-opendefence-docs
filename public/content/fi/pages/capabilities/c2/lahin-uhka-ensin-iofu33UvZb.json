@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "2f1e0369-ab0d-4fd6-a6e0-29ef60b5e78f",
+  "slug": "lahin-uhka-ensin-iofu33UvZb",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Lähin uhka ensin",
+  "breadcrumb": [
+    "Tilannekuva",
+    "Lähin uhka ensin"
+  ],
+  "createdAt": "2027-01-02T13:27:57.606Z",
+  "updatedAt": "2027-01-02T13:39:45.451Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/the-nearest-threat-first-0t8BZo6aS3",
+    "sv": "/sv/capabilities/c2/narmaste-hot-forst-tY6KR4VbLK"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa Inbox",
+          "layout": "image-bottom",
+          "html": "<p>Palkin yläpuolella vasemmalla oleva Inbox laskee uudet ilmoitukset. Napauta Inbox.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b29c16919f96dcc5.webp",
+              "alt": "Avaa Inbox. Palkin yläpuolella vasemmalla oleva Inbox laskee uudet ilmoitukset. Napauta Inbox.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0657,
+            "y": 0.8179
+          }
+        },
+        {
+          "title": "Lähin uhka ensin",
+          "layout": "image-bottom",
+          "html": "<p>Lähinnä sinua oleva ilmoitus on ensimmäisenä, ja sen etäisyys näkyy. Napauta Newest, niin lista järjestyy ajan mukaan.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7a60952204f7794f.webp",
+              "alt": "Lähin uhka ensin. Lähinnä sinua oleva ilmoitus on ensimmäisenä, ja sen etäisyys näkyy. Napauta Newest, niin lista järjestyy ajan mukaan.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7102,
+            "y": 0.4321
+          }
+        },
+        {
+          "title": "Uusin ensin",
+          "layout": "image-bottom",
+          "html": "<p>Nyt uusin ilmoitus on päällimmäisenä. Napauta ajoneuvoa, niin löydät sen kartalta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/302431f51fef1b68.webp",
+              "alt": "Uusin ensin. Nyt uusin ilmoitus on päällimmäisenä. Napauta ajoneuvoa, niin löydät sen kartalta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.544
+          }
+        },
+        {
+          "title": "Etsi se kartalta",
+          "layout": "image-bottom",
+          "html": "<p>Kartta siirtyy ajoneuvon kohdalle. Back vie takaisin, ja Inbox aukeaa uudelleen.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/3b5a17b088e23b26.webp",
+              "alt": "Etsi se kartalta. Kartta siirtyy ajoneuvon kohdalle. Back vie takaisin, ja Inbox aukeaa uudelleen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

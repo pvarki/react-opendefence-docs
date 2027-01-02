@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "2b60c684-52f6-4a38-88df-09866397f3cc",
+  "slug": "skicka-ett-foto-eller-en-fil-M07h3rgVnN",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Skicka ett foto eller en fil",
+  "breadcrumb": [
+    "Filer",
+    "Skicka ett foto eller en fil"
+  ],
+  "createdAt": "2027-01-02T13:34:16.445Z",
+  "updatedAt": "2027-01-02T13:41:28.361Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/send-a-photo-or-a-file-FdEYErS2zB",
+    "fi": "/fi/capabilities/c2/laheta-valokuva-tai-tiedosto-sjFQCjl0vh"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Lägg till ett foto",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på + till vänster om meddelandefältet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b9bd1dd40d8034fc.webp",
+              "alt": "Lägg till ett foto. Tryck på + till vänster om meddelandefältet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.063,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Välj från galleriet",
+          "layout": "image-bottom",
+          "html": "<p>Camera tar ett nytt foto och File skickar ett dokument. Tryck på Gallery.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3ddd6449219e68cb.webp",
+              "alt": "Välj från galleriet. Camera tar ett nytt foto och File skickar ett dokument. Tryck på Gallery.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.437,
+            "y": 0.7863
+          }
+        },
+        {
+          "title": "Välj fotot",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på fotot av vägkorsningen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e1ff1d00b3b341e4.webp",
+              "alt": "Välj fotot. Tryck på fotot av vägkorsningen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6812
+          }
+        },
+        {
+          "title": "Lägg till en bildtext",
+          "layout": "image-bottom",
+          "html": "<p>Fotot väntar ovanför fältet. Skriv en bildtext och tryck på skicka-pilen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/1762219512512aae.webp",
+              "alt": "Lägg till en bildtext. Fotot väntar ovanför fältet. Skriv en bildtext och tryck på skicka-pilen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9352,
+            "y": 0.6085
+          }
+        },
+        {
+          "title": "I BRAVO2:s rum",
+          "layout": "image-bottom",
+          "html": "<p>Fotot kommer under länken till mappen. Tryck på det.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/62f9f2a9fc1c87c9.webp",
+              "alt": "I BRAVO2:s rum. Fotot kommer under länken till mappen. Tryck på det.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.3704,
+            "y": 0.6838
+          }
+        },
+        {
+          "title": "I full storlek",
+          "layout": "image-bottom",
+          "html": "<p>Fotot öppnas i full storlek, med avsändare, rum och tid. Tryck på Reply för att svara.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/fe6eb70e95d1517b.webp",
+              "alt": "I full storlek. Fotot öppnas i full storlek, med avsändare, rum och tid. Tryck på Reply för att svara.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

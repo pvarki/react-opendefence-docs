@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "899516a5-1b13-4cd8-af33-90d77725a75a",
+  "slug": "lagg-till-soldater-med-inbjudningskod-aysRpRdMLn",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Lägg till soldater med inbjudningskod",
+  "breadcrumb": [
+    "Administration",
+    "Lägg till soldater med inbjudningskod"
+  ],
+  "createdAt": "2027-01-02T13:34:17.067Z",
+  "updatedAt": "2027-01-02T13:41:29.077Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/add-soldiers-by-invite-code-HVoJMYv5jS",
+    "fi": "/fi/capabilities/c2/lisaa-sotilaat-kutsukoodilla-bRWI4YyCcS"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Skapa en inbjudningskod",
+          "layout": "image-bottom",
+          "html": "<p>Öppna menyn som administratör, sedan User Management och Add Users. Tryck på Create.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/8aa929569a79bc51.webp",
+              "alt": "Skapa en inbjudningskod. Öppna menyn som administratör, sedan User Management och Add Users. Tryck på Create.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5417,
+            "y": 0.3812
+          }
+        },
+        {
+          "title": "Bekräfta koden",
+          "layout": "image-bottom",
+          "html": "<p>Deploy App frågar en gång till. Tryck på Create New Invite Code.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9f91fca3410fbac8.webp",
+              "alt": "Bekräfta koden. Deploy App frågar en gång till. Tryck på Create New Invite Code.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Dela inbjudan",
+          "layout": "image-bottom",
+          "html": "<p>Den nya soldaten kan skanna QR-koden, eller så trycker du på Copy invite link och skickar länken. Koden och QR-koden är dolda i den här bilden.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/d0f06b629c369679.webp",
+              "alt": "Dela inbjudan. Den nya soldaten kan skanna QR-koden, eller så trycker du på Copy invite link och skickar länken. Koden och QR-koden är dolda i den här bilden.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.9282
+          }
+        },
+        {
+          "title": "Välj en anropssignal",
+          "layout": "image-bottom",
+          "html": "<p>Länken öppnas på den nya soldatens telefon med koden (dold här) ifylld. Soldaten skriver en anropssignal och trycker på Continue.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/ec5c26a60bbf19d7.webp",
+              "alt": "Välj en anropssignal. Länken öppnas på den nya soldatens telefon med koden (dold här) ifylld. Soldaten skriver en anropssignal och trycker på Continue.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5954,
+            "y": 0.7201
+          }
+        },
+        {
+          "title": "Vänta på godkännande",
+          "layout": "image-bottom",
+          "html": "<p>Den nya soldaten trycker på Send link och skickar dig, administratören, en godkännandelänk. QR-koden är dold i den här bilden.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/4a0d7d12c69b2b29.webp",
+              "alt": "Vänta på godkännande. Den nya soldaten trycker på Send link och skickar dig, administratören, en godkännandelänk. QR-koden är dold i den här bilden.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5889,
+            "y": 0.7209
+          }
+        },
+        {
+          "title": "Godkänn soldaten",
+          "layout": "image-bottom",
+          "html": "<p>Länken öppnas på din telefon med anropssignalen och godkännandekoden (dold här) ifyllda. Tryck på Approve.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/22347bf50627265d.webp",
+              "alt": "Godkänn soldaten. Länken öppnas på din telefon med anropssignalen och godkännandekoden (dold här) ifyllda. Tryck på Approve.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7009,
+            "y": 0.6709
+          }
+        },
+        {
+          "title": "Soldaten är godkänd",
+          "layout": "image-bottom",
+          "html": "<p>Den nya soldatens sida går vidare av sig själv. Sedan trycker soldaten på Download key för att få nyckeln som öppnar alla appar.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/a6b911954f8bd579.webp",
+              "alt": "Soldaten är godkänd. Den nya soldatens sida går vidare av sig själv. Sedan trycker soldaten på Download key för att få nyckeln som öppnar alla appar.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Lägga till användare",
+            "href": "/sv/deploy-app/lagga-till-anvandare-PhAiFqGhft"
+          }
+        }
+      ]
+    }
+  ]
+}

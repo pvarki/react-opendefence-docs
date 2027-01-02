@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "dca03cd2-2a66-49aa-bfd5-932026649503",
+  "slug": "lenna-kaytavassa-OCycfs6y3H",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Lennä käytävässä",
+  "breadcrumb": [
+    "Suunnittelu",
+    "Lennä käytävässä"
+  ],
+  "createdAt": "2027-01-02T13:33:16.092Z",
+  "updatedAt": "2027-01-02T13:40:36.223Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/fly-inside-the-corridor-VbtGdQftq5",
+    "sv": "/sv/capabilities/uav/flyg-i-korridoren-bdHUuS6jTz"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Piirrä käytävä",
+          "layout": "image-bottom",
+          "html": "<p>Esikunta päättää ennen lentoja, missä lennokit saavat lentää. Napauta New corridor.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/fcf309d6594b2727.webp",
+              "alt": "Piirrä käytävä. Esikunta päättää ennen lentoja, missä lennokit saavat lentää. Napauta New corridor.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7065,
+            "y": 0.5577
+          }
+        },
+        {
+          "title": "Napauta kulmat",
+          "layout": "image-bottom",
+          "html": "<p>Napauta kartalla alueen kulmat. Sulje alue napauttamalla ensimmäistä kulmaa uudelleen.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/5db23e77ae11db96.webp",
+              "alt": "Napauta kulmat. Napauta kartalla alueen kulmat. Sulje alue napauttamalla ensimmäistä kulmaa uudelleen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2907,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Nimeä ja lähetä",
+          "layout": "image-bottom",
+          "html": "<p>Nimeä käytävä ja valitse ryhmä sekä alkamis- ja päättymisaika. Napauta Send.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7bbcae3d9e7e1cc4.webp",
+              "alt": "Nimeä ja lähetä. Nimeä käytävä ja valitse ryhmä sekä alkamis- ja päättymisaika. Napauta Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Ryhmä näkee sen",
+          "layout": "image-bottom",
+          "html": "<p>Käytävä näkyy sinisenä alueena lennokkiryhmän kartalla.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/72572e7f5d74b98d.webp",
+              "alt": "Ryhmä näkee sen. Käytävä näkyy sinisenä alueena lennokkiryhmän kartalla.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

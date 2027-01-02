@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "fi",
-  "generatedAt": "2026-11-04T23:22:38.154Z",
+  "generatedAt": "2027-01-02T13:49:24.745Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -136,14 +136,14 @@
     {
       "slug": "capabilities/c2",
       "label": "Yksikön johtaminen",
-      "description": "Seuraa ryhmääsi, jaa havaintosi ja pidä yhteyttä yhdellä puhelimella.",
+      "description": "See your team, share what you see and talk to each other on one phone.",
       "section": "capabilities",
       "order": 7
     },
     {
       "slug": "capabilities/uav",
       "label": "Lennokkitoiminta",
-      "description": "Pyydä lennokki, lennä tehtävä ja raportoi. Kaikki toimivat samalla kartalla.",
+      "description": "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
       "section": "capabilities",
       "order": 8
     }
@@ -3562,372 +3562,428 @@
       "chapterLabel": "Työkalut"
     },
     {
-      "id": "90e11160-814c-5935-9148-b3ee22f1f4ce",
-      "slug": "ryhmasi-yhdella-kartalla-Q7jkzM2b3D",
+      "id": "7296d4e7-b83a-40c8-9308-a6ebe13083f6",
+      "slug": "ryhmasi-yhdella-kartalla-L9Dvk9zaEW",
       "collection": "capabilities/c2",
       "title": "Ryhmäsi yhdellä kartalla",
       "breadcrumb": [
         "Kartta",
         "Ryhmäsi yhdellä kartalla"
       ],
-      "path": "/content/fi/pages/capabilities/c2/ryhmasi-yhdella-kartalla-Q7jkzM2b3D.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 0
+      "path": "/content/fi/pages/capabilities/c2/ryhmasi-yhdella-kartalla-L9Dvk9zaEW.json",
+      "updatedAt": "2027-01-02T13:39:44.201Z",
+      "order": 0,
+      "chapterId": "kartta-lLYqiHq0ZL",
+      "chapterLabel": "Kartta"
     },
     {
-      "id": "7c83124b-d2c9-5027-9fb5-ed81038af6a6",
-      "slug": "merkitse-havaintosi-6IE8vgS95U",
+      "id": "db12864f-7788-4b6b-8002-dfb2bf7580c3",
+      "slug": "merkitse-havaintosi-Vi31NBgjp4",
       "collection": "capabilities/c2",
       "title": "Merkitse havaintosi",
       "breadcrumb": [
         "Kartta",
         "Merkitse havaintosi"
       ],
-      "path": "/content/fi/pages/capabilities/c2/merkitse-havaintosi-6IE8vgS95U.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 1
+      "path": "/content/fi/pages/capabilities/c2/merkitse-havaintosi-Vi31NBgjp4.json",
+      "updatedAt": "2027-01-02T13:39:44.826Z",
+      "order": 1,
+      "chapterId": "kartta-lLYqiHq0ZL",
+      "chapterLabel": "Kartta"
     },
     {
-      "id": "d098a4ae-ba61-5d45-af8f-9f5c9823ac8a",
-      "slug": "lahin-uhka-ensin-IUSjFp5P9F",
+      "id": "2f1e0369-ab0d-4fd6-a6e0-29ef60b5e78f",
+      "slug": "lahin-uhka-ensin-iofu33UvZb",
       "collection": "capabilities/c2",
       "title": "Lähin uhka ensin",
       "breadcrumb": [
         "Tilannekuva",
         "Lähin uhka ensin"
       ],
-      "path": "/content/fi/pages/capabilities/c2/lahin-uhka-ensin-IUSjFp5P9F.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 2
+      "path": "/content/fi/pages/capabilities/c2/lahin-uhka-ensin-iofu33UvZb.json",
+      "updatedAt": "2027-01-02T13:39:45.451Z",
+      "order": 2,
+      "chapterId": "tilannekuva-xGG3r5wh5e",
+      "chapterLabel": "Tilannekuva"
     },
     {
-      "id": "002023c4-b314-5381-a9e8-fb1a4235fb75",
-      "slug": "syotteet-ovat-karttakelmuja-wD0LaNv68C",
+      "id": "b3fe623c-b511-4a32-a3cb-1cd3e9e26fd6",
+      "slug": "syotteet-ovat-karttakelmuja-jNSBn2cMEh",
       "collection": "capabilities/c2",
       "title": "Syötteet ovat karttakelmuja",
       "breadcrumb": [
         "Tilannekuva",
         "Syötteet ovat karttakelmuja"
       ],
-      "path": "/content/fi/pages/capabilities/c2/syotteet-ovat-karttakelmuja-wD0LaNv68C.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 3
+      "path": "/content/fi/pages/capabilities/c2/syotteet-ovat-karttakelmuja-jNSBn2cMEh.json",
+      "updatedAt": "2027-01-02T13:39:46.219Z",
+      "order": 3,
+      "chapterId": "tilannekuva-xGG3r5wh5e",
+      "chapterLabel": "Tilannekuva"
     },
     {
-      "id": "39319659-6cd2-58c3-ad08-1a984dc171c4",
-      "slug": "karttakelmut-isolla-naytolla-4Ln17N0Y3U",
+      "id": "29bd3408-77ea-4a86-a42b-7a0500a09b58",
+      "slug": "karttakelmut-isolla-naytolla-y0rBOafCaX",
       "collection": "capabilities/c2",
       "title": "Karttakelmut isolla näytöllä",
       "breadcrumb": [
         "Tilannekuva",
         "Karttakelmut isolla näytöllä"
       ],
-      "path": "/content/fi/pages/capabilities/c2/karttakelmut-isolla-naytolla-4Ln17N0Y3U.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "path": "/content/fi/pages/capabilities/c2/karttakelmut-isolla-naytolla-y0rBOafCaX.json",
+      "updatedAt": "2027-01-02T13:39:46.996Z",
       "order": 4,
+      "chapterId": "tilannekuva-xGG3r5wh5e",
+      "chapterLabel": "Tilannekuva",
       "underDevelopment": true
     },
     {
-      "id": "bb286796-fe4d-5bff-ad8f-270bcc75ea90",
-      "slug": "kysy-mita-yksikko-tietaa-oIoWX2rt9M",
+      "id": "499fec1f-ee3c-4d96-bf0b-324c33887bb6",
+      "slug": "kysy-mita-yksikko-tietaa-O5rheoBvya",
       "collection": "capabilities/c2",
       "title": "Kysy, mitä yksikkö tietää",
       "breadcrumb": [
         "Tilannekuva",
         "Kysy, mitä yksikkö tietää"
       ],
-      "path": "/content/fi/pages/capabilities/c2/kysy-mita-yksikko-tietaa-oIoWX2rt9M.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "path": "/content/fi/pages/capabilities/c2/kysy-mita-yksikko-tietaa-O5rheoBvya.json",
+      "updatedAt": "2027-01-02T13:40:24.643Z",
       "order": 5,
+      "chapterId": "tilannekuva-xGG3r5wh5e",
+      "chapterLabel": "Tilannekuva",
       "underDevelopment": true
     },
     {
-      "id": "26478a2f-65e7-5cea-a61a-e188c2af3e78",
-      "slug": "nelja-tapaa-pitaa-yhteytta-v435We7Y9E",
+      "id": "27f333ac-1187-4d15-94a7-ccd14e28ab5e",
+      "slug": "nelja-tapaa-pitaa-yhteytta-oZpH4gBXQc",
       "collection": "capabilities/c2",
       "title": "Neljä tapaa pitää yhteyttä",
       "breadcrumb": [
         "Viestintä",
         "Neljä tapaa pitää yhteyttä"
       ],
-      "path": "/content/fi/pages/capabilities/c2/nelja-tapaa-pitaa-yhteytta-v435We7Y9E.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 6
+      "path": "/content/fi/pages/capabilities/c2/nelja-tapaa-pitaa-yhteytta-oZpH4gBXQc.json",
+      "updatedAt": "2027-01-02T13:40:25.459Z",
+      "order": 6,
+      "chapterId": "viestinta-zAbwb5T0xG",
+      "chapterLabel": "Viestintä"
     },
     {
-      "id": "db1037e8-fe48-547a-808f-7ae082a762e9",
-      "slug": "keskustelu-kartan-vieressa-KvIBK3OF9C",
+      "id": "a8ee722f-c11e-48ff-9c78-7461ce63b2f9",
+      "slug": "keskustelu-kartan-vieressa-i2hgQRQGpt",
       "collection": "capabilities/c2",
       "title": "Keskustelu kartan vieressä",
       "breadcrumb": [
         "Viestintä",
         "Keskustelu kartan vieressä"
       ],
-      "path": "/content/fi/pages/capabilities/c2/keskustelu-kartan-vieressa-KvIBK3OF9C.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 7
+      "path": "/content/fi/pages/capabilities/c2/keskustelu-kartan-vieressa-i2hgQRQGpt.json",
+      "updatedAt": "2027-01-02T13:40:26.272Z",
+      "order": 7,
+      "chapterId": "viestinta-zAbwb5T0xG",
+      "chapterLabel": "Viestintä"
     },
     {
-      "id": "f4aebe57-8a2c-52fe-aee5-3acdd092307e",
-      "slug": "paina-ja-puhu-0M61Zz8P4C",
+      "id": "ca66ccac-7cdc-413d-b4a5-b55a8e54ea71",
+      "slug": "paina-ja-puhu-ck6XMrvbcr",
       "collection": "capabilities/c2",
       "title": "Paina ja puhu",
       "breadcrumb": [
         "Viestintä",
         "Paina ja puhu"
       ],
-      "path": "/content/fi/pages/capabilities/c2/paina-ja-puhu-0M61Zz8P4C.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 8
+      "path": "/content/fi/pages/capabilities/c2/paina-ja-puhu-ck6XMrvbcr.json",
+      "updatedAt": "2027-01-02T13:40:26.974Z",
+      "order": 8,
+      "chapterId": "viestinta-zAbwb5T0xG",
+      "chapterLabel": "Viestintä"
     },
     {
-      "id": "1ca80c62-6d70-5fce-a4da-1b74721297a8",
-      "slug": "laheta-suoraa-videota-NxeQW12b2N",
+      "id": "03e0e0ee-42cb-48c5-9222-cd5c03b728c1",
+      "slug": "laheta-suoraa-videota-sb5hSYFScm",
       "collection": "capabilities/c2",
       "title": "Lähetä suoraa videota",
       "breadcrumb": [
         "Video",
         "Lähetä suoraa videota"
       ],
-      "path": "/content/fi/pages/capabilities/c2/laheta-suoraa-videota-NxeQW12b2N.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 9
+      "path": "/content/fi/pages/capabilities/c2/laheta-suoraa-videota-sb5hSYFScm.json",
+      "updatedAt": "2027-01-02T13:40:27.596Z",
+      "order": 9,
+      "chapterId": "video-e4G1IPCnrq",
+      "chapterLabel": "Video"
     },
     {
-      "id": "420e564a-808a-5fc1-97f3-3d7310709470",
-      "slug": "laheta-lennokin-video-atakista-bwGpMTpz0C",
+      "id": "0654cfaa-2fb9-4aab-bd5f-6b2574a6f49e",
+      "slug": "laheta-lennokin-video-atakista-2iIkewOq5A",
       "collection": "capabilities/c2",
       "title": "Lähetä lennokin video ATAKista",
       "breadcrumb": [
         "Video",
         "Lähetä lennokin video ATAKista"
       ],
-      "path": "/content/fi/pages/capabilities/c2/laheta-lennokin-video-atakista-bwGpMTpz0C.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 10
+      "path": "/content/fi/pages/capabilities/c2/laheta-lennokin-video-atakista-2iIkewOq5A.json",
+      "updatedAt": "2027-01-02T13:40:28.288Z",
+      "order": 10,
+      "chapterId": "video-e4G1IPCnrq",
+      "chapterLabel": "Video"
     },
     {
-      "id": "d680cb44-71da-589f-aedd-98481341619a",
-      "slug": "katso-selaimessa-KYOx1KiQ3G",
+      "id": "ed5bf417-8fec-47b8-81ab-301bc019844a",
+      "slug": "katso-selaimessa-dL3RLNVhWC",
       "collection": "capabilities/c2",
       "title": "Katso selaimessa",
       "breadcrumb": [
         "Video",
         "Katso selaimessa"
       ],
-      "path": "/content/fi/pages/capabilities/c2/katso-selaimessa-KYOx1KiQ3G.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 11
+      "path": "/content/fi/pages/capabilities/c2/katso-selaimessa-dL3RLNVhWC.json",
+      "updatedAt": "2027-01-02T13:40:29.275Z",
+      "order": 11,
+      "chapterId": "video-e4G1IPCnrq",
+      "chapterLabel": "Video"
     },
     {
-      "id": "eb3d943f-2d24-5688-a7ef-d7ceb620db7d",
-      "slug": "katso-kartan-vieressa-foW6JgCj5M",
+      "id": "64b73d99-7d44-4c4b-8e88-3bed6384c31c",
+      "slug": "katso-kartan-vieressa-N1H9CYzfHE",
       "collection": "capabilities/c2",
       "title": "Katso kartan vieressä",
       "breadcrumb": [
         "Video",
         "Katso kartan vieressä"
       ],
-      "path": "/content/fi/pages/capabilities/c2/katso-kartan-vieressa-foW6JgCj5M.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 12
+      "path": "/content/fi/pages/capabilities/c2/katso-kartan-vieressa-N1H9CYzfHE.json",
+      "updatedAt": "2027-01-02T13:40:29.999Z",
+      "order": 12,
+      "chapterId": "video-e4G1IPCnrq",
+      "chapterLabel": "Video"
     },
     {
-      "id": "da835f31-ff28-5c51-a379-ef1d86160694",
-      "slug": "jaa-tiedostot-saman-tien-xObevv5G3E",
+      "id": "f60e8ed6-234d-4c25-aefa-ee75c67d1260",
+      "slug": "jaa-tiedostot-saman-tien-gvhW5MPzge",
       "collection": "capabilities/c2",
       "title": "Jaa tiedostot saman tien",
       "breadcrumb": [
         "Tiedostot",
         "Jaa tiedostot saman tien"
       ],
-      "path": "/content/fi/pages/capabilities/c2/jaa-tiedostot-saman-tien-xObevv5G3E.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 13
+      "path": "/content/fi/pages/capabilities/c2/jaa-tiedostot-saman-tien-gvhW5MPzge.json",
+      "updatedAt": "2027-01-02T13:40:30.582Z",
+      "order": 13,
+      "chapterId": "tiedostot-RBjzUqzAn1",
+      "chapterLabel": "Tiedostot"
     },
     {
-      "id": "7fb42bf1-f027-5cdb-ab5a-f3f4dcfbd0a3",
-      "slug": "laheta-valokuva-tai-tiedosto-snsx1Ptw2T",
+      "id": "cf33dfee-5c52-4f4b-8dd4-e5dce48edbbb",
+      "slug": "laheta-valokuva-tai-tiedosto-sjFQCjl0vh",
       "collection": "capabilities/c2",
       "title": "Lähetä valokuva tai tiedosto",
       "breadcrumb": [
         "Tiedostot",
         "Lähetä valokuva tai tiedosto"
       ],
-      "path": "/content/fi/pages/capabilities/c2/laheta-valokuva-tai-tiedosto-snsx1Ptw2T.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 14
+      "path": "/content/fi/pages/capabilities/c2/laheta-valokuva-tai-tiedosto-sjFQCjl0vh.json",
+      "updatedAt": "2027-01-02T13:40:31.176Z",
+      "order": 14,
+      "chapterId": "tiedostot-RBjzUqzAn1",
+      "chapterLabel": "Tiedostot"
     },
     {
-      "id": "2f6f57c8-f1b9-5a4b-a9c7-51572a88ceb7",
-      "slug": "lisaa-sotilaat-kutsukoodilla-CNUdIwZa3Y",
+      "id": "073e0ec5-d5eb-4c7a-b989-b2cbbb415805",
+      "slug": "lisaa-sotilaat-kutsukoodilla-bRWI4YyCcS",
       "collection": "capabilities/c2",
       "title": "Lisää sotilaat kutsukoodilla",
       "breadcrumb": [
         "Hallinta",
         "Lisää sotilaat kutsukoodilla"
       ],
-      "path": "/content/fi/pages/capabilities/c2/lisaa-sotilaat-kutsukoodilla-CNUdIwZa3Y.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 15
+      "path": "/content/fi/pages/capabilities/c2/lisaa-sotilaat-kutsukoodilla-bRWI4YyCcS.json",
+      "updatedAt": "2027-01-02T13:40:32.125Z",
+      "order": 15,
+      "chapterId": "hallinta-UM8A8gYK7c",
+      "chapterLabel": "Hallinta"
     },
     {
-      "id": "da11c055-8230-5be0-a620-f65c0ba8bd5e",
-      "slug": "oma-palvelin-rE3OQu4G9X",
+      "id": "f2d55f28-ebaa-4bee-9755-9682faf5005b",
+      "slug": "oma-palvelin-DFVgoiNzah",
       "collection": "capabilities/c2",
       "title": "Oma palvelin",
       "breadcrumb": [
         "Hallinta",
         "Oma palvelin"
       ],
-      "path": "/content/fi/pages/capabilities/c2/oma-palvelin-rE3OQu4G9X.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 16
+      "path": "/content/fi/pages/capabilities/c2/oma-palvelin-DFVgoiNzah.json",
+      "updatedAt": "2027-01-02T13:40:32.931Z",
+      "order": 16,
+      "chapterId": "hallinta-UM8A8gYK7c",
+      "chapterLabel": "Hallinta"
     },
     {
-      "id": "bfed065f-fd41-5f86-b662-71f6afb736b5",
-      "slug": "yhdista-muihin-yksikoihin-mIDegHAC7B",
+      "id": "604029b8-7f18-4d03-9a55-ab0507f7bf3b",
+      "slug": "yhdista-muihin-yksikoihin-tv2QyKrOXd",
       "collection": "capabilities/c2",
       "title": "Yhdistä muihin yksiköihin",
       "breadcrumb": [
         "Hallinta",
         "Yhdistä muihin yksiköihin"
       ],
-      "path": "/content/fi/pages/capabilities/c2/yhdista-muihin-yksikoihin-mIDegHAC7B.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "path": "/content/fi/pages/capabilities/c2/yhdista-muihin-yksikoihin-tv2QyKrOXd.json",
+      "updatedAt": "2027-01-02T13:40:33.602Z",
       "order": 17,
+      "chapterId": "hallinta-UM8A8gYK7c",
+      "chapterLabel": "Hallinta",
       "underDevelopment": true
     },
     {
-      "id": "c2b0cf65-7fb4-5e6e-8c2f-e6b7e3c28a12",
-      "slug": "pyyda-lennokki-5C37tZul5M",
+      "id": "29f9d549-2b62-4ad7-9e05-3b860a03bae0",
+      "slug": "pyyda-lennokki-8ZOdgaQNyu",
       "collection": "capabilities/uav",
       "title": "Pyydä lennokki",
       "breadcrumb": [
         "Pyyntö",
         "Pyydä lennokki"
       ],
-      "path": "/content/fi/pages/capabilities/uav/pyyda-lennokki-5C37tZul5M.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 0
+      "path": "/content/fi/pages/capabilities/uav/pyyda-lennokki-8ZOdgaQNyu.json",
+      "updatedAt": "2027-01-02T13:40:34.209Z",
+      "order": 0,
+      "chapterId": "pyynto-4LWgsyRKCO",
+      "chapterLabel": "Pyyntö"
     },
     {
-      "id": "f37a1f0b-1941-5fde-a52c-ccbe2a7ed7a0",
-      "slug": "esikunta-ja-toc-osoittavat-lennot-08h1krIr9V",
+      "id": "2d975100-80ab-4679-b0e8-a6131c1744e4",
+      "slug": "esikunta-ja-toc-osoittavat-lennot-dpofrhaiUK",
       "collection": "capabilities/uav",
       "title": "Esikunta ja TOC osoittavat lennot",
       "breadcrumb": [
         "Pyyntö",
         "Esikunta ja TOC osoittavat lennot"
       ],
-      "path": "/content/fi/pages/capabilities/uav/esikunta-ja-toc-osoittavat-lennot-08h1krIr9V.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 1
+      "path": "/content/fi/pages/capabilities/uav/esikunta-ja-toc-osoittavat-lennot-dpofrhaiUK.json",
+      "updatedAt": "2027-01-02T13:40:35.015Z",
+      "order": 1,
+      "chapterId": "pyynto-4LWgsyRKCO",
+      "chapterLabel": "Pyyntö"
     },
     {
-      "id": "d4ba9652-21fc-571a-a3ad-867f4661fcec",
-      "slug": "anna-yksikolle-paivakiintio-qGSh7qh38N",
+      "id": "756c7d68-a6cc-4f0c-b74f-0515ee0c77fa",
+      "slug": "anna-yksikolle-paivakiintio-WVDyT5alV9",
       "collection": "capabilities/uav",
       "title": "Anna yksikölle päiväkiintiö",
       "breadcrumb": [
         "Pyyntö",
         "Anna yksikölle päiväkiintiö"
       ],
-      "path": "/content/fi/pages/capabilities/uav/anna-yksikolle-paivakiintio-qGSh7qh38N.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 2
+      "path": "/content/fi/pages/capabilities/uav/anna-yksikolle-paivakiintio-WVDyT5alV9.json",
+      "updatedAt": "2027-01-02T13:40:35.602Z",
+      "order": 2,
+      "chapterId": "pyynto-4LWgsyRKCO",
+      "chapterLabel": "Pyyntö"
     },
     {
-      "id": "f41cd711-8a58-5759-897e-dda93ff4aba1",
-      "slug": "lenna-kaytavassa-C98yO6br1P",
+      "id": "dca03cd2-2a66-49aa-bfd5-932026649503",
+      "slug": "lenna-kaytavassa-OCycfs6y3H",
       "collection": "capabilities/uav",
       "title": "Lennä käytävässä",
       "breadcrumb": [
         "Suunnittelu",
         "Lennä käytävässä"
       ],
-      "path": "/content/fi/pages/capabilities/uav/lenna-kaytavassa-C98yO6br1P.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 3
+      "path": "/content/fi/pages/capabilities/uav/lenna-kaytavassa-OCycfs6y3H.json",
+      "updatedAt": "2027-01-02T13:40:36.223Z",
+      "order": 3,
+      "chapterId": "suunnittelu-Y9ErWzHMmb",
+      "chapterLabel": "Suunnittelu"
     },
     {
-      "id": "dd9932c2-1054-51af-a55b-216a74ede7ff",
-      "slug": "listaa-lennokkisi-9L9kYS6q3Q",
+      "id": "1b346bae-504c-4503-968a-bcaff6adf79b",
+      "slug": "listaa-lennokkisi-dH0ONZpHcC",
       "collection": "capabilities/uav",
       "title": "Listaa lennokkisi",
       "breadcrumb": [
         "Suunnittelu",
         "Listaa lennokkisi"
       ],
-      "path": "/content/fi/pages/capabilities/uav/listaa-lennokkisi-9L9kYS6q3Q.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 4
+      "path": "/content/fi/pages/capabilities/uav/listaa-lennokkisi-dH0ONZpHcC.json",
+      "updatedAt": "2027-01-02T13:40:36.800Z",
+      "order": 4,
+      "chapterId": "suunnittelu-Y9ErWzHMmb",
+      "chapterLabel": "Suunnittelu"
     },
     {
-      "id": "232ecc81-fa39-5222-aaf5-fbd14291d516",
-      "slug": "suunnittele-lento-L2JU6oGe1E",
+      "id": "4179c5db-b760-43a8-9772-17b89814fd4c",
+      "slug": "suunnittele-lento-hEYrEa8ejy",
       "collection": "capabilities/uav",
       "title": "Suunnittele lento",
       "breadcrumb": [
         "Suunnittelu",
         "Suunnittele lento"
       ],
-      "path": "/content/fi/pages/capabilities/uav/suunnittele-lento-L2JU6oGe1E.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 5
+      "path": "/content/fi/pages/capabilities/uav/suunnittele-lento-hEYrEa8ejy.json",
+      "updatedAt": "2027-01-02T13:40:37.605Z",
+      "order": 5,
+      "chapterId": "suunnittelu-Y9ErWzHMmb",
+      "chapterLabel": "Suunnittelu"
     },
     {
-      "id": "6d464310-fb0c-5294-9e55-17315f1e5fa1",
-      "slug": "katso-suorana-X522PD2X9F",
+      "id": "5ba9ce7a-a665-4b78-86aa-d1f5342fe0a0",
+      "slug": "katso-suorana-A9FxIRT2PI",
       "collection": "capabilities/uav",
       "title": "Katso suorana",
       "breadcrumb": [
         "Lento",
         "Katso suorana"
       ],
-      "path": "/content/fi/pages/capabilities/uav/katso-suorana-X522PD2X9F.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 6
+      "path": "/content/fi/pages/capabilities/uav/katso-suorana-A9FxIRT2PI.json",
+      "updatedAt": "2027-01-02T13:40:38.364Z",
+      "order": 6,
+      "chapterId": "lento-8fKjp7AppX",
+      "chapterLabel": "Lento"
     },
     {
-      "id": "85f29d5b-fdec-5964-8b22-7929be87500c",
-      "slug": "raportoi-tulos-i789c6tR1A",
+      "id": "ad6aa625-c700-4176-8478-716779c8cccd",
+      "slug": "raportoi-tulos-vRvg5J3sVh",
       "collection": "capabilities/uav",
       "title": "Raportoi tulos",
       "breadcrumb": [
         "Lento",
         "Raportoi tulos"
       ],
-      "path": "/content/fi/pages/capabilities/uav/raportoi-tulos-i789c6tR1A.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
-      "order": 7
+      "path": "/content/fi/pages/capabilities/uav/raportoi-tulos-vRvg5J3sVh.json",
+      "updatedAt": "2027-01-02T13:40:39.043Z",
+      "order": 7,
+      "chapterId": "lento-8fKjp7AppX",
+      "chapterLabel": "Lento"
     },
     {
-      "id": "4ea01b33-1cae-5bed-9648-ba1cf7dbf3bd",
-      "slug": "sama-tyo-selaimessa-XIe5vAUo2F",
+      "id": "6e28fc0f-45ac-4679-9c34-84a022b54529",
+      "slug": "sama-tyo-selaimessa-8esn7HpBpe",
       "collection": "capabilities/uav",
       "title": "Sama työ selaimessa",
       "breadcrumb": [
         "Selain",
         "Sama työ selaimessa"
       ],
-      "path": "/content/fi/pages/capabilities/uav/sama-tyo-selaimessa-XIe5vAUo2F.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "path": "/content/fi/pages/capabilities/uav/sama-tyo-selaimessa-8esn7HpBpe.json",
+      "updatedAt": "2027-01-02T13:40:39.631Z",
       "order": 8,
+      "chapterId": "selain-DEkJZYUHF4",
+      "chapterLabel": "Selain",
       "underDevelopment": true
     },
     {
-      "id": "5be9767d-4095-5bfa-93fc-2ca61864f60c",
-      "slug": "kaytavat-isolla-naytolla-lTDTWfXj2I",
+      "id": "798557fb-b190-4611-991b-a7a4425f9d79",
+      "slug": "kaytavat-isolla-naytolla-StuaQh9KyG",
       "collection": "capabilities/uav",
       "title": "Käytävät isolla näytöllä",
       "breadcrumb": [
         "Selain",
         "Käytävät isolla näytöllä"
       ],
-      "path": "/content/fi/pages/capabilities/uav/kaytavat-isolla-naytolla-lTDTWfXj2I.json",
-      "updatedAt": "2026-12-31T00:00:00.000Z",
+      "path": "/content/fi/pages/capabilities/uav/kaytavat-isolla-naytolla-StuaQh9KyG.json",
+      "updatedAt": "2027-01-02T13:40:40.575Z",
       "order": 9,
+      "chapterId": "selain-DEkJZYUHF4",
+      "chapterLabel": "Selain",
       "underDevelopment": true
     }
   ]

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "1b346bae-504c-4503-968a-bcaff6adf79b",
+  "slug": "listaa-lennokkisi-dH0ONZpHcC",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Listaa lennokkisi",
+  "breadcrumb": [
+    "Suunnittelu",
+    "Listaa lennokkisi"
+  ],
+  "createdAt": "2027-01-02T13:33:16.355Z",
+  "updatedAt": "2027-01-02T13:40:36.800Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/list-your-drones-LGih8acMDs",
+    "sv": "/sv/capabilities/uav/lista-dina-dronare-buZatO12Tw"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Listaa lennokkisi",
+          "layout": "image-bottom",
+          "html": "<p>Listaa ryhmäsi lennokit ennen ensimmäistä pyyntöä. Napauta + Add drone.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/99933aa4aa9395ec.webp",
+              "alt": "Listaa lennokkisi. Listaa ryhmäsi lennokit ennen ensimmäistä pyyntöä. Napauta + Add drone.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.713,
+            "y": 0.5577
+          }
+        },
+        {
+          "title": "Uusi tyyppi",
+          "layout": "image-bottom",
+          "html": "<p>Napauta New type, niin voit kuvailla lennokkisi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9977feb5a40f898d.webp",
+              "alt": "Uusi tyyppi. Napauta New type, niin voit kuvailla lennokkisi.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1537,
+            "y": 0.5748
+          }
+        },
+        {
+          "title": "Kantama ja rajat",
+          "layout": "image-bottom",
+          "html": "<p>Täytä kantama, lentoaika, tuuliraja ja pakkasraja. Napauta Save.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/42d50ebe8546f614.webp",
+              "alt": "Kantama ja rajat. Täytä kantama, lentoaika, tuuliraja ja pakkasraja. Napauta Save.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Se on listallasi",
+          "layout": "image-bottom",
+          "html": "<p>Listalla ovat nyt Wing, Lift ja Scout. Plus- ja miinuspainikkeilla asetat, montako sinulla on.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/7dcfb1e6347dd7c1.webp",
+              "alt": "Se on listallasi. Listalla ovat nyt Wing, Lift ja Scout. Plus- ja miinuspainikkeilla asetat, montako sinulla on.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

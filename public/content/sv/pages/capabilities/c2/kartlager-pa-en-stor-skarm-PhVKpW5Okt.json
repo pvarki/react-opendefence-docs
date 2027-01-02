@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "19fb4289-d94d-4d87-8a2f-e7d0a024ee65",
+  "slug": "kartlager-pa-en-stor-skarm-PhVKpW5Okt",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Kartlager på en stor skärm",
+  "breadcrumb": [
+    "Lägesbild",
+    "Kartlager på en stor skärm"
+  ],
+  "createdAt": "2027-01-02T13:34:10.558Z",
+  "updatedAt": "2027-01-02T13:40:43.591Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/layers-on-a-big-screen-qEasdXluVe",
+    "fi": "/fi/capabilities/c2/karttakelmut-isolla-naytolla-y0rBOafCaX"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Flöden på en stor skärm",
+          "layout": "image-bottom",
+          "html": "<p>BattleLog visar TAK-kartan i en webbläsare. Klicka på Data Sync i sidofältet till vänster.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/ec80e52256853d26.webp",
+              "alt": "Flöden på en stor skärm. BattleLog visar TAK-kartan i en webbläsare. Klicka på Data Sync i sidofältet till vänster.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0243,
+            "y": 0.1456
+          }
+        },
+        {
+          "title": "Slå på ett flöde",
+          "layout": "image-bottom",
+          "html": "<p>Dina flöden listas med ett öga var. Klicka på ögat vid platoon1.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/8a8f012dc79ad2ec.webp",
+              "alt": "Slå på ett flöde. Dina flöden listas med ett öga var. Klicka på ögat vid platoon1.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2792,
+            "y": 0.3622
+          }
+        },
+        {
+          "title": "Plutonens rapporter",
+          "layout": "image-bottom",
+          "html": "<p>Plutonens rapporter syns på kartan. Klicka på ögat vid uav.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/2426d6f3beb434d5.webp",
+              "alt": "Plutonens rapporter. Plutonens rapporter syns på kartan. Klicka på ögat vid uav.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2792,
+            "y": 0.1978
+          },
+          "clip": "/content/clips/1ad25b23c0477c66.mp4"
+        },
+        {
+          "title": "Korridorer överst",
+          "layout": "image-bottom",
+          "html": "<p>Korridoren och flygrutterna läggs till bland rapporterna. HQ ritar korridorer här med Draw.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e94d54893f3ca36d.webp",
+              "alt": "Korridorer överst. Korridoren och flygrutterna läggs till bland rapporterna. HQ ritar korridorer här med Draw.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "clip": "/content/clips/d331856bd58b633c.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

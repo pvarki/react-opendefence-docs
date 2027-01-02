@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "c5472a5f-4117-40f5-b215-eceb1cce35af",
+  "slug": "add-soldiers-by-invite-code-HVoJMYv5jS",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Add soldiers by invite code",
+  "breadcrumb": [
+    "Manage",
+    "Add soldiers by invite code"
+  ],
+  "createdAt": "2027-01-02T13:25:55.337Z",
+  "updatedAt": "2027-01-02T13:39:35.766Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/lisaa-sotilaat-kutsukoodilla-bRWI4YyCcS",
+    "sv": "/sv/capabilities/c2/lagg-till-soldater-med-inbjudningskod-aysRpRdMLn"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Make an invite code",
+          "layout": "image-bottom",
+          "html": "<p>As the admin, open the menu, then User Management and Add Users. Tap Create.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8aa929569a79bc51.webp",
+              "alt": "Make an invite code. As the admin, open the menu, then User Management and Add Users. Tap Create.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5417,
+            "y": 0.3812
+          }
+        },
+        {
+          "title": "Confirm the code",
+          "layout": "image-bottom",
+          "html": "<p>Deploy App asks once more. Tap Create New Invite Code.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9f91fca3410fbac8.webp",
+              "alt": "Confirm the code. Deploy App asks once more. Tap Create New Invite Code.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Share the invite",
+          "layout": "image-bottom",
+          "html": "<p>The new soldier can scan the QR code, or you tap Copy invite link and send the link. The code and QR are hidden in this picture.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/d0f06b629c369679.webp",
+              "alt": "Share the invite. The new soldier can scan the QR code, or you tap Copy invite link and send the link. The code and QR are hidden in this picture.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.9282
+          }
+        },
+        {
+          "title": "Pick a callsign",
+          "layout": "image-bottom",
+          "html": "<p>The link opens on the new soldier's phone with the code (hidden here) filled in. They type a callsign and tap Continue.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/ec5c26a60bbf19d7.webp",
+              "alt": "Pick a callsign. The link opens on the new soldier's phone with the code (hidden here) filled in. They type a callsign and tap Continue.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5954,
+            "y": 0.7201
+          }
+        },
+        {
+          "title": "Wait for approval",
+          "layout": "image-bottom",
+          "html": "<p>The new soldier taps Send link to send you, the admin, an approval link. The QR is hidden in this picture.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/4a0d7d12c69b2b29.webp",
+              "alt": "Wait for approval. The new soldier taps Send link to send you, the admin, an approval link. The QR is hidden in this picture.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5889,
+            "y": 0.7209
+          }
+        },
+        {
+          "title": "Approve the soldier",
+          "layout": "image-bottom",
+          "html": "<p>The link opens on your phone with the callsign and approval code (hidden here) filled in. Tap Approve.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/22347bf50627265d.webp",
+              "alt": "Approve the soldier. The link opens on your phone with the callsign and approval code (hidden here) filled in. Tap Approve.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7009,
+            "y": 0.6709
+          }
+        },
+        {
+          "title": "The soldier is approved",
+          "layout": "image-bottom",
+          "html": "<p>The new soldier's page moves on by itself. Next they tap Download key to get the key that opens every app.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/a6b911954f8bd579.webp",
+              "alt": "The soldier is approved. The new soldier's page moves on by itself. Next they tap Download key to get the key that opens every app.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Adding Users",
+            "href": "/en/deploy-app/adding-users-GhHcn1knBJ"
+          }
+        }
+      ]
+    }
+  ]
+}

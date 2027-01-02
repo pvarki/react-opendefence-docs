@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "d493dd0c-a8ed-4bac-84e8-820217fa6665",
+  "slug": "lanka-till-andra-forband-eOQDJuJ4GZ",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Länka till andra förband",
+  "breadcrumb": [
+    "Administration",
+    "Länka till andra förband"
+  ],
+  "createdAt": "2027-01-02T13:36:06.415Z",
+  "updatedAt": "2027-01-02T13:41:30.527Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/link-with-other-units-gsNjnQyt60",
+    "fi": "/fi/capabilities/c2/yhdista-muihin-yksikoihin-tv2QyKrOXd"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Två förband, två servrar",
+          "layout": "image-bottom",
+          "html": "<p>Varje förband har sin egen server. Att länka två av dem är under uppbyggnad.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3b131b4a9fee6876.webp",
+              "alt": "Två förband, två servrar. Varje förband har sin egen server. Att länka två av dem är under uppbyggnad.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        },
+        {
+          "title": "Dela det du väljer",
+          "layout": "image-bottom",
+          "html": "<p>Länkade servrar kommer att dela det du väljer, med en lista över grupper och roller för alla appar.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/1f4fa18dbecaa6e6.webp",
+              "alt": "Dela det du väljer. Länkade servrar kommer att dela det du väljer, med en lista över grupper och roller för alla appar.",
+              "width": 2160,
+              "height": 2880
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Hantera användare",
+            "href": "/sv/deploy-app/hantera-anvandare-ROwlDqFUYe"
+          }
+        }
+      ]
+    }
+  ]
+}

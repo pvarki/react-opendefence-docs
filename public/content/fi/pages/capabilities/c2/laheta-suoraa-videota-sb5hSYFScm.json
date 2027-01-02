@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "03e0e0ee-42cb-48c5-9222-cd5c03b728c1",
+  "slug": "laheta-suoraa-videota-sb5hSYFScm",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Lähetä suoraa videota",
+  "breadcrumb": [
+    "Video",
+    "Lähetä suoraa videota"
+  ],
+  "createdAt": "2027-01-02T13:33:07.271Z",
+  "updatedAt": "2027-01-02T13:40:27.596Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/send-live-video-vL7qRMn3p4",
+    "sv": "/sv/capabilities/c2/skicka-livevideo-u2JIarlYq7"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa MediaMTX",
+          "layout": "image-bottom",
+          "html": "<p>Avaa Deploy App puhelimesi selaimessa ja napauta LAUNCH kohdassa MediaMTX.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/4d7fd787e4062f2e.webp",
+              "alt": "Avaa MediaMTX. Avaa Deploy App puhelimesi selaimessa ja napauta LAUNCH kohdassa MediaMTX.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4026
+          }
+        },
+        {
+          "title": "Aloita lähetys",
+          "layout": "image-bottom",
+          "html": "<p>Kukaan ei lähetä vielä videota. Napauta Start Broadcasting.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/106859faefe20f1c.webp",
+              "alt": "Aloita lähetys. Kukaan ei lähetä vielä videota. Napauta Start Broadcasting.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Valitse lähettäjä",
+          "layout": "image-bottom",
+          "html": "<p>Napauta OpenTAK ICU. GoPro on toimintakameralle, UAS Tool lennokille.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/760ea3a2d564a15c.webp",
+              "alt": "Valitse lähettäjä. Napauta OpenTAK ICU. GoPro on toimintakameralle, UAS Tool lennokille.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6564
+          }
+        },
+        {
+          "title": "Määritä kamerasovellus",
+          "layout": "image-bottom",
+          "html": "<p>Asenna ensin OpenTAK ICU. Napauta sitten Import Settings.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f13c9dd2d89ae646.webp",
+              "alt": "Määritä kamerasovellus. Asenna ensin OpenTAK ICU. Napauta sitten Import Settings.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6085
+          }
+        },
+        {
+          "title": "Valmis lähettämään",
+          "layout": "image-bottom",
+          "html": "<p>Aloita lähetys sovelluksessa OpenTAK ICU, niin kaikki palvelimellasi voivat katsoa. Vaihe on piirretty, koska sovellus puuttuu esittelypuhelimista.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9ab07131c7c906e7.webp",
+              "alt": "Valmis lähettämään. Aloita lähetys sovelluksessa OpenTAK ICU, niin kaikki palvelimellasi voivat katsoa. Vaihe on piirretty, koska sovellus puuttuu esittelypuhelimista.",
+              "width": 2160,
+              "height": 2880
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Deploy App - MTX",
+            "href": "/fi/guides/mtx-guide/deploy-app-mtx-yHJ4LHVgZZ"
+          }
+        }
+      ]
+    }
+  ]
+}

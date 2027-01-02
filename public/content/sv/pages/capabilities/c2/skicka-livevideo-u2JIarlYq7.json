@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "8e8921f1-d5a7-4352-8ad1-6abb2a029818",
+  "slug": "skicka-livevideo-u2JIarlYq7",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Skicka livevideo",
+  "breadcrumb": [
+    "Video",
+    "Skicka livevideo"
+  ],
+  "createdAt": "2027-01-02T13:34:14.105Z",
+  "updatedAt": "2027-01-02T13:40:47.072Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/send-live-video-vL7qRMn3p4",
+    "fi": "/fi/capabilities/c2/laheta-suoraa-videota-sb5hSYFScm"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Öppna MediaMTX",
+          "layout": "image-bottom",
+          "html": "<p>Öppna Deploy App i telefonens webbläsare och tryck på LAUNCH vid MediaMTX.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/4d7fd787e4062f2e.webp",
+              "alt": "Öppna MediaMTX. Öppna Deploy App i telefonens webbläsare och tryck på LAUNCH vid MediaMTX.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4026
+          }
+        },
+        {
+          "title": "Börja sända",
+          "layout": "image-bottom",
+          "html": "<p>Ingen skickar video än. Tryck på Start Broadcasting.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/106859faefe20f1c.webp",
+              "alt": "Börja sända. Ingen skickar video än. Tryck på Start Broadcasting.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Välj avsändare",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på OpenTAK ICU. GoPro är för en actionkamera, UAS Tool för en drönare.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/760ea3a2d564a15c.webp",
+              "alt": "Välj avsändare. Tryck på OpenTAK ICU. GoPro är för en actionkamera, UAS Tool för en drönare.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6564
+          }
+        },
+        {
+          "title": "Ställ in kameraappen",
+          "layout": "image-bottom",
+          "html": "<p>Installera OpenTAK ICU först. Tryck sedan på Import Settings.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f13c9dd2d89ae646.webp",
+              "alt": "Ställ in kameraappen. Installera OpenTAK ICU först. Tryck sedan på Import Settings.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6085
+          }
+        },
+        {
+          "title": "Redo att sända",
+          "layout": "image-bottom",
+          "html": "<p>Starta strömmen i OpenTAK ICU så kan alla på din server titta. Steget är ritat eftersom appen inte finns på demotelefonerna.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/10c2407492a935bc.webp",
+              "alt": "Redo att sända. Starta strömmen i OpenTAK ICU så kan alla på din server titta. Steget är ritat eftersom appen inte finns på demotelefonerna.",
+              "width": 2160,
+              "height": 2880
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Deploy App - MTX",
+            "href": "/sv/guides/mtx-guide/deploy-app-mtx-C43AiOwo2H"
+          }
+        }
+      ]
+    }
+  ]
+}

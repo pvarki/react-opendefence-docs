@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "7de72eaa-e822-43d6-8d3b-80c02a14c61b",
+  "slug": "layers-on-a-big-screen-qEasdXluVe",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Layers on a big screen",
+  "breadcrumb": [
+    "Situation",
+    "Layers on a big screen"
+  ],
+  "createdAt": "2027-01-02T12:27:41.262Z",
+  "updatedAt": "2027-01-02T13:39:24.740Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/karttakelmut-isolla-naytolla-y0rBOafCaX",
+    "sv": "/sv/capabilities/c2/kartlager-pa-en-stor-skarm-PhVKpW5Okt"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Feeds on a big screen",
+          "layout": "image-bottom",
+          "html": "<p>BattleLog shows the TAK map in a browser. Click Data Sync in the left rail.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/ec80e52256853d26.webp",
+              "alt": "Feeds on a big screen. BattleLog shows the TAK map in a browser. Click Data Sync in the left rail.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0243,
+            "y": 0.1456
+          }
+        },
+        {
+          "title": "Turn a feed on",
+          "layout": "image-bottom",
+          "html": "<p>Your feeds are listed with an eye each. Click the eye on platoon1.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8a8f012dc79ad2ec.webp",
+              "alt": "Turn a feed on. Your feeds are listed with an eye each. Click the eye on platoon1.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2792,
+            "y": 0.3622
+          }
+        },
+        {
+          "title": "The platoon's reports",
+          "layout": "image-bottom",
+          "html": "<p>The platoon's reports show on the map. Click the eye on uav.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/2426d6f3beb434d5.webp",
+              "alt": "The platoon's reports. The platoon's reports show on the map. Click the eye on uav.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2792,
+            "y": 0.1978
+          },
+          "clip": "/content/clips/1ad25b23c0477c66.mp4"
+        },
+        {
+          "title": "Corridors on top",
+          "layout": "image-bottom",
+          "html": "<p>The corridor and the flight routes join the reports. HQ draws corridors here with Draw.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/e94d54893f3ca36d.webp",
+              "alt": "Corridors on top. The corridor and the flight routes join the reports. HQ draws corridors here with Draw.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "clip": "/content/clips/d331856bd58b633c.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Map data © National Land Survey of Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "3ac85085-745a-4f12-b23d-e35b07949821",
+  "slug": "corridors-on-a-big-screen-fZaCjilqKg",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "Corridors on a big screen",
+  "breadcrumb": [
+    "Browser",
+    "Corridors on a big screen"
+  ],
+  "createdAt": "2027-01-02T13:27:56.045Z",
+  "updatedAt": "2027-01-02T13:39:43.408Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/uav/kaytavat-isolla-naytolla-StuaQh9KyG",
+    "sv": "/sv/capabilities/uav/korridorer-pa-en-stor-skarm-VfH6IhT43v"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Corridors on the map",
+          "layout": "image-bottom",
+          "html": "<p>HQ follows the drone work on BattleLog's map. Click Drones in the left rail.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/e94d54893f3ca36d.webp",
+              "alt": "Corridors on the map. HQ follows the drone work on BattleLog's map. Click Drones in the left rail.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0243,
+            "y": 0.3333
+          }
+        },
+        {
+          "title": "Open corridors",
+          "layout": "image-bottom",
+          "html": "<p>Lake North is open now for 2R/1J. Click it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/48fd90e9ade8c835.webp",
+              "alt": "Open corridors. Lake North is open now for 2R/1J. Click it.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0958,
+            "y": 0.23
+          }
+        },
+        {
+          "title": "One map for HQ",
+          "layout": "image-bottom",
+          "html": "<p>Lake North opens with its times and unit. The corridor and the mission routes show on one map.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/b6ce9e691cce1484.webp",
+              "alt": "One map for HQ. Lake North opens with its times and unit. The corridor and the mission routes show on one map.",
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Map data © National Land Survey of Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

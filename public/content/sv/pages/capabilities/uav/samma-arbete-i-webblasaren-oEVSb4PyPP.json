@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "b0259708-e819-4ec9-a797-f6e44f8c9e31",
+  "slug": "samma-arbete-i-webblasaren-oEVSb4PyPP",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Samma arbete i webbläsaren",
+  "breadcrumb": [
+    "Webbläsare",
+    "Samma arbete i webbläsaren"
+  ],
+  "createdAt": "2027-01-02T13:36:14.095Z",
+  "updatedAt": "2027-01-02T13:41:36.809Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/same-work-in-a-browser-sL9Cdv7U50",
+    "fi": "/fi/capabilities/uav/sama-tyo-selaimessa-8esn7HpBpe"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "TOC:s vy",
+          "layout": "image-bottom",
+          "html": "<p>BattleLog har vyer för HQ, TOC och drönargruppen. Klicka på Resurssoi (TOC).</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/ebfdd6cdd11e9cd0.webp",
+              "alt": "TOC:s vy. BattleLog har vyer för HQ, TOC och drönargruppen. Klicka på Resurssoi (TOC).",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0819,
+            "y": 0.1311
+          }
+        },
+        {
+          "title": "Samma begäranden",
+          "layout": "image-bottom",
+          "html": "<p>Tehtäväjono listar begäranden från ATAK. Klicka på första raden, ALPHA1:s lastbilsbegäran.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/6080b3f1fb3c822f.webp",
+              "alt": "Samma begäranden. Tehtäväjono listar begäranden från ATAK. Klicka på första raden, ALPHA1:s lastbilsbegäran.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2778,
+            "y": 0.2911
+          }
+        },
+        {
+          "title": "Begäran i BattleLog",
+          "layout": "image-bottom",
+          "html": "<p>TOC ser ALPHA1:s begäran med mål och tid. Vyerna är på finska.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/01026ca9037847c4.webp",
+              "alt": "Begäran i BattleLog. TOC ser ALPHA1:s begäran med mål och tid. Vyerna är på finska.",
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "b2097f67-29e3-45ca-a67b-e34dcb0e4064",
+  "slug": "begar-en-dronare-1c3omx1fVu",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Begär en drönare",
+  "breadcrumb": [
+    "Begäran",
+    "Begär en drönare"
+  ],
+  "createdAt": "2027-01-02T13:36:07.829Z",
+  "updatedAt": "2027-01-02T13:41:31.213Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/ask-for-a-drone-Ovov2Ei4aW",
+    "fi": "/fi/capabilities/uav/pyyda-lennokki-8ZOdgaQNyu"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Begär en drönare",
+          "layout": "image-bottom",
+          "html": "<p>Du vill att en drönare ska titta på fordonet. Tryck på dess markering på kartan.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/070cae3badd98671.webp",
+              "alt": "Begär en drönare. Du vill att en drönare ska titta på fordonet. Tryck på dess markering på kartan.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5231,
+            "y": 0.6162
+          }
+        },
+        {
+          "title": "Välj Vehicle",
+          "layout": "image-bottom",
+          "html": "<p>ATAK listar Lake North och Vehicle. Tryck på Vehicle.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/5f7096a84884a6c7.webp",
+              "alt": "Välj Vehicle. ATAK listar Lake North och Vehicle. Tryck på Vehicle.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1889,
+            "y": 0.5885
+          }
+        },
+        {
+          "title": "Knappen med hårkors",
+          "layout": "image-bottom",
+          "html": "<p>En ring av knappar öppnas runt markeringen. Tryck på hårkorset bredvid papperskorgen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/4da942276236a22e.webp",
+              "alt": "Knappen med hårkors. En ring av knappar öppnas runt markeringen. Tryck på hårkorset bredvid papperskorgen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4148,
+            "y": 0.5821
+          }
+        },
+        {
+          "title": "Välj Recon",
+          "layout": "image-bottom",
+          "html": "<p>Välj vad drönaren ska göra. Tryck på Recon.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f76f8c342cb16a60.webp",
+              "alt": "Välj Recon. Välj vad drönaren ska göra. Tryck på Recon.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7093,
+            "y": 0.4184
+          }
+        },
+        {
+          "title": "Fråga HQ",
+          "layout": "image-bottom",
+          "html": "<p>Any skulle gå till alla drönargrupper. Tryck på HQ så får HQ bestämma.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/03c1b474427543e2.webp",
+              "alt": "Fråga HQ. Any skulle gå till alla drönargrupper. Tryck på HQ så får HQ bestämma.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6056
+          }
+        },
+        {
+          "title": "Skicka begäran",
+          "layout": "image-bottom",
+          "html": "<p>Recon, prioritet Normal, till HQ. Tryck på Send.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/5363e680dbbca988.webp",
+              "alt": "Skicka begäran. Recon, prioritet Normal, till HQ. Tryck på Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.713,
+            "y": 0.7179
+          }
+        },
+        {
+          "title": "HQ får den",
+          "layout": "image-bottom",
+          "html": "<p>Begäran väntar i HQ:s Requests, begärd av ALPHA1.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/26f08e671b3eecd3.webp",
+              "alt": "HQ får den. Begäran väntar i HQ:s Requests, begärd av ALPHA1.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

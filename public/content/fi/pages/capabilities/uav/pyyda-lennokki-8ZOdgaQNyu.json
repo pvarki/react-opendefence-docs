@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "29f9d549-2b62-4ad7-9e05-3b860a03bae0",
+  "slug": "pyyda-lennokki-8ZOdgaQNyu",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Pyydä lennokki",
+  "breadcrumb": [
+    "Pyyntö",
+    "Pyydä lennokki"
+  ],
+  "createdAt": "2027-01-02T13:33:14.732Z",
+  "updatedAt": "2027-01-02T13:40:34.209Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/ask-for-a-drone-Ovov2Ei4aW",
+    "sv": "/sv/capabilities/uav/begar-en-dronare-1c3omx1fVu"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Pyydä lennokki",
+          "layout": "image-bottom",
+          "html": "<p>Haluat lennokin katsomaan ajoneuvoa. Napauta sen merkkiä kartalla.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/070cae3badd98671.webp",
+              "alt": "Pyydä lennokki. Haluat lennokin katsomaan ajoneuvoa. Napauta sen merkkiä kartalla.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5231,
+            "y": 0.6162
+          }
+        },
+        {
+          "title": "Valitse Vehicle",
+          "layout": "image-bottom",
+          "html": "<p>ATAK näyttää kohteet Lake North ja Vehicle. Napauta Vehicle.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/5f7096a84884a6c7.webp",
+              "alt": "Valitse Vehicle. ATAK näyttää kohteet Lake North ja Vehicle. Napauta Vehicle.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1889,
+            "y": 0.5885
+          }
+        },
+        {
+          "title": "Tähtäimen painike",
+          "layout": "image-bottom",
+          "html": "<p>Merkin ympärille aukeaa painikkeista koostuva rengas. Napauta roskakorin vieressä olevaa tähtäintä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/4da942276236a22e.webp",
+              "alt": "Tähtäimen painike. Merkin ympärille aukeaa painikkeista koostuva rengas. Napauta roskakorin vieressä olevaa tähtäintä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4148,
+            "y": 0.5821
+          }
+        },
+        {
+          "title": "Valitse Recon",
+          "layout": "image-bottom",
+          "html": "<p>Valitse, mitä lennokin pitää tehdä. Napauta Recon.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f76f8c342cb16a60.webp",
+              "alt": "Valitse Recon. Valitse, mitä lennokin pitää tehdä. Napauta Recon.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7093,
+            "y": 0.4184
+          }
+        },
+        {
+          "title": "Pyydä esikunnalta",
+          "layout": "image-bottom",
+          "html": "<p>Any lähettäisi pyynnön kaikille lennokkiryhmille. Napauta HQ, niin esikunta päättää.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/03c1b474427543e2.webp",
+              "alt": "Pyydä esikunnalta. Any lähettäisi pyynnön kaikille lennokkiryhmille. Napauta HQ, niin esikunta päättää.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6056
+          }
+        },
+        {
+          "title": "Lähetä pyyntö",
+          "layout": "image-bottom",
+          "html": "<p>Recon, prioriteetti Normal, esikunnalle. Napauta Send.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/5363e680dbbca988.webp",
+              "alt": "Lähetä pyyntö. Recon, prioriteetti Normal, esikunnalle. Napauta Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.713,
+            "y": 0.7179
+          }
+        },
+        {
+          "title": "Esikunta saa sen",
+          "layout": "image-bottom",
+          "html": "<p>Pyyntö odottaa esikunnan puhelimessa kohdassa Requests, pyytäjänä ALPHA1.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/26f08e671b3eecd3.webp",
+              "alt": "Esikunta saa sen. Pyyntö odottaa esikunnan puhelimessa kohdassa Requests, pyytäjänä ALPHA1.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

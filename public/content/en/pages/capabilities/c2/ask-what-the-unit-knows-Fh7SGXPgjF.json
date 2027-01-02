@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "d8cd5131-1015-4db7-a4c3-cd3cdbee5a81",
+  "slug": "ask-what-the-unit-knows-Fh7SGXPgjF",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Ask what the unit knows",
+  "breadcrumb": [
+    "Situation",
+    "Ask what the unit knows"
+  ],
+  "createdAt": "2027-01-02T13:23:22.149Z",
+  "updatedAt": "2027-01-02T13:39:29.290Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/kysy-mita-yksikko-tietaa-O5rheoBvya",
+    "sv": "/sv/capabilities/c2/fraga-vad-forbandet-vet-4qcx2WiZjV"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ask what we know",
+          "layout": "image-bottom",
+          "html": "<p>Know's AI answers from the marks near you. Type a question and tap send.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/74628e14eb76c9e9.webp",
+              "alt": "Ask what we know. Know's AI answers from the marks near you. Type a question and tap send.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        },
+        {
+          "title": "An answer from reports",
+          "layout": "image-bottom",
+          "html": "<p>The answer names the marks it used. Know is not in the released plugins yet.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/844ef52fa5315b2d.webp",
+              "alt": "An answer from reports. The answer names the marks it used. Know is not in the released plugins yet.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "6e28fc0f-45ac-4679-9c34-84a022b54529",
+  "slug": "sama-tyo-selaimessa-8esn7HpBpe",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Sama työ selaimessa",
+  "breadcrumb": [
+    "Selain",
+    "Sama työ selaimessa"
+  ],
+  "createdAt": "2027-01-02T13:33:18.949Z",
+  "updatedAt": "2027-01-02T13:40:39.631Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/same-work-in-a-browser-sL9Cdv7U50",
+    "sv": "/sv/capabilities/uav/samma-arbete-i-webblasaren-oEVSb4PyPP"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "TOC:n näkymä",
+          "layout": "image-bottom",
+          "html": "<p>BattleLogissa on näkymät esikunnalle, TOC:lle ja lennokkiryhmälle. Napsauta Resurssoi (TOC).</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/ebfdd6cdd11e9cd0.webp",
+              "alt": "TOC:n näkymä. BattleLogissa on näkymät esikunnalle, TOC:lle ja lennokkiryhmälle. Napsauta Resurssoi (TOC).",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0819,
+            "y": 0.1311
+          }
+        },
+        {
+          "title": "Samat pyynnöt",
+          "layout": "image-bottom",
+          "html": "<p>Tehtäväjono listaa ATAKista tulleet pyynnöt. Napsauta ensimmäistä riviä, ALPHA1:n kuorma-autopyyntöä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/6080b3f1fb3c822f.webp",
+              "alt": "Samat pyynnöt. Tehtäväjono listaa ATAKista tulleet pyynnöt. Napsauta ensimmäistä riviä, ALPHA1:n kuorma-autopyyntöä.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2778,
+            "y": 0.2911
+          }
+        },
+        {
+          "title": "Pyyntö BattleLogissa",
+          "layout": "image-bottom",
+          "html": "<p>TOC näkee ALPHA1:n pyynnön sekä sen kohteen ja ajan. Näkymät ovat suomenkielisiä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/01026ca9037847c4.webp",
+              "alt": "Pyyntö BattleLogissa. TOC näkee ALPHA1:n pyynnön sekä sen kohteen ja ajan. Näkymät ovat suomenkielisiä.",
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

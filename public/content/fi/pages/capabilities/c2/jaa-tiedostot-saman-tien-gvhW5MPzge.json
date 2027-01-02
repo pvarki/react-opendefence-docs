@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "f60e8ed6-234d-4c25-aefa-ee75c67d1260",
+  "slug": "jaa-tiedostot-saman-tien-gvhW5MPzge",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Jaa tiedostot saman tien",
+  "breadcrumb": [
+    "Tiedostot",
+    "Jaa tiedostot saman tien"
+  ],
+  "createdAt": "2027-01-02T13:33:10.527Z",
+  "updatedAt": "2027-01-02T13:40:30.582Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/share-files-on-the-fly-tfCDfGDChR",
+    "sv": "/sv/capabilities/c2/dela-filer-direkt-OV4p3BEVMO"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Avaa CryptPad",
+          "layout": "image-bottom",
+          "html": "<p>CryptPad säilyttää yksikkösi asiakirjat. Napauta LAUNCH kohdassa CryptPad.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/6621f38fd761561b.webp",
+              "alt": "Avaa CryptPad. CryptPad säilyttää yksikkösi asiakirjat. Napauta LAUNCH kohdassa CryptPad.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4915
+          }
+        },
+        {
+          "title": "Kirjaudu kerran",
+          "layout": "image-bottom",
+          "html": "<p>Varmenteesi kirjaa sinut sisään. Napauta Open CryptPad.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e7453c743fa4c582.webp",
+              "alt": "Kirjaudu kerran. Varmenteesi kirjaa sinut sisään. Napauta Open CryptPad.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.297
+          }
+        },
+        {
+          "title": "Joukkueen tiedostot",
+          "layout": "image-bottom",
+          "html": "<p>Operation PIKE sisältää kahdeksan kohdetta. Napauta Drive, niin pääset ylemmälle tasolle.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/d7d79700efbc60a5.webp",
+              "alt": "Joukkueen tiedostot. Operation PIKE sisältää kahdeksan kohdetta. Napauta Drive, niin pääset ylemmälle tasolle.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0889,
+            "y": 0.2419
+          }
+        },
+        {
+          "title": "Jaa kansio",
+          "layout": "image-bottom",
+          "html": "<p>Napsauta tietokoneella kansiota hiiren kakkospainikkeella ja valitse Share.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/55e02b31fd95220a.webp",
+              "alt": "Jaa kansio. Napsauta tietokoneella kansiota hiiren kakkospainikkeella ja valitse Share.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.687,
+            "y": 0.453
+          }
+        },
+        {
+          "title": "Kopioi linkki",
+          "layout": "image-bottom",
+          "html": "<p>Valitse View ja napauta sitten COPY LINK.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/24b0bdb96baff037.webp",
+              "alt": "Kopioi linkki. Valitse View ja napauta sitten COPY LINK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7648,
+            "y": 0.8256
+          }
+        },
+        {
+          "title": "Lähetä se huoneeseen",
+          "layout": "image-bottom",
+          "html": "<p>Liitä linkki huoneeseen ja napauta lähetysnuolta. Linkki on piilotettu tästä kuvasta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/92acf3449dd7693e.webp",
+              "alt": "Lähetä se huoneeseen. Liitä linkki huoneeseen ja napauta lähetysnuolta. Linkki on piilotettu tästä kuvasta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9352,
+            "y": 0.5769
+          }
+        },
+        {
+          "title": "Sama kansio",
+          "layout": "image-bottom",
+          "html": "<p>Kopioi linkki huoneesta ja avaa se Chromessa. Kansio aukeaa vain luettavana.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b31f595e987df371.webp",
+              "alt": "Sama kansio. Kopioi linkki huoneesta ja avaa se Chromessa. Kansio aukeaa vain luettavana.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: CryptPadin käytön aloittaminen",
+            "href": "/fi/guides/cryptpad-guide/cryptpadin-kayton-aloittaminen-hQ7vIKZoxX"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

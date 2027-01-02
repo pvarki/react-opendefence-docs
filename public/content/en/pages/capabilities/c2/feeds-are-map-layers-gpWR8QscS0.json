@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "2d94d3e8-40ed-4e58-b4b1-865fe0f8ab8b",
+  "slug": "feeds-are-map-layers-gpWR8QscS0",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Feeds are map layers",
+  "breadcrumb": [
+    "Situation",
+    "Feeds are map layers"
+  ],
+  "createdAt": "2027-01-02T13:23:17.133Z",
+  "updatedAt": "2027-01-02T13:39:28.432Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/syotteet-ovat-karttakelmuja-jNSBn2cMEh",
+    "sv": "/sv/capabilities/c2/floden-ar-kartlager-BGIyJCP7jh"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Three feeds on your map",
+          "layout": "image-bottom",
+          "html": "<p>Your platoon's reports, HQ's checked marks and the drone flight show on one map. Tap the Data Sync icon, the two arrows.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/988bf667d472ceb5.webp",
+              "alt": "Three feeds on your map. Your platoon's reports, HQ's checked marks and the drone flight show on one map. Tap the Data Sync icon, the two arrows.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5324,
+            "y": 0.0812
+          }
+        },
+        {
+          "title": "Your feeds",
+          "layout": "image-bottom",
+          "html": "<p>Each feed you follow has an eye. Tap the eye on uav, the drone team's feed.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/ccb1c9ac5da65ee5.webp",
+              "alt": "Your feeds. Each feed you follow has an eye. Tap the eye on uav, the drone team's feed.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.7145
+          }
+        },
+        {
+          "title": "The drone work hides",
+          "layout": "image-bottom",
+          "html": "<p>The corridor and the flight route are hidden. Tap the eye on platoon1.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/97dc97430ddd72ed.webp",
+              "alt": "The drone work hides. The corridor and the flight route are hidden. Tap the eye on platoon1.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.5684
+          }
+        },
+        {
+          "title": "What HQ has checked",
+          "layout": "image-bottom",
+          "html": "<p>Only RECON is left: the Truck HQ has checked and HQ's Shelter. Tap the eye on uav again.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/4a4626fe5fe2998b.webp",
+              "alt": "What HQ has checked. Only RECON is left: the Truck HQ has checked and HQ's Shelter. Tap the eye on uav again.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.7145
+          },
+          "clip": "/content/clips/b391073cf6f41fcd.mp4"
+        },
+        {
+          "title": "Your own layers",
+          "layout": "image-bottom",
+          "html": "<p>With the list closed, HQ's marks and the drone work show together. Open Data Sync and tap an eye to bring a feed back.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f46ae35ca9e99d56.webp",
+              "alt": "Your own layers. With the list closed, HQ's marks and the drone work show together. Open Data Sync and tap an eye to bring a feed back.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Feeds with Data Sync",
+            "href": "/en/guides/tak-guide/feeds-with-data-sync-thmayduqMx"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

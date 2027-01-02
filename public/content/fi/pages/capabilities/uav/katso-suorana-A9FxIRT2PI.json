@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "5ba9ce7a-a665-4b78-86aa-d1f5342fe0a0",
+  "slug": "katso-suorana-A9FxIRT2PI",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Katso suorana",
+  "breadcrumb": [
+    "Lento",
+    "Katso suorana"
+  ],
+  "createdAt": "2027-01-02T13:33:17.991Z",
+  "updatedAt": "2027-01-02T13:40:38.364Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/watch-it-live-7JVDNBZ2Wq",
+    "sv": "/sv/capabilities/uav/se-det-direkt-NPBahX5C3H"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Lennokki nousee",
+          "layout": "image-bottom",
+          "html": "<p>Kun lennokki on ilmassa, napauta tehtäväkortissa Took off.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/81c2ed7f2b0cbadf.webp",
+              "alt": "Lennokki nousee. Kun lennokki on ilmassa, napauta tehtäväkortissa Took off.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7185,
+            "y": 0.741
+          }
+        },
+        {
+          "title": "Julkaise syötteeseen",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync kysyy, julkaistaanko Recon 1 Executing syötteeseen uav. Napauta OK.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/1d53537f8fdb0bd2.webp",
+              "alt": "Julkaise syötteeseen. Data Sync kysyy, julkaistaanko Recon 1 Executing syötteeseen uav. Napauta OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "Näytä lennokki",
+          "layout": "image-bottom",
+          "html": "<p>Tämä lista aukeaa kortin painikkeesta Drone track. Napauta By hand, niin siirrät merkkiä itse.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/4605ff46cfe60a95.webp",
+              "alt": "Näytä lennokki. Tämä lista aukeaa kortin painikkeesta Drone track. Napauta By hand, niin siirrät merkkiä itse.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.15,
+            "y": 0.5991
+          }
+        },
+        {
+          "title": "Julkaise vielä kerran",
+          "layout": "image-bottom",
+          "html": "<p>Kun Drone 1 on paikallaan, Data Sync kysyy uudelleen. Napauta OK.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/6eece47d47beb920.webp",
+              "alt": "Julkaise vielä kerran. Kun Drone 1 on paikallaan, Data Sync kysyy uudelleen. Napauta OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "Piirrä lentojälki",
+          "layout": "image-bottom",
+          "html": "<p>Drone 1 odottaa kohdassa Start. Napauta tehtäväkortissa Draw track.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/5dfe8f6947f4baff.webp",
+              "alt": "Piirrä lentojälki. Drone 1 odottaa kohdassa Start. Napauta tehtäväkortissa Draw track.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2796,
+            "y": 0.8641
+          }
+        },
+        {
+          "title": "Näytä, missä se lentää",
+          "layout": "image-bottom",
+          "html": "<p>Paneeliin jäävät Draw track ja Marker. Napauta karttaa siitä, missä lennokki on.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/11b199ef0ffd3072.webp",
+              "alt": "Näytä, missä se lentää. Paneeliin jäävät Draw track ja Marker. Napauta karttaa siitä, missä lennokki on.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.313,
+            "y": 0.3846
+          }
+        },
+        {
+          "title": "Esikunta katsoo",
+          "layout": "image-bottom",
+          "html": "<p>ECHO5 on jo liittänyt videon osoitteen kohtaan Settings, joten lennolla on painike Watch. Napauta Watch.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/40ff02051c638d33.webp",
+              "alt": "Esikunta katsoo. ECHO5 on jo liittänyt videon osoitteen kohtaan Settings, joten lennolla on painike Watch. Napauta Watch.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5333,
+            "y": 0.7679
+          },
+          "clip": "/content/clips/236c80e5d867021e.mp4"
+        },
+        {
+          "title": "Suora video ATAKissa",
+          "layout": "image-bottom",
+          "html": "<p>Lennokin suora video toistuu kartan alla ja kulkee yksikkösi palvelimen kautta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/bc766c3cc7d02ab8.webp",
+              "alt": "Suora video ATAKissa. Lennokin suora video toistuu kartan alla ja kulkee yksikkösi palvelimen kautta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Toista ja kaappaa videota",
+            "href": "/fi/guides/tak-guide/toista-ja-kaappaa-videota-xag7zBmlMd"
+          },
+          "clip": "/content/clips/8b9eb6877f56d6cb.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

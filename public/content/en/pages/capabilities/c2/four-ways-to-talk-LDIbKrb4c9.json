@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "5045df00-e031-466c-a5ba-23c3bb813a02",
+  "slug": "four-ways-to-talk-LDIbKrb4c9",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Four ways to talk",
+  "breadcrumb": [
+    "Comms",
+    "Four ways to talk"
+  ],
+  "createdAt": "2027-01-02T13:23:24.588Z",
+  "updatedAt": "2027-01-02T13:39:30.121Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/nelja-tapaa-pitaa-yhteytta-oZpH4gBXQc",
+    "sv": "/sv/capabilities/c2/fyra-satt-att-halla-kontakt-eAebh8zJsE"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Talk from the map",
+          "layout": "image-bottom",
+          "html": "<p>Chat and Voice sit on the bar at the edge of the map. Tap Chat to write.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/faa2ea6622560394.webp",
+              "alt": "Talk from the map. Chat and Voice sit on the bar at the edge of the map. Tap Chat to write.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0657,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Chats and calls",
+          "layout": "image-bottom",
+          "html": "<p>Your rooms are listed here. Element X opens the same chats and makes voice and video calls.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/60cb136fa67f3783.webp",
+              "alt": "Chats and calls. Your rooms are listed here. Element X opens the same chats and makes voice and video calls.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Messaging in Matrix",
+            "href": "/en/guides/matrix-guide/messaging-in-matrix-MFNQHEi50M"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

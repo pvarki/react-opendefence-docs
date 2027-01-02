@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "f2d55f28-ebaa-4bee-9755-9682faf5005b",
+  "slug": "oma-palvelin-DFVgoiNzah",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Oma palvelin",
+  "breadcrumb": [
+    "Hallinta",
+    "Oma palvelin"
+  ],
+  "createdAt": "2027-01-02T13:33:11.802Z",
+  "updatedAt": "2027-01-02T13:40:32.931Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/your-own-server-wDKRMJ2QLT",
+    "sv": "/sv/capabilities/c2/din-egen-server-wP7CEaiLAf"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Yksikkösi palvelut",
+          "layout": "image-bottom",
+          "html": "<p>Yksikkösi palvelimella toimivat nämä palvelut. Napauta ylhäällä Online.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9ca706908794bd26.webp",
+              "alt": "Yksikkösi palvelut. Yksikkösi palvelimella toimivat nämä palvelut. Napauta ylhäällä Online.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8426,
+            "y": 0.1598
+          }
+        },
+        {
+          "title": "Kaikki käynnissä",
+          "layout": "image-bottom",
+          "html": "<p>Jokaisen palvelun kohdalla yksikkösi palvelimella lukee OPERATIONAL, kun se on käynnissä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b2ab718e9adc4c48.webp",
+              "alt": "Kaikki käynnissä. Jokaisen palvelun kohdalla yksikkösi palvelimella lukee OPERATIONAL, kun se on käynnissä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Johdanto",
+            "href": "/fi/deploy-app/johdanto-pVdcEzIB4j"
+          }
+        }
+      ]
+    }
+  ]
+}
