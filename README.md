@@ -58,61 +58,26 @@ Collections are registered in [config/collections.ts](config/collections.ts).
 ### Capability books
 
 The two books on the Capabilities shelf, `capabilities/c2` and
-`capabilities/uav`, live in this repository, not in Outline. Each job is one page
-with one slideset. The pages are built from:
+`capabilities/uav`, are Outline collections. Write and translate them in
+Outline like the other guides. The weekly sync brings them in.
 
-- `src/lib/capabilities.ts`: the chapters, the jobs and the guide each job links to.
-- `src/lib/capabilityStories/<locale>.json`: the story of each job, slide by
-  slide. English is the source. fi and sv hold the same jobs and slide ids.
-- `src/lib/capabilityShots.json`: the pictures a shoot delivered, by slide id. A
-  job shows one diagram until a shoot has answered for every slide of its story.
-- `src/locales/*.json`: every other word.
+A step can carry extra lines for a tap circle, a guide button or a clip, and a
+page can carry a map credit. See
+[Write a step guide](docs/authoring/02-write-a-step-guide.md#extra-lines-in-a-step).
 
-After you change any of those, run:
+The Capabilities overview page and the home page block stay in code:
+`src/lib/capabilities.ts` and `src/locales/*.json`. A new page needs no code
+change. The overview and the home page show only the jobs in the demo video
+(`demo.scenes`). Change the code when you rename one of those jobs or change
+the video.
 
-```bash
-pnpm build:capability-books
-```
+To rename one of those jobs, change the page title in Outline and
+`home.capabilities.<book>.points.<job>.title` in every locale file.
 
-It rewrites the books' pages, sidebars and entries in `manifest.json` and
-`translations.json` for en, fi and sv, and the drawings in
-`public/images/capabilities/diagrams/`. It touches nothing else. A test fails
-when the files on disk differ from what the command would write. Do not edit
-the files by hand.
-
-Every slide has a picture: a phone or desk screenshot, or a diagram from
-`scripts/lib/capability-diagrams.ts`. The job's full guide is a button, the
-`link` of the last slide. A slide's `tap` draws the ring, and its `clip` plays a
-short silent video over the picture.
-
-#### Import a shoot
-
-A shoot is a folder with `shots.json`, the pictures it names (PNG, 1080x2340 for
-a phone or 1440x900 for a desk) and its clips (MP4, no sound, 600 KiB at most).
-
-```bash
-pnpm import:capability-shots <folder> --dry-run   # show what would change
-pnpm import:capability-shots <folder>
-pnpm build:capability-books
-```
-
-The import converts each picture to WebP into `public/images/capabilities/story/`,
-copies the clips to `public/videos/capabilities/story/` and writes
-`capabilityShots.json` with each tap as a fraction of the picture. A corrected
-title and text, or a slide the stories lack, goes into the English stories. It
-prints every change. If any entry is refused (a wrong size, a tap outside the
-picture, a clip with sound), it writes nothing. `--root <dir>` imports into a
-copy of the data files.
-
-A slide with `file: null` could not be shot: the page drops it and its text joins
-the slide before. A slide that only a diagram can show has `drawn` in the stories.
-A corrected or added slide needs its fi and sv words in the same change, or the
-stories test fails.
-
-The weekly sync skips these books because their entries in
-`config/collections.ts` say `source: "repo"`. To move a book to Outline, write
-its pages there, give its entry the real collection id and remove
-`source: "repo"`, then run `pnpm sync:outline` and delete the old files here.
+The Under construction banner comes only from the under development marker in
+Outline. To release a job, delete the marker from its pages. The `status` of a
+job in `src/lib/capabilities.ts` changes nothing on the site. If you change
+it, change the list in `src/lib/capabilities.test.ts` with it.
 
 ## Architecture
 

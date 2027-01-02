@@ -63,18 +63,17 @@ which is the point. It previews fine right where you write it.
 
 - **Desktop:** a slide deck. One step per slide, image plus caption,
   arrow keys to move.
-- **Mobile:** a numbered step list, scrolled like a checklist.
+- **Mobile:** the same deck, one step at a time. The screenshot is above the
+  caption. Swipe or tap the arrow to move.
 
 You write it once; the site picks the right layout.
 
 ## One image per step
 
 Each step gets exactly one screenshot. If a step needs two images,
-that's two steps — split it. Steps with no image are fine too; they
-render as text-only.
-
-Validation warns about image-layout steps without an image
-(`slideset-step-missing-image`), so keep it tight.
+that's two steps. Split it. Steps with no image are fine too and show as
+text only. Nothing warns about a forgotten screenshot, so check each step
+yourself.
 
 ## Extra lines in a step
 
@@ -130,10 +129,14 @@ clip's still picture:
 [clip](link to the uploaded mp4)
 ```
 
+Keep it short and small, about 600 KB. It plays without sound. A file over
+25 MB is left out, and the sync log names it.
+
 ### Pictures in a capability guide
 
-Each picture in a capability guide has its slide id as alt text.
-Leave it as it is.
+The site makes each picture's alt text from the step's title and caption.
+You do not need to write any for a new picture. Older pictures have a slide
+id there. Leave it as it is.
 
 If a `META:` line shows up in a caption on the site, it is mistyped.
 Validation warns about it (`mistyped-marker`).

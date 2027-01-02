@@ -91,7 +91,8 @@ an attachment. The sync copies it to the site, and the link opens it
 from docs.opendefence.fi. Only PDFs linked from a visible page are
 published: a hidden page's attachments stay in Outline. A file larger
 than 25 MB is left out, and the sync log says which one. The same
-file attached to the en, fi and sv pages is stored once.
+file attached to the en, fi and sv pages is stored once. The 25 MB limit
+also applies to [clips](02-write-a-step-guide.md#clip).
 
 ## Naming: it's "Deploy App"
 

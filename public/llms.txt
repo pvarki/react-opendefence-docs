@@ -51,7 +51,7 @@ Then use the developer documentation and references on this site:
 
 ## Notes for agents
 
-- Content is authored in Outline and synced into the site as JSON; you do not have write access to the live site. To change docs, edit in Outline (see the "Writing docs" guides) — not the JSON. The two capability guide books are the exception: they are built from files in the repository (`pnpm build:capability-books`), and the Outline sync leaves them alone.
+- Content is authored in Outline and synced into the site as JSON; you do not have write access to the live site. To change docs, edit in Outline (see the "Writing docs" guides) — not the JSON.
 - Prefer the JSON endpoints above over rendering the SPA. Fetch `manifest.json`, walk the sidebars, then read page JSON.
 - A Pagefind full-text index is published under `/pagefind/` if your runtime can use it; otherwise enumerate via the manifest.
 - All product integrations shown here are open source. Code lives in the [pvarki GitHub organization](https://github.com/pvarki).
