@@ -323,7 +323,7 @@ test.describe("with motion", () => {
       [
         1,
         [
-          "OpenDefence lets you deploy the tools your troops need. One login for all tools, one server for a unit, federate as you need.",
+          "OpenDefence lets you deploy the tools your troops need. One login for all tools, one server for a unit. Federation between units is under construction.",
         ],
       ],
       [
@@ -339,6 +339,7 @@ test.describe("with motion", () => {
           "Deploy your sovereign servers.",
           "Each unit can manage their users using Deploy App.",
           "No single point of failure. Decentralized, as a military service should be.",
+          "Links between the servers are under construction.",
         ],
       ],
     ];
@@ -1090,7 +1091,7 @@ test.describe("with reduced motion", () => {
     await press(page, 4);
     await expect(stage(page).getByText("A server per unit")).toBeVisible();
     await expect(
-      stage(page).getByText("Federate with each other"),
+      stage(page).getByText("Federate with each other, under construction"),
     ).toBeVisible();
     await expectTextsInside(page);
     // A server box above every group, and the lines between some of them.

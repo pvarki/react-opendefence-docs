@@ -13,15 +13,7 @@ test.beforeEach(async ({ page }) => {
 
 const C2 = { key: "c2", title: "Unit command and control" };
 const UAV = { key: "uav", title: "UAV operations" };
-const CHAPTERS = [
-  "Map",
-  "Situation",
-  "Comms",
-  "Video",
-  "Files",
-  "Manage",
-  "What do you need?",
-];
+const CHAPTERS = ["Map", "Situation", "Comms", "Video", "Files", "Manage"];
 
 /** The step the go-through shows now: the key of its point, from the step's text block. */
 const step = (scope: Page | Locator) => scope.locator("[data-cap-scene]");
