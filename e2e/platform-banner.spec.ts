@@ -1094,15 +1094,17 @@ test.describe("with reduced motion", () => {
       stage(page).getByText("Federate with each other, under construction"),
     ).toBeVisible();
     await expectTextsInside(page);
-    // A server box above every group, and the lines between some of them.
-    await expect(stage(page).locator("svg")).toHaveCount(isPhone(page) ? 3 : 4);
-    // The drawing is a picture, not a clip, and it is not footage to credit.
-    await expect(
-      banner(page).locator('img[data-pb-video="platform/units"]'),
-    ).toHaveAttribute(
-      "src",
-      new RegExp(`units-${isPhone(page) ? "full" : "wide"}\\.svg$`),
+    // Units with a server each on the map, and the lines between some of them.
+    await expect(stage(page).locator("[data-pb-unit]")).toHaveCount(
+      isPhone(page) ? 3 : 4,
     );
+    await expect(
+      stage(page).locator("[data-pb-unit] [data-pb-server]"),
+    ).toHaveCount(isPhone(page) ? 3 : 4);
+    await expect(stage(page).locator("[data-pb-link]")).toHaveCount(
+      isPhone(page) ? 1 : 2,
+    );
+    // The drawing is not footage to credit.
     await expect(
       stage(page).getByText("Video: Finnish Defence Forces"),
     ).toHaveCount(0);
