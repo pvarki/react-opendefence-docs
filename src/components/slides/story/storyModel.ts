@@ -17,8 +17,8 @@ export function pictureRatio(image: Slide["images"][number] | undefined) {
   return image?.width && image.height ? image.width / image.height : 0.46;
 }
 
-/** From this ratio up a picture is no phone screen. */
-export const PLAIN_FRAME_RATIO = 0.9;
+/** From this ratio up a picture gets no phone frame: a drawn diagram is about 0.75 wide to tall, a phone screen about 0.46. */
+export const PLAIN_FRAME_RATIO = 0.7;
 
 /**
  * What stands around a slide's picture: a phone around a phone screenshot, a

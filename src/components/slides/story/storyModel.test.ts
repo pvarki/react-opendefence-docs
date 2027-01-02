@@ -34,6 +34,9 @@ describe("shapeOf", () => {
       "plain",
     );
     expect(shapeOf(picture(1000, 1000))).toBe("plain");
+    expect(shapeOf(picture(1080, 1440))).toBe("plain");
+    expect(shapeOf(picture(700, 1000))).toBe("plain");
+    expect(shapeOf(picture(690, 1000))).toBe("phone");
   });
 });
 
