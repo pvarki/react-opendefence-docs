@@ -1,6 +1,11 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import type { LocaleManifest } from "@shared/content-schema";
-import { applySectionStatus } from "./loader";
+import { applySectionStatus, loadPage } from "./loader";
+
+// The site under a sub-path, as the pull request preview serves it.
+vi.mock("@/lib/base", () => ({
+  withBase: (path: string) => (path.startsWith("/") ? `/sub${path}` : path),
+}));
 
 const book = (slug: string, section: "guides" | "wikis" | "dev") => ({
   slug,
@@ -53,5 +58,48 @@ describe("applySectionStatus", () => {
       true,
     ]);
     expect(seen.pages.map((p) => !!p.underDevelopment)).toEqual([false, true]);
+  });
+});
+
+describe("loadPage under a sub-path", () => {
+  it("puts the base path in front of a slide's picture and clip", async () => {
+    const doc = {
+      schemaVersion: 1,
+      id: "p",
+      slug: "p",
+      collection: "guides/tak-guide",
+      locale: "en",
+      title: "P",
+      breadcrumb: ["P"],
+      createdAt: "2026-01-01T00:00:00.000Z",
+      updatedAt: "2026-01-01T00:00:00.000Z",
+      headings: [],
+      blocks: [
+        {
+          type: "slideset",
+          source: "canonical",
+          slides: [
+            {
+              layout: "image-left",
+              html: "",
+              images: [{ src: "/content/images/a.webp" }],
+              clip: "/content/clips/a.mp4",
+            },
+          ],
+        },
+      ],
+    };
+    vi.stubGlobal("fetch", async () => new Response(JSON.stringify(doc)));
+    const page = await loadPage("/content/en/pages/p.json");
+    vi.unstubAllGlobals();
+
+    expect(page.blocks[0]).toMatchObject({
+      slides: [
+        {
+          images: [{ src: "/sub/content/images/a.webp" }],
+          clip: "/sub/content/clips/a.mp4",
+        },
+      ],
+    });
   });
 });
