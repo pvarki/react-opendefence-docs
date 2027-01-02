@@ -319,8 +319,8 @@
           }
         },
         "platform": {
-          "statement": "OpenDefencella annat joukoillesi niiden tarvitsemat työkalut. Yksi kirjautuminen kaikkiin työkaluihin, yksi palvelin yksikköä kohti, federointi tarpeen mukaan.",
-          "alt": "Kohtaus 2/4: hidastettua videota puhelinta käyttävästä sotilaasta ja yksi kirjautuminen kaikkiin työkaluihin, sitten Deploy Appin etusivu puhelimen näytöllä, joka vierii tuotteisiin: TAK antaa yhteisen kartan, MediaMTX suoran videon, Matrix viestit ja puhelut, CryptPad yhteiset tiedostot, Voice tangenttipuheen ja BattleLog ison näytön, joka on vielä työn alla. Lopuksi piirros, jossa useat yksiköt seisovat erillisinä ryhminä. Jokaisen ryhmän yläpuolelle laskeutuu alustapalvelin, palvelin joka yksikölle, ja viivat yhdistävät osan niistä: yksiköt federoivat keskenään.",
+          "statement": "OpenDefencella annat joukoillesi niiden tarvitsemat työkalut. Yksi kirjautuminen kaikkiin työkaluihin, yksi palvelin yksikköä kohti. Yksiköiden välinen federointi on työn alla.",
+          "alt": "Kohtaus 2/4: hidastettua videota puhelinta käyttävästä sotilaasta ja yksi kirjautuminen kaikkiin työkaluihin, sitten Deploy Appin etusivu puhelimen näytöllä, joka vierii tuotteisiin: TAK antaa yhteisen kartan, MediaMTX suoran videon, Matrix viestit ja puhelut, CryptPad yhteiset tiedostot, Voice tangenttipuheen ja BattleLog ison näytön, joka on vielä työn alla. Lopuksi piirros, jossa useat yksiköt seisovat erillisinä ryhminä. Jokaisen ryhmän yläpuolelle laskeutuu alustapalvelin, palvelin joka yksikölle, ja viivat yhdistävät osan niistä: yksiköt federoivat keskenään, mikä on vielä työn alla.",
           "phone": {
             "label": "Pääsy työkaluihin",
             "pointers": {
@@ -340,7 +340,7 @@
           },
           "units": {
             "server": "Palvelin joka yksikölle",
-            "federate": "Federoivat keskenään"
+            "federate": "Federoivat keskenään, työn alla"
           }
         },
         "bricks": {
@@ -353,7 +353,8 @@
           "caption": "Ota suvereenit palvelimesi käyttöön.",
           "text": "Jokainen yksikkö voi hallinnoida käyttäjiään Deploy Appilla.",
           "extra": "Mikään yksittäinen vika ei kaada kaikkea. Hajautettu, kuten sotilaskäytössä kuuluu olla.",
-          "alt": "Kohtaus 4/4: laatikko pienenee ja asettuu organisaatiopuun huipulle. Sen jälkeen jokaiselle yksikölle ilmestyy kopio rivi kerrallaan: prikaatille, sen pataljoonille ja niiden komppanioille."
+          "links": "Palvelinten väliset yhteydet ovat työn alla.",
+          "alt": "Kohtaus 4/4: laatikko pienenee ja asettuu organisaatiopuun huipulle. Sen jälkeen jokaiselle yksikölle ilmestyy kopio rivi kerrallaan: prikaatille, sen pataljoonille ja niiden komppanioille. Niiden väliset viivat ovat katkoviivoja: palvelinten väliset yhteydet ovat työn alla."
         }
       },
       "segment": "{{title}}, {{n}}/{{total}}",

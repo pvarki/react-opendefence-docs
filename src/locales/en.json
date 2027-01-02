@@ -319,8 +319,8 @@
           }
         },
         "platform": {
-          "statement": "OpenDefence lets you deploy the tools your troops need. One login for all tools, one server for a unit, federate as you need.",
-          "alt": "Scene 2 of 4: slowed footage of a soldier using a phone, with one login for all tools, then Deploy App's front page on a phone screen, which scrolls to its products: TAK for the shared map, MediaMTX for live video, Matrix for chat and calls, CryptPad for shared files, Voice for push-to-talk, and BattleLog for a big screen, still under construction. Last a drawing of several units standing as separate groups. A platform server lands above each group, a server per unit, and lines join some of them: units federate with each other.",
+          "statement": "OpenDefence lets you deploy the tools your troops need. One login for all tools, one server for a unit. Federation between units is under construction.",
+          "alt": "Scene 2 of 4: slowed footage of a soldier using a phone, with one login for all tools, then Deploy App's front page on a phone screen, which scrolls to its products: TAK for the shared map, MediaMTX for live video, Matrix for chat and calls, CryptPad for shared files, Voice for push-to-talk, and BattleLog for a big screen, still under construction. Last a drawing of several units standing as separate groups. A platform server lands above each group, a server per unit, and lines join some of them: units federate with each other, which is still under construction.",
           "phone": {
             "label": "Access to tools",
             "pointers": {
@@ -340,7 +340,7 @@
           },
           "units": {
             "server": "A server per unit",
-            "federate": "Federate with each other"
+            "federate": "Federate with each other, under construction"
           }
         },
         "bricks": {
@@ -353,7 +353,8 @@
           "caption": "Deploy your sovereign servers.",
           "text": "Each unit can manage their users using Deploy App.",
           "extra": "No single point of failure. Decentralized, as a military service should be.",
-          "alt": "Scene 4 of 4: the box shrinks and takes its place at the top of an organisation tree. A copy of it then appears on every unit, row by row: one brigade, its battalions and their companies."
+          "links": "Links between the servers are under construction.",
+          "alt": "Scene 4 of 4: the box shrinks and takes its place at the top of an organisation tree. A copy of it then appears on every unit, row by row: one brigade, its battalions and their companies. The lines between them are dashed: the links between the servers are under construction."
         }
       },
       "segment": "{{title}}, {{n}} of {{total}}",

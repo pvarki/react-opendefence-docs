@@ -105,6 +105,9 @@ const ROW_DRAWN = [0.9, 1.4, 1.8];
 const LAND_FROM = [0, 2.3, 3.4];
 const LAND_STEP = [0, 0.16, 0.1];
 
+/** The links between the levels are not built: the dashed amber of the BattleLog brick. */
+const UNBUILT_DASH = "5 3.5";
+
 const ROW_NAMES = ["brigade", "battalion", "company"] as const;
 
 /** A connector from a node's tile down to its parent's: stem, bar, stem. */
@@ -171,6 +174,7 @@ function DeployScene({ geo }: { geo: Geo }) {
                 fill="none"
                 className="stroke-border"
                 strokeWidth={1.6}
+                strokeDasharray={UNBUILT_DASH}
               />
             ))}
           {row.map((n) => (
@@ -201,8 +205,9 @@ function DeployScene({ geo }: { geo: Geo }) {
                 className="pb-fade"
                 d={link(geo, parent, n)}
                 fill="none"
-                stroke="var(--od-eyebrow)"
+                stroke="var(--od-warning)"
                 strokeWidth={1.8}
+                strokeDasharray={UNBUILT_DASH}
                 style={css({ "--d": `${delay}s`, "--t": "0.4s" })}
               />
               <g

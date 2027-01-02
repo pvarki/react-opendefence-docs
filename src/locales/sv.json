@@ -319,8 +319,8 @@
           }
         },
         "platform": {
-          "statement": "Med OpenDefence ger du dina soldater de verktyg de behöver. En inloggning för alla verktyg, en server per förband, federera efter behov.",
-          "alt": "Scen 2 av 4: långsamma videobilder på en soldat med en telefon, med en inloggning för alla verktyg, sedan Deploy Apps förstasida på en telefonskärm, som rullar till produkterna: TAK ger en gemensam karta, MediaMTX livevideo, Matrix chatt och samtal, CryptPad delade filer, Voice push-to-talk och BattleLog en stor skärm, som ännu är under uppbyggnad. Sist en teckning av flera förband som står i skilda grupper. En plattformsserver landar ovanför varje grupp, en server per förband, och linjer förbinder några av dem: förbanden federerar med varandra.",
+          "statement": "Med OpenDefence ger du dina soldater de verktyg de behöver. En inloggning för alla verktyg, en server per förband. Federation mellan förband är under uppbyggnad.",
+          "alt": "Scen 2 av 4: långsamma videobilder på en soldat med en telefon, med en inloggning för alla verktyg, sedan Deploy Apps förstasida på en telefonskärm, som rullar till produkterna: TAK ger en gemensam karta, MediaMTX livevideo, Matrix chatt och samtal, CryptPad delade filer, Voice push-to-talk och BattleLog en stor skärm, som ännu är under uppbyggnad. Sist en teckning av flera förband som står i skilda grupper. En plattformsserver landar ovanför varje grupp, en server per förband, och linjer förbinder några av dem: förbanden federerar med varandra, vilket ännu är under uppbyggnad.",
           "phone": {
             "label": "Tillgång till verktygen",
             "pointers": {
@@ -340,7 +340,7 @@
           },
           "units": {
             "server": "En server per förband",
-            "federate": "Federera med varandra"
+            "federate": "Federera med varandra, under uppbyggnad"
           }
         },
         "bricks": {
@@ -353,7 +353,8 @@
           "caption": "Driftsätt dina suveräna servrar.",
           "text": "Varje förband kan hantera sina användare med Deploy App.",
           "extra": "Ingen enskild felpunkt. Decentraliserat, som det ska vara i militärt bruk.",
-          "alt": "Scen 4 av 4: lådan krymper och tar plats överst i ett organisationsträd. Sedan dyker en kopia upp på varje enhet, rad för rad: en brigad, dess bataljoner och deras kompanier."
+          "links": "Länkarna mellan servrarna är under uppbyggnad.",
+          "alt": "Scen 4 av 4: lådan krymper och tar plats överst i ett organisationsträd. Sedan dyker en kopia upp på varje enhet, rad för rad: en brigad, dess bataljoner och deras kompanier. Linjerna mellan dem är streckade: länkarna mellan servrarna är under uppbyggnad."
         }
       },
       "segment": "{{title}}, {{n}} av {{total}}",

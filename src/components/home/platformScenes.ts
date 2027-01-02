@@ -59,7 +59,7 @@ export const SCENES: readonly Scene[] = [
   {
     id: "deploy",
     kind: "drawn",
-    lines: ["caption", "text", "extra"],
+    lines: ["caption", "text", "extra", "links"],
     seconds: 9,
   },
 ];

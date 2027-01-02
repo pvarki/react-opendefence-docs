@@ -83,7 +83,7 @@ describe("SCENES", () => {
       ["statement", "answer"],
       ["statement"],
       ["caption", "text"],
-      ["caption", "text", "extra"],
+      ["caption", "text", "extra", "links"],
     ]);
   });
 });
