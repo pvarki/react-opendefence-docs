@@ -8,29 +8,33 @@ import {
 } from "../config/collections";
 
 describe("the collection registry", () => {
-  it("passes its own validation, repo books included", () => {
+  it("passes its own validation", () => {
     expect(() => validateCollectionConfig()).not.toThrow();
   });
 
-  it("holds the two capability books, built from this repository", () => {
-    expect(CAPABILITY_COLLECTIONS.map((c) => [c.slug, c.collectionId])).toEqual(
-      [
-        ["capabilities/c2", "0c2b0a11-6f1e-4c55-9d3a-5b7e2a9c1c20"],
-        ["capabilities/uav", "0c2b0a11-6f1e-4c55-9d3a-5b7e2a9c1a57"],
-      ],
-    );
+  it("holds the two capability books, as ordinary books", () => {
+    expect(CAPABILITY_COLLECTIONS.map((c) => c.slug)).toEqual([
+      "capabilities/c2",
+      "capabilities/uav",
+    ]);
     for (const book of CAPABILITY_COLLECTIONS) {
       expect(book.section).toBe("capabilities");
-      expect(book.source).toBe("repo");
+      expect(book.collectionId).toMatch(
+        /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/,
+      );
+      expect(book.labels).toEqual({
+        fi: expect.any(String),
+        sv: expect.any(String),
+      });
     }
   });
 
-  it("marks no other book as built from this repository", () => {
-    const repo = ALL_COLLECTIONS.filter((c) => c.source === "repo");
-    expect(repo).toEqual(CAPABILITY_COLLECTIONS);
+  it("gives every book its own collection id", () => {
+    const ids = ALL_COLLECTIONS.map((c) => c.collectionId);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("lists the repo books last, so no other book's order changes", () => {
+  it("lists the capability books last, so no other book's order changes", () => {
     const tail = ALL_COLLECTIONS.slice(-CAPABILITY_COLLECTIONS.length);
     expect(tail).toEqual(CAPABILITY_COLLECTIONS);
   });

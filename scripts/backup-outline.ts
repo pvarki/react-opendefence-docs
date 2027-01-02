@@ -21,11 +21,7 @@ import path from "node:path";
 
 import { rateLimitedFetch } from "./lib/rate-limited-fetch";
 import { ALL_COLLECTIONS, type CollectionConfig } from "../config/collections";
-import {
-  parseSyncArgs,
-  repoBooksLine,
-  splitCollectionsByFilter,
-} from "./lib/sync-helpers";
+import { collectionMatchesFilter, parseSyncArgs } from "./lib/sync-helpers";
 
 const BACKUP_DIR = path.join(process.cwd(), "backups", "outline");
 const API_BASE =
@@ -120,19 +116,14 @@ async function backupCollection(
 
 async function main() {
   const args = parseSyncArgs(process.argv.slice(2));
-  // Books built from files in this repository have no Outline collection.
-  const { outline: selected, repo } = splitCollectionsByFilter(
-    ALL_COLLECTIONS,
-    args.collection,
-  );
+  const selected = args.collection
+    ? ALL_COLLECTIONS.filter((c) =>
+        collectionMatchesFilter(c, args.collection!),
+      )
+    : ALL_COLLECTIONS;
   if (selected.length === 0) {
-    if (repo.length > 0) {
-      console.log(repoBooksLine(repo));
-      return;
-    }
     throw new Error(`no collections match "${args.collection}"`);
   }
-  if (repo.length > 0) console.log(repoBooksLine(repo));
   if (!API_KEY) throw new Error("OUTLINE_API_KEY is not set");
 
   await fs.mkdir(BACKUP_DIR, { recursive: true });

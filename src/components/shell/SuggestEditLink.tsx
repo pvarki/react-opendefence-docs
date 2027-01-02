@@ -1,15 +1,12 @@
 import { Pencil } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { getCollectionBySlug } from "@config/collections";
 import { suggestEditUrl } from "@/lib/guideLinks";
 import { cn } from "@/lib/utils";
 
 /**
  * "Suggest an edit →" — opens a prefilled GitHub issue for this page. Anyone
  * with a GitHub account can propose a change; a maintainer applies it in
- * Outline. Sits beside {@link GuideIssuesLink} in the page footer. A book built
- * from files in this repository (`source: "repo"`) has no Outline document, so
- * it has no link.
+ * Outline. Sits beside {@link GuideIssuesLink} in the page footer.
  */
 export function SuggestEditLink({
   collection,
@@ -23,7 +20,6 @@ export function SuggestEditLink({
   className?: string;
 }) {
   const { t } = useTranslation();
-  if (getCollectionBySlug(collection)?.source === "repo") return null;
   // Footer renders on inert neighbor panes too, but only the current (active)
   // pane is interactive — so location.href is the right page when clicked.
   const pageUrl = typeof window === "undefined" ? "" : window.location.href;

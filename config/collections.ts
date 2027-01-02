@@ -9,10 +9,6 @@
  * 3. Pick the section: which tab the book lives under.
  * 4. Add an entry below and include it in ALL_COLLECTIONS.
  * 5. Run `pnpm sync:outline` and open a PR.
- *
- * A book with `source: "repo"` is built from files in this repository, not
- * from Outline (see CAPABILITY_COLLECTIONS). The sync, the backup and the
- * posting scripts leave it alone, and its manifest entries are kept as they are.
  */
 
 import type { Locale } from "../shared/content-schema";
@@ -36,12 +32,6 @@ export interface CollectionConfig {
   description: string;
   /** Set when a collection has no en/fi/sv locale root docs (treated as en). */
   noLocale?: boolean;
-  /**
-   * "repo": the book is built from files in this repository, not synced from
-   * Outline. Absent means Outline. Its `collectionId` is made up, not an
-   * Outline id.
-   */
-  source?: "repo";
 }
 
 export const MAIN_COLLECTION: CollectionConfig = {
@@ -188,34 +178,33 @@ export const DEV_BOOK_COLLECTIONS: CollectionConfig[] = [
 ];
 
 /**
- * One guide book per capability, on the Capabilities shelf. Built by
- * `pnpm build:capability-books` from src/lib/capabilities.ts and the locale
- * files, so the weekly Outline sync leaves them alone. The ids are made up for
- * this purpose: they are not Outline ids. Label and description are the
- * capability's English title and sentence.
+ * One guide book per capability, on the Capabilities shelf. Each is an Outline
+ * collection, synced like the other guides. Label and description are the
+ * capability's English title and sentence; `labels` names the book in Finnish
+ * and Swedish.
  */
 export const CAPABILITY_COLLECTIONS: CollectionConfig[] = [
   {
-    collectionId: "0c2b0a11-6f1e-4c55-9d3a-5b7e2a9c1c20",
+    collectionId: "44d1c1b5-16df-4b7d-a149-14c717ee76a9",
     label: "Unit command and control",
+    labels: { fi: "Yksikön johtaminen", sv: "Ledning av förbandet" },
     slug: "capabilities/c2",
     section: "capabilities",
     description:
       "See your team, share what you see and talk to each other on one phone.",
-    source: "repo",
   },
   {
-    collectionId: "0c2b0a11-6f1e-4c55-9d3a-5b7e2a9c1a57",
+    collectionId: "61d3c6a3-3e22-488d-94a7-f054645b6f1b",
     label: "UAV operations",
+    labels: { fi: "Lennokkitoiminta", sv: "UAV-verksamhet" },
     slug: "capabilities/uav",
     section: "capabilities",
     description:
       "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
-    source: "repo",
   },
 ];
 
-// The repo books come last, so no other book's `order` changes.
+// The capability books come last, so no other book's `order` changes.
 export const ALL_COLLECTIONS: CollectionConfig[] = [
   MAIN_COLLECTION,
   ...GUIDE_COLLECTIONS,

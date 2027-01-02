@@ -69,8 +69,7 @@ import {
 import {
   runWithConcurrency,
   parseSyncArgs,
-  splitCollectionsByFilter,
-  repoBooksLine,
+  collectionMatchesFilter,
   shouldSyncDoc,
   buildBookManifestPages,
   buildLocaleManifest,
@@ -912,17 +911,14 @@ function printCompletionReport(stats: SyncStats): void {
 async function main() {
   const args = parseSyncArgs(process.argv.slice(2));
 
-  // Filter collections if specified. Books built from files in this repository
-  // (`source: "repo"`) are never synced: they keep their files and manifest
-  // entries (see buildLocaleManifest), and say nothing unless a filter names one.
-  const { outline: collectionsToSync, repo: repoBooks } =
-    splitCollectionsByFilter(ALL_COLLECTIONS, args.collection);
+  // Filter collections if specified
+  const collectionsToSync = args.collection
+    ? ALL_COLLECTIONS.filter((c) =>
+        collectionMatchesFilter(c, args.collection!),
+      )
+    : ALL_COLLECTIONS;
 
   if (collectionsToSync.length === 0) {
-    if (repoBooks.length > 0) {
-      console.log(repoBooksLine(repoBooks));
-      return;
-    }
     console.error(
       chalk.red(`✖ No collections found matching: ${args.collection}`),
     );
@@ -953,8 +949,6 @@ async function main() {
     console.error(chalk.red("Error:"), error);
     process.exit(1);
   }
-
-  if (repoBooks.length > 0) console.log(chalk.gray(repoBooksLine(repoBooks)));
 
   // Rewritten below; cleared first so a failed run leaves no stale warnings.
   await clearSyncWarnings();
@@ -1324,7 +1318,7 @@ async function main() {
 
   // Stale cleanup: within collections synced this run, delete page files
   // whose slug is no longer in the new manifest (docs vanished remotely or
-  // were renamed). Repo books are never synced, so their files stay.
+  // were renamed).
   for (const locale of LOCALES) {
     const manifest = newManifests.get(locale)!;
     for (const collectionSlug of syncedBooks.get(locale)!.keys()) {
