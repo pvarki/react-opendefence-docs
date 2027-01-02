@@ -174,6 +174,8 @@ export interface BookEntryInput {
   status: DocSyncStatus;
   /** Previous manifest entry matched by document id. */
   previous?: ManifestPage;
+  /** The page's own under-development marker (its page JSON carries it). */
+  ownUnderDevelopment?: boolean;
 }
 
 /**
@@ -216,7 +218,9 @@ export function buildBookManifestPages(
       ...(ref.chapterId
         ? { chapterId: ref.chapterId, chapterLabel: ref.chapterLabel }
         : {}),
-      ...(ref.underDevelopment ? { underDevelopment: true } : {}),
+      ...(ref.underDevelopment || input.ownUnderDevelopment
+        ? { underDevelopment: true }
+        : {}),
     });
   }
 

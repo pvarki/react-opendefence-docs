@@ -15,6 +15,7 @@
 
 import "dotenv/config";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import fs from "node:fs/promises";
 import ora from "ora";
 import cliProgress from "cli-progress";
@@ -102,6 +103,7 @@ import {
   type Locale,
   type LocaleManifest,
   type ManifestPage,
+  type PageDoc,
   type ClientInfo,
   type Platform,
   type TranslationsFile,
@@ -173,7 +175,7 @@ const documentInfoErrors = new Map<string, unknown>();
 const organizerMarkersCache = new Map<string, OrganizerMarkers>();
 
 // Get document info with caching to avoid duplicate API calls.
-async function getCachedDocumentInfo(
+export async function getCachedDocumentInfo(
   client: OutlineClient,
   docId: string,
 ): Promise<DocumentInfo> {
@@ -266,10 +268,12 @@ interface ProcessResult {
   tooLargeFiles: { entryName: string; bytes: number }[];
   translationLinks: Partial<Record<Locale, string>>;
   title: string;
+  /** The page's own under-development marker. */
+  underDevelopment: boolean;
 }
 
 // Download, normalize, emit blocks and write one page JSON.
-async function processDocument(
+export async function processDocument(
   client: OutlineClient,
   ref: BookPageRef,
   collection: CollectionConfig,
@@ -316,6 +320,7 @@ async function processDocument(
     locale,
     collectionSlug: collection.slug,
     imageDims,
+    storyAlt: collection.section === "capabilities",
   });
 
   // PageDoc.translations carries resolved route paths in other locales.
@@ -352,6 +357,7 @@ async function processDocument(
     tooLargeFiles: files.tooLarge,
     translationLinks,
     title: ref.title,
+    underDevelopment: emitted.underDevelopment,
   };
 }
 
@@ -381,7 +387,7 @@ interface HiddenPages {
 
 // Sync a single collection across all locales using a pre-fetched structure
 // (hidden pages already pruned).
-async function syncCollection(
+export async function syncCollection(
   client: OutlineClient,
   collection: CollectionConfig,
   structure: LocaleStructure,
@@ -565,6 +571,8 @@ async function syncCollection(
     // Incremental check: remote updatedAt vs the committed manifest entry.
     const docStatus = new Map<string, DocSyncStatus>();
     const docsToProcess: BookPageRef[] = [];
+    // Skipped pages keep the marker their page JSON already carries.
+    const ownDrafts = new Set<string>();
     for (const ref of book.readingOrder) {
       const info = documentInfoCache.get(ref.docId);
       if (!info) {
@@ -576,14 +584,12 @@ async function syncCollection(
         continue;
       }
       const previous = prevById.get(ref.docId);
-      const fileOk = await fs
-        .access(pageFilePath(locale, collection.slug, ref.slug))
-        .then(
-          () => true,
-          () => false,
-        );
+      const pageJson = await readJsonIfExists<PageDoc>(
+        pageFilePath(locale, collection.slug, ref.slug),
+      );
+      if (pageJson?.underDevelopment) ownDrafts.add(ref.docId);
       const localUpdatedAt =
-        previous && fileOk ? previous.updatedAt : undefined;
+        previous && pageJson ? previous.updatedAt : undefined;
       // A link to a page that was hidden or shown since the previous sync
       // must be rewritten, so the page holding it is re-rendered.
       if (
@@ -767,6 +773,9 @@ async function syncCollection(
       updatedAt: documentInfoCache.get(ref.docId)?.updatedAt,
       status: docStatus.get(ref.docId) ?? "failed",
       previous: prevById.get(ref.docId),
+      ownUnderDevelopment:
+        processResults.get(ref.docId)?.underDevelopment ??
+        ownDrafts.has(ref.docId),
     }));
     const entries = buildBookManifestPages(
       locale,
@@ -1365,7 +1374,13 @@ async function main() {
   printCompletionReport(stats);
 }
 
-main().catch((err) => {
-  console.error(`\n${chalk.red("✖")} Sync failed:`, err.message || err);
-  process.exit(1);
-});
+const invokedDirectly =
+  process.argv[1] !== undefined &&
+  import.meta.url === pathToFileURL(process.argv[1]).href;
+
+if (invokedDirectly) {
+  main().catch((err) => {
+    console.error(`\n${chalk.red("✖")} Sync failed:`, err.message || err);
+    process.exit(1);
+  });
+}

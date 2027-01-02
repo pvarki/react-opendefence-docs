@@ -212,6 +212,25 @@ describe("buildBookManifestPages under-development pages", () => {
     ]);
     expect(pages.map((p) => p.underDevelopment)).toEqual([true, undefined]);
   });
+
+  it("adds the page's own marker to the flag from its organizers", () => {
+    const pages = buildBookManifestPages("en", "deploy-app", [
+      {
+        ref: ref("a"),
+        updatedAt: "t",
+        status: "processed",
+        ownUnderDevelopment: true,
+      },
+      {
+        ref: ref("b"),
+        updatedAt: "t",
+        status: "skipped",
+        previous: manifestPage({ id: "id-b", slug: "b" }),
+        ownUnderDevelopment: true,
+      },
+    ]);
+    expect(pages.map((p) => p.underDevelopment)).toEqual([true, true]);
+  });
 });
 
 describe("buildLocaleManifest book names", () => {
