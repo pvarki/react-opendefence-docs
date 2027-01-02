@@ -1,13 +1,15 @@
 /**
- * Non-image attachments (PDFs) for the Outline sync pipeline.
+ * Non-image attachments (PDFs and mp4 clips) for the Outline sync pipeline.
  *
- * The ZIP export carries a page's PDFs next to its images, and the markdown
- * links them by ZIP entry name ("attachments/<uuid>.pdf"). image-processor
- * only handles raster images, so without this step those links stay
- * relative and lead nowhere on the site.
+ * The ZIP export carries a page's PDFs and clips next to its images, and the
+ * markdown links them by ZIP entry name ("attachments/<uuid>.pdf").
+ * image-processor only handles raster images, so without this step those
+ * links stay relative and lead nowhere on the site.
  *
- * Output: public/content/files/{sha256hex16}.pdf (served at
- * /content/files/...). Like images, the name hashes the file's bytes, so a
+ * Output: public/content/files/{sha256hex16}.pdf and
+ * public/content/clips/{sha256hex16}.mp4 (served at /content/files/... and
+ * /content/clips/...). Clips have a folder of their own because
+ * /content/files/ is cached and downloaded for offline use. Like images, the name hashes the file's bytes, so a
  * re-sync reproduces the same name. Unlike images, files are not split by
  * locale: the fi and sv pages usually link the same manual, and a shared
  * name stores it once.
@@ -17,8 +19,11 @@ import path from "node:path";
 import fs from "node:fs/promises";
 import { createHash } from "node:crypto";
 
-/** Attachment extensions published as files. */
-const FILE_EXTENSIONS = new Set([".pdf"]);
+/** Attachment extensions published, and the content folder of each. */
+const FILE_FOLDERS = new Map([
+  [".pdf", "files"],
+  [".mp4", "clips"],
+]);
 
 /** Larger files are left out (with a sync warning) to keep the repo sane. */
 export const MAX_FILE_BYTES = 25 * 1024 * 1024;
@@ -31,11 +36,7 @@ export interface FileAttachments {
 }
 
 export function isFileAttachment(entryName: string): boolean {
-  return FILE_EXTENSIONS.has(path.extname(entryName).toLowerCase());
-}
-
-function filesDir(): string {
-  return path.join(process.cwd(), "public", "content", "files");
+  return FILE_FOLDERS.has(path.extname(entryName).toLowerCase());
 }
 
 /**
@@ -58,18 +59,18 @@ export async function processDocumentFiles(
       isFileAttachment(name) &&
       markdown.includes(`attachments/${path.posix.basename(name)}`),
   );
-  if (wanted.length === 0) return result;
-
-  await fs.mkdir(filesDir(), { recursive: true });
   for (const [entryName, buffer] of wanted) {
     if (buffer.length > maxBytes) {
       result.tooLarge.push({ entryName, bytes: buffer.length });
       continue;
     }
     const hash = createHash("sha256").update(buffer).digest("hex").slice(0, 16);
-    const fileName = `${hash}${path.extname(entryName).toLowerCase()}`;
-    await fs.writeFile(path.join(filesDir(), fileName), buffer);
-    result.files.set(entryName, `/content/files/${fileName}`);
+    const ext = path.extname(entryName).toLowerCase();
+    const folder = FILE_FOLDERS.get(ext)!;
+    const dir = path.join(process.cwd(), "public", "content", folder);
+    await fs.mkdir(dir, { recursive: true });
+    await fs.writeFile(path.join(dir, `${hash}${ext}`), buffer);
+    result.files.set(entryName, `/content/${folder}/${hash}${ext}`);
   }
   return result;
 }

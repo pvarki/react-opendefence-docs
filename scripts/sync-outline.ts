@@ -288,7 +288,7 @@ async function processDocument(
   if (processedImages.size > 0) {
     markdown = updateImageReferences(markdown, processedImages, locale);
   }
-  // PDFs and other files: stored under /content/files/, links rewritten.
+  // PDFs are stored under /content/files/, clips under /content/clips/.
   const files = await processDocumentFiles(images, markdown);
   if (files.files.size > 0) {
     markdown = updateFileReferences(markdown, files.files);
