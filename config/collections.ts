@@ -15,6 +15,8 @@
  * posting scripts leave it alone, and its manifest entries are kept as they are.
  */
 
+import type { Locale } from "../shared/content-schema";
+
 export type Section =
   | "deploy-app"
   | "guides"
@@ -26,6 +28,8 @@ export interface CollectionConfig {
   /** Outline collection UUID. */
   collectionId: string;
   label: string;
+  /** The book's name in Finnish and Swedish; `label` where absent. */
+  labels?: { fi?: string; sv?: string };
   /** URL slug segment(s); "/" creates a shelf group. */
   slug: string;
   section: Section;
@@ -235,6 +239,15 @@ export const UNDER_CONSTRUCTION_SECTIONS: readonly Section[] = ["wikis", "dev"];
  * this hides content, it does not make it secret.
  */
 export const HIDDEN_SECTIONS: readonly Section[] = ["dev"];
+
+/** The book's name in `locale`. */
+export function bookLabel(
+  collection: Pick<CollectionConfig, "label" | "labels">,
+  locale: Locale,
+): string {
+  const labels: Partial<Record<Locale, string>> | undefined = collection.labels;
+  return labels?.[locale] ?? collection.label;
+}
 
 export function getCollectionBySlug(
   slug: string,

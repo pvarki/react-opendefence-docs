@@ -214,6 +214,30 @@ describe("buildBookManifestPages under-development pages", () => {
   });
 });
 
+describe("buildLocaleManifest book names", () => {
+  it("uses the locale's name, else the label", () => {
+    const named = { ...TAK, labels: { fi: "TAK-opas" } };
+    const label = (locale: "en" | "fi" | "sv") =>
+      buildLocaleManifest({
+        locale,
+        collections: [named],
+        syncedPages: new Map([
+          [
+            named.slug,
+            [manifestPage({ id: "1", slug: "p", collection: named.slug })],
+          ],
+        ]),
+        previous: undefined,
+        generatedAt: "now",
+      }).collections[0].label;
+    expect([label("en"), label("fi"), label("sv")]).toEqual([
+      "TAK Guide",
+      "TAK-opas",
+      "TAK Guide",
+    ]);
+  });
+});
+
 describe("buildLocaleManifest", () => {
   const previous: LocaleManifest = {
     schemaVersion: 1,

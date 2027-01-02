@@ -17,7 +17,7 @@ import {
   type TranslationsFile,
 } from "../../shared/content-schema";
 import { outlineUrlId } from "../../shared/outline-url-id";
-import type { CollectionConfig } from "../../config/collections";
+import { bookLabel, type CollectionConfig } from "../../config/collections";
 import type { BookPageRef } from "./sidebar-generator";
 
 // ---------------------------------------------------------------------------
@@ -299,7 +299,7 @@ export function buildLocaleManifest(opts: {
           : enClients?.get(c.slug);
       return {
         slug: c.slug,
-        label: c.label,
+        label: bookLabel(c, locale),
         description: c.description,
         section: c.section,
         order,
