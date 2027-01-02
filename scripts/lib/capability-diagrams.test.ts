@@ -18,7 +18,6 @@ const UNDER_CONSTRUCTION = [
   "c2-picture-desk",
   "c2-picture-know",
   "c2-manage-next",
-  "c2-more-build",
   "uav-browser-browser",
   "uav-browser-desk",
 ];

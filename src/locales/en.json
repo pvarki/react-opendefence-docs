@@ -101,9 +101,6 @@
           },
           "manage": {
             "label": "Manage"
-          },
-          "more": {
-            "label": "What do you need?"
           }
         },
         "points": {
@@ -178,18 +175,6 @@
           "next": {
             "title": "Link with other units",
             "text": "Link your server with another unit's and choose what you share. Set user groups and roles once for every app."
-          },
-          "platform": {
-            "title": "One base for every app",
-            "text": "Deploy App is the base: it holds your unit's users and their sign-in. The TAK map server, chat, voice, files and video plug into it, and each hears when a soldier joins or leaves."
-          },
-          "bring": {
-            "title": "Bring what you use",
-            "text": "Other map apps (WinTAK on Windows, TAK Aware or iTAK on iPhone, TAK Tracker) join the same server with a connection package from Deploy App. A camera or drone with a standard video stream (RTSPS, RTMPS or SRT) can send its video to your server."
-          },
-          "build": {
-            "title": "Build what is missing",
-            "text": "A new app plugs into the base like the others, and a new ATAK plugin gets a button on the OpenDefence bar at the edge of the map. Today a new app arrives with a new version of the platform, and the developer's guide and templates are still being written."
           }
         }
       },

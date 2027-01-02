@@ -593,34 +593,6 @@ export function brick(b: Box, o: BrickOpts = {}): string {
   return parts.join("");
 }
 
-/** The baseplate: the accent colour with a row of studs. `b.y` is its top. */
-export function plate(b: Box, studs: number): string {
-  const studW = (b.w / studs) * 0.56;
-  const hi = mix(C.accent, "#ffffff", 0.28);
-  const parts: string[] = [];
-  for (let i = 0; i < studs; i++) {
-    parts.push(
-      rect(
-        {
-          x: b.x + ((i + 0.5) * b.w) / studs - studW / 2,
-          y: b.y - 18,
-          w: studW,
-          h: 22,
-        },
-        { r: 5, fill: hi },
-      ),
-    );
-  }
-  parts.push(
-    rect(b, { r: 14, fill: C.accent }),
-    rect(
-      { x: b.x + 12, y: b.y + 5, w: b.w - 24, h: 5 },
-      { r: 2.5, fill: hi, opacity: 0.55 },
-    ),
-  );
-  return parts.join("");
-}
-
 // ---------------------------------------------------------------------------
 // A patch of map: contours and a track, clipped to its box
 // ---------------------------------------------------------------------------

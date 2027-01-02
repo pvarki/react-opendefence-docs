@@ -273,7 +273,6 @@ describe("capabilities data", () => {
       "video",
       "files",
       "manage",
-      "more",
     ]);
     expect(chapters("uav")).toEqual(["request", "plan", "fly", "browser"]);
   });
@@ -328,7 +327,7 @@ describe("capabilities data", () => {
         ?.chapters.flatMap((c) => c.points)
         .filter((p) => p.status === "building")
         .map((p) => p.key);
-    expect(building("c2")).toEqual(["desk", "know", "next", "build"]);
+    expect(building("c2")).toEqual(["desk", "know", "next"]);
     expect(building("uav")).toEqual(["browser", "desk"]);
   });
 });

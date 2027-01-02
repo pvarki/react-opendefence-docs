@@ -29,12 +29,10 @@ import {
   KeyRound,
   Link2,
   Lock,
-  MapPin,
   MessageSquare,
   Monitor,
   Phone,
   Play,
-  Plus,
   QrCode,
   Radio,
   Sparkles,
@@ -70,7 +68,6 @@ import {
   node,
   path,
   phone,
-  plate,
   rack,
   rect,
   soldier,
@@ -130,13 +127,6 @@ function viewfinder(b: Box, color: string = C.text): string {
     corner(b.x + b.w - m, b.y + b.h - m, -1, -1),
   ].join("");
 }
-
-/** A map pin in a dark screen: the device shows a map. */
-const onMap = (screen: Box, size: number): string =>
-  glyph(MapPin, screen.x + screen.w / 2, screen.y + screen.h / 2, size, {
-    color: C.info,
-    sw: 1.8,
-  });
 
 /** Viewers of a stream: soldiers with an eye. */
 function viewers(xs: number[], y: number, r: number): string {
@@ -432,163 +422,6 @@ const nextServers: Draw = (w) => {
   );
   out.push(glyph(UsersRound, 190, 1164, 88, { color: C.warning, sw: 1.8 }));
   out.push(label(w.groupsRoles, 260, 1164, 700, { size: 52, anchor: "start" }));
-  return out.join("");
-};
-
-// ---------------------------------------------------------------------------
-// More: the platform
-// ---------------------------------------------------------------------------
-
-/** The base: Deploy App holds the users, every app plugs into it. */
-const platform: Draw = (w) => {
-  const out: string[] = [];
-  const pl = { x: 90, y: 1060, w: 900, h: 230 };
-  const bw = 440;
-  const bh = 230;
-  const row = (i: number) => pl.y - bh * i;
-  const b = (x: number, i: number, tone: "a" | "b" | "c" | "d", name: string) =>
-    brick({ x, y: row(i), w: bw, h: bh }, { tone, studs: 4, name, size: 60 });
-  out.push(b(320, 3, "b", w.mediamtx));
-  out.push(b(90, 2, "b", w.voice), b(550, 2, "d", w.cryptpad));
-  out.push(b(90, 1, "c", w.tak), b(550, 1, "a", w.matrix));
-  out.push(plate(pl, 9));
-  [-2, -1, 0, 1, 2].forEach((i) =>
-    out.push(
-      soldier(CX + i * 132, pl.y + 82, 48, {
-        color: C.text,
-        ring: mix(C.accent, "#ffffff", 0.3),
-      }),
-    ),
-  );
-  out.push(
-    text(w.deployApp, CX, pl.y + 182, {
-      size: 58,
-      fill: "#ffffff",
-      weight: 700,
-    }),
-  );
-  return out.join("");
-};
-
-/** Other map apps and video devices join the server. */
-const bring: Draw = (w) => {
-  const out: string[] = [];
-  out.push(rack(CX, 730, 300, 340));
-  out.push(text(w.server, 720, 730, { anchor: "start" }));
-  // Map apps above.
-  const lap = laptop(215, 260, 260, 170);
-  out.push(lap.svg, onMap(lap.screen, 64));
-  out.push(under(w.winTak, 215, 425, 300));
-  const p1 = phone(CX, 140, 136, 250);
-  out.push(p1.svg, onMap(p1.screen, 58));
-  out.push(under(w.iTak, CX, 440, 300));
-  const p2 = phone(890, 140, 136, 250);
-  out.push(p2.svg, onMap(p2.screen, 58));
-  out.push(under(w.takTracker, 890, 440, 300));
-  out.push(
-    line(215, 470, 215, 510, { stroke: C.info, sw: 8 }),
-    line(CX, 485, CX, 510, { stroke: C.info, sw: 8 }),
-    line(890, 485, 890, 510, { stroke: C.info, sw: 8 }),
-    line(215, 510, 890, 510, { stroke: C.info, sw: 8 }),
-    arrow(
-      [
-        [CX, 510],
-        [CX, 548],
-      ],
-      { color: C.info, w: 8 },
-    ),
-  );
-  // Video from a camera and a drone below.
-  out.push(actionCam(300, 1150, 220));
-  out.push(under(w.camera, 300, 1290, 320));
-  out.push(drone(780, 1130, 230, { color: C.gold }));
-  out.push(under(w.drone, 780, 1290, 320));
-  out.push(
-    line(300, 1070, 300, 985, { stroke: C.gold, sw: 8 }),
-    line(780, 1010, 780, 985, { stroke: C.gold, sw: 8 }),
-    line(300, 985, 780, 985, { stroke: C.gold, sw: 8 }),
-    arrow(
-      [
-        [CX, 985],
-        [CX, 912],
-      ],
-      { color: C.gold, w: 8 },
-    ),
-  );
-  return out.join("");
-};
-
-/** What is missing is built as an empty brick that plugs in, and a button on the bar. */
-const build: Draw = (w) => {
-  const out: string[] = [];
-  // ATAK's bar at the edge of the map.
-  const p = phone(CX, 70, 380, 570);
-  out.push(p.svg);
-  out.push(mapPatch({ ...p.screen }, { r: 30, seed: 3 }));
-  const bar = {
-    x: p.screen.x + p.screen.w - 96,
-    y: p.screen.y + 60,
-    w: 76,
-    h: 340,
-  };
-  out.push(rect(bar, { r: 32, fill: C.surface2, stroke: C.border, sw: 3 }));
-  (["c", "a", "b"] as const).forEach((t, i) => {
-    out.push(
-      rect(
-        { x: bar.x + 10, y: bar.y + 14 + i * 78, w: 56, h: 56 },
-        { r: 15, fill: TONE[t].base },
-      ),
-    );
-  });
-  const last = bar.y + 14 + 3 * 78;
-  out.push(
-    rect(
-      { x: bar.x + 10, y: last, w: 56, h: 56 },
-      { r: 15, stroke: UNBUILT.stroke, sw: 4, dash: "9 6" },
-    ),
-  );
-  out.push(
-    glyph(Plus, bar.x + 38, last + 28, 34, { color: C.warning, sw: 2.6 }),
-  );
-  out.push(text(w.atak, CX, 692));
-  // The base, with an empty brick that plugs in.
-  const pl = { x: 90, y: 1250, w: 900, h: 110 };
-  const top = pl.y - 170;
-  out.push(
-    brick(
-      { x: 90, y: top, w: 290, h: 170 },
-      { tone: "c", studs: 3, name: w.tak, size: 48 },
-    ),
-    brick(
-      { x: 395, y: top, w: 290, h: 170 },
-      { tone: "a", studs: 3, name: w.matrix, size: 48 },
-    ),
-    brick(
-      { x: 700, y: top, w: 290, h: 170 },
-      { tone: "b", studs: 3, name: w.voice, size: 48 },
-    ),
-    brick(
-      { x: 395, y: top - 270, w: 290, h: 170 },
-      { unbuilt: true, studs: 3, name: w.yours, size: 52 },
-    ),
-  );
-  out.push(
-    arrow(
-      [
-        [540, top - 84],
-        [540, top - 30],
-      ],
-      { color: C.warning, w: 7 },
-    ),
-  );
-  out.push(plate(pl, 9));
-  out.push(
-    text(w.deployApp, CX, pl.y + 58, {
-      size: 48,
-      fill: "#ffffff",
-      weight: 700,
-    }),
-  );
   return out.join("");
 };
 
@@ -1130,9 +963,6 @@ const DRAWINGS: Record<string, Draw> = {
   "c2-manage-next": nextServers,
   "c2-manage-next-1": nextServersApart,
   "c2-manage-next-2": nextServers,
-  "c2-more-platform": platform,
-  "c2-more-bring": bring,
-  "c2-more-build": build,
   "c2-picture-desk": desk,
   "c2-picture-know": knowAnswer,
   "c2-picture-know-1": knowAsk,

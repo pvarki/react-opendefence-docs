@@ -5,7 +5,6 @@ import {
   Map as MapIcon,
   MessagesSquare,
   Monitor,
-  Plus,
   Route,
   UserCog,
   Video,
@@ -243,28 +242,6 @@ export const CAPABILITIES: Capability[] = [
             key: "next",
             status: "building",
             guides: [`${DEPLOY}/managing-users-V110s1QF2l`],
-          },
-        ],
-      },
-      {
-        key: "more",
-        icon: Plus,
-        guides: [DEPLOY],
-        points: [
-          {
-            key: "platform",
-            status: "live",
-            guides: [`${DEPLOY}/introduction-d1XzfzOkpz`],
-          },
-          {
-            key: "bring",
-            status: "live",
-            guides: [`${TAK}/what-is-tak-Vy8mUPLS87`],
-          },
-          {
-            key: "build",
-            status: "building",
-            guides: [],
           },
         ],
       },
