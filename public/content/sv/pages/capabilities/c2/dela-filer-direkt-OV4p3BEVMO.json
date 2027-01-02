@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "09d47c2c-768c-46ef-86d8-b2d77f68518c",
+  "slug": "dela-filer-direkt-OV4p3BEVMO",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Dela filer direkt",
+  "breadcrumb": [
+    "Filer",
+    "Dela filer direkt"
+  ],
+  "createdAt": "2027-01-02T13:34:16.003Z",
+  "updatedAt": "2027-01-02T13:41:27.753Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/share-files-on-the-fly-tfCDfGDChR",
+    "fi": "/fi/capabilities/c2/jaa-tiedostot-saman-tien-gvhW5MPzge"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Öppna CryptPad",
+          "layout": "image-bottom",
+          "html": "<p>CryptPad lagrar ditt förbands dokument. Tryck på LAUNCH vid CryptPad.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/6621f38fd761561b.webp",
+              "alt": "Öppna CryptPad. CryptPad lagrar ditt förbands dokument. Tryck på LAUNCH vid CryptPad.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4915
+          }
+        },
+        {
+          "title": "Logga in en gång",
+          "layout": "image-bottom",
+          "html": "<p>Ditt certifikat loggar in dig. Tryck på Open CryptPad.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e7453c743fa4c582.webp",
+              "alt": "Logga in en gång. Ditt certifikat loggar in dig. Tryck på Open CryptPad.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.297
+          }
+        },
+        {
+          "title": "Plutonens filer",
+          "layout": "image-bottom",
+          "html": "<p>Operation PIKE innehåller åtta objekt. Tryck på Drive för att gå upp en nivå.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/d7d79700efbc60a5.webp",
+              "alt": "Plutonens filer. Operation PIKE innehåller åtta objekt. Tryck på Drive för att gå upp en nivå.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0889,
+            "y": 0.2419
+          }
+        },
+        {
+          "title": "Dela mappen",
+          "layout": "image-bottom",
+          "html": "<p>Högerklicka på mappen på en dator och välj Share.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/55e02b31fd95220a.webp",
+              "alt": "Dela mappen. Högerklicka på mappen på en dator och välj Share.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.687,
+            "y": 0.453
+          }
+        },
+        {
+          "title": "Kopiera länken",
+          "layout": "image-bottom",
+          "html": "<p>Välj View och tryck sedan på COPY LINK.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/24b0bdb96baff037.webp",
+              "alt": "Kopiera länken. Välj View och tryck sedan på COPY LINK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7648,
+            "y": 0.8256
+          }
+        },
+        {
+          "title": "Skicka den till rummet",
+          "layout": "image-bottom",
+          "html": "<p>Klistra in länken i rummet och tryck på skicka-pilen. Länken är dold i den här bilden.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/92acf3449dd7693e.webp",
+              "alt": "Skicka den till rummet. Klistra in länken i rummet och tryck på skicka-pilen. Länken är dold i den här bilden.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9352,
+            "y": 0.5769
+          }
+        },
+        {
+          "title": "Samma mapp",
+          "layout": "image-bottom",
+          "html": "<p>Kopiera länken från rummet och öppna den i Chrome. Mappen öppnas skrivskyddad.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b31f595e987df371.webp",
+              "alt": "Samma mapp. Kopiera länken från rummet och öppna den i Chrome. Mappen öppnas skrivskyddad.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Kom igång med CryptPad",
+            "href": "/sv/guides/cryptpad-guide/kom-igang-med-cryptpad-hiXBJRERid"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

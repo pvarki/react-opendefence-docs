@@ -13,6 +13,11 @@ import { Lightbox } from "@/components/slides/Lightbox";
 import { SlideImage } from "@/components/slides/SlideImage";
 import { usePreloadImages } from "@/components/slides/useImagePreloader";
 import { useDeck } from "@/components/slides/useDeck";
+import { SlideLink } from "@/components/slides/SlideLink";
+import { StoryDot } from "@/components/slides/story/StoryControls";
+import { StoryPicture } from "@/components/slides/story/StoryPicture";
+import { shapeOf } from "@/components/slides/story/storyModel";
+import { useSlideStory } from "@/components/slides/story/useSlideStory";
 import { IS_STANDALONE } from "@/lib/standalone";
 import { useIsLargeText } from "@/lib/textScale";
 
@@ -27,9 +32,12 @@ import { useIsLargeText } from "@/lib/textScale";
 export function MobileSlideShow({
   block,
   bindSlideParam = false,
+  story: storyOn = false,
 }: {
   block: SlidesetBlock;
   bindSlideParam?: boolean;
+  /** The deck plays as a story: see SlideDeck. */
+  story?: boolean;
 }) {
   const { t } = useTranslation();
   const count = block.slides.length;
@@ -48,7 +56,12 @@ export function MobileSlideShow({
     skip,
   } = useDeck(count, { bindSlideParam, duration: 22 });
 
-  const [enlarged, setEnlarged] = useState<{ src: string; alt?: string }>();
+  const [enlarged, setEnlarged] = useState<{
+    src: string;
+    alt?: string;
+    wide?: boolean;
+  }>();
+  const story = useSlideStory({ on: storyOn, selected, goTo });
   // At large text steps, shrink the image so the (now bigger) caption fits, and
   // surface an explicit "Enlarge the image" button instead of tap-anywhere.
   const largeText = useIsLargeText();
@@ -67,6 +80,7 @@ export function MobileSlideShow({
       role="group"
       aria-roledescription="carousel"
       aria-label={block.title}
+      {...story.section}
       className="mt-1 mb-2 flex h-[calc(100dvh-var(--header-h)-var(--tabbar-h)-4.5rem)] min-h-[min(17rem,60cqh)] flex-[1_1_0px] flex-col overflow-hidden rounded-xl border border-border bg-card"
     >
       <div
@@ -84,7 +98,44 @@ export function MobileSlideShow({
               aria-label={`${i + 1} / ${count}`}
               className="flex h-full min-w-0 flex-[0_0_100%] flex-col"
             >
-              {slide.images[0] && (
+              {slide.images[0] && story.on && (
+                // A story: the picture takes the taps (see StoryPicture); the
+                // corner button enlarges it.
+                <div className="relative min-h-28 min-w-0 flex-1 bg-muted/20 p-2">
+                  <div className="relative size-full">
+                    <StoryPicture
+                      slide={slide}
+                      image={slide.images[0]}
+                      index={i}
+                      onEnlarge={() =>
+                        setEnlarged({
+                          src: slide.images[0].src,
+                          alt: slide.images[0].alt,
+                          wide: true,
+                        })
+                      }
+                      {...story.slideProps(i)}
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setEnlarged({
+                        src: slide.images[0].src,
+                        alt: slide.images[0].alt,
+                        wide: shapeOf(slide.images[0]) === "desk",
+                      })
+                    }
+                    aria-label={t("slides.enlarge")}
+                    className="absolute top-0 right-0 z-10 p-2 outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    <span className="block rounded-md bg-black/50 p-1.5 text-white opacity-70">
+                      <Maximize2 className="size-4" />
+                    </span>
+                  </button>
+                </div>
+              )}
+              {slide.images[0] && !story.on && (
                 <div
                   className={cn(
                     "relative bg-muted/20 p-2",
@@ -129,18 +180,35 @@ export function MobileSlideShow({
               <div
                 className={cn(
                   "overflow-y-auto border-t border-border px-3 py-2",
-                  !slide.images[0] || largeText
-                    ? "min-h-0 flex-1"
-                    : "max-h-[50%] shrink-0",
+                  // A story keeps its picture large at any text size: the text
+                  // takes what it needs, up to most of the slide at the largest.
+                  story.on && slide.images[0]
+                    ? largeText
+                      ? "max-h-[72%] shrink-0"
+                      : "max-h-[55%] shrink-0"
+                    : !slide.images[0] || largeText
+                      ? "min-h-0 flex-1"
+                      : "max-h-[50%] shrink-0",
                 )}
               >
                 {slide.title && (
                   <h4 className="mb-1 text-sm font-semibold">{slide.title}</h4>
                 )}
                 <div
-                  className="slide-prose prose prose-invert max-w-none text-[0.8125rem] leading-snug"
+                  className={cn(
+                    "slide-prose prose prose-invert max-w-none text-[0.8125rem] leading-snug",
+                    // The button brings its own space above it (`!`: the site's
+                    // unlayered `.prose p` margin wins over any utility).
+                    slide.link && "[&>:last-child]:mb-0!",
+                    // A story at a large text size gives its room to words,
+                    // not to the space between them (`!`: as above).
+                    story.on &&
+                      largeText &&
+                      "[&_p]:leading-snug! [&>:last-child]:mb-0!",
+                  )}
                   dangerouslySetInnerHTML={{ __html: slide.html }}
                 />
+                {slide.link && <SlideLink link={slide.link} />}
               </div>
             </div>
           ))}
@@ -173,18 +241,29 @@ export function MobileSlideShow({
             ref={dotsRef}
             className="relative flex items-center gap-1 overflow-hidden"
           >
-            {block.slides.map((_, i) => (
-              <button
-                key={i}
-                type="button"
-                aria-label={`${i + 1}`}
-                onClick={() => goTo(i)}
-                className={cn(
-                  "size-1.5 shrink-0 rounded-full transition-all",
-                  i === selected ? "w-4 bg-primary" : "bg-muted",
-                )}
-              />
-            ))}
+            {block.slides.map((_, i) =>
+              story.on ? (
+                <StoryDot
+                  key={i}
+                  story={story}
+                  index={i}
+                  small
+                  aria-label={`${i + 1}`}
+                  onClick={() => goTo(i)}
+                />
+              ) : (
+                <button
+                  key={i}
+                  type="button"
+                  aria-label={`${i + 1}`}
+                  onClick={() => goTo(i)}
+                  className={cn(
+                    "size-1.5 shrink-0 rounded-full transition-all",
+                    i === selected ? "w-4 bg-primary" : "bg-muted",
+                  )}
+                />
+              ),
+            )}
           </div>
         </div>
         <div className="flex items-center gap-1">
@@ -219,6 +298,7 @@ export function MobileSlideShow({
       <Lightbox
         src={enlarged?.src}
         alt={enlarged?.alt}
+        wide={enlarged?.wide}
         onClose={() => setEnlarged(undefined)}
       />
     </section>

@@ -17,7 +17,7 @@ import {
   type TranslationsFile,
 } from "../../shared/content-schema";
 import { outlineUrlId } from "../../shared/outline-url-id";
-import type { CollectionConfig } from "../../config/collections";
+import { bookLabel, type CollectionConfig } from "../../config/collections";
 import type { BookPageRef } from "./sidebar-generator";
 
 // ---------------------------------------------------------------------------
@@ -148,6 +148,8 @@ export interface BookEntryInput {
   status: DocSyncStatus;
   /** Previous manifest entry matched by document id. */
   previous?: ManifestPage;
+  /** The page's own under-development marker (its page JSON carries it). */
+  ownUnderDevelopment?: boolean;
 }
 
 /**
@@ -190,7 +192,9 @@ export function buildBookManifestPages(
       ...(ref.chapterId
         ? { chapterId: ref.chapterId, chapterLabel: ref.chapterLabel }
         : {}),
-      ...(ref.underDevelopment ? { underDevelopment: true } : {}),
+      ...(ref.underDevelopment || input.ownUnderDevelopment
+        ? { underDevelopment: true }
+        : {}),
     });
   }
 
@@ -267,7 +271,7 @@ export function buildLocaleManifest(opts: {
           : enClients?.get(c.slug);
       return {
         slug: c.slug,
-        label: c.label,
+        label: bookLabel(c, locale),
         description: c.description,
         section: c.section,
         order,

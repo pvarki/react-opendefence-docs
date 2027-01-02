@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "cc7a6c12-8aa8-42b5-935f-b2e289bc3105",
+  "slug": "titta-bredvid-kartan-9Oq4Kmvsyy",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Titta bredvid kartan",
+  "breadcrumb": [
+    "Video",
+    "Titta bredvid kartan"
+  ],
+  "createdAt": "2027-01-02T13:34:15.386Z",
+  "updatedAt": "2027-01-02T13:41:27.039Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/watch-beside-the-map-9ZAjocXNas",
+    "fi": "/fi/capabilities/c2/katso-kartan-vieressa-N1H9CYzfHE"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Titta på den i ATAK",
+          "layout": "image-bottom",
+          "html": "<p>För att titta i ATAK behöver telefonen strömmens adress en gång. Tryck på Connection Options.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/854cdf98264504b0.webp",
+              "alt": "Titta på den i ATAK. För att titta i ATAK behöver telefonen strömmens adress en gång. Tryck på Connection Options.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2833,
+            "y": 0.3624
+          }
+        },
+        {
+          "title": "Öppna Advanced Links",
+          "layout": "image-bottom",
+          "html": "<p>Panelen visar dina inloggningsuppgifter och filer att ladda ner. Tryck på Advanced Links.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/fb9d7a8197946679.webp",
+              "alt": "Öppna Advanced Links. Panelen visar dina inloggningsuppgifter och filer att ladda ner. Tryck på Advanced Links.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.9274
+          }
+        },
+        {
+          "title": "Rulla till RTMPS",
+          "layout": "image-bottom",
+          "html": "<p>Advanced Links visar HLS, WEBRTC, RTSPS, RTMPS och SRT. Rulla ner till RTMPS.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/6962dd85de8b9006.webp",
+              "alt": "Rulla till RTMPS. Advanced Links visar HLS, WEBRTC, RTSPS, RTMPS och SRT. Rulla ner till RTMPS.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "Kopiera adressen",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på kopieringsikonen vid RTMPS. Serverns namn är dolt i den här bilden.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/ef90729afc9d1c2e.webp",
+              "alt": "Kopiera adressen. Tryck på kopieringsikonen vid RTMPS. Serverns namn är dolt i den här bilden.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.862,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Tillbaka på kartan",
+          "layout": "image-bottom",
+          "html": "<p>Drönargruppens rutt slutar vid ditt fordon. Tryck på Drones i fältet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/0ff6c659e5f407ee.webp",
+              "alt": "Tillbaka på kartan. Drönargruppens rutt slutar vid ditt fordon. Tryck på Drones i fältet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1907,
+            "y": 0.8829
+          }
+        },
+        {
+          "title": "Öppna Settings",
+          "layout": "image-bottom",
+          "html": "<p>Panelen Drones öppnas på Requests. Tryck på Settings.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9b6a8efdc3cda162.webp",
+              "alt": "Öppna Settings. Panelen Drones öppnas på Requests. Tryck på Settings.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8056,
+            "y": 0.5068
+          }
+        },
+        {
+          "title": "Rulla till Video",
+          "layout": "image-bottom",
+          "html": "<p>Settings börjar med din roll och ditt förband. Rulla ner till Video.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/d51d57e9c86b4922.webp",
+              "alt": "Rulla till Video. Settings börjar med din roll och ditt förband. Rulla ner till Video.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "Håll in fingret",
+          "layout": "image-bottom",
+          "html": "<p>Håll fingret på fältet Watch video from.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b452ad87e99f9a5a.webp",
+              "alt": "Håll in fingret. Håll fingret på fältet Watch video from.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Klistra in en gång",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på Paste. Adressen sparas åt dig och bara servern visas.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e99ca7b0bbf3116f.webp",
+              "alt": "Klistra in en gång. Tryck på Paste. Adressen sparas åt dig och bara servern visas.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1296,
+            "y": 0.7222
+          }
+        },
+        {
+          "title": "En inklistring räcker",
+          "layout": "image-bottom",
+          "html": "<p>Under Watch video from står nu serverns adress, dold i den här bilden. Tryck på Missions.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e610e9c311db8213.webp",
+              "alt": "En inklistring räcker. Under Watch video from står nu serverns adress, dold i den här bilden. Tryck på Missions.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5068
+          }
+        },
+        {
+          "title": "Hitta flygningen",
+          "layout": "image-bottom",
+          "html": "<p>Det pågående uppdraget har nu knappen Watch. Tryck på Watch.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/65d65d4888468a5f.webp",
+              "alt": "Hitta flygningen. Det pågående uppdraget har nu knappen Watch. Tryck på Watch.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5333,
+            "y": 0.7679
+          }
+        },
+        {
+          "title": "Video bredvid kartan",
+          "layout": "image-bottom",
+          "html": "<p>Livevideon spelas under kartan, med Drone 1 på kartan ovanför.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/cf5d4135644a644d.webp",
+              "alt": "Video bredvid kartan. Livevideon spelas under kartan, med Drone 1 på kartan ovanför.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Spela upp och fånga video",
+            "href": "/sv/guides/tak-guide/spela-upp-och-fanga-video-2fFwRMj9g4"
+          },
+          "clip": "/content/clips/343921cd6cc0a7e1.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

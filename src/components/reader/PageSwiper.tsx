@@ -305,7 +305,12 @@ function PageStrip({
     () =>
       new Set(
         manifest.collections
-          .filter((c) => c.section === "deploy-app" || c.section === "guides")
+          .filter(
+            (c) =>
+              c.section === "deploy-app" ||
+              c.section === "guides" ||
+              c.section === "capabilities",
+          )
           .map((c) => c.slug),
       ),
     [manifest],

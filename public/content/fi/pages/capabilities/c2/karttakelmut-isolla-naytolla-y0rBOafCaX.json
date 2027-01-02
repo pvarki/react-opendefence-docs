@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "29bd3408-77ea-4a86-a42b-7a0500a09b58",
+  "slug": "karttakelmut-isolla-naytolla-y0rBOafCaX",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Karttakelmut isolla näytöllä",
+  "breadcrumb": [
+    "Tilannekuva",
+    "Karttakelmut isolla näytöllä"
+  ],
+  "createdAt": "2027-01-02T13:27:58.146Z",
+  "updatedAt": "2027-01-02T13:39:46.996Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/layers-on-a-big-screen-qEasdXluVe",
+    "sv": "/sv/capabilities/c2/kartlager-pa-en-stor-skarm-PhVKpW5Okt"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Syötteet isolla näytöllä",
+          "layout": "image-bottom",
+          "html": "<p>BattleLog näyttää TAK-kartan selaimessa. Napsauta vasemmassa sivupalkissa Data Sync.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/ec80e52256853d26.webp",
+              "alt": "Syötteet isolla näytöllä. BattleLog näyttää TAK-kartan selaimessa. Napsauta vasemmassa sivupalkissa Data Sync.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0243,
+            "y": 0.1456
+          }
+        },
+        {
+          "title": "Kytke syöte päälle",
+          "layout": "image-bottom",
+          "html": "<p>Syötteesi on listattu, ja jokaisella on silmä. Napsauta silmää rivillä platoon1.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/8a8f012dc79ad2ec.webp",
+              "alt": "Kytke syöte päälle. Syötteesi on listattu, ja jokaisella on silmä. Napsauta silmää rivillä platoon1.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2792,
+            "y": 0.3622
+          }
+        },
+        {
+          "title": "Joukkueen ilmoitukset",
+          "layout": "image-bottom",
+          "html": "<p>Joukkueen ilmoitukset näkyvät kartalla. Napsauta silmää rivillä uav.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/2426d6f3beb434d5.webp",
+              "alt": "Joukkueen ilmoitukset. Joukkueen ilmoitukset näkyvät kartalla. Napsauta silmää rivillä uav.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.2792,
+            "y": 0.1978
+          },
+          "clip": "/content/clips/1ad25b23c0477c66.mp4"
+        },
+        {
+          "title": "Käytävät päällimmäisenä",
+          "layout": "image-bottom",
+          "html": "<p>Käytävä ja lentoreitit liittyvät ilmoitusten joukkoon. Esikunta piirtää käytävät täällä työkalulla Draw.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e94d54893f3ca36d.webp",
+              "alt": "Käytävät päällimmäisenä. Käytävä ja lentoreitit liittyvät ilmoitusten joukkoon. Esikunta piirtää käytävät täällä työkalulla Draw.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "clip": "/content/clips/d331856bd58b633c.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

@@ -34,28 +34,45 @@ export function ArrowLabel({
   );
 }
 
-/** Eyebrow + H2 on the left, an optional "see all" text link on the right. */
+/** The capabilities band's title, as large as the other section headings. */
+export const BIG_TITLE =
+  "text-[26px] leading-tight font-semibold tracking-[-0.025em] text-foreground md:text-[32px]";
+
+/**
+ * Eyebrow (optional) + title on the left, an optional "see all" text link on the right.
+ * `sub` is one line under the title.
+ */
 export function SectionHeader({
   id,
   eyebrow,
   title,
+  sub,
   action,
 }: {
   id: string;
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
+  sub?: string;
   action?: ReactNode;
 }) {
   return (
     <div className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-2 md:mb-8">
       <div>
-        <Eyebrow>{eyebrow}</Eyebrow>
+        {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
         <h2
           id={id}
-          className="mt-2 text-[26px] leading-tight font-semibold tracking-[-0.025em] text-foreground md:text-[32px]"
+          className={cn(
+            "text-[26px] leading-tight font-semibold tracking-[-0.025em] text-foreground md:text-[32px]",
+            eyebrow && "mt-2",
+          )}
         >
           {title}
         </h2>
+        {sub && (
+          <p className="mt-2 text-base text-muted-foreground md:text-[17px]">
+            {sub}
+          </p>
+        )}
       </div>
       {action}
     </div>

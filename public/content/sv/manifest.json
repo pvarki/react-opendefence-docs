@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "sv",
-  "generatedAt": "2026-11-04T23:22:38.154Z",
+  "generatedAt": "2027-01-02T13:49:24.745Z",
   "collections": [
     {
       "slug": "deploy-app",
@@ -132,6 +132,20 @@
       "description": "MTX technical reference",
       "section": "wikis",
       "order": 6
+    },
+    {
+      "slug": "capabilities/c2",
+      "label": "Ledning av förbandet",
+      "description": "See your team, share what you see and talk to each other on one phone.",
+      "section": "capabilities",
+      "order": 7
+    },
+    {
+      "slug": "capabilities/uav",
+      "label": "UAV-verksamhet",
+      "description": "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
+      "section": "capabilities",
+      "order": 8
     }
   ],
   "pages": [
@@ -3546,6 +3560,431 @@
       "order": 3,
       "chapterId": "verktyg-3E6a12iKtC",
       "chapterLabel": "Verktyg"
+    },
+    {
+      "id": "4cfd9157-a00a-48d0-aa45-d454c23fe169",
+      "slug": "din-grupp-pa-en-karta-WgSlnJx8LT",
+      "collection": "capabilities/c2",
+      "title": "Din grupp på en karta",
+      "breadcrumb": [
+        "Karta",
+        "Din grupp på en karta"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/din-grupp-pa-en-karta-WgSlnJx8LT.json",
+      "updatedAt": "2027-01-02T13:40:41.154Z",
+      "order": 0,
+      "chapterId": "karta-5UeKB5oMqW",
+      "chapterLabel": "Karta"
+    },
+    {
+      "id": "a5b1cb07-d09f-4b34-a5ae-7159c27b682f",
+      "slug": "markera-det-du-ser-m0RgwAHbMK",
+      "collection": "capabilities/c2",
+      "title": "Markera det du ser",
+      "breadcrumb": [
+        "Karta",
+        "Markera det du ser"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/markera-det-du-ser-m0RgwAHbMK.json",
+      "updatedAt": "2027-01-02T13:40:41.755Z",
+      "order": 1,
+      "chapterId": "karta-5UeKB5oMqW",
+      "chapterLabel": "Karta"
+    },
+    {
+      "id": "d6b06d6f-11f0-49a7-b881-2d57c605b5c7",
+      "slug": "narmaste-hot-forst-tY6KR4VbLK",
+      "collection": "capabilities/c2",
+      "title": "Närmaste hot först",
+      "breadcrumb": [
+        "Lägesbild",
+        "Närmaste hot först"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/narmaste-hot-forst-tY6KR4VbLK.json",
+      "updatedAt": "2027-01-02T13:40:42.345Z",
+      "order": 2,
+      "chapterId": "lagesbild-kfoqoedD1s",
+      "chapterLabel": "Lägesbild"
+    },
+    {
+      "id": "0ba5f757-6250-40ed-9c4f-b2196a322034",
+      "slug": "floden-ar-kartlager-BGIyJCP7jh",
+      "collection": "capabilities/c2",
+      "title": "Flöden är kartlager",
+      "breadcrumb": [
+        "Lägesbild",
+        "Flöden är kartlager"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/floden-ar-kartlager-BGIyJCP7jh.json",
+      "updatedAt": "2027-01-02T13:40:43.004Z",
+      "order": 3,
+      "chapterId": "lagesbild-kfoqoedD1s",
+      "chapterLabel": "Lägesbild"
+    },
+    {
+      "id": "19fb4289-d94d-4d87-8a2f-e7d0a024ee65",
+      "slug": "kartlager-pa-en-stor-skarm-PhVKpW5Okt",
+      "collection": "capabilities/c2",
+      "title": "Kartlager på en stor skärm",
+      "breadcrumb": [
+        "Lägesbild",
+        "Kartlager på en stor skärm"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/kartlager-pa-en-stor-skarm-PhVKpW5Okt.json",
+      "updatedAt": "2027-01-02T13:40:43.591Z",
+      "order": 4,
+      "chapterId": "lagesbild-kfoqoedD1s",
+      "chapterLabel": "Lägesbild",
+      "underDevelopment": true
+    },
+    {
+      "id": "9f969b48-6ce7-421e-8915-73571bf8119c",
+      "slug": "fraga-vad-forbandet-vet-4qcx2WiZjV",
+      "collection": "capabilities/c2",
+      "title": "Fråga vad förbandet vet",
+      "breadcrumb": [
+        "Lägesbild",
+        "Fråga vad förbandet vet"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/fraga-vad-forbandet-vet-4qcx2WiZjV.json",
+      "updatedAt": "2027-01-02T13:40:44.194Z",
+      "order": 5,
+      "chapterId": "lagesbild-kfoqoedD1s",
+      "chapterLabel": "Lägesbild",
+      "underDevelopment": true
+    },
+    {
+      "id": "cf18a551-e9e5-475a-946c-bab057e29164",
+      "slug": "fyra-satt-att-halla-kontakt-eAebh8zJsE",
+      "collection": "capabilities/c2",
+      "title": "Fyra sätt att hålla kontakt",
+      "breadcrumb": [
+        "Samband",
+        "Fyra sätt att hålla kontakt"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/fyra-satt-att-halla-kontakt-eAebh8zJsE.json",
+      "updatedAt": "2027-01-02T13:40:44.861Z",
+      "order": 6,
+      "chapterId": "samband-jvRKCtO2kV",
+      "chapterLabel": "Samband"
+    },
+    {
+      "id": "07fe569b-4173-4337-8577-dd3610d0c24d",
+      "slug": "chatt-bredvid-kartan-SEkRs6QQrL",
+      "collection": "capabilities/c2",
+      "title": "Chatt bredvid kartan",
+      "breadcrumb": [
+        "Samband",
+        "Chatt bredvid kartan"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/chatt-bredvid-kartan-SEkRs6QQrL.json",
+      "updatedAt": "2027-01-02T13:40:45.446Z",
+      "order": 7,
+      "chapterId": "samband-jvRKCtO2kV",
+      "chapterLabel": "Samband"
+    },
+    {
+      "id": "bdcd94f3-2e18-4865-8e68-843077a6a2e8",
+      "slug": "hall-in-och-tala-ifLRi7gYNx",
+      "collection": "capabilities/c2",
+      "title": "Håll in och tala",
+      "breadcrumb": [
+        "Samband",
+        "Håll in och tala"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/hall-in-och-tala-ifLRi7gYNx.json",
+      "updatedAt": "2027-01-02T13:40:46.081Z",
+      "order": 8,
+      "chapterId": "samband-jvRKCtO2kV",
+      "chapterLabel": "Samband"
+    },
+    {
+      "id": "8e8921f1-d5a7-4352-8ad1-6abb2a029818",
+      "slug": "skicka-livevideo-u2JIarlYq7",
+      "collection": "capabilities/c2",
+      "title": "Skicka livevideo",
+      "breadcrumb": [
+        "Video",
+        "Skicka livevideo"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/skicka-livevideo-u2JIarlYq7.json",
+      "updatedAt": "2027-01-02T13:40:47.072Z",
+      "order": 9,
+      "chapterId": "video-frQZrP4bRd",
+      "chapterLabel": "Video"
+    },
+    {
+      "id": "1613365f-b8e8-42ae-87b7-b5847e99b904",
+      "slug": "skicka-dronarvideo-fran-atak-a36QkyYLy8",
+      "collection": "capabilities/c2",
+      "title": "Skicka drönarvideo från ATAK",
+      "breadcrumb": [
+        "Video",
+        "Skicka drönarvideo från ATAK"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/skicka-dronarvideo-fran-atak-a36QkyYLy8.json",
+      "updatedAt": "2027-01-02T13:41:25.139Z",
+      "order": 10,
+      "chapterId": "video-frQZrP4bRd",
+      "chapterLabel": "Video"
+    },
+    {
+      "id": "e488e5d1-71b1-4429-ad1c-8356d79c8520",
+      "slug": "titta-i-webblasaren-wIrQEvGQMS",
+      "collection": "capabilities/c2",
+      "title": "Titta i webbläsaren",
+      "breadcrumb": [
+        "Video",
+        "Titta i webbläsaren"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/titta-i-webblasaren-wIrQEvGQMS.json",
+      "updatedAt": "2027-01-02T13:41:26.383Z",
+      "order": 11,
+      "chapterId": "video-frQZrP4bRd",
+      "chapterLabel": "Video"
+    },
+    {
+      "id": "cc7a6c12-8aa8-42b5-935f-b2e289bc3105",
+      "slug": "titta-bredvid-kartan-9Oq4Kmvsyy",
+      "collection": "capabilities/c2",
+      "title": "Titta bredvid kartan",
+      "breadcrumb": [
+        "Video",
+        "Titta bredvid kartan"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/titta-bredvid-kartan-9Oq4Kmvsyy.json",
+      "updatedAt": "2027-01-02T13:41:27.039Z",
+      "order": 12,
+      "chapterId": "video-frQZrP4bRd",
+      "chapterLabel": "Video"
+    },
+    {
+      "id": "09d47c2c-768c-46ef-86d8-b2d77f68518c",
+      "slug": "dela-filer-direkt-OV4p3BEVMO",
+      "collection": "capabilities/c2",
+      "title": "Dela filer direkt",
+      "breadcrumb": [
+        "Filer",
+        "Dela filer direkt"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/dela-filer-direkt-OV4p3BEVMO.json",
+      "updatedAt": "2027-01-02T13:41:27.753Z",
+      "order": 13,
+      "chapterId": "filer-EyhhF4WuPc",
+      "chapterLabel": "Filer"
+    },
+    {
+      "id": "2b60c684-52f6-4a38-88df-09866397f3cc",
+      "slug": "skicka-ett-foto-eller-en-fil-M07h3rgVnN",
+      "collection": "capabilities/c2",
+      "title": "Skicka ett foto eller en fil",
+      "breadcrumb": [
+        "Filer",
+        "Skicka ett foto eller en fil"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/skicka-ett-foto-eller-en-fil-M07h3rgVnN.json",
+      "updatedAt": "2027-01-02T13:41:28.361Z",
+      "order": 14,
+      "chapterId": "filer-EyhhF4WuPc",
+      "chapterLabel": "Filer"
+    },
+    {
+      "id": "899516a5-1b13-4cd8-af33-90d77725a75a",
+      "slug": "lagg-till-soldater-med-inbjudningskod-aysRpRdMLn",
+      "collection": "capabilities/c2",
+      "title": "Lägg till soldater med inbjudningskod",
+      "breadcrumb": [
+        "Administration",
+        "Lägg till soldater med inbjudningskod"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/lagg-till-soldater-med-inbjudningskod-aysRpRdMLn.json",
+      "updatedAt": "2027-01-02T13:41:29.077Z",
+      "order": 15,
+      "chapterId": "administration-PrnU5JrTPv",
+      "chapterLabel": "Administration"
+    },
+    {
+      "id": "3b1b1520-b303-4bf1-bfc3-f3437069f6d8",
+      "slug": "din-egen-server-wP7CEaiLAf",
+      "collection": "capabilities/c2",
+      "title": "Din egen server",
+      "breadcrumb": [
+        "Administration",
+        "Din egen server"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/din-egen-server-wP7CEaiLAf.json",
+      "updatedAt": "2027-01-02T13:41:29.761Z",
+      "order": 16,
+      "chapterId": "administration-PrnU5JrTPv",
+      "chapterLabel": "Administration"
+    },
+    {
+      "id": "d493dd0c-a8ed-4bac-84e8-820217fa6665",
+      "slug": "lanka-till-andra-forband-eOQDJuJ4GZ",
+      "collection": "capabilities/c2",
+      "title": "Länka till andra förband",
+      "breadcrumb": [
+        "Administration",
+        "Länka till andra förband"
+      ],
+      "path": "/content/sv/pages/capabilities/c2/lanka-till-andra-forband-eOQDJuJ4GZ.json",
+      "updatedAt": "2027-01-02T13:41:30.527Z",
+      "order": 17,
+      "chapterId": "administration-PrnU5JrTPv",
+      "chapterLabel": "Administration",
+      "underDevelopment": true
+    },
+    {
+      "id": "b2097f67-29e3-45ca-a67b-e34dcb0e4064",
+      "slug": "begar-en-dronare-1c3omx1fVu",
+      "collection": "capabilities/uav",
+      "title": "Begär en drönare",
+      "breadcrumb": [
+        "Begäran",
+        "Begär en drönare"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/begar-en-dronare-1c3omx1fVu.json",
+      "updatedAt": "2027-01-02T13:41:31.213Z",
+      "order": 0,
+      "chapterId": "begaran-lAOHVS0WfO",
+      "chapterLabel": "Begäran"
+    },
+    {
+      "id": "ef013c1a-5c4c-4601-8fba-217d25c38950",
+      "slug": "hq-och-toc-tilldelar-flygningarna-vIcHT5wblI",
+      "collection": "capabilities/uav",
+      "title": "HQ och TOC tilldelar flygningarna",
+      "breadcrumb": [
+        "Begäran",
+        "HQ och TOC tilldelar flygningarna"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/hq-och-toc-tilldelar-flygningarna-vIcHT5wblI.json",
+      "updatedAt": "2027-01-02T13:41:32.100Z",
+      "order": 1,
+      "chapterId": "begaran-lAOHVS0WfO",
+      "chapterLabel": "Begäran"
+    },
+    {
+      "id": "c440f5c6-0d62-42cb-97d6-6a5c2578959b",
+      "slug": "ge-ett-forband-en-dagskvot-9QRruQ0UbK",
+      "collection": "capabilities/uav",
+      "title": "Ge ett förband en dagskvot",
+      "breadcrumb": [
+        "Begäran",
+        "Ge ett förband en dagskvot"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/ge-ett-forband-en-dagskvot-9QRruQ0UbK.json",
+      "updatedAt": "2027-01-02T13:41:32.769Z",
+      "order": 2,
+      "chapterId": "begaran-lAOHVS0WfO",
+      "chapterLabel": "Begäran"
+    },
+    {
+      "id": "36f3ae8f-ff59-48ae-994e-0717d1d22010",
+      "slug": "flyg-i-korridoren-bdHUuS6jTz",
+      "collection": "capabilities/uav",
+      "title": "Flyg i korridoren",
+      "breadcrumb": [
+        "Planering",
+        "Flyg i korridoren"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/flyg-i-korridoren-bdHUuS6jTz.json",
+      "updatedAt": "2027-01-02T13:41:33.468Z",
+      "order": 3,
+      "chapterId": "planering-PdVZ8Mg6fQ",
+      "chapterLabel": "Planering"
+    },
+    {
+      "id": "3065e3f2-0ca7-408b-a899-c4f43c510e5f",
+      "slug": "lista-dina-dronare-buZatO12Tw",
+      "collection": "capabilities/uav",
+      "title": "Lista dina drönare",
+      "breadcrumb": [
+        "Planering",
+        "Lista dina drönare"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/lista-dina-dronare-buZatO12Tw.json",
+      "updatedAt": "2027-01-02T13:41:34.242Z",
+      "order": 4,
+      "chapterId": "planering-PdVZ8Mg6fQ",
+      "chapterLabel": "Planering"
+    },
+    {
+      "id": "4f4a2c70-00e5-4634-b6f8-235bb9e802c4",
+      "slug": "planera-flygningen-ZaYzUg7ath",
+      "collection": "capabilities/uav",
+      "title": "Planera flygningen",
+      "breadcrumb": [
+        "Planering",
+        "Planera flygningen"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/planera-flygningen-ZaYzUg7ath.json",
+      "updatedAt": "2027-01-02T13:41:34.881Z",
+      "order": 5,
+      "chapterId": "planering-PdVZ8Mg6fQ",
+      "chapterLabel": "Planering"
+    },
+    {
+      "id": "ddabb8f8-19c0-4558-9417-a67747d33611",
+      "slug": "se-det-direkt-NPBahX5C3H",
+      "collection": "capabilities/uav",
+      "title": "Se det direkt",
+      "breadcrumb": [
+        "Flygning",
+        "Se det direkt"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/se-det-direkt-NPBahX5C3H.json",
+      "updatedAt": "2027-01-02T13:41:35.518Z",
+      "order": 6,
+      "chapterId": "flygning-f3bMKVGg5x",
+      "chapterLabel": "Flygning"
+    },
+    {
+      "id": "ad6827d5-aa36-4ed6-a610-9a002f793148",
+      "slug": "rapportera-resultatet-ARoNGex9iW",
+      "collection": "capabilities/uav",
+      "title": "Rapportera resultatet",
+      "breadcrumb": [
+        "Flygning",
+        "Rapportera resultatet"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/rapportera-resultatet-ARoNGex9iW.json",
+      "updatedAt": "2027-01-02T13:41:36.168Z",
+      "order": 7,
+      "chapterId": "flygning-f3bMKVGg5x",
+      "chapterLabel": "Flygning"
+    },
+    {
+      "id": "b0259708-e819-4ec9-a797-f6e44f8c9e31",
+      "slug": "samma-arbete-i-webblasaren-oEVSb4PyPP",
+      "collection": "capabilities/uav",
+      "title": "Samma arbete i webbläsaren",
+      "breadcrumb": [
+        "Webbläsare",
+        "Samma arbete i webbläsaren"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/samma-arbete-i-webblasaren-oEVSb4PyPP.json",
+      "updatedAt": "2027-01-02T13:41:36.809Z",
+      "order": 8,
+      "chapterId": "webblasare-EQ0kgMsVRU",
+      "chapterLabel": "Webbläsare",
+      "underDevelopment": true
+    },
+    {
+      "id": "42eef7db-21ba-4bf4-95f9-3d9d9cf46258",
+      "slug": "korridorer-pa-en-stor-skarm-VfH6IhT43v",
+      "collection": "capabilities/uav",
+      "title": "Korridorer på en stor skärm",
+      "breadcrumb": [
+        "Webbläsare",
+        "Korridorer på en stor skärm"
+      ],
+      "path": "/content/sv/pages/capabilities/uav/korridorer-pa-en-stor-skarm-VfH6IhT43v.json",
+      "updatedAt": "2027-01-02T13:41:37.506Z",
+      "order": 9,
+      "chapterId": "webblasare-EQ0kgMsVRU",
+      "chapterLabel": "Webbläsare",
+      "underDevelopment": true
     }
   ]
 }

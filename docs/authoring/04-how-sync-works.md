@@ -26,8 +26,8 @@ updates) a PR titled "docs: sync content from Outline". It contains:
 - the synced content as JSON under `public/content/`,
 - converted images (WebP, served from the site itself — no calls
   back to Outline at read time),
-- attached PDFs under `public/content/files/`, also served from the
-  site itself,
+- attached PDFs under `public/content/files/` and clips (`.mp4`)
+  under `public/content/clips/`, also served from the site itself,
 - refreshed API specs,
 - and, as the **PR body**, the validation report.
 
@@ -67,7 +67,8 @@ The codes you'll actually see:
 | `duplicate-base-slug`         | Two docs in the same collection and locale share a title-slug — rename one.                         |
 | `missing-locale-root`         | The collection has no `en`, `fi`, or `sv` root for that language — translation gap, not a breakage. |
 | `legacy-slideset-format`      | A slideshow still uses the old code-fence format — convert it to `META: slides`.                    |
-| `slideset-step-missing-image` | A step in a slideset expects an image but has none.                                                 |
+| `slideset-step-missing-image` | A step in an old-format slideshow expects an image but has none.                                    |
+| `mistyped-marker`             | A `META:` line in a step is written wrongly and shows as text. Fix how it is written.               |
 | `empty-doc`                   | The page has no content at all.                                                                     |
 | `marker-variant`              | A marker in the wrong form, e.g. translated, reworded or mistyped — use the official phrase.        |
 | `missing-translation`         | No working Translations link to a language the book is in — fix the link or its target.             |

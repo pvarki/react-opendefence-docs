@@ -7,6 +7,7 @@
   "suggestEdit": "Suggest an edit →",
   "nav": {
     "home": "Home",
+    "capabilities": "Capabilities",
     "deployApp": "Deploy App",
     "guides": "Guides",
     "develop": "Develop",
@@ -32,7 +33,7 @@
       "command and control"
     ],
     "titleSuffix": "to your unit.",
-    "subtitle": "Running in 15 minutes, air-gapped or in the cloud. Guides for using, administering and building on Deploy App.",
+    "subtitle": "Running in 15 minutes, air-gapped or in the cloud. Guides for using, administering and building on the OpenDefence Platform.",
     "demo": {
       "eyebrow": "Live demo",
       "title": "New here? Try Deploy App first",
@@ -50,6 +51,299 @@
       "offlineMaps": "Offline maps"
     },
     "updated": "Docs updated {{date}}",
+    "capabilities": {
+      "eyebrow": "Capabilities",
+      "official": "Official capabilities",
+      "title": "What your unit can do",
+      "open": "See guide to the capabilities",
+      "credit": "© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)",
+      "creditMml": "Map data © National Land Survey of Finland (CC BY 4.0).",
+      "demo": {
+        "play": "Play the demo video",
+        "pause": "Pause the demo video",
+        "scene": "{{title}}, {{n}} of {{total}}",
+        "soon": "Demo video"
+      },
+      "art": {
+        "map": "Map",
+        "chat": "Chat",
+        "voice": "Voice",
+        "video": "Video",
+        "files": "Files",
+        "users": "Users",
+        "ask": "Ask",
+        "assign": "Assign",
+        "plan": "Plan",
+        "fly": "Fly",
+        "report": "Report"
+      },
+      "c2": {
+        "title": "Unit command and control",
+        "desc": "See your team, share what you see and talk to each other on one phone.",
+        "chapters": {
+          "map": {
+            "label": "Map"
+          },
+          "picture": {
+            "label": "Situation"
+          },
+          "comms": {
+            "label": "Comms"
+          },
+          "video": {
+            "label": "Video"
+          },
+          "files": {
+            "label": "Files"
+          },
+          "manage": {
+            "label": "Manage"
+          }
+        },
+        "points": {
+          "team": {
+            "title": "Your team on one map",
+            "text": "The ATAK map app on every phone shows where your people are right now."
+          },
+          "mark": {
+            "title": "Mark what you see",
+            "text": "Tap the map, pick what you see and send it to a feed. Everyone who follows that feed gets it on their map."
+          },
+          "inbox": {
+            "title": "The nearest threat first",
+            "text": "The Inbox in ATAK lists the reports that reach your phone. Show the nearest threat first, or the newest report."
+          },
+          "layers": {
+            "title": "Feeds are map layers",
+            "text": "A feed carries marks, corridors and missions to every phone that follows it. HQ checks the reports and sends its checked marks on a feed."
+          },
+          "desk": {
+            "title": "Layers on a big screen",
+            "text": "BattleLog shows the feeds as map layers in a browser. The command post draws corridors on top of them."
+          },
+          "know": {
+            "title": "Ask what the unit knows",
+            "text": "Know is a tool in ATAK that reads the reports on your phone. Ask its AI a question and it answers from the marks nearest you."
+          },
+          "ways": {
+            "title": "Four ways to talk",
+            "text": "Chat and push-to-talk work in ATAK. Voice and video calls work in the Element X chat app."
+          },
+          "chat": {
+            "title": "Chat beside the map",
+            "text": "Chat rooms for your platoon and direct messages, inside ATAK. The same chats open in the Element X app on any phone."
+          },
+          "voice": {
+            "title": "Hold to talk",
+            "text": "Voice nets work like a radio. They keep going when the phone is locked."
+          },
+          "send": {
+            "title": "Send live video",
+            "text": "A phone, an action camera or a drone sends live video to your unit's server. Deploy App fills in the phone's camera app for you."
+          },
+          "uas": {
+            "title": "Stream a drone from ATAK",
+            "text": "ATAK's UAS Tool shows your drone's camera and sends the video on. One import from Deploy App fills in the settings."
+          },
+          "browser": {
+            "title": "Watch in a browser",
+            "text": "Open Deploy App and pick a stream. Everyone with an account on your server can watch."
+          },
+          "atak": {
+            "title": "Watch beside the map",
+            "text": "Drone video opens in ATAK's own player. When the drone sends its position, it moves on the map while you watch."
+          },
+          "files": {
+            "title": "Share files on the fly",
+            "text": "CryptPad keeps documents, boards and files where the whole unit can edit them. They open in a browser on any phone or computer."
+          },
+          "share": {
+            "title": "Send a photo or a file",
+            "text": "A photo, a video clip or a file goes straight into your platoon's room in ATAK."
+          },
+          "users": {
+            "title": "Add soldiers by invite code",
+            "text": "The admin shares an invite code and approves who joins. One account opens every app."
+          },
+          "server": {
+            "title": "Your own server",
+            "text": "Each unit runs its own server, online or cut off from the internet."
+          },
+          "next": {
+            "title": "Link with other units",
+            "text": "Link your server with another unit's and choose what you share. Set user groups and roles once for every app."
+          }
+        }
+      },
+      "uav": {
+        "title": "UAV operations",
+        "desc": "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
+        "chapters": {
+          "request": {
+            "label": "Request"
+          },
+          "plan": {
+            "label": "Plan"
+          },
+          "fly": {
+            "label": "Fly"
+          },
+          "browser": {
+            "label": "Browser"
+          }
+        },
+        "points": {
+          "ask": {
+            "title": "Ask for a drone",
+            "text": "Tap a target on the map and choose Strike or Recon. Send the request to HQ, to one drone team or to any team."
+          },
+          "assign": {
+            "title": "HQ and TOC assign flights",
+            "text": "HQ gives the request to a platoon, and its TOC picks the drone team. A request to any team goes to the first team that plans it."
+          },
+          "quota": {
+            "title": "Set a unit's daily quota",
+            "text": "A quota sends the requests of one soldier or a whole unit straight to one drone team. You set how many a day and from when to when."
+          },
+          "plan": {
+            "title": "Plan the flight",
+            "text": "The plan checks your drone's range, the wind, the corridor you may fly in and other teams' flights. It warns you before you send, and you still decide."
+          },
+          "corridors": {
+            "title": "Fly inside the corridor",
+            "text": "HQ or the TOC draws where and when a team may fly. The plan warns when a route leaves it."
+          },
+          "drones": {
+            "title": "List your drones",
+            "text": "List each drone type with its range, flight time and limits. The plan uses them and HQ sees what you have."
+          },
+          "watch": {
+            "title": "Watch it live",
+            "text": "Tap Watch and the drone's live video opens in ATAK, served by the video service MediaMTX on your unit's server. When the drone sends its position, it moves on everyone's map."
+          },
+          "report": {
+            "title": "Report the result",
+            "text": "Tap what happened at the target and send. The soldier who asked sees the result in the Inbox."
+          },
+          "browser": {
+            "title": "Same work in a browser",
+            "text": "BattleLog brings the drone work to a computer, with views for HQ, the TOC and the drone team. They show the same requests and missions as ATAK."
+          },
+          "desk": {
+            "title": "Corridors on a big screen",
+            "text": "BattleLog draws the corridors and the drone feed's missions on one map. HQ and the TOC work from it."
+          }
+        }
+      }
+    },
+    "titles": {
+      "accent": {
+        "what": "OpenDefence?",
+        "can": "OpenDefence?",
+        "videos": "how it works",
+        "guides": "step by step guides",
+        "involve": "it's open!"
+      },
+      "what": "What is OpenDefence?",
+      "can": "What can you do with OpenDefence?",
+      "videos": "See how it works",
+      "guides": "See step by step guides",
+      "involve": "Contribute or customize, it's open!"
+    },
+    "platform": {
+      "title": "It's an open platform.",
+      "credit": "Video: Finnish Defence Forces",
+      "box": "OpenDefence Platform",
+      "rows": {
+        "brigade": "Brigade",
+        "battalion": "Battalion",
+        "company": "Company"
+      },
+      "bricks": {
+        "tak": "map",
+        "matrix": "chat",
+        "voice": "push-to-talk",
+        "cryptpad": "files",
+        "mediamtx": "video",
+        "battlelog": "big screen",
+        "yours": "Your own",
+        "yoursGives": "integration"
+      },
+      "scenes": {
+        "needs": {
+          "statement": "Operations need tools that show you the situation and let you command and control the mission.",
+          "answer": "OpenDefence is a modular platform to make that happen.",
+          "alt": "Scene 1 of 4: slowed footage of three Finnish soldiers, one after another: a rifleman, a recon and forward observer with binoculars and a drone pilot. Lines from each soldier lead to what they need from their tools. OpenDefence is a modular platform to make that happen.",
+          "rifleman": {
+            "label": "Rifleman needs",
+            "pointers": {
+              "threat": "to know where the threat is, in the air and on land",
+              "talk": "hot mic and push-to-talk with both hands on the rifle",
+              "chat": "chat when the rifle is down"
+            }
+          },
+          "observer": {
+            "label": "Recon and forward observer needs",
+            "pointers": {
+              "mark": "to mark observations on the map",
+              "receive": "marks from others",
+              "share": "to share video",
+              "call": "to call for fire or drones"
+            }
+          },
+          "drone": {
+            "label": "Drone pilot needs",
+            "pointers": {
+              "fire": "calls for fire that say where to fly",
+              "corridors": "corridors to fly in",
+              "share": "to share video and telemetry"
+            }
+          }
+        },
+        "platform": {
+          "statement": "OpenDefence lets you deploy the tools your troops need. One login for all tools, one server for a unit. Federation between units is under construction.",
+          "alt": "Scene 2 of 4: slowed footage of a soldier using a phone, with one login for all tools, then Deploy App's front page on a phone screen, which scrolls to its products: TAK for the shared map, MediaMTX for live video, Matrix for chat and calls, CryptPad for shared files, Voice for push-to-talk, and BattleLog for a big screen, still under construction. Last a map with units side by side on it, each with its own server. Dashed lines between some of the servers stand for links between units, which are still under construction.",
+          "phone": {
+            "label": "Access to tools",
+            "pointers": {
+              "login": "OpenDefence gives your unit one login to all the tools it needs."
+            }
+          },
+          "deploy": {
+            "label": "Deploy App, your unit's front page",
+            "pointers": {
+              "tak": "the shared map",
+              "mediamtx": "live video",
+              "matrix": "chat and calls",
+              "cryptpad": "shared files",
+              "voice": "push-to-talk",
+              "battlelog": "big screen, under construction"
+            }
+          },
+          "units": {
+            "server": "A server per unit",
+            "federate": "Federate with each other, under construction"
+          }
+        },
+        "bricks": {
+          "caption": "Use products you need.",
+          "text": "The platform's core, Deploy App, has a number of official product integrations made by us. You can develop your own for your need.",
+          "alt": "Scene 3 of 4: toy bricks for TAK, Matrix, Voice, BattleLog, MediaMTX and CryptPad drop one by one onto a baseplate called Deploy App, inside a box called OpenDefence Platform. BattleLog is still under construction. The last brick is empty and yours, for your own integration. A tag on the stack says: products that make up capabilities.",
+          "tag": "Products that make up capabilities"
+        },
+        "deploy": {
+          "caption": "Deploy your sovereign servers.",
+          "text": "Each unit can manage their users using Deploy App.",
+          "extra": "No single point of failure. Decentralized, as a military service should be.",
+          "links": "Links between the servers are under construction.",
+          "alt": "Scene 4 of 4: the box shrinks and takes its place at the top of an organisation tree. A copy of it then appears on every unit, row by row: one brigade, its battalions and their companies. The lines between them are dashed: the links between the servers are under construction."
+        }
+      },
+      "segment": "{{title}}, {{n}} of {{total}}",
+      "pause": "Pause the animation",
+      "play": "Play the animation",
+      "bar": "Place in the animation"
+    },
     "start": {
       "eyebrow": "Get started",
       "title": "Up and running in three steps",
@@ -71,6 +365,7 @@
     "apps": {
       "eyebrow": "Apps",
       "title": "Services in Deploy App",
+      "sub": "The official product integrations",
       "all": "All guides",
       "cardEyebrow": "App",
       "cta": "Guide",
@@ -92,8 +387,7 @@
       }
     },
     "videos": {
-      "eyebrow": "Video guides",
-      "title": "See how it works",
+      "title": "See videos",
       "playlist": "Open on YouTube",
       "play": "Play: {{title}}",
       "watch": "Watch",
@@ -461,7 +755,8 @@
   },
   "sections": {
     "products": "Products",
-    "developer": "Developer"
+    "developer": "Developer",
+    "capabilityGuides": "Capability guides"
   },
   "footer": {
     "whoTitle": "Who are we?",
@@ -515,6 +810,7 @@
   },
   "sidebar": {
     "allGuides": "All guides",
+    "allCapabilities": "All capabilities",
     "toggleGroup": "Show or hide {{label}}"
   },
   "siteFooter": {
@@ -591,6 +887,7 @@
   },
   "cover": {
     "eyebrow": {
+      "capabilities": "Capability guide",
       "deploy-app": "Product guide",
       "guides": "App guide",
       "wikis": "Reference wiki",
@@ -607,6 +904,13 @@
     "advancedDescription": "Technical reference for power users of TAK, MediaMTX and the other services in Deploy App: settings, plugins and advanced workflows.",
     "aboutDescription": "Who builds OpenDefence and Deploy App, who maintains these docs, and how to contribute, integrate your product or run it for your unit.",
     "searchDescription": "Search the OpenDefence guides for Deploy App, TAK, Matrix, MediaMTX and CryptPad."
+  },
+  "capabilities": {
+    "shelf": {
+      "intro": "Pick a job and see how it is done, step by step.",
+      "openGuide": "Open the guide",
+      "seoDescription": "What a unit can do with OpenDefence, with a step by step guide for every job."
+    }
   },
   "offline": {
     "settings": "Use offline",

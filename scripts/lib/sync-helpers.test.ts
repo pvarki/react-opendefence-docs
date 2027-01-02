@@ -175,6 +175,49 @@ describe("buildBookManifestPages under-development pages", () => {
     ]);
     expect(pages.map((p) => p.underDevelopment)).toEqual([true, undefined]);
   });
+
+  it("adds the page's own marker to the flag from its organizers", () => {
+    const pages = buildBookManifestPages("en", "deploy-app", [
+      {
+        ref: ref("a"),
+        updatedAt: "t",
+        status: "processed",
+        ownUnderDevelopment: true,
+      },
+      {
+        ref: ref("b"),
+        updatedAt: "t",
+        status: "skipped",
+        previous: manifestPage({ id: "id-b", slug: "b" }),
+        ownUnderDevelopment: true,
+      },
+    ]);
+    expect(pages.map((p) => p.underDevelopment)).toEqual([true, true]);
+  });
+});
+
+describe("buildLocaleManifest book names", () => {
+  it("uses the locale's name, else the label", () => {
+    const named = { ...TAK, labels: { fi: "TAK-opas" } };
+    const label = (locale: "en" | "fi" | "sv") =>
+      buildLocaleManifest({
+        locale,
+        collections: [named],
+        syncedPages: new Map([
+          [
+            named.slug,
+            [manifestPage({ id: "1", slug: "p", collection: named.slug })],
+          ],
+        ]),
+        previous: undefined,
+        generatedAt: "now",
+      }).collections[0].label;
+    expect([label("en"), label("fi"), label("sv")]).toEqual([
+      "TAK Guide",
+      "TAK-opas",
+      "TAK Guide",
+    ]);
+  });
 });
 
 describe("buildLocaleManifest", () => {

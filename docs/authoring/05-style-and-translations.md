@@ -44,6 +44,11 @@ Maintain the list in every variant (the English doc links fi and sv,
 the Finnish doc links en and sv, and so on). Use `sv` for Swedish —
 the old `se` code still works, but don't start new docs with it.
 
+The step guide lines (`META: tap:`, `META: guide:`, `META: credit:`,
+see [Write a step guide](02-write-a-step-guide.md#extra-lines-in-a-step))
+are written the same way in every language. A guide button must point
+to a page in the same language as the page it is on.
+
 ## The under-development marker
 
 Drafting in the open is fine. Add this exact phrase anywhere in the
@@ -86,7 +91,8 @@ an attachment. The sync copies it to the site, and the link opens it
 from docs.opendefence.fi. Only PDFs linked from a visible page are
 published: a hidden page's attachments stay in Outline. A file larger
 than 25 MB is left out, and the sync log says which one. The same
-file attached to the en, fi and sv pages is stored once.
+file attached to the en, fi and sv pages is stored once. The 25 MB limit
+also applies to [clips](02-write-a-step-guide.md#clip).
 
 ## Naming: it's "Deploy App"
 

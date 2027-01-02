@@ -4,7 +4,11 @@
  * into `SlidesetBlock`s by rendering `bodyMarkdown` to sanitized HTML and
  * joining `imageRefs` with measured image dimensions.
  */
-import type { SlideLayout } from "../../../shared/content-schema";
+import type {
+  SlideLayout,
+  SlideLink,
+  SlideTap,
+} from "../../../shared/content-schema";
 
 export interface RawSlide {
   title?: string;
@@ -13,6 +17,10 @@ export interface RawSlide {
   bodyMarkdown: string;
   /** Resolved image srcs (already rewritten to /content/images/... paths). */
   imageRefs: string[];
+  tap?: SlideTap;
+  link?: SlideLink;
+  /** Path of a stored clip (/content/clips/...). */
+  clip?: string;
 }
 
 export interface RawSlideset {

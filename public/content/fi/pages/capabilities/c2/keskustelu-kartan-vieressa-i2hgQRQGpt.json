@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "a8ee722f-c11e-48ff-9c78-7461ce63b2f9",
+  "slug": "keskustelu-kartan-vieressa-i2hgQRQGpt",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Keskustelu kartan vieressä",
+  "breadcrumb": [
+    "Viestintä",
+    "Keskustelu kartan vieressä"
+  ],
+  "createdAt": "2027-01-02T13:27:59.943Z",
+  "updatedAt": "2027-01-02T13:40:26.272Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/chat-beside-the-map-4mSoXSEdKL",
+    "sv": "/sv/capabilities/c2/chatt-bredvid-kartan-SEkRs6QQrL"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Luo huone",
+          "layout": "image-bottom",
+          "html": "<p>Napauta ylhäällä New message, niin voit luoda huoneen joukkueellesi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/0b049916746aade1.webp",
+              "alt": "Luo huone. Napauta ylhäällä New message, niin voit luoda huoneen joukkueellesi.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.6713,
+            "y": 0.5124
+          }
+        },
+        {
+          "title": "Huone joukkueelle",
+          "layout": "image-bottom",
+          "html": "<p>Napauta New room, niin teet huoneen, jonka jokainen palvelimesi käyttäjä löytää.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/780cfb08ddf65fca.webp",
+              "alt": "Huone joukkueelle. Napauta New room, niin teet huoneen, jonka jokainen palvelimesi käyttäjä löytää.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4463,
+            "y": 0.5761
+          }
+        },
+        {
+          "title": "Anna sille nimi",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita huoneen nimeksi 1st Platoon. Napauta Create.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/32a69b18f5d6285a.webp",
+              "alt": "Anna sille nimi. Kirjoita huoneen nimeksi 1st Platoon. Napauta Create.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8926,
+            "y": 0.5124
+          }
+        },
+        {
+          "title": "Kirjoita huoneeseen",
+          "layout": "image-bottom",
+          "html": "<p>Kirjoita, mitä näet, ja napauta lähetysnuolta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/46e7a4667810a2d0.webp",
+              "alt": "Kirjoita huoneeseen. Kirjoita, mitä näet, ja napauta lähetysnuolta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.938,
+            "y": 0.5979
+          }
+        },
+        {
+          "title": "BRAVO2 liittyy",
+          "layout": "image-bottom",
+          "html": "<p>BRAVO2:n puhelimessa uusi huone näkyy kohdassa More rooms. Napauta Join.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/c220759f7c26467f.webp",
+              "alt": "BRAVO2 liittyy. BRAVO2:n puhelimessa uusi huone näkyy kohdassa More rooms. Napauta Join.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9065,
+            "y": 0.8795
+          }
+        },
+        {
+          "title": "Lue ja vastaa",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:n viesti on tässä. Kirjoita vastaus ja napauta lähetysnuolta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/0fe67221bd393f9f.webp",
+              "alt": "Lue ja vastaa. ALPHA1:n viesti on tässä. Kirjoita vastaus ja napauta lähetysnuolta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.938,
+            "y": 0.5979
+          }
+        },
+        {
+          "title": "Vastaus tulee perille",
+          "layout": "image-bottom",
+          "html": "<p>BRAVO2:n vastaus näkyy puhelimessasi, ja mukana on paikka, josta se lähetettiin.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/efba4aaafb880174.webp",
+              "alt": "Vastaus tulee perille. BRAVO2:n vastaus näkyy puhelimessasi, ja mukana on paikka, josta se lähetettiin.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Viestintä Matrixissa",
+            "href": "/fi/guides/matrix-guide/viestinta-matrixissa-3mOCfe4cEL"
+          },
+          "clip": "/content/clips/cf53eff5861961e0.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

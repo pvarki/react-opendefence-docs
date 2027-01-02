@@ -115,7 +115,6 @@ async function backupCollection(
 }
 
 async function main() {
-  if (!API_KEY) throw new Error("OUTLINE_API_KEY is not set");
   const args = parseSyncArgs(process.argv.slice(2));
   const selected = args.collection
     ? ALL_COLLECTIONS.filter((c) =>
@@ -125,6 +124,7 @@ async function main() {
   if (selected.length === 0) {
     throw new Error(`no collections match "${args.collection}"`);
   }
+  if (!API_KEY) throw new Error("OUTLINE_API_KEY is not set");
 
   await fs.mkdir(BACKUP_DIR, { recursive: true });
   const timestamp = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);

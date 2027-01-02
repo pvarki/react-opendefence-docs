@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "cf33dfee-5c52-4f4b-8dd4-e5dce48edbbb",
+  "slug": "laheta-valokuva-tai-tiedosto-sjFQCjl0vh",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Lähetä valokuva tai tiedosto",
+  "breadcrumb": [
+    "Tiedostot",
+    "Lähetä valokuva tai tiedosto"
+  ],
+  "createdAt": "2027-01-02T13:33:10.955Z",
+  "updatedAt": "2027-01-02T13:40:31.176Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/send-a-photo-or-a-file-FdEYErS2zB",
+    "sv": "/sv/capabilities/c2/skicka-ett-foto-eller-en-fil-M07h3rgVnN"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Lisää valokuva",
+          "layout": "image-bottom",
+          "html": "<p>Napauta + viestikentän vasemmalla puolella.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b9bd1dd40d8034fc.webp",
+              "alt": "Lisää valokuva. Napauta + viestikentän vasemmalla puolella.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.063,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Valitse galleriasta",
+          "layout": "image-bottom",
+          "html": "<p>Camera ottaa uuden valokuvan ja File lähettää asiakirjan. Napauta Gallery.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/3ddd6449219e68cb.webp",
+              "alt": "Valitse galleriasta. Camera ottaa uuden valokuvan ja File lähettää asiakirjan. Napauta Gallery.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.437,
+            "y": 0.7863
+          }
+        },
+        {
+          "title": "Valitse kuva",
+          "layout": "image-bottom",
+          "html": "<p>Napauta tienristeyden valokuvaa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e1ff1d00b3b341e4.webp",
+              "alt": "Valitse kuva. Napauta tienristeyden valokuvaa.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6812
+          }
+        },
+        {
+          "title": "Lisää kuvateksti",
+          "layout": "image-bottom",
+          "html": "<p>Valokuva odottaa kentän yläpuolella. Kirjoita kuvateksti ja napauta lähetysnuolta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/1762219512512aae.webp",
+              "alt": "Lisää kuvateksti. Valokuva odottaa kentän yläpuolella. Kirjoita kuvateksti ja napauta lähetysnuolta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9352,
+            "y": 0.6085
+          }
+        },
+        {
+          "title": "BRAVO2:n huoneessa",
+          "layout": "image-bottom",
+          "html": "<p>Valokuva tulee kansion linkin alle. Napauta sitä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/62f9f2a9fc1c87c9.webp",
+              "alt": "BRAVO2:n huoneessa. Valokuva tulee kansion linkin alle. Napauta sitä.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.3704,
+            "y": 0.6838
+          }
+        },
+        {
+          "title": "Kuva täysikokoisena",
+          "layout": "image-bottom",
+          "html": "<p>Valokuva aukeaa täysikokoisena, ja näet lähettäjän, huoneen ja ajan. Vastaa napauttamalla Reply.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/fe6eb70e95d1517b.webp",
+              "alt": "Kuva täysikokoisena. Valokuva aukeaa täysikokoisena, ja näet lähettäjän, huoneen ja ajan. Vastaa napauttamalla Reply.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

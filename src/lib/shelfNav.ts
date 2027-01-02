@@ -2,18 +2,23 @@ import { HIDDEN_SECTIONS } from "@config/collections";
 
 /**
  * The "bookshelf-level" landing pages, in swipe order. Swiping (or arrow
- * keys / wheel) on any of these moves to the adjacent one — Home ⇄ Deploy
- * App ⇄ Guides ⇄ Advanced ⇄ Develop — a separate gesture from the in-book
- * reader, which swipes page by page through its own book.
+ * keys / wheel) on any of these moves to the adjacent one — Home ⇄
+ * Capabilities ⇄ Guides ⇄ Advanced ⇄ Develop — a separate gesture from the
+ * in-book reader, which swipes page by page through its own book.
  *
- * Deploy App is the deploy-app book *cover* (served by the `/$locale/$`
- * reader route); the other four are dedicated shelf/home routes. Only the
- * cover — not deploy-app's content pages — is a stop, so reading the book
- * still hands off to the reader's chapter swipe.
+ * Each is a dedicated shelf/home route. Book covers (Deploy App's too) are
+ * not stops, so reading hands off to the reader's own swipe. The Capabilities
+ * stop is the shelf page `/capabilities` alone: a capability's book
+ * (`/capabilities/c2`, its pages) is read like any other book.
  *
  * Develop is left out while its section is hidden (HIDDEN_SECTIONS).
  */
-export type ShelfStopId = "home" | "deploy-app" | "guides" | "advanced" | "dev";
+export type ShelfStopId =
+  | "home"
+  | "capabilities"
+  | "guides"
+  | "advanced"
+  | "dev";
 
 export interface ShelfStop {
   id: ShelfStopId;
@@ -26,7 +31,7 @@ export const DEV_SHELF_SHOWN = !HIDDEN_SECTIONS.includes("dev");
 
 const ALL_SHELF_STOPS: ShelfStop[] = [
   { id: "home", path: "" },
-  { id: "deploy-app", path: "deploy-app" },
+  { id: "capabilities", path: "capabilities" },
   { id: "guides", path: "guides" },
   { id: "advanced", path: "advanced" },
   { id: "dev", path: "dev" },
@@ -38,7 +43,7 @@ export const SHELF_STOPS: ShelfStop[] = ALL_SHELF_STOPS.filter(
 
 export const SHELF_LABEL_KEYS: Record<ShelfStopId, string> = {
   home: "nav.home",
-  "deploy-app": "nav.deployApp",
+  capabilities: "nav.capabilities",
   guides: "nav.guides",
   advanced: "nav.advanced",
   dev: "nav.develop",
@@ -46,8 +51,9 @@ export const SHELF_LABEL_KEYS: Record<ShelfStopId, string> = {
 
 /**
  * Index of the landing stop the pathname is *exactly* on, or -1 elsewhere
- * (incl. content pages like /deploy-app/foo or /dev/api, which keep the
- * reader's own swipe). `pathname` must already be base-stripped.
+ * (incl. book covers and content pages like /deploy-app, /guides/tak-guide or
+ * /capabilities/c2, which keep their own swipe). `pathname` must already be
+ * base-stripped.
  */
 export function shelfStopIndex(pathname: string, locale: string): number {
   const clean = pathname.replace(/\/+$/, "");

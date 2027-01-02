@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "3e5a3c9e-5f5d-45f8-ae49-dcb369723a2e",
+  "slug": "send-live-video-vL7qRMn3p4",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Send live video",
+  "breadcrumb": [
+    "Video",
+    "Send live video"
+  ],
+  "createdAt": "2027-01-02T13:24:06.105Z",
+  "updatedAt": "2027-01-02T13:39:31.926Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/laheta-suoraa-videota-sb5hSYFScm",
+    "sv": "/sv/capabilities/c2/skicka-livevideo-u2JIarlYq7"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Open MediaMTX",
+          "layout": "image-bottom",
+          "html": "<p>Open Deploy App in your phone's browser and tap LAUNCH on MediaMTX.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/4d7fd787e4062f2e.webp",
+              "alt": "Open MediaMTX. Open Deploy App in your phone's browser and tap LAUNCH on MediaMTX.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4026
+          }
+        },
+        {
+          "title": "Start broadcasting",
+          "layout": "image-bottom",
+          "html": "<p>No one sends video yet. Tap Start Broadcasting.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/106859faefe20f1c.webp",
+              "alt": "Start broadcasting. No one sends video yet. Tap Start Broadcasting.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Pick what sends",
+          "layout": "image-bottom",
+          "html": "<p>Tap OpenTAK ICU. GoPro is for an action camera, UAS Tool for a drone.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/760ea3a2d564a15c.webp",
+              "alt": "Pick what sends. Tap OpenTAK ICU. GoPro is for an action camera, UAS Tool for a drone.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6564
+          }
+        },
+        {
+          "title": "Set up the camera app",
+          "layout": "image-bottom",
+          "html": "<p>Install OpenTAK ICU first. Then tap Import Settings.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f13c9dd2d89ae646.webp",
+              "alt": "Set up the camera app. Install OpenTAK ICU first. Then tap Import Settings.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6085
+          }
+        },
+        {
+          "title": "Ready to send",
+          "layout": "image-bottom",
+          "html": "<p>Start the stream in OpenTAK ICU and everyone on your server can watch. This step is drawn, because our demo phones don't have the app.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/10c2407492a935bc.webp",
+              "alt": "Ready to send. Start the stream in OpenTAK ICU and everyone on your server can watch. This step is drawn, because our demo phones don't have the app.",
+              "width": 2160,
+              "height": 2880
+            }
+          ],
+          "link": {
+            "label": "Full guide: Deploy App - MTX",
+            "href": "/en/guides/mtx-guide/deploy-app-mtx-pNYQudUcGq"
+          }
+        }
+      ]
+    }
+  ]
+}

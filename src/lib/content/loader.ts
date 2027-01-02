@@ -57,6 +57,7 @@ function rebaseAssets(doc: PageDoc): PageDoc {
         for (const slide of block.slides) {
           slide.html = rebaseHtml(slide.html);
           for (const image of slide.images) image.src = withBase(image.src);
+          if (slide.clip) slide.clip = withBase(slide.clip);
         }
         break;
       default:

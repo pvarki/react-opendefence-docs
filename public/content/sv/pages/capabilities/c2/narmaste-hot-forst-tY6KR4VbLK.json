@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "d6b06d6f-11f0-49a7-b881-2d57c605b5c7",
+  "slug": "narmaste-hot-forst-tY6KR4VbLK",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Närmaste hot först",
+  "breadcrumb": [
+    "Lägesbild",
+    "Närmaste hot först"
+  ],
+  "createdAt": "2027-01-02T13:34:09.929Z",
+  "updatedAt": "2027-01-02T13:40:42.345Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/the-nearest-threat-first-0t8BZo6aS3",
+    "fi": "/fi/capabilities/c2/lahin-uhka-ensin-iofu33UvZb"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Öppna Inbox",
+          "layout": "image-bottom",
+          "html": "<p>Inbox ovanför fältet till vänster räknar nya rapporter. Tryck på Inbox.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b29c16919f96dcc5.webp",
+              "alt": "Öppna Inbox. Inbox ovanför fältet till vänster räknar nya rapporter. Tryck på Inbox.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0657,
+            "y": 0.8179
+          }
+        },
+        {
+          "title": "Närmaste hot först",
+          "layout": "image-bottom",
+          "html": "<p>Rapporten närmast dig kommer först, med sitt avstånd. Tryck på Newest för att sortera efter tid.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7a60952204f7794f.webp",
+              "alt": "Närmaste hot först. Rapporten närmast dig kommer först, med sitt avstånd. Tryck på Newest för att sortera efter tid.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7102,
+            "y": 0.4321
+          }
+        },
+        {
+          "title": "Senaste först",
+          "layout": "image-bottom",
+          "html": "<p>Nu ligger den senaste rapporten överst. Tryck på fordonet för att hitta det på kartan.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/302431f51fef1b68.webp",
+              "alt": "Senaste först. Nu ligger den senaste rapporten överst. Tryck på fordonet för att hitta det på kartan.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.544
+          }
+        },
+        {
+          "title": "Hitta det på kartan",
+          "layout": "image-bottom",
+          "html": "<p>Kartan flyttar sig till fordonet. Back tar dig tillbaka till Inbox.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/3b5a17b088e23b26.webp",
+              "alt": "Hitta det på kartan. Kartan flyttar sig till fordonet. Back tar dig tillbaka till Inbox.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

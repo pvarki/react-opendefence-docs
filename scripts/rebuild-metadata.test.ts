@@ -93,6 +93,7 @@ describe("rebuildLocaleManifest", () => {
           updatedAt: NOW,
           order: 1,
           platform: "ios",
+          underDevelopment: true,
         },
         {
           id: "id-c",
@@ -131,6 +132,13 @@ describe("rebuildLocaleManifest", () => {
     expect(c).not.toHaveProperty("hidden");
     const a = manifest!.pages.find((p) => p.slug === "a-Aa11111111");
     expect(a?.platform).toBe("ios");
+  });
+
+  it("keeps the under development flag from the page or the previous entry", () => {
+    const flags = Object.fromEntries(
+      manifest!.pages.map((p) => [p.id, p.underDevelopment]),
+    );
+    expect(flags).toEqual({ "id-a": true, "id-b": undefined, "id-c": true });
   });
 
   it("builds collections from config order and page paths", () => {

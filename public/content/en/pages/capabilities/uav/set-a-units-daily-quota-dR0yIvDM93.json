@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "f40b13a6-0b87-4a89-96b1-3a647e63fda0",
+  "slug": "set-a-units-daily-quota-dR0yIvDM93",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "Set a unit's daily quota",
+  "breadcrumb": [
+    "Request",
+    "Set a unit's daily quota"
+  ],
+  "createdAt": "2027-01-02T13:26:45.354Z",
+  "updatedAt": "2027-01-02T13:39:38.182Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/uav/anna-yksikolle-paivakiintio-WVDyT5alV9",
+    "sv": "/sv/capabilities/uav/ge-ett-forband-en-dagskvot-9QRruQ0UbK"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Set a quota",
+          "layout": "image-bottom",
+          "html": "<p>Open Quotas in the Drones pane. Tap New quota at the top right.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/83bbbf86ae862a1c.webp",
+              "alt": "Set a quota. Open Quotas in the Drones pane. Tap New quota at the top right.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7222,
+            "y": 0.5581
+          }
+        },
+        {
+          "title": "Fill in the quota",
+          "layout": "image-bottom",
+          "html": "<p>Pick who may ask and the team that flies. Set how many a day and from when to when, then tap Send.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/158abb6ce98173a5.webp",
+              "alt": "Fill in the quota. Pick who may ask and the team that flies. Set how many a day and from when to when, then tap Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Straight to the team",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1's next request goes straight to 2R/1J. The sheet shows how many are left today.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/0ad9d5ddee257306.webp",
+              "alt": "Straight to the team. ALPHA1's next request goes straight to 2R/1J. The sheet shows how many are left today.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

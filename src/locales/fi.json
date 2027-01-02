@@ -7,6 +7,7 @@
   "suggestEdit": "Ehdota muokkausta →",
   "nav": {
     "home": "Etusivu",
+    "capabilities": "Suorituskyvyt",
     "deployApp": "Deploy App",
     "guides": "Oppaat",
     "develop": "Kehitys",
@@ -32,13 +33,13 @@
       "johtamisjärjestelmä"
     ],
     "titleSuffix": "yksikkösi käyttöön.",
-    "subtitle": "Käytössä 15 minuutissa, erillisverkossa tai pilvessä. Ohjeet Deploy Appin käyttöön, ylläpitoon ja kehittämiseen.",
+    "subtitle": "Käytössä 15 minuutissa, erillisverkossa tai pilvessä. Ohjeet OpenDefence-alustan käyttöön, ylläpitoon ja kehittämiseen.",
     "demo": {
       "eyebrow": "Live-demo",
       "title": "Uusi täällä? Kokeile Deploy Appia ensin",
       "desc": "Klikkaile toimivaa Deploy Appia selaimessasi ja näe, mitä yksikkösi saa käyttöönsä. Mitään ei tarvitse asentaa.",
       "cta": "Avaa demo",
-      "short": "Näe, mitä yksikkösi saa – suoraan selaimessa.",
+      "short": "Näe suoraan selaimessa, mitä yksikkösi saa.",
       "phoneAlt": "Deploy Appin aloitusnäkymä puhelimessa"
     },
     "searchPlaceholder": "Hae oppaista ja sovelluksista",
@@ -50,6 +51,299 @@
       "offlineMaps": "Offline-kartat"
     },
     "updated": "Ohjeet päivitetty {{date}}",
+    "capabilities": {
+      "eyebrow": "Suorituskyvyt",
+      "official": "Viralliset suorituskyvyt",
+      "title": "Mitä yksikkösi voi tehdä",
+      "open": "Katso suorituskykyjen opas",
+      "credit": "© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)",
+      "creditMml": "Karttatiedot © Maanmittauslaitos (CC BY 4.0).",
+      "demo": {
+        "play": "Toista esittelyvideo",
+        "pause": "Keskeytä esittelyvideo",
+        "scene": "{{title}}, {{n}}/{{total}}",
+        "soon": "Esittelyvideo"
+      },
+      "art": {
+        "map": "Kartta",
+        "chat": "Viestit",
+        "voice": "Puhe",
+        "video": "Video",
+        "files": "Tiedostot",
+        "users": "Käyttäjät",
+        "ask": "Pyydä",
+        "assign": "Osoita",
+        "plan": "Suunnittele",
+        "fly": "Lennä",
+        "report": "Raportoi"
+      },
+      "c2": {
+        "title": "Yksikön johtaminen",
+        "desc": "Seuraa ryhmääsi, jaa havaintosi ja pidä yhteyttä yhdellä puhelimella.",
+        "chapters": {
+          "map": {
+            "label": "Kartta"
+          },
+          "picture": {
+            "label": "Tilannekuva"
+          },
+          "comms": {
+            "label": "Viestintä"
+          },
+          "video": {
+            "label": "Video"
+          },
+          "files": {
+            "label": "Tiedostot"
+          },
+          "manage": {
+            "label": "Hallinta"
+          }
+        },
+        "points": {
+          "team": {
+            "title": "Ryhmäsi yhdellä kartalla",
+            "text": "ATAK-karttasovellus näyttää jokaisessa puhelimessa, missä omat ovat juuri nyt."
+          },
+          "mark": {
+            "title": "Merkitse havaintosi",
+            "text": "Napauta karttaa, valitse, mitä näet, ja lähetä se syötteeseen. Jokainen, joka seuraa syötettä, saa sen kartalleen."
+          },
+          "inbox": {
+            "title": "Lähin uhka ensin",
+            "text": "ATAKin Inbox listaa puhelimeesi tulevat ilmoitukset. Voit näyttää ensin lähimmän uhan tai uusimman ilmoituksen."
+          },
+          "layers": {
+            "title": "Syötteet ovat karttakelmuja",
+            "text": "Syöte tuo merkit, käytävät ja tehtävät jokaiseen puhelimeen, joka seuraa sitä. Esikunta tarkistaa ilmoitukset ja lähettää tarkistamansa merkit syötteen kautta."
+          },
+          "desk": {
+            "title": "Karttakelmut isolla näytöllä",
+            "text": "BattleLog näyttää syötteet karttakelmuina selaimessa. Johtopaikka piirtää käytävät niiden päälle."
+          },
+          "know": {
+            "title": "Kysy, mitä yksikkö tietää",
+            "text": "Know on ATAKin työkalu, joka lukee puhelimesi ilmoitukset. Kysy sen tekoälyltä jotain, niin se vastaa lähelläsi olevien merkkien pohjalta."
+          },
+          "ways": {
+            "title": "Neljä tapaa pitää yhteyttä",
+            "text": "Keskustelu ja tangenttipuhe toimivat ATAKissa. Ääni- ja videopuhelut toimivat viestisovelluksessa Element X."
+          },
+          "chat": {
+            "title": "Keskustelu kartan vieressä",
+            "text": "Keskusteluhuoneet joukkueellesi ja yksityisviestit ATAKissa. Samat keskustelut aukeavat Element X:ssä millä tahansa puhelimella."
+          },
+          "voice": {
+            "title": "Paina ja puhu",
+            "text": "Puhekanavat toimivat kuin radio. Ne pysyvät päällä, vaikka puhelin on lukittu."
+          },
+          "send": {
+            "title": "Lähetä suoraa videota",
+            "text": "Puhelin, toimintakamera tai lennokki lähettää suoraa videota yksikkösi palvelimelle. Deploy App täyttää puhelimesi kamerasovelluksen asetukset puolestasi."
+          },
+          "uas": {
+            "title": "Lähetä lennokin video ATAKista",
+            "text": "ATAKin UAS Tool näyttää lennokin kameran kuvan ja lähettää videon eteenpäin. Yksi tuonti Deploy Appista täyttää asetukset."
+          },
+          "browser": {
+            "title": "Katso selaimessa",
+            "text": "Avaa Deploy App ja valitse videolähetys. Jokainen, jolla on tili palvelimellasi, voi katsoa."
+          },
+          "atak": {
+            "title": "Katso kartan vieressä",
+            "text": "Lennokin video aukeaa ATAKin omassa videosoittimessa. Kun lennokki lähettää sijaintinsa, se liikkuu kartalla katsoessasi."
+          },
+          "files": {
+            "title": "Jaa tiedostot saman tien",
+            "text": "CryptPad säilyttää asiakirjat, taulut ja tiedostot niin, että koko yksikkö voi muokata niitä. Ne aukeavat selaimessa millä tahansa puhelimella tai tietokoneella."
+          },
+          "share": {
+            "title": "Lähetä valokuva tai tiedosto",
+            "text": "Valokuva, videoleike tai tiedosto menee suoraan joukkueesi keskusteluhuoneeseen ATAKissa."
+          },
+          "users": {
+            "title": "Lisää sotilaat kutsukoodilla",
+            "text": "Ylläpitäjä jakaa kutsukoodin ja hyväksyy liittyjät. Yksi tili avaa kaikki sovellukset."
+          },
+          "server": {
+            "title": "Oma palvelin",
+            "text": "Jokaisella yksiköllä on oma palvelin, verkossa tai erillisverkossa."
+          },
+          "next": {
+            "title": "Yhdistä muihin yksiköihin",
+            "text": "Yhdistä palvelimesi toisen yksikön palvelimeen ja valitse, mitä jaat. Määritä käyttäjäryhmät ja roolit kerran kaikille sovelluksille."
+          }
+        }
+      },
+      "uav": {
+        "title": "Lennokkitoiminta",
+        "desc": "Pyydä lennokki, lennä tehtävä ja raportoi. Kaikki toimivat samalla kartalla.",
+        "chapters": {
+          "request": {
+            "label": "Pyyntö"
+          },
+          "plan": {
+            "label": "Suunnittelu"
+          },
+          "fly": {
+            "label": "Lento"
+          },
+          "browser": {
+            "label": "Selain"
+          }
+        },
+        "points": {
+          "ask": {
+            "title": "Pyydä lennokki",
+            "text": "Napauta maalia kartalla ja valitse Strike tai Recon. Lähetä pyyntö esikunnalle, yhdelle lennokkiryhmälle tai mille tahansa ryhmälle."
+          },
+          "assign": {
+            "title": "Esikunta ja TOC osoittavat lennot",
+            "text": "Esikunta antaa pyynnön joukkueelle, ja sen TOC valitsee lennokkiryhmän. Pyyntö mille tahansa ryhmälle menee ensimmäiselle ryhmälle, joka suunnittelee sen."
+          },
+          "quota": {
+            "title": "Anna yksikölle päiväkiintiö",
+            "text": "Kiintiö ohjaa yhden sotilaan tai koko yksikön pyynnöt suoraan yhdelle lennokkiryhmälle. Asetat määrän päivää kohti sekä alkamis- ja päättymisajan."
+          },
+          "plan": {
+            "title": "Suunnittele lento",
+            "text": "Suunnitelma tarkistaa lennokin kantaman, tuulen, lentokäytävän ja muiden ryhmien lennot. Se varoittaa ennen lähettämistä, mutta päätät silti itse."
+          },
+          "corridors": {
+            "title": "Lennä käytävässä",
+            "text": "Esikunta tai TOC piirtää, missä ja milloin lennokkiryhmä saa lentää. Suunnitelma varoittaa, jos reitti poistuu käytävästä."
+          },
+          "drones": {
+            "title": "Listaa lennokkisi",
+            "text": "Kirjaa jokaisen lennokkityypin kantama, lentoaika ja rajat. Suunnitelma käyttää niitä, ja esikunta näkee, mitä ryhmälläsi on."
+          },
+          "watch": {
+            "title": "Katso suorana",
+            "text": "Napauta Watch, niin lennokin suora video aukeaa ATAKissa yksikkösi palvelimen videopalvelun MediaMTX:n kautta. Kun lennokki lähettää sijaintinsa, se liikkuu kaikkien kartalla."
+          },
+          "report": {
+            "title": "Raportoi tulos",
+            "text": "Napauta, mitä maalissa tapahtui, ja lähetä. Pyynnön tehnyt sotilas näkee tuloksen Inbox-näkymässä."
+          },
+          "browser": {
+            "title": "Sama työ selaimessa",
+            "text": "BattleLog tuo lennokkitoiminnan tietokoneelle, ja siinä on näkymät esikunnalle, TOC:lle ja lennokkiryhmälle. Niissä näkyvät samat pyynnöt ja tehtävät kuin ATAKissa."
+          },
+          "desk": {
+            "title": "Käytävät isolla näytöllä",
+            "text": "BattleLog piirtää käytävät ja lennokkisyötteen tehtävät yhdelle kartalle. Esikunta ja TOC työskentelevät sen pohjalta."
+          }
+        }
+      }
+    },
+    "titles": {
+      "accent": {
+        "what": "OpenDefence?",
+        "can": "OpenDefencella?",
+        "videos": "miten se toimii",
+        "guides": "oppaat vaihe vaiheelta",
+        "involve": "se on avoin!"
+      },
+      "what": "Mikä on OpenDefence?",
+      "can": "Mitä voit tehdä OpenDefencella?",
+      "videos": "Katso, miten se toimii",
+      "guides": "Katso oppaat vaihe vaiheelta",
+      "involve": "Osallistu tai muokkaa, se on avoin!"
+    },
+    "platform": {
+      "title": "Tämä on avoin alusta.",
+      "credit": "Video: Puolustusvoimat",
+      "box": "OpenDefence-alusta",
+      "rows": {
+        "brigade": "Prikaati",
+        "battalion": "Pataljoona",
+        "company": "Komppania"
+      },
+      "bricks": {
+        "tak": "kartta",
+        "matrix": "keskustelu",
+        "voice": "tangenttipuhe",
+        "cryptpad": "tiedostot",
+        "mediamtx": "video",
+        "battlelog": "iso näyttö",
+        "yours": "Oma",
+        "yoursGives": "integraatio"
+      },
+      "scenes": {
+        "needs": {
+          "statement": "Operaatioissa tarvitset työkalut, jotka näyttävät tilanteen ja joilla johdat tehtävää.",
+          "answer": "OpenDefence on modulaarinen alusta, jolla se onnistuu.",
+          "alt": "Kohtaus 1/4: hidastettua videota kolmesta suomalaisesta sotilaasta vuorotellen: kiväärimies, kiikareilla tähystävä tiedustelija tai tulenjohtaja ja lennokin ohjaaja. Kunkin sotilaan luota lähtee viivoja siihen, mitä hän tarvitsee työkaluiltaan. OpenDefence on modulaarinen alusta, jolla se onnistuu.",
+          "rifleman": {
+            "label": "Kiväärimies tarvitsee",
+            "pointers": {
+              "threat": "tiedon uhan sijainnista ilmassa ja maalla",
+              "talk": "avoimen mikin ja tangenttipuheen, kädet aseessa",
+              "chat": "viestit, kun ase on laskettu"
+            }
+          },
+          "observer": {
+            "label": "Tiedustelija tai tulenjohtaja tarvitsee",
+            "pointers": {
+              "mark": "havaintojen merkinnän kartalle",
+              "receive": "muiden merkit",
+              "share": "videon jakamisen",
+              "call": "tulen tai lennokkien pyytämisen"
+            }
+          },
+          "drone": {
+            "label": "Lennokin ohjaaja tarvitsee",
+            "pointers": {
+              "fire": "tulipyynnöt, jotka kertovat, minne lentää",
+              "corridors": "lentokäytävät",
+              "share": "videon ja telemetrian jakamisen"
+            }
+          }
+        },
+        "platform": {
+          "statement": "OpenDefencella annat joukoillesi niiden tarvitsemat työkalut. Yksi kirjautuminen kaikkiin työkaluihin, yksi palvelin yksikköä kohti. Yksiköiden välinen federointi on työn alla.",
+          "alt": "Kohtaus 2/4: hidastettua videota puhelinta käyttävästä sotilaasta ja yksi kirjautuminen kaikkiin työkaluihin, sitten Deploy Appin etusivu puhelimen näytöllä, joka vierii tuotteisiin: TAK antaa yhteisen kartan, MediaMTX suoran videon, Matrix viestit ja puhelut, CryptPad yhteiset tiedostot, Voice tangenttipuheen ja BattleLog ison näytön, joka on vielä työn alla. Lopuksi kartta, jolla yksiköt ovat rinnakkain, kullakin oma palvelimensa. Katkoviivat joidenkin palvelimien välillä kuvaavat yksiköiden välisiä yhteyksiä, jotka ovat vielä työn alla.",
+          "phone": {
+            "label": "Pääsy työkaluihin",
+            "pointers": {
+              "login": "OpenDefencessa yksikkösi kirjautuu kerran kaikkiin työkaluihin."
+            }
+          },
+          "deploy": {
+            "label": "Deploy App, yksikkösi etusivu",
+            "pointers": {
+              "tak": "yhteinen kartta",
+              "mediamtx": "suora video",
+              "matrix": "viestit ja puhelut",
+              "cryptpad": "yhteiset tiedostot",
+              "voice": "tangenttipuhe",
+              "battlelog": "iso näyttö, työn alla"
+            }
+          },
+          "units": {
+            "server": "Palvelin joka yksikölle",
+            "federate": "Federoivat keskenään, työn alla"
+          }
+        },
+        "bricks": {
+          "caption": "Käytä tarvitsemiasi tuotteita.",
+          "text": "Alustan ytimessä on Deploy App, jossa on useita itse tekemiämme virallisia tuoteintegraatioita. Voit kehittää omia tarpeisiisi.",
+          "alt": "Kohtaus 3/4: rakennuspalikat TAK, Matrix, Voice, BattleLog, MediaMTX ja CryptPad putoavat yksi kerrallaan Deploy App -nimiselle pohjalevylle OpenDefence-alusta-nimisen laatikon sisällä. BattleLog on vielä työn alla. Viimeinen palikka on tyhjä ja sinun, omaa integraatiotasi varten. Pinossa lukee: tuotteet, joista suorituskyvyt koostuvat.",
+          "tag": "Tuotteet, joista suorituskyvyt koostuvat"
+        },
+        "deploy": {
+          "caption": "Ota suvereenit palvelimesi käyttöön.",
+          "text": "Jokainen yksikkö voi hallinnoida käyttäjiään Deploy Appilla.",
+          "extra": "Mikään yksittäinen vika ei kaada kaikkea. Hajautettu, kuten sotilaskäytössä kuuluu olla.",
+          "links": "Palvelinten väliset yhteydet ovat työn alla.",
+          "alt": "Kohtaus 4/4: laatikko pienenee ja asettuu organisaatiopuun huipulle. Sen jälkeen jokaiselle yksikölle ilmestyy kopio rivi kerrallaan: prikaatille, sen pataljoonille ja niiden komppanioille. Niiden väliset viivat ovat katkoviivoja: palvelinten väliset yhteydet ovat työn alla."
+        }
+      },
+      "segment": "{{title}}, {{n}}/{{total}}",
+      "pause": "Keskeytä animaatio",
+      "play": "Toista animaatio",
+      "bar": "Kohta animaatiossa"
+    },
     "start": {
       "eyebrow": "Aloita",
       "title": "Käyttöön kolmessa vaiheessa",
@@ -71,6 +365,7 @@
     "apps": {
       "eyebrow": "Sovellukset",
       "title": "Deploy Appin palvelut",
+      "sub": "Viralliset tuoteintegraatiot",
       "all": "Kaikki oppaat",
       "cardEyebrow": "Sovellus",
       "cta": "Opas",
@@ -92,8 +387,7 @@
       }
     },
     "videos": {
-      "eyebrow": "Video-oppaat",
-      "title": "Katso, miten se toimii",
+      "title": "Katso videot",
       "playlist": "Avaa YouTubessa",
       "play": "Toista: {{title}}",
       "watch": "Katso",
@@ -461,7 +755,8 @@
   },
   "sections": {
     "products": "Tuotteet",
-    "developer": "Kehittäjät"
+    "developer": "Kehittäjät",
+    "capabilityGuides": "Suorituskykyoppaat"
   },
   "footer": {
     "whoTitle": "Keitä me olemme?",
@@ -515,6 +810,7 @@
   },
   "sidebar": {
     "allGuides": "Kaikki oppaat",
+    "allCapabilities": "Kaikki suorituskyvyt",
     "toggleGroup": "Näytä tai piilota: {{label}}"
   },
   "siteFooter": {
@@ -542,6 +838,10 @@
     "wikis": {
       "tak": "TAK – tekninen käsikirja",
       "mtx": "MTX – tekninen käsikirja"
+    },
+    "capabilities": {
+      "c2": "Seuraa ryhmääsi, jaa havaintosi ja pidä yhteyttä yhdellä puhelimella.",
+      "uav": "Pyydä lennokki, lennä tehtävä ja raportoi. Kaikki toimivat samalla kartalla."
     }
   },
   "guideFooter": {
@@ -604,6 +904,7 @@
   },
   "cover": {
     "eyebrow": {
+      "capabilities": "Suorituskykyopas",
       "deploy-app": "Tuoteopas",
       "guides": "Sovellusopas",
       "wikis": "Viitewiki",
@@ -620,6 +921,13 @@
     "advancedDescription": "Tekninen käsikirja TAKin, MediaMTX:n ja muiden Deploy Appin palveluiden edistyneille käyttäjille: asetukset, lisäosat ja edistyneet työnkulut.",
     "aboutDescription": "Ketkä rakentavat OpenDefenceä ja Deploy Appia, kuka ylläpitää näitä ohjeita ja miten voit osallistua, integroida tuotteesi tai ottaa sen käyttöön yksikössäsi.",
     "searchDescription": "Hae OpenDefencen ohjeista: Deploy App, TAK, Matrix, MediaMTX ja CryptPad."
+  },
+  "capabilities": {
+    "shelf": {
+      "intro": "Valitse tehtävä ja katso, miten se tehdään vaihe vaiheelta.",
+      "openGuide": "Avaa opas",
+      "seoDescription": "Mitä yksikkö voi tehdä OpenDefencellä. Vaiheittainen opas jokaiseen tehtävään."
+    }
   },
   "offline": {
     "settings": "Käytä ilman verkkoa",

@@ -85,7 +85,10 @@ export function localizeHrefs(
   return { html: out, count };
 }
 
-/** Apply localizeHrefs to every string inside a JSON value. */
+/**
+ * Apply localizeHrefs to every string inside a JSON value, and the same
+ * rewrite to a slide button's bare `link.href`.
+ */
 export function localizeHrefsDeep(
   value: unknown,
   locale: Locale,
@@ -103,10 +106,26 @@ export function localizeHrefsDeep(
     if (Array.isArray(v)) return v.map(walk);
     if (v !== null && typeof v === "object") {
       return Object.fromEntries(
-        Object.entries(v).map(([k, child]) => [k, walk(child)]),
+        Object.entries(v).map(([k, child]) => [
+          k,
+          k === "link" ? localizeLink(child) : walk(child),
+        ]),
       );
     }
     return v;
+  };
+  const localizeLink = (link: unknown): unknown => {
+    const { href } = (link ?? {}) as { href?: unknown };
+    if (typeof href !== "string") return walk(link);
+    const counterpart = counterpartRoute(
+      href.split(/[#?]/)[0],
+      locale,
+      translations,
+      slugRoutes,
+    );
+    if (!counterpart) return link;
+    count++;
+    return { ...(link as object), href: counterpart };
   };
   return { value: walk(value), count };
 }

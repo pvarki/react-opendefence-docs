@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "1bdf97cf-e0eb-4ab5-9623-882aae4f2364",
+  "slug": "watch-in-a-browser-rUdW7w4xHU",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Watch in a browser",
+  "breadcrumb": [
+    "Video",
+    "Watch in a browser"
+  ],
+  "createdAt": "2027-01-02T13:24:35.892Z",
+  "updatedAt": "2027-01-02T13:39:33.248Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/katso-selaimessa-dL3RLNVhWC",
+    "sv": "/sv/capabilities/c2/titta-i-webblasaren-wIrQEvGQMS"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Pick a stream",
+          "layout": "image-bottom",
+          "html": "<p>Each tile is one live stream, named by who sends it. Tap CHARLIE3.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9b61d1a51b108227.webp",
+              "alt": "Pick a stream. Each tile is one live stream, named by who sends it. Tap CHARLIE3.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1407,
+            "y": 0.7303
+          }
+        },
+        {
+          "title": "Play it",
+          "layout": "image-bottom",
+          "html": "<p>The stream page opens. Tap Play stream.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/228e7a490e482551.webp",
+              "alt": "Play it. The stream page opens. Tap Play stream.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6162
+          }
+        },
+        {
+          "title": "Watch live",
+          "layout": "image-bottom",
+          "html": "<p>The drone's video plays in the browser. Everyone with an account on your server can watch it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/330570a7f7341293.webp",
+              "alt": "Watch live. The drone's video plays in the browser. Everyone with an account on your server can watch it.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Browser",
+            "href": "/en/guides/mtx-guide/browser-OODFuhucDG"
+          },
+          "clip": "/content/clips/440836233950fa1c.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Map data © National Land Survey of Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

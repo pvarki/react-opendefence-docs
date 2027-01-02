@@ -78,14 +78,22 @@ export function useFitText<
     const box = boxRef.current;
     if (!box) return;
     // A ResizeObserver also reports the size it starts with, which the layout
-    // effect above has just fitted: only a changed size needs another pass.
-    let seen: string | undefined;
-    const observer = new ResizeObserver(([entry]) => {
-      const size = `${entry.contentRect.width}x${entry.contentRect.height}`;
-      if (seen !== undefined && seen !== size) fit();
-      seen = size;
+    // effect above has just fitted: only a changed size needs another pass. It
+    // watches the text as well as its box: a button or a font that lands after
+    // the fit changes the text's height, not the box's.
+    const seen = new Map<Element, string>();
+    const observer = new ResizeObserver((entries) => {
+      let moved = false;
+      for (const { target, contentRect } of entries) {
+        const size = `${contentRect.width}x${contentRect.height}`;
+        const before = seen.get(target);
+        if (before !== undefined && before !== size) moved = true;
+        seen.set(target, size);
+      }
+      if (moved) fit();
     });
     observer.observe(box);
+    if (contentRef.current) observer.observe(contentRef.current);
     let cancelled = false;
     // Web fonts shift text metrics — re-fit once they are ready.
     if (document.fonts && document.fonts.status !== "loaded") {
@@ -93,9 +101,16 @@ export function useFitText<
         if (!cancelled) fit();
       });
     }
+    // A font that a later slide or a button first asks for arrives after the
+    // ones above: each batch that loads moves the text, so fit again.
+    const onFonts = () => {
+      if (!cancelled) fit();
+    };
+    document.fonts?.addEventListener("loadingdone", onFonts);
     return () => {
       cancelled = true;
       observer.disconnect();
+      document.fonts?.removeEventListener("loadingdone", onFonts);
     };
   }, [fit]);
 

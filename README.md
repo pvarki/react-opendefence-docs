@@ -55,6 +55,30 @@ branch `docs/outline-sync` with a validation report; merging it deploys.
 
 Collections are registered in [config/collections.ts](config/collections.ts).
 
+### Capability books
+
+The two books on the Capabilities shelf, `capabilities/c2` and
+`capabilities/uav`, are Outline collections. Write and translate them in
+Outline like the other guides. The weekly sync brings them in.
+
+A step can carry extra lines for a tap circle, a guide button or a clip, and a
+page can carry a map credit. See
+[Write a step guide](docs/authoring/02-write-a-step-guide.md#extra-lines-in-a-step).
+
+The Capabilities overview page and the home page block stay in code:
+`src/lib/capabilities.ts` and `src/locales/*.json`. A new page needs no code
+change. The overview and the home page show only the jobs in the demo video
+(`demo.scenes`). Change the code when you rename one of those jobs or change
+the video.
+
+To rename one of those jobs, change the page title in Outline and
+`home.capabilities.<book>.points.<job>.title` in every locale file.
+
+The Under construction banner comes only from the under development marker in
+Outline. To release a job, delete the marker from its pages. The `status` of a
+job in `src/lib/capabilities.ts` changes nothing on the site. If you change
+it, change the list in `src/lib/capabilities.test.ts` with it.
+
 ## Architecture
 
 ```

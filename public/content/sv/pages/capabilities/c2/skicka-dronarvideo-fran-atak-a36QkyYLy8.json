@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "1613365f-b8e8-42ae-87b7-b5847e99b904",
+  "slug": "skicka-dronarvideo-fran-atak-a36QkyYLy8",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Skicka drönarvideo från ATAK",
+  "breadcrumb": [
+    "Video",
+    "Skicka drönarvideo från ATAK"
+  ],
+  "createdAt": "2027-01-02T13:34:14.383Z",
+  "updatedAt": "2027-01-02T13:41:25.139Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/stream-a-drone-from-atak-cJcolOPTrb",
+    "fi": "/fi/capabilities/c2/laheta-lennokin-video-atakista-2iIkewOq5A"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Även drönarvideo",
+          "layout": "image-bottom",
+          "html": "<p>Din drönare kan skicka video också. Öppna MediaMTX i Deploy App och tryck på Start Broadcasting.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f16b302269ae2b5f.webp",
+              "alt": "Även drönarvideo. Din drönare kan skicka video också. Öppna MediaMTX i Deploy App och tryck på Start Broadcasting.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Välj UAS Tool",
+          "layout": "image-bottom",
+          "html": "<p>UAS Tool är ATAK:s drönarverktyg. Tryck på UAS Tool.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/ffb32f47bf71238b.webp",
+              "alt": "Välj UAS Tool. UAS Tool är ATAK:s drönarverktyg. Tryck på UAS Tool.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.162,
+            "y": 0.8171
+          }
+        },
+        {
+          "title": "Importera inställningarna",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på Import Settings. ATAK får videoinställningarna för din drönare.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/01a53e3eb23eac25.webp",
+              "alt": "Importera inställningarna. Tryck på Import Settings. ATAK får videoinställningarna för din drönare.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5462
+          }
+        },
+        {
+          "title": "Säg ja i ATAK",
+          "layout": "image-bottom",
+          "html": "<p>ATAK frågar innan den tar emot inställningarna. Tryck på Yes.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/1e3a34671eec1618.webp",
+              "alt": "Säg ja i ATAK. ATAK frågar innan den tar emot inställningarna. Tryck på Yes.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6034
+          }
+        },
+        {
+          "title": "Flyg och sänd",
+          "layout": "image-bottom",
+          "html": "<p>Välj din drönare i UAS Tool och slå på Broadcast. Steget är ritat eftersom det kräver en riktig drönare.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/d5935c7461f87178.webp",
+              "alt": "Flyg och sänd. Välj din drönare i UAS Tool och slå på Broadcast. Steget är ritat eftersom det kräver en riktig drönare.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        },
+        {
+          "title": "Strömmen finns där",
+          "layout": "image-bottom",
+          "html": "<p>På ALPHA1:s telefon visas drönargruppens ström som CHARLIE3.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9b61d1a51b108227.webp",
+              "alt": "Strömmen finns där. På ALPHA1:s telefon visas drönargruppens ström som CHARLIE3.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: UAS Tool",
+            "href": "/sv/guides/mtx-guide/uas-tool-97tr5ME3hk"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

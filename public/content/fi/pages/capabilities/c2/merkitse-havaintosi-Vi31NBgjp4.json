@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "db12864f-7788-4b6b-8002-dfb2bf7580c3",
+  "slug": "merkitse-havaintosi-Vi31NBgjp4",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Merkitse havaintosi",
+  "breadcrumb": [
+    "Kartta",
+    "Merkitse havaintosi"
+  ],
+  "createdAt": "2027-01-02T13:27:57.094Z",
+  "updatedAt": "2027-01-02T13:39:44.826Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/mark-what-you-see-TE50Kshpw3",
+    "sv": "/sv/capabilities/c2/markera-det-du-ser-m0RgwAHbMK"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Merkitse havaintosi",
+          "layout": "image-bottom",
+          "html": "<p>Tienristeyksessä seisoo ajoneuvo. Napauta Markers, palkin viimeistä painiketta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f59fe3608d8f598e.webp",
+              "alt": "Merkitse havaintosi. Tienristeyksessä seisoo ajoneuvo. Napauta Markers, palkin viimeistä painiketta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4481,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Valitse symboli",
+          "layout": "image-bottom",
+          "html": "<p>Valitse Unknown ja symboli Vehicle. Kirjoita nimi ja napauta sitten Place.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/785c252de60a31e3.webp",
+              "alt": "Valitse symboli. Valitse Unknown ja symboli Vehicle. Kirjoita nimi ja napauta sitten Place.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7843,
+            "y": 0.8115
+          }
+        },
+        {
+          "title": "Napauta paikkaa",
+          "layout": "image-bottom",
+          "html": "<p>Napauta kartalla risteystä, jossa ajoneuvo seisoo.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/4b33c8c0d1245421.webp",
+              "alt": "Napauta paikkaa. Napauta kartalla risteystä, jossa ajoneuvo seisoo.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4954,
+            "y": 0.5393
+          }
+        },
+        {
+          "title": "Lähetä se eteenpäin",
+          "layout": "image-bottom",
+          "html": "<p>Merkki on kartallasi, mutta sen tilana on vielä NOT SENT. Napauta kortissa Send to…</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b3c40a2604b4d77a.webp",
+              "alt": "Lähetä se eteenpäin. Merkki on kartallasi, mutta sen tilana on vielä NOT SENT. Napauta kortissa Send to…",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7981,
+            "y": 0.7449
+          }
+        },
+        {
+          "title": "Valitse syöte",
+          "layout": "image-bottom",
+          "html": "<p>Syöte vie merkit kaikille, jotka seuraavat sitä. Napauta Feed.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/75ff2d77ceb0073e.webp",
+              "alt": "Valitse syöte. Syöte vie merkit kaikille, jotka seuraavat sitä. Napauta Feed.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4496
+          }
+        },
+        {
+          "title": "Valitse platoon1",
+          "layout": "image-bottom",
+          "html": "<p>Joukkueesi syöte on platoon1. Napauta sitä, niin merkki lähtee.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/80779581341054fd.webp",
+              "alt": "Valitse platoon1. Joukkueesi syöte on platoon1. Napauta sitä, niin merkki lähtee.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.488
+          }
+        },
+        {
+          "title": "BRAVO2 saa sen",
+          "layout": "image-bottom",
+          "html": "<p>Ajoneuvo näkyy BRAVO2:n kartalla. Kortissa näkyvät etäisyys ja sen havainnut yksikkö.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/2e3de8dfebb192ae.webp",
+              "alt": "BRAVO2 saa sen. Ajoneuvo näkyy BRAVO2:n kartalla. Kortissa näkyvät etäisyys ja sen havainnut yksikkö.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Point Dropper - Merkit",
+            "href": "/fi/guides/tak-guide/point-dropper-merkit-9yamK9nyOX"
+          },
+          "clip": "/content/clips/42810f82f5fac8c6.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "label": "Lennokkitoiminta",
+  "slug": "capabilities/uav",
+  "items": [
+    {
+      "type": "group",
+      "id": "pyynto-4LWgsyRKCO",
+      "label": "Pyyntö",
+      "children": [
+        {
+          "type": "doc",
+          "id": "pyyda-lennokki-8ZOdgaQNyu",
+          "label": "Pyydä lennokki",
+          "slug": "pyyda-lennokki-8ZOdgaQNyu"
+        },
+        {
+          "type": "doc",
+          "id": "esikunta-ja-toc-osoittavat-lennot-dpofrhaiUK",
+          "label": "Esikunta ja TOC osoittavat lennot",
+          "slug": "esikunta-ja-toc-osoittavat-lennot-dpofrhaiUK"
+        },
+        {
+          "type": "doc",
+          "id": "anna-yksikolle-paivakiintio-WVDyT5alV9",
+          "label": "Anna yksikölle päiväkiintiö",
+          "slug": "anna-yksikolle-paivakiintio-WVDyT5alV9"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "suunnittelu-Y9ErWzHMmb",
+      "label": "Suunnittelu",
+      "children": [
+        {
+          "type": "doc",
+          "id": "lenna-kaytavassa-OCycfs6y3H",
+          "label": "Lennä käytävässä",
+          "slug": "lenna-kaytavassa-OCycfs6y3H"
+        },
+        {
+          "type": "doc",
+          "id": "listaa-lennokkisi-dH0ONZpHcC",
+          "label": "Listaa lennokkisi",
+          "slug": "listaa-lennokkisi-dH0ONZpHcC"
+        },
+        {
+          "type": "doc",
+          "id": "suunnittele-lento-hEYrEa8ejy",
+          "label": "Suunnittele lento",
+          "slug": "suunnittele-lento-hEYrEa8ejy"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "lento-8fKjp7AppX",
+      "label": "Lento",
+      "children": [
+        {
+          "type": "doc",
+          "id": "katso-suorana-A9FxIRT2PI",
+          "label": "Katso suorana",
+          "slug": "katso-suorana-A9FxIRT2PI"
+        },
+        {
+          "type": "doc",
+          "id": "raportoi-tulos-vRvg5J3sVh",
+          "label": "Raportoi tulos",
+          "slug": "raportoi-tulos-vRvg5J3sVh"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "selain-DEkJZYUHF4",
+      "label": "Selain",
+      "children": [
+        {
+          "type": "doc",
+          "id": "sama-tyo-selaimessa-8esn7HpBpe",
+          "label": "Sama työ selaimessa",
+          "slug": "sama-tyo-selaimessa-8esn7HpBpe"
+        },
+        {
+          "type": "doc",
+          "id": "kaytavat-isolla-naytolla-StuaQh9KyG",
+          "label": "Käytävät isolla näytöllä",
+          "slug": "kaytavat-isolla-naytolla-StuaQh9KyG"
+        }
+      ]
+    }
+  ]
+}

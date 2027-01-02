@@ -91,7 +91,11 @@ export function bookPositions(
   }));
 }
 
-/** The book after this one that has pages to read in this view. */
+/**
+ * The book after this one that has pages to read in this view. The
+ * capabilities section is its own run of books: a capability book leads only
+ * to the next capability book, and no other book leads into the section.
+ */
 export function nextBook(
   manifest: LocaleManifest,
   collection: string,
@@ -99,9 +103,14 @@ export function nextBook(
 ): ManifestCollection | undefined {
   const books = [...manifest.collections].sort((a, b) => a.order - b.order);
   const at = books.findIndex((c) => c.slug === collection);
+  const inCapabilities = books[at]?.section === "capabilities";
   return books
     .slice(at + 1)
-    .find((c) => readingOrder(manifest, c.slug, view).length > 0);
+    .find(
+      (c) =>
+        (c.section === "capabilities") === inCapabilities &&
+        readingOrder(manifest, c.slug, view).length > 0,
+    );
 }
 
 /**

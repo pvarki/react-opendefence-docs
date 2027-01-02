@@ -132,6 +132,11 @@ function routesFor(
     { spec: homeHead(locale, seo), branch: true },
     ...(
       [
+        [
+          "capabilities",
+          "nav.capabilities",
+          "capabilities.shelf.seoDescription",
+        ],
         ["guides", "nav.guides", "seo.guidesDescription"],
         ["advanced", "nav.advanced", "seo.advancedDescription"],
         ["about", "nav.about", "seo.aboutDescription"],
@@ -142,7 +147,9 @@ function routesFor(
         name: t(name),
         description: t(description),
       }),
-      branch: slug === "guides",
+      // Capabilities and Guides have books below them (the covers and pages
+      // come from the manifest, below).
+      branch: slug === "capabilities" || slug === "guides",
     })),
     {
       spec: sectionHead(locale, seo, {

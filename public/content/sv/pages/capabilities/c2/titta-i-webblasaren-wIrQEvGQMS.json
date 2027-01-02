@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "e488e5d1-71b1-4429-ad1c-8356d79c8520",
+  "slug": "titta-i-webblasaren-wIrQEvGQMS",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Titta i webbläsaren",
+  "breadcrumb": [
+    "Video",
+    "Titta i webbläsaren"
+  ],
+  "createdAt": "2027-01-02T13:34:14.734Z",
+  "updatedAt": "2027-01-02T13:41:26.383Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/watch-in-a-browser-rUdW7w4xHU",
+    "fi": "/fi/capabilities/c2/katso-selaimessa-dL3RLNVhWC"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Välj en ström",
+          "layout": "image-bottom",
+          "html": "<p>Varje ruta är en livevideoström som är uppkallad efter avsändaren. Tryck på CHARLIE3.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9b61d1a51b108227.webp",
+              "alt": "Välj en ström. Varje ruta är en livevideoström som är uppkallad efter avsändaren. Tryck på CHARLIE3.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1407,
+            "y": 0.7303
+          }
+        },
+        {
+          "title": "Spela upp den",
+          "layout": "image-bottom",
+          "html": "<p>Strömmens sida öppnas. Tryck på Play stream.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/228e7a490e482551.webp",
+              "alt": "Spela upp den. Strömmens sida öppnas. Tryck på Play stream.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.6162
+          }
+        },
+        {
+          "title": "Titta direkt",
+          "layout": "image-bottom",
+          "html": "<p>Drönarens video spelas i webbläsaren. Alla med ett konto på din server kan titta.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/330570a7f7341293.webp",
+              "alt": "Titta direkt. Drönarens video spelas i webbläsaren. Alla med ett konto på din server kan titta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Webbläsare",
+            "href": "/sv/guides/mtx-guide/webblasare-ww2sENtpLr"
+          },
+          "clip": "/content/clips/440836233950fa1c.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

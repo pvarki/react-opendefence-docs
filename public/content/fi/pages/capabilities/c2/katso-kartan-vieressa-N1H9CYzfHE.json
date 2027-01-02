@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "64b73d99-7d44-4c4b-8e88-3bed6384c31c",
+  "slug": "katso-kartan-vieressa-N1H9CYzfHE",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Katso kartan vieressä",
+  "breadcrumb": [
+    "Video",
+    "Katso kartan vieressä"
+  ],
+  "createdAt": "2027-01-02T13:33:09.951Z",
+  "updatedAt": "2027-01-02T13:40:29.999Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/watch-beside-the-map-9ZAjocXNas",
+    "sv": "/sv/capabilities/c2/titta-bredvid-kartan-9Oq4Kmvsyy"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Katso se ATAKissa",
+          "layout": "image-bottom",
+          "html": "<p>Jotta voit katsoa lähetystä ATAKissa, puhelimesi tarvitsee sen osoitteen kerran. Napauta Connection Options.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/854cdf98264504b0.webp",
+              "alt": "Katso se ATAKissa. Jotta voit katsoa lähetystä ATAKissa, puhelimesi tarvitsee sen osoitteen kerran. Napauta Connection Options.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2833,
+            "y": 0.3624
+          }
+        },
+        {
+          "title": "Avaa Advanced Links",
+          "layout": "image-bottom",
+          "html": "<p>Paneelissa ovat kirjautumistietosi ja ladattavat paketit. Napauta Advanced Links.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/fb9d7a8197946679.webp",
+              "alt": "Avaa Advanced Links. Paneelissa ovat kirjautumistietosi ja ladattavat paketit. Napauta Advanced Links.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.9274
+          }
+        },
+        {
+          "title": "Vieritä kohtaan RTMPS",
+          "layout": "image-bottom",
+          "html": "<p>Advanced Links näyttää osoitteet HLS, WEBRTC, RTSPS, RTMPS ja SRT. Vieritä alas kohtaan RTMPS.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/6962dd85de8b9006.webp",
+              "alt": "Vieritä kohtaan RTMPS. Advanced Links näyttää osoitteet HLS, WEBRTC, RTSPS, RTMPS ja SRT. Vieritä alas kohtaan RTMPS.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "Kopioi osoite",
+          "layout": "image-bottom",
+          "html": "<p>Napauta kopiointikuvaketta kohdassa RTMPS. Palvelimen nimi on piilotettu tästä kuvasta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/ef90729afc9d1c2e.webp",
+              "alt": "Kopioi osoite. Napauta kopiointikuvaketta kohdassa RTMPS. Palvelimen nimi on piilotettu tästä kuvasta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.862,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Takaisin kartalle",
+          "layout": "image-bottom",
+          "html": "<p>Lennokkiryhmän reitti päättyy ajoneuvosi kohdalle. Napauta palkissa Drones.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/0ff6c659e5f407ee.webp",
+              "alt": "Takaisin kartalle. Lennokkiryhmän reitti päättyy ajoneuvosi kohdalle. Napauta palkissa Drones.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1907,
+            "y": 0.8829
+          }
+        },
+        {
+          "title": "Avaa Settings",
+          "layout": "image-bottom",
+          "html": "<p>Paneeli Drones aukeaa kohtaan Requests. Napauta Settings.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9b6a8efdc3cda162.webp",
+              "alt": "Avaa Settings. Paneeli Drones aukeaa kohtaan Requests. Napauta Settings.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8056,
+            "y": 0.5068
+          }
+        },
+        {
+          "title": "Vieritä kohtaan Video",
+          "layout": "image-bottom",
+          "html": "<p>Settings alkaa roolistasi ja yksiköstäsi. Vieritä alas kohtaan Video.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/d51d57e9c86b4922.webp",
+              "alt": "Vieritä kohtaan Video. Settings alkaa roolistasi ja yksiköstäsi. Vieritä alas kohtaan Video.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "Paina pitkään",
+          "layout": "image-bottom",
+          "html": "<p>Paina pitkään kenttää Watch video from.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b452ad87e99f9a5a.webp",
+              "alt": "Paina pitkään. Paina pitkään kenttää Watch video from.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Liitä se kerran",
+          "layout": "image-bottom",
+          "html": "<p>Napauta Paste. Osoite jää talteen, ja näkyviin tulee vain palvelin.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e99ca7b0bbf3116f.webp",
+              "alt": "Liitä se kerran. Napauta Paste. Osoite jää talteen, ja näkyviin tulee vain palvelin.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1296,
+            "y": 0.7222
+          }
+        },
+        {
+          "title": "Yksi liittäminen riittää",
+          "layout": "image-bottom",
+          "html": "<p>Watch video from näyttää nyt palvelimen osoitteen, joka on piilotettu tästä kuvasta. Napauta Missions.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e610e9c311db8213.webp",
+              "alt": "Yksi liittäminen riittää. Watch video from näyttää nyt palvelimen osoitteen, joka on piilotettu tästä kuvasta. Napauta Missions.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5068
+          }
+        },
+        {
+          "title": "Etsi lento",
+          "layout": "image-bottom",
+          "html": "<p>Käynnissä olevalla tehtävällä on nyt painike Watch. Napauta Watch.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/65d65d4888468a5f.webp",
+              "alt": "Etsi lento. Käynnissä olevalla tehtävällä on nyt painike Watch. Napauta Watch.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5333,
+            "y": 0.7679
+          }
+        },
+        {
+          "title": "Video kartan vieressä",
+          "layout": "image-bottom",
+          "html": "<p>Suora video toistuu kartan alla, ja Drone 1 näkyy sen yläpuolella kartalla.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/cf5d4135644a644d.webp",
+              "alt": "Video kartan vieressä. Suora video toistuu kartan alla, ja Drone 1 näkyy sen yläpuolella kartalla.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Toista ja kaappaa videota",
+            "href": "/fi/guides/tak-guide/toista-ja-kaappaa-videota-xag7zBmlMd"
+          },
+          "clip": "/content/clips/343921cd6cc0a7e1.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

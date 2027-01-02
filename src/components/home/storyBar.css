@@ -1,0 +1,13 @@
+/* What the story bar (StoryBar.tsx) asks of the banner's motion, so that any
+   moment of an animation can be shown. */
+
+/* A part that has played stays an animation, so that a seek can take it back. */
+[data-platform-banner] .pb-anim,
+[data-platform-banner] .pb-anim * {
+  animation-fill-mode: both !important;
+}
+
+/* While the bar is held nothing eases over: the picture is the place's. */
+[data-platform-banner][data-pb-held] * {
+  transition: none !important;
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "42eef7db-21ba-4bf4-95f9-3d9d9cf46258",
+  "slug": "korridorer-pa-en-stor-skarm-VfH6IhT43v",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Korridorer på en stor skärm",
+  "breadcrumb": [
+    "Webbläsare",
+    "Korridorer på en stor skärm"
+  ],
+  "createdAt": "2027-01-02T13:36:14.793Z",
+  "updatedAt": "2027-01-02T13:41:37.506Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/corridors-on-a-big-screen-fZaCjilqKg",
+    "fi": "/fi/capabilities/uav/kaytavat-isolla-naytolla-StuaQh9KyG"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Korridorer på kartan",
+          "layout": "image-bottom",
+          "html": "<p>HQ följer drönararbetet på BattleLogs karta. Klicka på Drones i sidofältet till vänster.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/e94d54893f3ca36d.webp",
+              "alt": "Korridorer på kartan. HQ följer drönararbetet på BattleLogs karta. Klicka på Drones i sidofältet till vänster.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0243,
+            "y": 0.3333
+          }
+        },
+        {
+          "title": "Öppna korridorer",
+          "layout": "image-bottom",
+          "html": "<p>Lake North är öppen nu för 2R/1J. Klicka på den.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/48fd90e9ade8c835.webp",
+              "alt": "Öppna korridorer. Lake North är öppen nu för 2R/1J. Klicka på den.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0958,
+            "y": 0.23
+          }
+        },
+        {
+          "title": "En karta för HQ",
+          "layout": "image-bottom",
+          "html": "<p>Lake North öppnas med tider och förband. Korridoren och uppdragsrutterna syns på samma karta.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b6ce9e691cce1484.webp",
+              "alt": "En karta för HQ. Lake North öppnas med tider och förband. Korridoren och uppdragsrutterna syns på samma karta.",
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Kartdata © Lantmäteriverket i Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

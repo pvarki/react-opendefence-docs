@@ -535,3 +535,16 @@ describe("organizer links", () => {
     expect(organizersWithPagesIn(root, new Set([browser.id]))).toEqual([]);
   });
 });
+
+describe("buildBook book names", () => {
+  it("uses the locale's name, else the label", () => {
+    const named = { ...collection, labels: { sv: "Appen" } };
+    const label = (locale: "en" | "fi" | "sv") =>
+      buildBook([], named, locale).sidebar.label;
+    expect([label("en"), label("fi"), label("sv")]).toEqual([
+      "Deploy App",
+      "Deploy App",
+      "Appen",
+    ]);
+  });
+});

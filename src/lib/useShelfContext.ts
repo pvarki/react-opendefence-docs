@@ -1,10 +1,16 @@
 import { useParams, useRouterState } from "@tanstack/react-router";
-import { BookOpen, Code2, Zap, type LucideIcon } from "lucide-react";
+import {
+  BookOpen,
+  Code2,
+  LayoutGrid,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
 import { stripBase } from "@/lib/base";
 import { useReaderData } from "@/lib/useReaderData";
 
 export interface ShelfContext {
-  key: "guides" | "advanced" | "developer";
+  key: "capabilities" | "guides" | "advanced" | "developer";
   /** i18n key for the label. */
   labelKey: string;
   /** Shelf route (without locale). */
@@ -13,6 +19,12 @@ export interface ShelfContext {
 }
 
 const SHELVES: Record<ShelfContext["key"], ShelfContext> = {
+  capabilities: {
+    key: "capabilities",
+    labelKey: "nav.capabilities",
+    to: "/$locale/capabilities",
+    icon: LayoutGrid,
+  },
   guides: {
     key: "guides",
     labelKey: "nav.guides",
@@ -35,9 +47,10 @@ const SHELVES: Record<ShelfContext["key"], ShelfContext> = {
 
 /**
  * Which shelf the reader is "under" right now — drives the context-aware
- * slot in the bottom bar: Guides normally, Advanced inside wikis or the
- * Advanced shelf, Developer inside dev content. Resolution: the open
- * book's section first, the route otherwise.
+ * slot in the bottom bar: Guides normally, Capabilities inside a capability
+ * book or the Capabilities shelf, Advanced inside wikis or the Advanced
+ * shelf, Developer inside dev content. Resolution: the open book's section
+ * first, the route otherwise.
  */
 export function useShelfContext(): ShelfContext {
   const reader = useReaderData();
@@ -50,12 +63,15 @@ export function useShelfContext(): ShelfContext {
     const section = reader.manifest.collections.find(
       (c) => c.slug === reader.collection,
     )?.section;
+    if (section === "capabilities") return SHELVES.capabilities;
     if (section === "wikis") return SHELVES.advanced;
     if (section === "dev") return SHELVES.developer;
     return SHELVES.guides;
   }
 
   const locale = params.locale ?? "";
+  if (pathname.startsWith(`/${locale}/capabilities`))
+    return SHELVES.capabilities;
   if (pathname.startsWith(`/${locale}/advanced`)) return SHELVES.advanced;
   if (pathname.startsWith(`/${locale}/dev`)) return SHELVES.developer;
   return SHELVES.guides;

@@ -157,6 +157,11 @@ export async function rebuildLocaleManifest(
           // platform only exists in the manifest (parsed from the Outline
           // title at sync time) — carry it over from the previous manifest.
           ...(prev?.platform ? { platform: prev.platform } : {}),
+          // A page can inherit the flag from a parent at sync time, which its
+          // JSON does not show, so the previous entry counts too.
+          ...(page.underDevelopment || prev?.underDevelopment
+            ? { underDevelopment: true }
+            : {}),
         };
       }),
     );

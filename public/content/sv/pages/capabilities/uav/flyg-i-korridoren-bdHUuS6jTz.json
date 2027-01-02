@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "36f3ae8f-ff59-48ae-994e-0717d1d22010",
+  "slug": "flyg-i-korridoren-bdHUuS6jTz",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Flyg i korridoren",
+  "breadcrumb": [
+    "Planering",
+    "Flyg i korridoren"
+  ],
+  "createdAt": "2027-01-02T13:36:11.829Z",
+  "updatedAt": "2027-01-02T13:41:33.468Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/fly-inside-the-corridor-VbtGdQftq5",
+    "fi": "/fi/capabilities/uav/lenna-kaytavassa-OCycfs6y3H"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Rita en korridor",
+          "layout": "image-bottom",
+          "html": "<p>Före flygningarna bestämmer HQ var drönare får flyga. Tryck på New corridor.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/fcf309d6594b2727.webp",
+              "alt": "Rita en korridor. Före flygningarna bestämmer HQ var drönare får flyga. Tryck på New corridor.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7065,
+            "y": 0.5577
+          }
+        },
+        {
+          "title": "Tryck på hörnen",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på områdets hörn på kartan. Stäng området genom att trycka på det första hörnet igen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/5db23e77ae11db96.webp",
+              "alt": "Tryck på hörnen. Tryck på områdets hörn på kartan. Stäng området genom att trycka på det första hörnet igen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2907,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Namnge och skicka",
+          "layout": "image-bottom",
+          "html": "<p>Namnge korridoren och välj gruppen samt när den börjar och slutar. Tryck på Send.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/7bbcae3d9e7e1cc4.webp",
+              "alt": "Namnge och skicka. Namnge korridoren och välj gruppen samt när den börjar och slutar. Tryck på Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Gruppen ser den",
+          "layout": "image-bottom",
+          "html": "<p>Korridoren syns som ett blått område på drönargruppens karta.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/72572e7f5d74b98d.webp",
+              "alt": "Gruppen ser den. Korridoren syns som ett blått område på drönargruppens karta.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

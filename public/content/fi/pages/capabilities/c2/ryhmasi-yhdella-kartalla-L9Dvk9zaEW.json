@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "7296d4e7-b83a-40c8-9308-a6ebe13083f6",
+  "slug": "ryhmasi-yhdella-kartalla-L9Dvk9zaEW",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Ryhmäsi yhdellä kartalla",
+  "breadcrumb": [
+    "Kartta",
+    "Ryhmäsi yhdellä kartalla"
+  ],
+  "createdAt": "2027-01-02T13:27:56.807Z",
+  "updatedAt": "2027-01-02T13:39:44.201Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/your-team-on-one-map-tfn81wAaOw",
+    "sv": "/sv/capabilities/c2/din-grupp-pa-en-karta-WgSlnJx8LT"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ryhmäsi kartalla",
+          "layout": "image-bottom",
+          "html": "<p>Jokainen piste on lähelläsi oleva sotilas kutsutunnuksineen. Napauta CHARLIE3, lennokkiryhmää.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/704a7345ac447f27.webp",
+              "alt": "Ryhmäsi kartalla. Jokainen piste on lähelläsi oleva sotilas kutsutunnuksineen. Napauta CHARLIE3, lennokkiryhmää.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7852,
+            "y": 0.5205
+          }
+        },
+        {
+          "title": "Avaa tiedot",
+          "layout": "image-bottom",
+          "html": "<p>CHARLIE3:n ympärille aukeaa painikkeista koostuva rengas. Napauta alhaalla olevaa karttaneulaa, jossa on viivoja.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/5ca5179dbba22f6e.webp",
+              "alt": "Avaa tiedot. CHARLIE3:n ympärille aukeaa painikkeista koostuva rengas. Napauta alhaalla olevaa karttaneulaa, jossa on viivoja.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5944,
+            "y": 0.5803
+          }
+        },
+        {
+          "title": "Kuka ja milloin",
+          "layout": "image-bottom",
+          "html": "<p>Näet CHARLIE3:n ryhmän värin ja roolin sekä sen, kuinka kauan sitten se raportoi viimeksi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/60725fe074e3c186.webp",
+              "alt": "Kuka ja milloin. Näet CHARLIE3:n ryhmän värin ja roolin sekä sen, kuinka kauan sitten se raportoi viimeksi.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Omien joukkojen seuranta",
+            "href": "/fi/guides/tak-guide/omien-joukkojen-seuranta-xwhLFahQPe"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

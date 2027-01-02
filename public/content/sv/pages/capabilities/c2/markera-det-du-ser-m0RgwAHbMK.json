@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "a5b1cb07-d09f-4b34-a5ae-7159c27b682f",
+  "slug": "markera-det-du-ser-m0RgwAHbMK",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Markera det du ser",
+  "breadcrumb": [
+    "Karta",
+    "Markera det du ser"
+  ],
+  "createdAt": "2027-01-02T13:34:09.419Z",
+  "updatedAt": "2027-01-02T13:40:41.755Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/mark-what-you-see-TE50Kshpw3",
+    "fi": "/fi/capabilities/c2/merkitse-havaintosi-Vi31NBgjp4"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Markera det du ser",
+          "layout": "image-bottom",
+          "html": "<p>Ett fordon står vid vägkorsningen. Tryck på Markers, den sista knappen i fältet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f59fe3608d8f598e.webp",
+              "alt": "Markera det du ser. Ett fordon står vid vägkorsningen. Tryck på Markers, den sista knappen i fältet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4481,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Välj symbol",
+          "layout": "image-bottom",
+          "html": "<p>Välj Unknown och symbolen Vehicle. Skriv ett namn och tryck sedan på Place.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/785c252de60a31e3.webp",
+              "alt": "Välj symbol. Välj Unknown och symbolen Vehicle. Skriv ett namn och tryck sedan på Place.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7843,
+            "y": 0.8115
+          }
+        },
+        {
+          "title": "Tryck på platsen",
+          "layout": "image-bottom",
+          "html": "<p>Tryck på korsningen på kartan, där fordonet står.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/4b33c8c0d1245421.webp",
+              "alt": "Tryck på platsen. Tryck på korsningen på kartan, där fordonet står.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.4954,
+            "y": 0.5393
+          }
+        },
+        {
+          "title": "Skicka vidare",
+          "layout": "image-bottom",
+          "html": "<p>Markeringen finns på din karta men är ännu NOT SENT. Tryck på Send to… på kortet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b3c40a2604b4d77a.webp",
+              "alt": "Skicka vidare. Markeringen finns på din karta men är ännu NOT SENT. Tryck på Send to… på kortet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7981,
+            "y": 0.7449
+          }
+        },
+        {
+          "title": "Välj ett flöde",
+          "layout": "image-bottom",
+          "html": "<p>Ett flöde för fram markeringar till alla som följer det. Tryck på Feed.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/75ff2d77ceb0073e.webp",
+              "alt": "Välj ett flöde. Ett flöde för fram markeringar till alla som följer det. Tryck på Feed.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4496
+          }
+        },
+        {
+          "title": "Välj platoon1",
+          "layout": "image-bottom",
+          "html": "<p>Din plutons flöde är platoon1. Tryck på det för att skicka.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/80779581341054fd.webp",
+              "alt": "Välj platoon1. Din plutons flöde är platoon1. Tryck på det för att skicka.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.488
+          }
+        },
+        {
+          "title": "BRAVO2 får den",
+          "layout": "image-bottom",
+          "html": "<p>Fordonet syns på BRAVO2:s karta. Kortet visar avståndet och förbandet som såg det.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/2e3de8dfebb192ae.webp",
+              "alt": "BRAVO2 får den. Fordonet syns på BRAVO2:s karta. Kortet visar avståndet och förbandet som såg det.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Point Dropper - Markörer",
+            "href": "/sv/guides/tak-guide/point-dropper-markorer-ADzjTFD2zi"
+          },
+          "clip": "/content/clips/42810f82f5fac8c6.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

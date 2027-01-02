@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "20ecac93-83ab-4a97-8aa3-cad2b05bf193",
+  "slug": "watch-beside-the-map-9ZAjocXNas",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Watch beside the map",
+  "breadcrumb": [
+    "Video",
+    "Watch beside the map"
+  ],
+  "createdAt": "2027-01-02T13:24:44.007Z",
+  "updatedAt": "2027-01-02T13:39:33.861Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/katso-kartan-vieressa-N1H9CYzfHE",
+    "sv": "/sv/capabilities/c2/titta-bredvid-kartan-9Oq4Kmvsyy"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Watch it in ATAK",
+          "layout": "image-bottom",
+          "html": "<p>To watch in ATAK, your phone needs the stream's address once. Tap Connection Options.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/854cdf98264504b0.webp",
+              "alt": "Watch it in ATAK. To watch in ATAK, your phone needs the stream's address once. Tap Connection Options.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2833,
+            "y": 0.3624
+          }
+        },
+        {
+          "title": "Open Advanced Links",
+          "layout": "image-bottom",
+          "html": "<p>The drawer lists your sign-in and downloads. Tap Advanced Links.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/fb9d7a8197946679.webp",
+              "alt": "Open Advanced Links. The drawer lists your sign-in and downloads. Tap Advanced Links.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.9274
+          }
+        },
+        {
+          "title": "Scroll to RTMPS",
+          "layout": "image-bottom",
+          "html": "<p>Advanced Links lists HLS, WEBRTC, RTSPS, RTMPS and SRT. Scroll down to RTMPS.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/6962dd85de8b9006.webp",
+              "alt": "Scroll to RTMPS. Advanced Links lists HLS, WEBRTC, RTSPS, RTMPS and SRT. Scroll down to RTMPS.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "Copy the address",
+          "layout": "image-bottom",
+          "html": "<p>Tap the copy icon on RTMPS. The server's name is hidden in this picture.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/ef90729afc9d1c2e.webp",
+              "alt": "Copy the address. Tap the copy icon on RTMPS. The server's name is hidden in this picture.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.862,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Back on the map",
+          "layout": "image-bottom",
+          "html": "<p>The drone team's route ends at your vehicle. Tap Drones on the bar.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/0ff6c659e5f407ee.webp",
+              "alt": "Back on the map. The drone team's route ends at your vehicle. Tap Drones on the bar.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1907,
+            "y": 0.8829
+          }
+        },
+        {
+          "title": "Open Settings",
+          "layout": "image-bottom",
+          "html": "<p>The Drones pane opens on Requests. Tap Settings.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9b6a8efdc3cda162.webp",
+              "alt": "Open Settings. The Drones pane opens on Requests. Tap Settings.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8056,
+            "y": 0.5068
+          }
+        },
+        {
+          "title": "Scroll to Video",
+          "layout": "image-bottom",
+          "html": "<p>Settings starts with your role and unit. Scroll down to Video.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/d51d57e9c86b4922.webp",
+              "alt": "Scroll to Video. Settings starts with your role and unit. Scroll down to Video.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "Touch and hold",
+          "layout": "image-bottom",
+          "html": "<p>Touch and hold the field Watch video from.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/b452ad87e99f9a5a.webp",
+              "alt": "Touch and hold. Touch and hold the field Watch video from.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7735
+          }
+        },
+        {
+          "title": "Paste it once",
+          "layout": "image-bottom",
+          "html": "<p>Tap Paste. The address is kept for you and only the server shows.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/e99ca7b0bbf3116f.webp",
+              "alt": "Paste it once. Tap Paste. The address is kept for you and only the server shows.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1296,
+            "y": 0.7222
+          }
+        },
+        {
+          "title": "One paste is enough",
+          "layout": "image-bottom",
+          "html": "<p>Watch video from now shows the server's address, hidden in this picture. Tap Missions.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/e610e9c311db8213.webp",
+              "alt": "One paste is enough. Watch video from now shows the server's address, hidden in this picture. Tap Missions.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5068
+          }
+        },
+        {
+          "title": "Find the flight",
+          "layout": "image-bottom",
+          "html": "<p>The flying mission now has a Watch chip. Tap Watch.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/65d65d4888468a5f.webp",
+              "alt": "Find the flight. The flying mission now has a Watch chip. Tap Watch.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5333,
+            "y": 0.7679
+          }
+        },
+        {
+          "title": "Video beside the map",
+          "layout": "image-bottom",
+          "html": "<p>The live video plays under the map, with Drone 1 on the map above it.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/cf5d4135644a644d.webp",
+              "alt": "Video beside the map. The live video plays under the map, with Drone 1 on the map above it.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Play & Capture Video",
+            "href": "/en/guides/tak-guide/play-capture-video-hWmpN6dj9t"
+          },
+          "clip": "/content/clips/343921cd6cc0a7e1.mp4"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p><p class=\"map-credit\">Map data © National Land Survey of Finland (CC BY 4.0).</p>"
+    }
+  ]
+}

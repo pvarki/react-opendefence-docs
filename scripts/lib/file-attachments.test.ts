@@ -17,9 +17,10 @@ function hash16(buffer: Buffer): string {
 }
 
 describe("isFileAttachment", () => {
-  it("accepts PDFs in any case and leaves images to image-processor", () => {
+  it("accepts PDFs and mp4 clips in any case and leaves images to image-processor", () => {
     expect(isFileAttachment("attachments/a.pdf")).toBe(true);
     expect(isFileAttachment("attachments/A.PDF")).toBe(true);
+    expect(isFileAttachment("attachments/a.MP4")).toBe(true);
     expect(isFileAttachment("attachments/a.png")).toBe(false);
   });
 });
@@ -51,6 +52,19 @@ describe("processDocumentFiles", () => {
     expect([...result.files]).toEqual([["attachments/manual.pdf", src]]);
     expect(result.tooLarge).toEqual([]);
     expect(await readFile(path.join(tmp, "public", src))).toEqual(pdf);
+  });
+
+  it("stores clips in their own folder and rewrites their link", async () => {
+    const mp4 = Buffer.from("not really a video");
+    const markdown = "[clip.mp4](attachments/clip.mp4)";
+    const { files } = await processDocumentFiles(
+      new Map([["attachments/clip.mp4", mp4]]),
+      markdown,
+    );
+    const src = `/content/clips/${hash16(mp4)}.mp4`;
+    expect(updateFileReferences(markdown, files)).toBe(`[clip.mp4](${src})`);
+    expect(await readFile(path.join(tmp, "public", src))).toEqual(mp4);
+    expect(await readdir(path.join(tmp, "public/content"))).toEqual(["clips"]);
   });
 
   it("stores the same file once when two pages link it", async () => {

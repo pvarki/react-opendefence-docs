@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "0ba5f757-6250-40ed-9c4f-b2196a322034",
+  "slug": "floden-ar-kartlager-BGIyJCP7jh",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Flöden är kartlager",
+  "breadcrumb": [
+    "Lägesbild",
+    "Flöden är kartlager"
+  ],
+  "createdAt": "2027-01-02T13:34:10.229Z",
+  "updatedAt": "2027-01-02T13:40:43.004Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/feeds-are-map-layers-gpWR8QscS0",
+    "fi": "/fi/capabilities/c2/syotteet-ovat-karttakelmuja-jNSBn2cMEh"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Tre flöden på din karta",
+          "layout": "image-bottom",
+          "html": "<p>Plutonens rapporter, HQ:s kontrollerade markeringar och drönarflygningen syns på en karta. Tryck på Data Sync-ikonen, de två pilarna.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/988bf667d472ceb5.webp",
+              "alt": "Tre flöden på din karta. Plutonens rapporter, HQ:s kontrollerade markeringar och drönarflygningen syns på en karta. Tryck på Data Sync-ikonen, de två pilarna.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5324,
+            "y": 0.0812
+          }
+        },
+        {
+          "title": "Dina flöden",
+          "layout": "image-bottom",
+          "html": "<p>Varje flöde du följer har ett öga. Tryck på ögat vid uav, drönargruppens flöde.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/ccb1c9ac5da65ee5.webp",
+              "alt": "Dina flöden. Varje flöde du följer har ett öga. Tryck på ögat vid uav, drönargruppens flöde.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.7145
+          }
+        },
+        {
+          "title": "Drönararbetet göms",
+          "layout": "image-bottom",
+          "html": "<p>Korridoren och flygrutten är dolda. Tryck på ögat vid platoon1.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/97dc97430ddd72ed.webp",
+              "alt": "Drönararbetet göms. Korridoren och flygrutten är dolda. Tryck på ögat vid platoon1.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.5684
+          }
+        },
+        {
+          "title": "Det HQ har kontrollerat",
+          "layout": "image-bottom",
+          "html": "<p>Bara RECON är kvar: Truck som HQ har kontrollerat och HQ:s Shelter. Tryck på ögat vid uav igen.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/4a4626fe5fe2998b.webp",
+              "alt": "Det HQ har kontrollerat. Bara RECON är kvar: Truck som HQ har kontrollerat och HQ:s Shelter. Tryck på ögat vid uav igen.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0593,
+            "y": 0.7145
+          },
+          "clip": "/content/clips/b391073cf6f41fcd.mp4"
+        },
+        {
+          "title": "Dina egna lager",
+          "layout": "image-bottom",
+          "html": "<p>När listan är stängd syns HQ:s markeringar och drönararbetet tillsammans. Öppna Data Sync och tryck på ett öga för att få tillbaka flödet.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/f46ae35ca9e99d56.webp",
+              "alt": "Dina egna lager. När listan är stängd syns HQ:s markeringar och drönararbetet tillsammans. Öppna Data Sync och tryck på ett öga för att få tillbaka flödet.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Feeds with Data Sync",
+            "href": "/sv/guides/tak-guide/feeds-with-data-sync-5yGpc2vgBg"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

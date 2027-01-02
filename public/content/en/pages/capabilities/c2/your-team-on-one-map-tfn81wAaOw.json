@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "40b34e98-c748-4c63-a9ac-635ac7cb95a1",
+  "slug": "your-team-on-one-map-tfn81wAaOw",
+  "collection": "capabilities/c2",
+  "locale": "en",
+  "title": "Your team on one map",
+  "breadcrumb": [
+    "Map",
+    "Your team on one map"
+  ],
+  "createdAt": "2027-01-02T13:22:38.139Z",
+  "updatedAt": "2027-01-02T13:39:26.398Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/c2/ryhmasi-yhdella-kartalla-L9Dvk9zaEW",
+    "sv": "/sv/capabilities/c2/din-grupp-pa-en-karta-WgSlnJx8LT"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Your team on the map",
+          "layout": "image-bottom",
+          "html": "<p>Each dot is a soldier near you, with a callsign. Tap CHARLIE3, the drone team.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/704a7345ac447f27.webp",
+              "alt": "Your team on the map. Each dot is a soldier near you, with a callsign. Tap CHARLIE3, the drone team.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7852,
+            "y": 0.5205
+          }
+        },
+        {
+          "title": "Open the details",
+          "layout": "image-bottom",
+          "html": "<p>A ring of buttons opens round CHARLIE3. Tap the pin with lines, at the bottom.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/5ca5179dbba22f6e.webp",
+              "alt": "Open the details. A ring of buttons opens round CHARLIE3. Tap the pin with lines, at the bottom.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5944,
+            "y": 0.5803
+          }
+        },
+        {
+          "title": "Who and when",
+          "layout": "image-bottom",
+          "html": "<p>You see CHARLIE3's team colour and role, and how long ago it last reported.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/60725fe074e3c186.webp",
+              "alt": "Who and when. You see CHARLIE3's team colour and role, and how long ago it last reported.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Full guide: Blue force tracking",
+            "href": "/en/guides/tak-guide/blue-force-tracking-vZTVlgAzX8"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

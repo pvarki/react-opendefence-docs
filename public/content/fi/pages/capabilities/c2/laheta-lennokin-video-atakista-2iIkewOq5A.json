@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "0654cfaa-2fb9-4aab-bd5f-6b2574a6f49e",
+  "slug": "laheta-lennokin-video-atakista-2iIkewOq5A",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Lähetä lennokin video ATAKista",
+  "breadcrumb": [
+    "Video",
+    "Lähetä lennokin video ATAKista"
+  ],
+  "createdAt": "2027-01-02T13:33:09.058Z",
+  "updatedAt": "2027-01-02T13:40:28.288Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/stream-a-drone-from-atak-cJcolOPTrb",
+    "sv": "/sv/capabilities/c2/skicka-dronarvideo-fran-atak-a36QkyYLy8"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Myös lennokin video",
+          "layout": "image-bottom",
+          "html": "<p>Lennokkisi voi lähettää myös videota. Avaa MediaMTX Deploy Appissa ja napauta Start Broadcasting.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/f16b302269ae2b5f.webp",
+              "alt": "Myös lennokin video. Lennokkisi voi lähettää myös videota. Avaa MediaMTX Deploy Appissa ja napauta Start Broadcasting.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.4094
+          }
+        },
+        {
+          "title": "Valitse UAS Tool",
+          "layout": "image-bottom",
+          "html": "<p>UAS Tool on ATAKin lennokkityökalu. Napauta UAS Tool.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/ffb32f47bf71238b.webp",
+              "alt": "Valitse UAS Tool. UAS Tool on ATAKin lennokkityökalu. Napauta UAS Tool.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.162,
+            "y": 0.8171
+          }
+        },
+        {
+          "title": "Tuo asetukset",
+          "layout": "image-bottom",
+          "html": "<p>Napauta Import Settings. ATAK saa lennokkisi videoasetukset.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/01a53e3eb23eac25.webp",
+              "alt": "Tuo asetukset. Napauta Import Settings. ATAK saa lennokkisi videoasetukset.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.5462
+          }
+        },
+        {
+          "title": "Hyväksy ATAKissa",
+          "layout": "image-bottom",
+          "html": "<p>ATAK kysyy ennen kuin ottaa asetukset käyttöön. Napauta Yes.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/1e3a34671eec1618.webp",
+              "alt": "Hyväksy ATAKissa. ATAK kysyy ennen kuin ottaa asetukset käyttöön. Napauta Yes.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6034
+          }
+        },
+        {
+          "title": "Lennä ja lähetä",
+          "layout": "image-bottom",
+          "html": "<p>Valitse lennokkisi työkalussa UAS Tool ja kytke Broadcast päälle. Vaihe on piirretty, koska se vaatii oikean lennokin.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/bb66db1b84e29acb.webp",
+              "alt": "Lennä ja lähetä. Valitse lennokkisi työkalussa UAS Tool ja kytke Broadcast päälle. Vaihe on piirretty, koska se vaatii oikean lennokin.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        },
+        {
+          "title": "Lähetys näkyy",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:n puhelimessa lennokkiryhmän lähetys näkyy nimellä CHARLIE3.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/9b61d1a51b108227.webp",
+              "alt": "Lähetys näkyy. ALPHA1:n puhelimessa lennokkiryhmän lähetys näkyy nimellä CHARLIE3.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: UAS Tool",
+            "href": "/fi/guides/mtx-guide/uas-tool-CX4y0uY0IF"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

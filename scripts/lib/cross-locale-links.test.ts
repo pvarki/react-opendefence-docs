@@ -8,6 +8,7 @@ import {
   counterpartRoute,
   localizeBookPages,
   localizeHrefs,
+  localizeHrefsDeep,
   type TranslationsByLocale,
 } from "./cross-locale-links";
 import type { Locale, TranslationsFile } from "../../shared/content-schema";
@@ -93,5 +94,33 @@ describe("localizeBookPages", () => {
     });
     expect(await fs.readFile(untouched, "utf-8")).toBe(before);
     await fs.rm(dir, { recursive: true, force: true });
+  });
+});
+
+describe("localizeHrefsDeep slide buttons", () => {
+  const page = (href: string) => ({
+    blocks: [
+      {
+        type: "slideset",
+        slides: [{ html: "", link: { label: "Full guide", href } }],
+      },
+    ],
+  });
+
+  it("points a slide's link at the counterpart and drops its fragment", () => {
+    expect(
+      localizeHrefsDeep(
+        page(`${EN_SYNC}#setup`),
+        "fi",
+        translations,
+        slugRoutes,
+      ),
+    ).toEqual({ value: page(FI_SYNC), count: 1 });
+  });
+
+  it("leaves a link without a counterpart alone", () => {
+    expect(
+      localizeHrefsDeep(page(EN_GEO), "sv", translations, slugRoutes),
+    ).toEqual({ value: page(EN_GEO), count: 0 });
   });
 });

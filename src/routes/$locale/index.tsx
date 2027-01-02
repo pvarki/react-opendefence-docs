@@ -18,6 +18,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { HIDDEN_SECTIONS } from "@config/collections";
+import { Capabilities } from "@/components/home/Capabilities";
 import { DemoCard, DemoShowcase } from "@/components/home/DemoCallout";
 import { GetInvolved } from "@/components/home/GetInvolved";
 import { HeroSearch } from "@/components/home/HeroSearch";
@@ -30,7 +31,11 @@ import {
   type RoleLink,
 } from "@/components/home/HomeCards";
 import { HomeLink, type HomeTarget } from "@/components/home/HomeLink";
+import { PlatformBanner } from "@/components/home/PlatformBanner";
 import { RotatingHeadline } from "@/components/home/RotatingHeadline";
+import { ShowcaseBand } from "@/components/home/ShowcaseBand";
+import { TitleBanner } from "@/components/home/TitleBanner";
+import { ABOVE_TITLE } from "@/components/home/titles/looks";
 import { TopoBackground } from "@/components/home/TopoBackground";
 import { VideoGuides } from "@/components/home/VideoGuides";
 import { PwaInstallPrompt } from "@/components/shell/PwaInstallPrompt";
@@ -267,14 +272,17 @@ function HomePage() {
   const { locale } = Route.useParams();
   const seo = useSeoStrings();
   useHead(homeHead(asLocale(locale), seo));
+  // The colours a title banner meets: the platform banner's and the band's.
+  const surface = "var(--od-surface)";
+  const band = "color-mix(in srgb, var(--od-hero-from) 25%, black)";
   const localize = useLocalizedSplat(locale);
   const loc = (target: HomeTarget): HomeTarget =>
     "splat" in target ? { splat: localize(target.splat) } : target;
 
   return (
     <div className={SHELF_SCROLL}>
-      <section className="relative isolate shrink-0 overflow-hidden border-b border-border">
-        <TopoBackground className="-z-10" />
+      <section className="od-hero relative isolate shrink-0 overflow-hidden border-b border-border">
+        <TopoBackground className="od-hero-art -z-10" />
         <div
           className={cn(
             PAGE_FRAME,
@@ -308,12 +316,30 @@ function HomePage() {
           </div>
           <DemoShowcase className="hidden lg:block" />
         </div>
-        <p className="absolute right-6 bottom-5 hidden items-center gap-2 font-mono text-[11px] tracking-[0.08em] text-subtle uppercase md:flex">
+        <p className="od-hero-updated absolute right-6 bottom-5 hidden items-center gap-2 font-mono text-[11px] tracking-[0.08em] text-subtle uppercase md:flex">
           <span className="size-1.5 rounded-full bg-success" aria-hidden />
           {t("home.updated", { date: __BUILD_DATE__ })}
         </p>
       </section>
 
+      <TitleBanner id="home-title-what" name="what" under={surface} />
+      <PlatformBanner id="home-platform" />
+
+      <TitleBanner id="home-title-can" name="can" over={surface} under={band} />
+      <ShowcaseBand id="home-capabilities">
+        <Capabilities id="home-capabilities" />
+      </ShowcaseBand>
+
+      {videoGuidesShown(locale) && (
+        <>
+          <TitleBanner id="home-title-videos" name="videos" over={band} />
+          <HomeSection id="home-videos" className={ABOVE_TITLE}>
+            <VideoGuides id="home-videos" locale={locale} />
+          </HomeSection>
+        </>
+      )}
+
+      <TitleBanner id="home-title-guides" name="guides" />
       <HomeSection id="home-start">
         <SectionHeader
           id="home-start"
@@ -352,6 +378,7 @@ function HomePage() {
           id="home-apps"
           eyebrow={t("home.apps.eyebrow")}
           title={t("home.apps.title")}
+          sub={t("home.apps.sub")}
           action={
             <HomeLink
               locale={locale}
@@ -382,13 +409,7 @@ function HomePage() {
         </ul>
       </HomeSection>
 
-      {videoGuidesShown(locale) && (
-        <HomeSection id="home-videos">
-          <VideoGuides id="home-videos" locale={locale} />
-        </HomeSection>
-      )}
-
-      <HomeSection id="home-roles">
+      <HomeSection id="home-roles" className={ABOVE_TITLE}>
         <SectionHeader
           id="home-roles"
           eyebrow={t("home.roles.eyebrow")}
@@ -422,6 +443,7 @@ function HomePage() {
         </div>
       </HomeSection>
 
+      <TitleBanner id="home-title-involve" name="involve" />
       <HomeSection id="home-involve" className="pb-14 md:pb-22">
         <GetInvolved id="home-involve" />
       </HomeSection>

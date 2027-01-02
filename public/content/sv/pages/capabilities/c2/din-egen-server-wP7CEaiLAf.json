@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "3b1b1520-b303-4bf1-bfc3-f3437069f6d8",
+  "slug": "din-egen-server-wP7CEaiLAf",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Din egen server",
+  "breadcrumb": [
+    "Administration",
+    "Din egen server"
+  ],
+  "createdAt": "2027-01-02T13:34:17.407Z",
+  "updatedAt": "2027-01-02T13:41:29.761Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/your-own-server-wDKRMJ2QLT",
+    "fi": "/fi/capabilities/c2/oma-palvelin-DFVgoiNzah"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ditt förbands tjänster",
+          "layout": "image-bottom",
+          "html": "<p>Ditt förbands server kör de här tjänsterna. Tryck på Online högst upp.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/9ca706908794bd26.webp",
+              "alt": "Ditt förbands tjänster. Ditt förbands server kör de här tjänsterna. Tryck på Online högst upp.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.8426,
+            "y": 0.1598
+          }
+        },
+        {
+          "title": "Allt är igång",
+          "layout": "image-bottom",
+          "html": "<p>Varje tjänst på ditt förbands server visar OPERATIONAL medan den körs.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/b2ab718e9adc4c48.webp",
+              "alt": "Allt är igång. Varje tjänst på ditt förbands server visar OPERATIONAL medan den körs.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Introduktion",
+            "href": "/sv/deploy-app/introduktion-8VdRmYg8Vp"
+          }
+        }
+      ]
+    }
+  ]
+}

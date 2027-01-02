@@ -454,12 +454,12 @@ test.describe("bookshelf-level swipe (landing pages)", () => {
     await page.waitForTimeout(450);
   }
 
-  test("swipe left walks Home → Deploy App → Guides → Advanced", async ({
+  test("swipe left walks Home → Capabilities → Guides → Advanced", async ({
     page,
   }) => {
     await openShelf(page, "/en");
     await touchSwipe(page, "left");
-    await expect(page).toHaveURL("/en/deploy-app");
+    await expect(page).toHaveURL("/en/capabilities");
     await settle(page);
 
     await touchSwipe(page, "left");
@@ -476,18 +476,18 @@ test.describe("bookshelf-level swipe (landing pages)", () => {
     test.skip(testInfo.project.name !== "mobile", "needs a touch screen");
     await openShelf(page, "/en");
     await fingerSwipe(page, { x: 330, y: 300 }, { x: 80, y: 305 });
-    await expect(page).toHaveURL("/en/deploy-app");
+    await expect(page).toHaveURL("/en/capabilities");
     await settle(page);
     // A vertical drag is a scroll, not a turn.
     await fingerSwipe(page, { x: 200, y: 500 }, { x: 205, y: 250 });
     await page.waitForTimeout(500);
-    await expect(page).toHaveURL("/en/deploy-app");
+    await expect(page).toHaveURL("/en/capabilities");
   });
 
   test("swipe right walks back toward Home", async ({ page }) => {
     await openShelf(page, "/en/guides");
     await touchSwipe(page, "right");
-    await expect(page).toHaveURL("/en/deploy-app");
+    await expect(page).toHaveURL("/en/capabilities");
     await settle(page);
 
     await touchSwipe(page, "right");
@@ -520,15 +520,51 @@ test.describe("bookshelf-level swipe (landing pages)", () => {
     await expect(page).toHaveURL("/en/guides");
   });
 
-  test("the Deploy App cover swipes as a stop, then hands off to the reader", async ({
+  test("arrow keys and swipes turn on and off the Capabilities page", async ({
     page,
   }) => {
-    // The cover is a landing stop: swiping turns to the next shelf, not into
-    // the book.
-    await openShelf(page, "/en/deploy-app");
+    await openShelf(page, "/en/capabilities");
+    await page.keyboard.press("ArrowRight");
+    await expect(page).toHaveURL("/en/guides");
+    await settle(page);
+    await page.keyboard.press("ArrowLeft");
+    await expect(page).toHaveURL("/en/capabilities");
+    await settle(page);
     await touchSwipe(page, "left");
     await expect(page).toHaveURL("/en/guides");
     await settle(page);
+    await touchSwipe(page, "right");
+    await expect(page).toHaveURL("/en/capabilities");
+    await settle(page);
+    await touchSwipe(page, "right");
+    await expect(page).toHaveURL("/en");
+  });
+
+  test("the shelf dots on Home number four, Capabilities one of them", async ({
+    page,
+  }, testInfo) => {
+    // The dots are for phones: the header's tabs stand in for them from md.
+    test.skip(testInfo.project.name !== "mobile", "phones draw the dots");
+    await openShelf(page, "/en");
+    const dots = page.getByRole("navigation", { name: "Landing pages" });
+    await expect(dots.getByRole("link")).toHaveCount(4);
+    await expect(dots.getByRole("link", { name: "Home" })).toHaveAttribute(
+      "aria-current",
+      "page",
+    );
+    await expect(
+      dots.getByRole("link", { name: "Capabilities" }),
+    ).toBeVisible();
+  });
+
+  test("the Deploy App cover is a plain book cover, no stop", async ({
+    page,
+  }) => {
+    // Swiping the cover does not turn to a shelf page.
+    await openShelf(page, "/en/deploy-app");
+    await touchSwipe(page, "left");
+    await page.waitForTimeout(500);
+    await expect(page).toHaveURL("/en/deploy-app");
 
     // Inside the book (a content page) the reader's own swipe takes over.
     await open(page, FIRST);
@@ -542,7 +578,7 @@ test.describe("bookshelf-level swipe (landing pages)", () => {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await openShelf(page, "/en");
     await page.keyboard.press("ArrowRight");
-    await expect(page).toHaveURL("/en/deploy-app");
+    await expect(page).toHaveURL("/en/capabilities");
     await settle(page);
     await touchSwipe(page, "left");
     await expect(page).toHaveURL("/en/guides");

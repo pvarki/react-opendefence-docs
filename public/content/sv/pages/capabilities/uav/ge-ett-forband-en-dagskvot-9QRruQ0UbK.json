@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "c440f5c6-0d62-42cb-97d6-6a5c2578959b",
+  "slug": "ge-ett-forband-en-dagskvot-9QRruQ0UbK",
+  "collection": "capabilities/uav",
+  "locale": "sv",
+  "title": "Ge ett förband en dagskvot",
+  "breadcrumb": [
+    "Begäran",
+    "Ge ett förband en dagskvot"
+  ],
+  "createdAt": "2027-01-02T13:36:09.951Z",
+  "updatedAt": "2027-01-02T13:41:32.769Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/set-a-units-daily-quota-dR0yIvDM93",
+    "fi": "/fi/capabilities/uav/anna-yksikolle-paivakiintio-WVDyT5alV9"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Ställ in en kvot",
+          "layout": "image-bottom",
+          "html": "<p>Öppna Quotas i panelen Drones. Tryck på New quota uppe till höger.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/83bbbf86ae862a1c.webp",
+              "alt": "Ställ in en kvot. Öppna Quotas i panelen Drones. Tryck på New quota uppe till höger.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7222,
+            "y": 0.5581
+          }
+        },
+        {
+          "title": "Fyll i kvoten",
+          "layout": "image-bottom",
+          "html": "<p>Välj vem som får begära och gruppen som flyger. Ange hur många per dag och från när till när, tryck sedan på Send.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/158abb6ce98173a5.webp",
+              "alt": "Fyll i kvoten. Välj vem som får begära och gruppen som flyger. Ange hur många per dag och från när till när, tryck sedan på Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Direkt till gruppen",
+          "layout": "image-bottom",
+          "html": "<p>ALPHA1:s nästa begäran går direkt till 2R/1J. Fönstret visar hur många som finns kvar i dag.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/0ad9d5ddee257306.webp",
+              "alt": "Direkt till gruppen. ALPHA1:s nästa begäran går direkt till 2R/1J. Fönstret visar hur många som finns kvar i dag.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

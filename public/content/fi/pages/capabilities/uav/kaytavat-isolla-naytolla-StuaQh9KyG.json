@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "798557fb-b190-4611-991b-a7a4425f9d79",
+  "slug": "kaytavat-isolla-naytolla-StuaQh9KyG",
+  "collection": "capabilities/uav",
+  "locale": "fi",
+  "title": "Käytävät isolla näytöllä",
+  "breadcrumb": [
+    "Selain",
+    "Käytävät isolla näytöllä"
+  ],
+  "createdAt": "2027-01-02T13:34:08.123Z",
+  "updatedAt": "2027-01-02T13:40:40.575Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/uav/corridors-on-a-big-screen-fZaCjilqKg",
+    "sv": "/sv/capabilities/uav/korridorer-pa-en-stor-skarm-VfH6IhT43v"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Käytävät kartalla",
+          "layout": "image-bottom",
+          "html": "<p>Esikunta seuraa lennokkityötä BattleLogin kartalla. Napsauta vasemmassa sivupalkissa Drones.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/e94d54893f3ca36d.webp",
+              "alt": "Käytävät kartalla. Esikunta seuraa lennokkityötä BattleLogin kartalla. Napsauta vasemmassa sivupalkissa Drones.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0243,
+            "y": 0.3333
+          }
+        },
+        {
+          "title": "Avoimet käytävät",
+          "layout": "image-bottom",
+          "html": "<p>Lake North on nyt avoinna ryhmälle 2R/1J. Napsauta sitä.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/48fd90e9ade8c835.webp",
+              "alt": "Avoimet käytävät. Lake North on nyt avoinna ryhmälle 2R/1J. Napsauta sitä.",
+              "width": 1440,
+              "height": 900
+            }
+          ],
+          "tap": {
+            "x": 0.0958,
+            "y": 0.23
+          }
+        },
+        {
+          "title": "Yksi kartta esikunnalle",
+          "layout": "image-bottom",
+          "html": "<p>Lake North aukeaa, ja näet sen ajat ja yksikön. Käytävä ja tehtäväreitit näkyvät samalla kartalla.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/b6ce9e691cce1484.webp",
+              "alt": "Yksi kartta esikunnalle. Lake North aukeaa, ja näet sen ajat ja yksikön. Käytävä ja tehtäväreitit näkyvät samalla kartalla.",
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">Karttatiedot © Maanmittauslaitos (CC BY 4.0).</p>"
+    }
+  ]
+}

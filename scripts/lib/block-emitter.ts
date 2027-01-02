@@ -42,6 +42,8 @@ export interface EmitContext {
   collectionSlug: string;
   /** Rewritten image src -> measured dimensions (from Track A's processor). */
   imageDims: Map<string, { width?: number; height?: number }>;
+  /** Give each slide's first picture the slide's words as its alt text. */
+  storyAlt?: boolean;
 }
 
 export interface EmitResult {
@@ -279,6 +281,26 @@ function dropAfterTripleHr(md: string): string {
   return match ? md.slice(0, match.index) : md;
 }
 
+const CREDIT_RE = /^META:[ \t]*credit[ \t]*:(.*)$/gim;
+
+const escapeHtml = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/** The map credit lines above the first H2, as the block that ends the page. */
+function creditBlock(md: string): Block | undefined {
+  const intro = md.split(/^##\s/m)[0];
+  const lines = Array.from(intro.matchAll(CREDIT_RE), (m) =>
+    m[1].trim(),
+  ).filter(Boolean);
+  if (lines.length === 0) return undefined;
+  return {
+    type: "html",
+    html: lines
+      .map((line) => `<p class="map-credit">${escapeHtml(line)}</p>`)
+      .join(""),
+  };
+}
+
 // ---------------------------------------------------------------------------
 // Special block detection
 // ---------------------------------------------------------------------------
@@ -426,6 +448,33 @@ function imageBlock(img: MdNode, ctx: EmitContext): Block {
   };
 }
 
+const BLOCK_CONTAINERS = new Set([
+  "root",
+  "list",
+  "listItem",
+  "blockquote",
+  "table",
+  "tableRow",
+]);
+
+/** The words of a markdown tree, without pictures and raw HTML. */
+function plainText(node: MdNode): string {
+  if (node.type === "break") return " ";
+  if (node.type === "image" || node.type === "html") return "";
+  if (!node.children) return node.value ?? "";
+  const parts = node.children.map(plainText);
+  return BLOCK_CONTAINERS.has(node.type)
+    ? parts.filter(Boolean).join(" ")
+    : parts.join("");
+}
+
+function storyAltText(title: string | undefined, markdown: string): string {
+  const text = plainText(mdParser.parse(markdown) as unknown as MdNode)
+    .replace(/[ \t]*\n[ \t]*/g, " ")
+    .trim();
+  return [title, text].filter(Boolean).join(". ");
+}
+
 async function renderSlidesetBlock(
   raw: RawSlideset,
   ctx: EmitContext,
@@ -433,15 +482,22 @@ async function renderSlidesetBlock(
 ): Promise<Block> {
   const slides: Slide[] = [];
   for (const slide of raw.slides) {
+    const images = slide.imageRefs.map((src) =>
+      withDims(src, ctx.imageDims.get(src)),
+    );
+    if (ctx.storyAlt && images[0]) {
+      images[0].alt = storyAltText(slide.title, slide.bodyMarkdown);
+    }
     slides.push({
       ...(slide.title ? { title: slide.title } : {}),
       layout: slide.layout,
       html: slide.bodyMarkdown
         ? await renderInlineMarkdown(slide.bodyMarkdown, slugger)
         : "",
-      images: slide.imageRefs.map((src) =>
-        withDims(src, ctx.imageDims.get(src)),
-      ),
+      images,
+      ...(slide.tap ? { tap: slide.tap } : {}),
+      ...(slide.link ? { link: slide.link } : {}),
+      ...(slide.clip ? { clip: slide.clip } : {}),
     });
   }
   return {
@@ -556,6 +612,7 @@ export async function emitBlocks(
 
   // (b) old cleanDocContent semantics.
   md = md.replace(/^#\s+.+$/m, ""); // first H1 (title is rendered separately)
+  const credit = creditBlock(md); // read before the marker lines go
   md = md.replace(/^META:.*$/gim, ""); // any remaining META marker lines
   md = dropAfterTripleHr(md);
 
@@ -603,6 +660,7 @@ export async function emitBlocks(
     }
   }
   await flushRun();
+  if (credit) blocks.push(credit);
 
   return { blocks, headings, underDevelopment };
 }

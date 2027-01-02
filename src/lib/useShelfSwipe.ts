@@ -76,10 +76,10 @@ export function useShelfSwipe(): void {
             viewTransition,
           });
           break;
-        case "deploy-app":
+        case "capabilities":
           void navigate({
-            to: "/$locale/$",
-            params: { locale: loc, _splat: "deploy-app" },
+            to: "/$locale/capabilities",
+            params: { locale: loc },
             viewTransition,
           });
           break;

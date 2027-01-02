@@ -63,18 +63,83 @@ which is the point. It previews fine right where you write it.
 
 - **Desktop:** a slide deck. One step per slide, image plus caption,
   arrow keys to move.
-- **Mobile:** a numbered step list, scrolled like a checklist.
+- **Mobile:** the same deck, one step at a time. The screenshot is above the
+  caption. Swipe or tap the arrow to move.
 
 You write it once; the site picks the right layout.
 
 ## One image per step
 
 Each step gets exactly one screenshot. If a step needs two images,
-that's two steps — split it. Steps with no image are fine too; they
-render as text-only.
+that's two steps. Split it. Steps with no image are fine too and show as
+text only. Nothing warns about a forgotten screenshot, so check each step
+yourself.
 
-Validation warns about image-layout steps without an image
-(`slideset-step-missing-image`), so keep it tight.
+## Extra lines in a step
+
+A step can carry a tap circle, a guide button and a clip. A page can
+carry a map credit. Give each line its own paragraph: press Enter
+after it, not Shift+Enter. The site removes the line from the caption.
+
+The tap circle and the clip show only in the guides on the
+Capabilities shelf. In other guides they are removed and nothing is
+shown.
+
+### Tap circle
+
+Where the reader taps on the screenshot, counted from
+the left edge, then from the top:
+
+```
+## Open the map menu
+META: tap: 27.9% 36.2%
+```
+
+### Guide button
+
+A button under the caption that opens another page:
+
+```
+## Add your team
+META: guide: [Full guide: Managing Users](link to the page)
+```
+
+A link to a hidden page gives no button. You can write several lines,
+first choice first. The first one whose page is published wins. A
+guide line that is not written like this gives no button and no
+warning.
+
+### Map credit
+
+Shown under the steps. Write it before the first `##`:
+
+```
+META: slides
+META: credit: <credit text>
+```
+
+### Clip
+
+A link to an `.mp4` file uploaded to the page plays in place
+of the screenshot. The step must have a screenshot. It stays as the
+clip's still picture:
+
+```
+[screenshot pasted here]
+[clip](link to the uploaded mp4)
+```
+
+Keep it short and small, about 600 KB. It plays without sound. A file over
+25 MB is left out, and the sync log names it.
+
+### Pictures in a capability guide
+
+The site makes each picture's alt text from the step's title and caption.
+You do not need to write any for a new picture. Older pictures have a slide
+id there. Leave it as it is.
+
+If a `META:` line shows up in a caption on the site, it is mistyped.
+Validation warns about it (`mistyped-marker`).
 
 ## Converting a legacy slideshow
 

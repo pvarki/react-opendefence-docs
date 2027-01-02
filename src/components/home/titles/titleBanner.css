@@ -1,0 +1,23 @@
+/*
+ * The home page's title banners: the frame and the title. Sizes are in rem so
+ * the reader's text size scales them.
+ */
+.od-title {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  flex-shrink: 0;
+  padding-inline: 1rem;
+  text-align: center;
+}
+
+.od-title h2 {
+  color: var(--foreground);
+  line-height: 1.14;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}

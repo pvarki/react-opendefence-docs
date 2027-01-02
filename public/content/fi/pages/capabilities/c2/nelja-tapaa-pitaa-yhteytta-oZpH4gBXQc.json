@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "27f333ac-1187-4d15-94a7-ccd14e28ab5e",
+  "slug": "nelja-tapaa-pitaa-yhteytta-oZpH4gBXQc",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Neljä tapaa pitää yhteyttä",
+  "breadcrumb": [
+    "Viestintä",
+    "Neljä tapaa pitää yhteyttä"
+  ],
+  "createdAt": "2027-01-02T13:27:59.666Z",
+  "updatedAt": "2027-01-02T13:40:25.459Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/four-ways-to-talk-LDIbKrb4c9",
+    "sv": "/sv/capabilities/c2/fyra-satt-att-halla-kontakt-eAebh8zJsE"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Pidä yhteyttä kartalta",
+          "layout": "image-bottom",
+          "html": "<p>Chat ja Voice ovat palkissa kartan reunassa. Napauta Chat kirjoittaaksesi.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/faa2ea6622560394.webp",
+              "alt": "Pidä yhteyttä kartalta. Chat ja Voice ovat palkissa kartan reunassa. Napauta Chat kirjoittaaksesi.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0657,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Keskustelut ja puhelut",
+          "layout": "image-bottom",
+          "html": "<p>Huoneesi on listattu tässä. Element X avaa samat keskustelut, ja sillä voi soittaa ääni- ja videopuheluja.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/60cb136fa67f3783.webp",
+              "alt": "Keskustelut ja puhelut. Huoneesi on listattu tässä. Element X avaa samat keskustelut, ja sillä voi soittaa ääni- ja videopuheluja.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Viestintä Matrixissa",
+            "href": "/fi/guides/matrix-guide/viestinta-matrixissa-3mOCfe4cEL"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Tyyli © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

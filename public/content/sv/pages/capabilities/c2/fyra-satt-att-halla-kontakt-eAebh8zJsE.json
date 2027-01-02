@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "cf18a551-e9e5-475a-946c-bab057e29164",
+  "slug": "fyra-satt-att-halla-kontakt-eAebh8zJsE",
+  "collection": "capabilities/c2",
+  "locale": "sv",
+  "title": "Fyra sätt att hålla kontakt",
+  "breadcrumb": [
+    "Samband",
+    "Fyra sätt att hålla kontakt"
+  ],
+  "createdAt": "2027-01-02T13:34:12.654Z",
+  "updatedAt": "2027-01-02T13:40:44.861Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/four-ways-to-talk-LDIbKrb4c9",
+    "fi": "/fi/capabilities/c2/nelja-tapaa-pitaa-yhteytta-oZpH4gBXQc"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Håll kontakt från kartan",
+          "layout": "image-bottom",
+          "html": "<p>Chat och Voice finns i fältet vid kartans kant. Tryck på Chat för att skriva.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/faa2ea6622560394.webp",
+              "alt": "Håll kontakt från kartan. Chat och Voice finns i fältet vid kartans kant. Tryck på Chat för att skriva.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0657,
+            "y": 0.8821
+          }
+        },
+        {
+          "title": "Chattar och samtal",
+          "layout": "image-bottom",
+          "html": "<p>Dina rum listas här. Element X öppnar samma chattar och ringer röst- och videosamtal.</p>",
+          "images": [
+            {
+              "src": "/content/images/sv/attachments/60cb136fa67f3783.webp",
+              "alt": "Chattar och samtal. Dina rum listas här. Element X öppnar samma chattar och ringer röst- och videosamtal.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "link": {
+            "label": "Hela guiden: Meddelanden i Matrix",
+            "href": "/sv/guides/matrix-guide/meddelanden-i-matrix-YJPlgJrmpr"
+          }
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Stil © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "604029b8-7f18-4d03-9a55-ab0507f7bf3b",
+  "slug": "yhdista-muihin-yksikoihin-tv2QyKrOXd",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Yhdistä muihin yksiköihin",
+  "breadcrumb": [
+    "Hallinta",
+    "Yhdistä muihin yksiköihin"
+  ],
+  "createdAt": "2027-01-02T13:33:13.892Z",
+  "updatedAt": "2027-01-02T13:40:33.602Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/link-with-other-units-gsNjnQyt60",
+    "sv": "/sv/capabilities/c2/lanka-till-andra-forband-eOQDJuJ4GZ"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Kaksi yksikköä, kaksi palvelinta",
+          "layout": "image-bottom",
+          "html": "<p>Jokaisella yksiköllä on oma palvelin. Kahden palvelimen yhdistäminen on työn alla.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/33a365ce2a8e9a2f.webp",
+              "alt": "Kaksi yksikköä, kaksi palvelinta. Jokaisella yksiköllä on oma palvelin. Kahden palvelimen yhdistäminen on työn alla.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        },
+        {
+          "title": "Jaa valitsemasi",
+          "layout": "image-bottom",
+          "html": "<p>Yhdistetyt palvelimet jakavat jatkossa valitsemasi osat. Kaikilla sovelluksilla on silloin yksi lista ryhmistä ja rooleista.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/aa833be20bcf0b36.webp",
+              "alt": "Jaa valitsemasi. Yhdistetyt palvelimet jakavat jatkossa valitsemasi osat. Kaikilla sovelluksilla on silloin yksi lista ryhmistä ja rooleista.",
+              "width": 2160,
+              "height": 2880
+            }
+          ],
+          "link": {
+            "label": "Koko opas: Hallitse käyttäjiä",
+            "href": "/fi/deploy-app/hallitse-kayttajia-YrSqUxRf2V"
+          }
+        }
+      ]
+    }
+  ]
+}

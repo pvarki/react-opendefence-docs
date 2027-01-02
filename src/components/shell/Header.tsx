@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 // Same order as the swipeable landing-page row ("" = home / Overview).
 const ALL_NAV_ITEMS = [
   { splat: "", key: "nav.overview" },
-  { splat: "deploy-app", key: "nav.deployApp" },
+  { splat: "capabilities", key: "nav.capabilities" },
   { splat: "guides", key: "nav.guides" },
   { splat: "advanced", key: "nav.advanced" },
   { splat: "dev", key: "nav.develop" },
@@ -27,7 +27,8 @@ const NAV_ITEMS = ALL_NAV_ITEMS.filter(
 );
 
 const SECTION_NAV: Record<string, NavSplat> = {
-  "deploy-app": "deploy-app",
+  capabilities: "capabilities",
+  "deploy-app": "guides",
   guides: "guides",
   wikis: "advanced",
   dev: "dev",

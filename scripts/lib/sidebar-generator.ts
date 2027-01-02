@@ -34,7 +34,7 @@ import {
   type SidebarItem,
 } from "../../shared/content-schema";
 import { outlineUrlId } from "../../shared/outline-url-id";
-import type { CollectionConfig } from "../../config/collections";
+import { bookLabel, type CollectionConfig } from "../../config/collections";
 import { stripEmojis } from "./outline-normalizer";
 import type { OutlineNavNode } from "./script-types";
 
@@ -382,7 +382,7 @@ function makePageRef(
 export function buildBook(
   localeRootChildren: OutlineNavNode[],
   collection: CollectionConfig,
-  _locale: Locale,
+  locale: Locale,
   markers: BookMarkers = NO_MARKERS,
 ): BookBuild {
   const items: SidebarItem[] = [];
@@ -601,7 +601,7 @@ export function buildBook(
   return {
     sidebar: {
       schemaVersion: SCHEMA_VERSION,
-      label: collection.label,
+      label: bookLabel(collection, locale),
       slug: collection.slug,
       items,
     },

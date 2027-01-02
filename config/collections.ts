@@ -11,12 +11,21 @@
  * 5. Run `pnpm sync:outline` and open a PR.
  */
 
-export type Section = "deploy-app" | "guides" | "dev" | "wikis";
+import type { Locale } from "../shared/content-schema";
+
+export type Section =
+  | "deploy-app"
+  | "guides"
+  | "dev"
+  | "wikis"
+  | "capabilities";
 
 export interface CollectionConfig {
   /** Outline collection UUID. */
   collectionId: string;
   label: string;
+  /** The book's name in Finnish and Swedish; `label` where absent. */
+  labels?: { fi?: string; sv?: string };
   /** URL slug segment(s); "/" creates a shelf group. */
   slug: string;
   section: Section;
@@ -168,11 +177,40 @@ export const DEV_BOOK_COLLECTIONS: CollectionConfig[] = [
   },
 ];
 
+/**
+ * One guide book per capability, on the Capabilities shelf. Each is an Outline
+ * collection, synced like the other guides. Label and description are the
+ * capability's English title and sentence; `labels` names the book in Finnish
+ * and Swedish.
+ */
+export const CAPABILITY_COLLECTIONS: CollectionConfig[] = [
+  {
+    collectionId: "44d1c1b5-16df-4b7d-a149-14c717ee76a9",
+    label: "Unit command and control",
+    labels: { fi: "Yksikön johtaminen", sv: "Ledning av förbandet" },
+    slug: "capabilities/c2",
+    section: "capabilities",
+    description:
+      "See your team, share what you see and talk to each other on one phone.",
+  },
+  {
+    collectionId: "61d3c6a3-3e22-488d-94a7-f054645b6f1b",
+    label: "UAV operations",
+    labels: { fi: "Lennokkitoiminta", sv: "UAV-verksamhet" },
+    slug: "capabilities/uav",
+    section: "capabilities",
+    description:
+      "Ask for a drone, fly the mission and report back. Everyone works on the same map.",
+  },
+];
+
+// The capability books come last, so no other book's `order` changes.
 export const ALL_COLLECTIONS: CollectionConfig[] = [
   MAIN_COLLECTION,
   ...GUIDE_COLLECTIONS,
   ...WIKI_COLLECTIONS,
   ...DEV_BOOK_COLLECTIONS,
+  ...CAPABILITY_COLLECTIONS,
   // FOR_DEVELOPERS_COLLECTION dropped from the site (superseded by the 5
   // dev books above). Its Outline collection is left intact.
 ];
@@ -190,6 +228,15 @@ export const UNDER_CONSTRUCTION_SECTIONS: readonly Section[] = ["wikis", "dev"];
  * this hides content, it does not make it secret.
  */
 export const HIDDEN_SECTIONS: readonly Section[] = ["dev"];
+
+/** The book's name in `locale`. */
+export function bookLabel(
+  collection: Pick<CollectionConfig, "label" | "labels">,
+  locale: Locale,
+): string {
+  const labels: Partial<Record<Locale, string>> | undefined = collection.labels;
+  return labels?.[locale] ?? collection.label;
+}
 
 export function getCollectionBySlug(
   slug: string,

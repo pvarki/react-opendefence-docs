@@ -275,7 +275,7 @@
   overflow-x: auto;
 }
 
-/* ── Bookshelf-level swipe (Home ⇄ Deploy App ⇄ Guides ⇄ Advanced ⇄ Develop) ──
+/* ── Bookshelf-level swipe (Home ⇄ Capabilities ⇄ Guides ⇄ Advanced ⇄ Develop) ──
    Naming <main> isolates it into its own View Transition group, so only the
    content slides while the header and bottom bar stay put. The slide direction
    comes from the navigation's `viewTransition` type (set in useShelfSwipe). */
@@ -428,5 +428,202 @@
   .offline-progress-sheen {
     animation: none;
     opacity: 0;
+  }
+}
+
+/* A fitted caption (useFitText) is measured right after its size is set: no
+   size in it may ease there. A button's `transition-all`, and reduced motion's
+   0.01 ms on every property, would leave the old size in place. */
+[data-fit],
+[data-fit] * {
+  transition-property:
+    color, background-color, border-color, box-shadow !important;
+}
+
+/* The map credit at the foot of a capability guide page: one small muted line. */
+.prose .map-credit {
+  margin-block: 1.5rem 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+/* "It's a platform" banner (PlatformBanner.tsx). The drawing as it is without
+   motion is the end state of a scene. While a scene runs (`.pb-anim`) each part
+   plays its keyframes from the start (`backwards` holds the first keyframe
+   through the part's delay `--d`). Transform and opacity only. A paused or
+   out-of-view banner (`.pb-paused`) freezes all of it, the segment's fill too. */
+.pb-stage {
+  --pb-a: var(--od-eyebrow);
+  --pb-b: var(--od-gold);
+  --pb-c: var(--od-info);
+  --pb-d: var(--od-success);
+  --pb-a-hi: color-mix(in oklab, var(--pb-a) 68%, white);
+  --pb-b-hi: color-mix(in oklab, var(--pb-b) 68%, white);
+  --pb-c-hi: color-mix(in oklab, var(--pb-c) 68%, white);
+  --pb-d-hi: color-mix(in oklab, var(--pb-d) 68%, white);
+  --pb-a-lo: color-mix(in oklab, var(--pb-a) 68%, black);
+  --pb-b-lo: color-mix(in oklab, var(--pb-b) 68%, black);
+  --pb-c-lo: color-mix(in oklab, var(--pb-c) 68%, black);
+  --pb-d-lo: color-mix(in oklab, var(--pb-d) 68%, black);
+}
+
+.pb-drop {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+
+/* Scene 2: the box shrinks onto the brigade (its end state is the shrunken one). */
+.pb-shrink {
+  transform-origin: 0 0;
+  transform: translate(var(--tx), var(--ty)) scale(var(--k));
+}
+
+.pb-gone {
+  opacity: 0;
+}
+
+.pb-anim .pb-drop {
+  animation: pb-drop 0.85s linear var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-fade {
+  animation: pb-fade var(--t, 0.4s) ease-out var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-fly {
+  animation: pb-fly 0.6s ease-out var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-shrink {
+  animation: pb-shrink 1.1s cubic-bezier(0.45, 0, 0.2, 1) var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-gone {
+  animation: pb-gone 0.5s ease-out 0.35s backwards;
+}
+
+.pb-fillbar {
+  animation: pb-fill 8s linear;
+}
+
+/* Every animation of the banner stands still with it. `!important`: the rules
+   that start them are more specific, and their shorthand sets them running. */
+.pb-paused * {
+  animation-play-state: paused !important;
+}
+
+/* The footage scenes. The clips sit under the stage's picture, one on at a
+   time; what goes over a clip shows in full without motion and plays its
+   keyframes from the start while a shot runs. */
+.pb-vid {
+  opacity: 0;
+}
+
+.pb-vid[data-on] {
+  opacity: 1;
+}
+
+.pb-anim .pb-vid {
+  transition: opacity 0.5s ease;
+}
+
+.pb-anim .pb-pop {
+  animation: pb-pop 0.3s ease-out var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-grow {
+  animation: pb-grow 0.55s cubic-bezier(0.3, 0.7, 0.3, 1) var(--d, 0s) backwards;
+}
+
+.pb-anim .pb-chip {
+  animation: pb-chip 0.45s ease-out var(--d, 0s) backwards;
+}
+
+@keyframes pb-pop {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+@keyframes pb-grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes pb-chip {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+}
+
+@keyframes pb-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes pb-gone {
+  from {
+    opacity: 1;
+  }
+}
+
+@keyframes pb-fill {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes pb-shrink {
+  from {
+    transform: none;
+  }
+}
+
+/* A brick appears a little above its row, falls, lands, squashes a little and settles. */
+@keyframes pb-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(var(--fall)) scale(0.92);
+    animation-timing-function: cubic-bezier(0.55, 0, 0.9, 0.55);
+  }
+  14% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(0) scale(1, 1);
+    animation-timing-function: ease-out;
+  }
+  62% {
+    transform: translateY(0) scale(1.035, 0.9);
+    animation-timing-function: ease-in-out;
+  }
+  80% {
+    transform: translateY(0) scale(0.99, 1.03);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+/* A copy of the box leaves its parent unit and pops onto its own. */
+@keyframes pb-fly {
+  0% {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) scale(0.3);
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  20% {
+    opacity: 1;
+  }
+  72% {
+    transform: translate(0, 0) scale(1.16);
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    transform: none;
   }
 }

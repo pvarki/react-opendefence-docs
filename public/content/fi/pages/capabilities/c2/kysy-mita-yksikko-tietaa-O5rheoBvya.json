@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "499fec1f-ee3c-4d96-bf0b-324c33887bb6",
+  "slug": "kysy-mita-yksikko-tietaa-O5rheoBvya",
+  "collection": "capabilities/c2",
+  "locale": "fi",
+  "title": "Kysy, mitä yksikkö tietää",
+  "breadcrumb": [
+    "Tilannekuva",
+    "Kysy, mitä yksikkö tietää"
+  ],
+  "createdAt": "2027-01-02T13:27:59.171Z",
+  "updatedAt": "2027-01-02T13:40:24.643Z",
+  "headings": [],
+  "translations": {
+    "en": "/en/capabilities/c2/ask-what-the-unit-knows-Fh7SGXPgjF",
+    "sv": "/sv/capabilities/c2/fraga-vad-forbandet-vet-4qcx2WiZjV"
+  },
+  "underDevelopment": true,
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Kysy, mitä tiedämme",
+          "layout": "image-bottom",
+          "html": "<p>Knowin tekoäly vastaa lähelläsi olevien merkkien pohjalta. Kirjoita kysymys ja napauta lähetyspainiketta.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/74628e14eb76c9e9.webp",
+              "alt": "Kysy, mitä tiedämme. Knowin tekoäly vastaa lähelläsi olevien merkkien pohjalta. Kirjoita kysymys ja napauta lähetyspainiketta.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        },
+        {
+          "title": "Vastaus ilmoituksista",
+          "layout": "image-bottom",
+          "html": "<p>Vastaus nimeää merkit, joita se käytti. Know ei ole vielä mukana julkaistuissa lisäosissa.</p>",
+          "images": [
+            {
+              "src": "/content/images/fi/attachments/97ea961c2ebb1071.webp",
+              "alt": "Vastaus ilmoituksista. Vastaus nimeää merkit, joita se käytti. Know ei ole vielä mukana julkaistuissa lisäosissa.",
+              "width": 2160,
+              "height": 2880
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

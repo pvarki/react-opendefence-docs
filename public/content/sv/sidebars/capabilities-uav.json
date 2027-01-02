@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "label": "UAV-verksamhet",
+  "slug": "capabilities/uav",
+  "items": [
+    {
+      "type": "group",
+      "id": "begaran-lAOHVS0WfO",
+      "label": "Begäran",
+      "children": [
+        {
+          "type": "doc",
+          "id": "begar-en-dronare-1c3omx1fVu",
+          "label": "Begär en drönare",
+          "slug": "begar-en-dronare-1c3omx1fVu"
+        },
+        {
+          "type": "doc",
+          "id": "hq-och-toc-tilldelar-flygningarna-vIcHT5wblI",
+          "label": "HQ och TOC tilldelar flygningarna",
+          "slug": "hq-och-toc-tilldelar-flygningarna-vIcHT5wblI"
+        },
+        {
+          "type": "doc",
+          "id": "ge-ett-forband-en-dagskvot-9QRruQ0UbK",
+          "label": "Ge ett förband en dagskvot",
+          "slug": "ge-ett-forband-en-dagskvot-9QRruQ0UbK"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "planering-PdVZ8Mg6fQ",
+      "label": "Planering",
+      "children": [
+        {
+          "type": "doc",
+          "id": "flyg-i-korridoren-bdHUuS6jTz",
+          "label": "Flyg i korridoren",
+          "slug": "flyg-i-korridoren-bdHUuS6jTz"
+        },
+        {
+          "type": "doc",
+          "id": "lista-dina-dronare-buZatO12Tw",
+          "label": "Lista dina drönare",
+          "slug": "lista-dina-dronare-buZatO12Tw"
+        },
+        {
+          "type": "doc",
+          "id": "planera-flygningen-ZaYzUg7ath",
+          "label": "Planera flygningen",
+          "slug": "planera-flygningen-ZaYzUg7ath"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "flygning-f3bMKVGg5x",
+      "label": "Flygning",
+      "children": [
+        {
+          "type": "doc",
+          "id": "se-det-direkt-NPBahX5C3H",
+          "label": "Se det direkt",
+          "slug": "se-det-direkt-NPBahX5C3H"
+        },
+        {
+          "type": "doc",
+          "id": "rapportera-resultatet-ARoNGex9iW",
+          "label": "Rapportera resultatet",
+          "slug": "rapportera-resultatet-ARoNGex9iW"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "webblasare-EQ0kgMsVRU",
+      "label": "Webbläsare",
+      "children": [
+        {
+          "type": "doc",
+          "id": "samma-arbete-i-webblasaren-oEVSb4PyPP",
+          "label": "Samma arbete i webbläsaren",
+          "slug": "samma-arbete-i-webblasaren-oEVSb4PyPP"
+        },
+        {
+          "type": "doc",
+          "id": "korridorer-pa-en-stor-skarm-VfH6IhT43v",
+          "label": "Korridorer på en stor skärm",
+          "slug": "korridorer-pa-en-stor-skarm-VfH6IhT43v"
+        }
+      ]
+    }
+  ]
+}

@@ -106,6 +106,59 @@ describe("nextBook", () => {
     };
     expect(nextBook(withEmpty, "deploy-app")?.slug).toBe("guides/tak-guide");
   });
+
+  describe("with the capability books", () => {
+    const withCapabilities: LocaleManifest = {
+      ...manifest,
+      collections: [
+        ...manifest.collections,
+        {
+          slug: "capabilities/c2",
+          label: "C2",
+          section: "capabilities",
+          order: 2,
+        },
+        {
+          slug: "capabilities/uav",
+          label: "UAV",
+          section: "capabilities",
+          order: 3,
+        },
+      ],
+      pages: [
+        ...manifest.pages,
+        page("c2-first", "capabilities/c2", 0),
+        page("uav-first", "capabilities/uav", 0),
+      ],
+    };
+
+    it("leads a capability book to the next capability book only", () => {
+      expect(nextBook(withCapabilities, "capabilities/c2")?.slug).toBe(
+        "capabilities/uav",
+      );
+    });
+
+    it("has none after the last capability book", () => {
+      expect(nextBook(withCapabilities, "capabilities/uav")).toBeUndefined();
+    });
+
+    it("never leads another book into the section", () => {
+      expect(nextBook(withCapabilities, "guides/tak-guide")).toBeUndefined();
+      expect(nextBook(withCapabilities, "deploy-app")?.slug).toBe(
+        "guides/tak-guide",
+      );
+    });
+
+    it("skips a capability book with nothing to read", () => {
+      const noUav: LocaleManifest = {
+        ...withCapabilities,
+        pages: withCapabilities.pages.filter(
+          (p) => p.collection !== "capabilities/uav",
+        ),
+      };
+      expect(nextBook(noUav, "capabilities/c2")).toBeUndefined();
+    });
+  });
 });
 
 describe("resolveSplat", () => {

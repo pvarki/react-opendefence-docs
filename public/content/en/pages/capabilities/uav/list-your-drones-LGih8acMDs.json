@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "47909a5b-ea2d-403f-be03-65ead5878b04",
+  "slug": "list-your-drones-LGih8acMDs",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "List your drones",
+  "breadcrumb": [
+    "Plan",
+    "List your drones"
+  ],
+  "createdAt": "2027-01-02T13:26:51.096Z",
+  "updatedAt": "2027-01-02T13:39:39.565Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/uav/listaa-lennokkisi-dH0ONZpHcC",
+    "sv": "/sv/capabilities/uav/lista-dina-dronare-buZatO12Tw"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "List your drones",
+          "layout": "image-bottom",
+          "html": "<p>List your team's drones before the first request comes. Tap + Add drone.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/99933aa4aa9395ec.webp",
+              "alt": "List your drones. List your team's drones before the first request comes. Tap + Add drone.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.713,
+            "y": 0.5577
+          }
+        },
+        {
+          "title": "A new type",
+          "layout": "image-bottom",
+          "html": "<p>Tap New type to describe a drone you have.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9977feb5a40f898d.webp",
+              "alt": "A new type. Tap New type to describe a drone you have.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.1537,
+            "y": 0.5748
+          }
+        },
+        {
+          "title": "Range and limits",
+          "layout": "image-bottom",
+          "html": "<p>Fill in the range, flight time, wind and cold. Tap Save.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/42d50ebe8546f614.webp",
+              "alt": "Range and limits. Fill in the range, flight time, wind and cold. Tap Save.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "On your list",
+          "layout": "image-bottom",
+          "html": "<p>Scout joins Wing and Lift. Plus and minus set how many you have.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7dcfb1e6347dd7c1.webp",
+              "alt": "On your list. Scout joins Wing and Lift. Plus and minus set how many you have.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}

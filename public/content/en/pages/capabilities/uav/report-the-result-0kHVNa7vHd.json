@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "8659b5cb-3040-4549-9496-2dfbdadbfb6c",
+  "slug": "report-the-result-0kHVNa7vHd",
+  "collection": "capabilities/uav",
+  "locale": "en",
+  "title": "Report the result",
+  "breadcrumb": [
+    "Fly",
+    "Report the result"
+  ],
+  "createdAt": "2027-01-02T13:27:52.516Z",
+  "updatedAt": "2027-01-02T13:39:42.071Z",
+  "headings": [],
+  "translations": {
+    "fi": "/fi/capabilities/uav/raportoi-tulos-vRvg5J3sVh",
+    "sv": "/sv/capabilities/uav/rapportera-resultatet-ARoNGex9iW"
+  },
+  "blocks": [
+    {
+      "type": "slideset",
+      "source": "canonical",
+      "slides": [
+        {
+          "title": "Back on the ground",
+          "layout": "image-bottom",
+          "html": "<p>When the drone is down, tap Landed.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8ebbe2e11a468119.webp",
+              "alt": "Back on the ground. When the drone is down, tap Landed.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.2796,
+            "y": 0.7402
+          }
+        },
+        {
+          "title": "Publish to the feed",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync asks to publish Recon 1 Landed to the feed uav. Tap OK.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/7e233fc91fd6818f.webp",
+              "alt": "Publish to the feed. Data Sync asks to publish Recon 1 Landed to the feed uav. Tap OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "Report what you saw",
+          "layout": "image-bottom",
+          "html": "<p>Tap Report on the mission card.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/0ab4decfff5f3f83.webp",
+              "alt": "Report what you saw. Tap Report on the mission card.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7185,
+            "y": 0.8175
+          }
+        },
+        {
+          "title": "Pick the result",
+          "layout": "image-bottom",
+          "html": "<p>Tap Done as planned. Partly done and Nothing seen are the other two.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/9d0f2bc4695571d5.webp",
+              "alt": "Pick the result. Tap Done as planned. Partly done and Nothing seen are the other two.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.187,
+            "y": 0.6184
+          }
+        },
+        {
+          "title": "Write a comment",
+          "layout": "image-bottom",
+          "html": "<p>Done as planned is chosen and Send is on. Tap the Comment field.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/2a605d959adc1b38.webp",
+              "alt": "Write a comment. Done as planned is chosen and Send is on. Tap the Comment field.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.5,
+            "y": 0.7009
+          }
+        },
+        {
+          "title": "Type what it saw",
+          "layout": "image-bottom",
+          "html": "<p>Type what the drone saw, then tap the tick on the keyboard.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/3ce220a086b6bf0e.webp",
+              "alt": "Type what it saw. Type what the drone saw, then tap the tick on the keyboard.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.9194,
+            "y": 0.906
+          }
+        },
+        {
+          "title": "Send the report",
+          "layout": "image-bottom",
+          "html": "<p>Your result and your comment are filled in. Tap Send.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/8fbd9cfb01d13d6d.webp",
+              "alt": "Send the report. Your result and your comment are filled in. Tap Send.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7343,
+            "y": 0.8744
+          }
+        },
+        {
+          "title": "Publish the report",
+          "layout": "image-bottom",
+          "html": "<p>Data Sync asks to publish Recon 1 Done to the feed uav. Tap OK.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/e9785891256eb0ff.webp",
+              "alt": "Publish the report. Data Sync asks to publish Recon 1 Done to the feed uav. Tap OK.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.7167,
+            "y": 0.6137
+          }
+        },
+        {
+          "title": "The result on the card",
+          "layout": "image-bottom",
+          "html": "<p>The card reads Done as planned, with your comment at the end.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/c5a24da047f6986b.webp",
+              "alt": "The result on the card. The card reads Done as planned, with your comment at the end.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        },
+        {
+          "title": "ALPHA1 opens the Inbox",
+          "layout": "image-bottom",
+          "html": "<p>On ALPHA1 the report is in. Tap Inbox.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/cc7b85dfa4ad1fea.webp",
+              "alt": "ALPHA1 opens the Inbox. On ALPHA1 the report is in. Tap Inbox.",
+              "width": 1080,
+              "height": 2340
+            }
+          ],
+          "tap": {
+            "x": 0.0667,
+            "y": 0.8171
+          }
+        },
+        {
+          "title": "ALPHA1 gets the result",
+          "layout": "image-bottom",
+          "html": "<p>The result shows in ALPHA1's Inbox, on the request ALPHA1 sent.</p>",
+          "images": [
+            {
+              "src": "/content/images/en/attachments/f8c960cb61e0416f.webp",
+              "alt": "ALPHA1 gets the result. The result shows in ALPHA1's Inbox, on the request ALPHA1 sent.",
+              "width": 1080,
+              "height": 2340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<p class=\"map-credit\">© OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC-BY-SA)</p>"
+    }
+  ]
+}
