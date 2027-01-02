@@ -420,3 +420,145 @@ describe("renderInlineMarkdown", () => {
     expect(html).toContain("<strong>bold</strong>");
   });
 });
+
+describe("emitBlocks story pages", () => {
+  const page = (...lines: string[]) =>
+    ["META: slides", "", ...lines].join("\n");
+  const slidesOf = (blocks: Block[]) =>
+    blocks.flatMap((b) => (b.type === "slideset" ? b.slides : []));
+
+  it("writes tap, link and clip into the slide", async () => {
+    const { blocks } = await emitBlocks(
+      page(
+        "## Step",
+        "![id](/img/p.webp)",
+        "[c.mp4](/content/clips/0123456789abcdef.mp4)",
+        "META: tap: 27.92% 36.22%",
+        "Text.",
+        "META: guide: [Full guide](/en/deploy-app/users)",
+      ),
+      ctx(),
+    );
+    expect(slidesOf(blocks)[0]).toMatchObject({
+      html: "<p>Text.</p>",
+      images: [{ src: "/img/p.webp" }],
+      tap: { x: 0.2792, y: 0.3622 },
+      link: { label: "Full guide", href: "/en/deploy-app/users" },
+      clip: "/content/clips/0123456789abcdef.mp4",
+    });
+    blocks.forEach((b) => BlockSchema.parse(b));
+  });
+
+  it("gives the first picture the slide's words as alt text", async () => {
+    const markdown = page(
+      "## Draw a corridor",
+      "![id](/img/a.webp)",
+      "![kept](/img/b.webp)",
+      "",
+      "HQ decides where the team's drones **may** fly, < 120 m",
+      "& [more](/en/a/b).",
+      "",
+      "Tap New corridor.",
+      "## No words",
+      "![id](/img/c.webp)",
+    );
+    const { blocks } = await emitBlocks(markdown, {
+      ...ctx(),
+      storyAlt: true,
+    });
+    expect(slidesOf(blocks).map((s) => s.images[0].alt)).toEqual([
+      "Draw a corridor. HQ decides where the team's drones may fly, < 120 m & more. Tap New corridor.",
+      "No words",
+    ]);
+    const plain = await emitBlocks(markdown, ctx());
+    expect(slidesOf(plain.blocks)[0].images[0]).toEqual({ src: "/img/a.webp" });
+  });
+
+  it("uses the text alone when the slide has no title", async () => {
+    const { blocks } = await emitBlocks(
+      [
+        "```markdown",
+        "Only text.",
+        "[pic1]",
+        "---",
+        "More.",
+        "```",
+        "",
+        "---",
+        "",
+        "---",
+        "",
+        "---",
+        "",
+        "* pic1![](/img/p.webp)",
+      ].join("\n"),
+      { ...ctx(), storyAlt: true },
+    );
+    expect(slidesOf(blocks)[0].images[0].alt).toBe("Only text.");
+  });
+
+  it("leaves the marker lines of a legacy slideset alone", async () => {
+    const { blocks } = await emitBlocks(
+      [
+        "```markdown",
+        "META: tap: 10% 20%",
+        "META: guide: [Full guide](/en/deploy-app/users)",
+        "[c.mp4](/content/clips/0123456789abcdef.mp4)",
+        "---",
+        "More.",
+        "```",
+      ].join("\n"),
+      ctx(),
+    );
+    expect(blocks[0]).toMatchObject({ type: "slideset", source: "legacy" });
+    const slide = slidesOf(blocks)[0];
+    expect(slide).not.toHaveProperty("tap");
+    expect(slide).not.toHaveProperty("link");
+    expect(slide).not.toHaveProperty("clip");
+    expect(slide.html).toContain("META: tap: 10% 20%");
+    expect(slide.html).toContain("META: guide:");
+    expect(slide.html).toContain('href="/content/clips/0123456789abcdef.mp4"');
+  });
+
+  it("ends the page with the credit lines above the first H2", async () => {
+    const { blocks } = await emitBlocks(
+      page(
+        "META: credit: Map data © A & B <C>",
+        "meta: Credit:   Second  ",
+        "META: credit:",
+        "## Step",
+        "Text.",
+        "META: credit: Not a credit",
+      ),
+      ctx(),
+    );
+    expect(blockTypes(blocks)).toEqual(["slideset", "html"]);
+    expect(blocks[1]).toEqual({
+      type: "html",
+      html: '<p class="map-credit">Map data © A &amp; B &lt;C&gt;</p><p class="map-credit">Second</p>',
+    });
+    expect(slidesOf(blocks)[0].html).toContain("META: credit: Not a credit");
+  });
+
+  it("adds nothing to a page without the new lines", async () => {
+    const { blocks } = await emitBlocks(
+      page("Intro.", "## Step", "![a](/img/a.webp)", "Text."),
+      ctx(),
+    );
+    expect(blocks).toEqual([
+      { type: "html", html: "<p>Intro.</p>" },
+      {
+        type: "slideset",
+        source: "canonical",
+        slides: [
+          {
+            title: "Step",
+            layout: "image-bottom",
+            html: "<p>Text.</p>",
+            images: [{ src: "/img/a.webp" }],
+          },
+        ],
+      },
+    ]);
+  });
+});
